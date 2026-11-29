@@ -1,7 +1,7 @@
 import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=dc3d80ee1fb5';
 import {zip} from './cv-builder-zip.mjs';
 import {assessment,explainAssessment,localTranslation} from './cv-fit.mjs?v=b91e6c87c7f7';
-import {evidenceIndex,validateSuggestions} from './cv-semantic.mjs?v=fe7e988f525a';
+import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=d5f5b318902b';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
 const fetchJSON=async path=>{const r=await fetch(new URL(path,root));if(!r.ok)throw Error('Load');return r.json();};
@@ -9,7 +9,7 @@ let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')
 const standalone=mount?.dataset.cvStandalone==='true';
 const state={lang,role:'general',ids:[],offer:'',second:'',search:'',analysis:null,comparison:null,docs:new Set(),all:false,topic:'',advanced:false,extra:false,details:false};
 let data,cv,copy,recruit,refs={},semanticWorker=null,semanticTimer=null,translationRevision=0;
-const semantic={busy:false,status:'',rows:[],offer:'',passages:0};
+const semantic={busy:false,status:'',rows:[],offer:'',passages:0,review:null};
 const skill=id=>data.skills.find(s=>s.id===id),t=()=>copy[state.lang];
 const label=(name,node)=>{const e=el('label');e.append(el('span',name),node);return e;};
 const btn=(text,fn,id,primary=false)=>{const n=el('button',text,primary?'primary':'');n.type='button';n.id=id;n.addEventListener('click',fn);return n;};
@@ -21,7 +21,7 @@ const presetIds=()=>recommended().slice(0,8);
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function status(s){refs.status.textContent=s;}
 function choose(ids){state.ids=[...new Set(ids)].slice(0,MAX_SKILLS);renderSelection();renderPreview();}
-function runAnalysis(event){if(!state.offer.trim()){clearVacancies();$('cv-offer').reportValidity();return;}cancelSemantic();semantic.rows=[];semantic.offer='';semantic.status='';renderSemantic();state.analysis=analyse(data,state.offer);state.comparison=state.second.trim()?analyse(data,state.second):null;state.role=state.analysis.route;refs.role.value=state.role;choose(recommendedSelection());renderAnalysis();refs.output.hidden=false;translateVacancies();if(event){const result=refs.results.querySelector('.cv-fit-overview');result?.focus({preventScroll:true});result?.scrollIntoView({block:'nearest'});}}
+function runAnalysis(event){if(!state.offer.trim()){clearVacancies();$('cv-offer').reportValidity();return;}cancelSemantic();semantic.rows=[];semantic.offer='';semantic.status='';semantic.review=null;renderSemantic();state.analysis=analyse(data,state.offer);state.comparison=state.second.trim()?analyse(data,state.second):null;state.role=state.analysis.route;refs.role.value=state.role;choose(recommendedSelection());renderAnalysis();refs.output.hidden=false;translateVacancies();if(event){const result=refs.results.querySelector('.cv-fit-overview');result?.focus({preventScroll:true});result?.scrollIntoView({block:'nearest'});}}
 async function translateVacancies(){const revision=++translationRevision,values=[state.offer,state.second].filter(v=>v.trim()),box=refs.translation;box.replaceChildren();if(!values.length)return;const m=t(),progress=el('p',m.translationWorking,'muted');progress.setAttribute('role','status');box.append(progress);const results=await Promise.all(values.map(v=>localTranslation(v,state.lang)));if(revision!==translationRevision)return;box.replaceChildren();for(let i=0;i<results.length;i++){const result=results[i];if(result.kind==='same')continue;if(result.kind==='translated'){const d=el('details');d.append(el('summary',m.fitTranslated+(i?' · 2':'')),el('p',m.translationNote,'muted'),el('p',result.text,'cv-translated'));box.append(d);}else box.append(el('p',m.translationUnavailable,'muted'));}if(results.some(r=>r.kind==='unavailable')&&globalThis.Translator&&globalThis.LanguageDetector)box.append(btn(m.translationRetry,translateVacancies,'cv-translation-retry'));}
 function renderAnalysis(){
  const box=refs.results;box.replaceChildren();if(!state.analysis)return;
@@ -41,6 +41,7 @@ function renderAnalysis(){
   const explanation=explainAssessment(data,result,fit,lang,facts);
   overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',explanation.why,'cv-fit-reason'));
   if(explanation.conditions)overview.append(el('p',explanation.conditions,'muted'));
+  if(result===state.analysis){const brief=el('p',undefined,'cv-fit-summary-line');brief.id='cv-semantic-brief';brief.hidden=true;overview.append(brief);}
   overview.append(el('p',m.fitNote,'muted'));block.append(overview);
   const details=el('details',undefined,'cv-fit-detail'),body=el('div',undefined,'cv-fit-detail-body');
   details.append(el('summary',m.fitMore),body);
@@ -52,6 +53,7 @@ function renderAnalysis(){
  }
  box.append(show(state.analysis,m.offer,state.offer));
  if(state.comparison){const d=el('details',undefined,'cv-fit-detail');d.append(el('summary',m.fitComparison),show(state.comparison,m.second,state.second));const a=new Set(state.analysis.matches.map(x=>x.id)),b=new Set(state.comparison.matches.map(x=>x.id)),cmp=el('div',undefined,'comparison');for(const [title,ids] of [[m.shared,[...a].filter(id=>b.has(id))],[m.only1,[...a].filter(id=>!b.has(id))],[m.only2,[...b].filter(id=>!a.has(id))]]){const c=el('div');c.append(el('h3',title),ids.length?list(ids.map(id=>skill(id).locales[lang].name)):el('p','—'));cmp.append(c);}d.append(cmp);box.append(d);}
+ const deep=btn(m.semanticRun,()=>{const panel=$('cv-semantic-details');panel.open=true;runSemantic();panel.scrollIntoView({block:'nearest'});},'cv-fit-deep',false);deep.setAttribute('aria-controls','cv-semantic-details');deep.disabled=semantic.busy;box.append(deep);updateSemanticBrief();
  const use=btn(m.use,applyRecommended,'cv-use-suggestions',false);use.disabled=!state.analysis.matches.length;const body=box.querySelector('.cv-fit-detail-body');if(body)body.append(use);else box.append(use);
 }
 
@@ -59,7 +61,7 @@ function cancelSemantic(){
  if(semantic.busy&&semanticWorker){semanticWorker.terminate();semanticWorker=null;}
  clearTimeout(semanticTimer);semantic.busy=false;semantic.status='';
 }
-function invalidateSemantic(){cancelSemantic();semantic.rows=[];semantic.offer='';semantic.passages=0;renderSemantic();}
+function invalidateSemantic(){cancelSemantic();semantic.rows=[];semantic.offer='';semantic.passages=0;semantic.review=null;renderSemantic();}
 function invalidateVacancies(){translationRevision++;refs.translation?.replaceChildren();const hadAnalysis=Boolean(state.analysis||state.comparison);state.analysis=null;state.comparison=null;if(semantic.busy||semantic.rows.length||semantic.offer||semantic.status)invalidateSemantic();if(hadAnalysis){renderAnalysis();renderSelection();refs.output.hidden=!refs.manual.open;}}
 function clearVacancies(){state.offer='';state.second='';$('cv-offer').value='';$('cv-second-offer').value='';invalidateVacancies();if(semanticWorker){semanticWorker.terminate();semanticWorker=null;}$('cv-offer').focus();}
 function recommendedSelection(){
@@ -75,12 +77,29 @@ function refreshPDFPreview(){
  if(!refs.pdfFrame||!refs.pdfDetails?.open||!state.ids.length){if(refs.pdfFrame)refs.pdfFrame.removeAttribute('data');return;}
  try{previewUrl=URL.createObjectURL(pdfBlob());refs.pdfFrame.data=previewUrl;}catch(e){status(t().error);}
 }
+function updateSemanticBrief(){const brief=$('cv-semantic-brief'),deep=$('cv-fit-deep');if(deep)deep.disabled=semantic.busy;if(brief){brief.hidden=!semantic.review;brief.textContent=semantic.review?t()['semanticVerdict_'+semantic.review.kind]:'';}}
 function renderSemantic(){
- if(!refs.semantic)return;const m=t(),box=refs.semantic;box.replaceChildren();
+ if(!refs.semantic)return;updateSemanticBrief();const m=t(),box=refs.semantic;box.replaceChildren();
  const run=btn(m.semanticRun,runSemantic,'cv-semantic-run',false);run.disabled=semantic.busy;box.append(run);
  if(semantic.busy)box.append(btn(m.semanticCancel,()=>{cancelSemantic();renderSemantic();},'cv-semantic-cancel'));
  box.append(el('p',m.semanticNotice,'muted'));
  const status=el('p',semantic.status,'muted');status.id='cv-semantic-status';status.setAttribute('role','status');box.append(status);
+ if(semantic.review){
+  const review=semantic.review,report=el('section',undefined,'cv-fit-overview');report.id='cv-semantic-assessment';
+  const base=assessment(data,state.analysis,state.offer),keyName=key=>{const [kind,id]=key.split(':');return kind==='skill'?skill(id).locales[state.lang].name:t().factNames[id]||facts[id][state.lang];};
+  report.append(el('p',m.semanticFitTitle,'cv-fit-kicker'),el('h4',m['semanticVerdict_'+review.kind],'cv-verdict'),el('p',m['semanticReason_'+review.kind]));
+  if(review.supported.length)report.append(el('p',m.semanticSupported+': '+review.supported.slice(0,5).map(keyName).join(' · ')));
+  if(review.possible.length)report.append(el('p',m.semanticPotential+': '+review.possible.slice(0,4).map(keyName).join(' · '),'muted'));
+  if(base.checks.some(x=>x.priority!=='preferred'))report.append(el('p',m.semanticConditions,'muted'));
+  const trace=el('details',undefined,'cv-fit-detail');trace.append(el('summary',m.semanticTrace));
+  for(const item of review.reviewed.filter(x=>x.supported.length||x.possible.length)){
+   const row=el('details',undefined,'cv-fit-item');row.append(el('summary',item.passage.slice(0,110)+(item.passage.length>110?'…':'')),el('p',item.passage,'muted'));
+   if(item.supported.length)row.append(el('p',m.semanticSupported+': '+item.supported.map(keyName).join(' · ')));
+   if(item.possible.length)row.append(el('p',m.semanticPotential+': '+item.possible.map(keyName).join(' · '),'muted'));
+   trace.append(row);
+  }
+  if(trace.childElementCount>1)report.append(trace);box.append(report);
+ }
  if(!semantic.rows.length)return;
  box.append(el('p',m.semanticCaution,'muted'));
  const chosen=new Set(),details=el('div'),checks=[];
@@ -97,16 +116,16 @@ function renderSemantic(){
 function runSemantic(){
  const offer=state.offer.trim();if(!offer){semantic.status=t().semanticEmpty;renderSemantic();return;}
  if(!state.analysis)runAnalysis();else cancelSemantic();
- semantic.offer=offer;semantic.rows=[];semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
+ semantic.offer=offer;semantic.rows=[];semantic.review=null;semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
  try{
-  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=c43e75e0e2bb',import.meta.url),{type:'module'});
+  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=9190ad0fb217',import.meta.url),{type:'module'});
   const worker=semanticWorker;
   function fail(){if(worker!==semanticWorker)return;worker.terminate();semanticWorker=null;clearTimeout(semanticTimer);semantic.busy=false;semantic.status=t().semanticError;renderSemantic();}
   worker.onerror=fail;worker.onmessageerror=fail;
   worker.onmessage=({data:m})=>{
    if(worker!==semanticWorker||!semantic.busy||semantic.offer!==state.offer.trim())return;
    if(m.type==='error'){fail();return;}
-   if(m.type==='result'){clearTimeout(semanticTimer);semantic.busy=false;semantic.passages=m.passages;semantic.rows=validateSuggestions(m.rows,data,facts,state.analysis);semantic.status=semantic.rows.length?t().semanticDone+' · '+m.passages+' '+t().semanticFragments:t().semanticNone;renderSemantic();return;}
+   if(m.type==='result'){clearTimeout(semanticTimer);semantic.busy=false;semantic.passages=m.passages;semantic.rows=validateSuggestions(m.rows,data,facts,state.analysis);semantic.review=semanticAssessment(m.byPassage,data,facts,state.analysis,offer);semantic.status=semantic.rows.length?t().semanticDone+' · '+m.passages+' '+t().semanticFragments:t().semanticNone;renderSemantic();return;}
    if(m.type==='download')semantic.status=t().semanticLoading+' '+m.percent+'%';
    if(m.type==='progress')semantic.status=(m.phase==='index'?t().semanticIndex:t().semanticSearching)+' '+m.done+'/'+m.total;
    const n=$('cv-semantic-status');if(n)n.textContent=semantic.status;

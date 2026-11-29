@@ -41,20 +41,22 @@ export function splitQueries(text){
  return result;
 }
 export function dot(a,b){if(a.length!==b.length)throw Error('Vector dimensions');let s=0;for(let i=0;i<a.length;i++)s+=a[i]*b[i];return s;}
-export function rankVectors(entries,vectors,queries,queryVectors,{threshold=THRESHOLD,limit=24}={}){
+export function rankEvidence(entries,vectors,queries,queryVectors,{threshold=THRESHOLD,limit=24}={}){
  if(entries.length!==vectors.length||queries.length!==queryVectors.length)throw Error('Index size');
- const best=new Map();
+ const best=new Map(),byPassage=[];
  for(let i=0;i<queries.length;i++){
    const byKey=new Map();
    for(let j=0;j<entries.length;j++){const e=entries[j],score=dot(queryVectors[i],vectors[j]);if(!Number.isFinite(score))continue;const prev=byKey.get(e.key);if(!prev||score>prev.score)byKey.set(e.key,{key:e.key,score,passage:queries[i],lang:e.lang});}
    const ranked=[...byKey.values()].sort((a,b)=>b.score-a.score);
+   byPassage.push({passage:queries[i],candidates:ranked.slice(0,5).filter(x=>x.score>=threshold).map(x=>({key:x.key,score:x.score}))});
    for(const r of ranked.slice(0,5)){if(r.score<threshold)continue;const prev=best.get(r.key);if(!prev||r.score>prev.score)best.set(r.key,{...r,margin:r.score-(ranked[5]?.score??threshold)});}
  }
- return [...best.values()].sort((a,b)=>b.score-a.score||a.key.localeCompare(b.key)).slice(0,limit);
+ return {rows:[...best.values()].sort((a,b)=>b.score-a.score||a.key.localeCompare(b.key)).slice(0,limit),byPassage};
 }
+export function rankVectors(...args){return rankEvidence(...args).rows;}
 export function validateSuggestions(result,data,facts,baseline,{rerank=true}={}){
  const keys=new Set(evidenceIndex(data,facts).map(x=>x.key));
- const excluded=new Set((baseline?.notRequired||[]).map(x=>'skill:'+x.id));
+ const excluded=new Set((baseline?.notRequired||[]).filter(x=>!(baseline?.matches||[]).some(y=>y.id===x.id)).map(x=>'skill:'+x.id));
  const seen=new Set();
  const rows=(Array.isArray(result)?result:[]).filter(r=>r&&keys.has(r.key)&&!excluded.has(r.key)&&!seen.has(r.key)&&Number.isFinite(r.score)&&r.score>=THRESHOLD&&r.score<=1.001&&typeof r.passage==='string'&&r.passage.length<=500&&!isBoilerplate(r.passage)&&(seen.add(r.key),true));
  if(!rerank||!baseline)return rows.sort((a,b)=>b.score-a.score).slice(0,24);
@@ -62,4 +64,31 @@ export function validateSuggestions(result,data,facts,baseline,{rerank=true}={})
  const route=new Set(focusRoutes(data)[baseline.route]?.skills||[]);
  return rows.filter(r=>known.has(r.key)||r.score>=(r.key.startsWith('skill:')&&route.has(r.key.slice(6))?.85:.88))
  .map(r=>({...r,corroborated:known.has(r.key)})).sort((a,b)=>Number(b.corroborated)-Number(a.corroborated)||b.score-a.score).slice(0,24);
+}
+
+// A semantic review is distinct from choosing CV skills. Each relationship
+// must be linked to the actual vacancy, and independently corroborated to
+// support the assessment. A vector score alone is not a suitability verdict.
+export function semanticAssessment(groups,data,facts,baseline,offer){
+ const queries=new Set(splitQueries(offer).map(normalize)),allowed=new Set(evidenceIndex(data,facts).map(x=>x.key));
+ const excluded=new Set((baseline.notRequired||[]).filter(x=>!(baseline.matches||[]).some(y=>y.id===x.id)).map(x=>'skill:'+x.id));
+ const known=new Map(),route=new Set(focusRoutes(data)[baseline.route]?.skills||[]);
+ for(const hit of baseline.matches||[]){if(hit.kind==='field')continue;known.set('skill:'+hit.id,[hit.passage]);}
+ for(const hit of baseline.context||[]){if(hit.fact&&!hit.fieldContext){const key='fact:'+hit.fact;known.set(key,[...(known.get(key)||[]),hit.passage]);}}
+ const overlap=(a,b)=>{a=normalize(a);b=normalize(b);return !!a&&!!b&&(a===b||Math.min(a.length,b.length)>=12&&(a.includes(b)||b.includes(a)));};
+ const reviewed=[],seen=new Set();
+ for(const group of Array.isArray(groups)?groups:[]){
+  if(!group||typeof group.passage!=='string'||!queries.has(normalize(group.passage))||seen.has(normalize(group.passage)))continue;
+  seen.add(normalize(group.passage));
+  const supported=[],possible=[];
+  for(const c of Array.isArray(group.candidates)?group.candidates.slice(0,5):[]){
+   if(!c||!allowed.has(c.key)||excluded.has(c.key)||!Number.isFinite(c.score)||c.score<THRESHOLD||c.score>1.001)continue;
+   const match=(known.get(c.key)||[]).some(p=>overlap(p,group.passage));
+   if(match)supported.push(c.key);
+   else if(c.score>=(c.key.startsWith('skill:')&&route.has(c.key.slice(6))?.85:.88))possible.push(c.key);
+  }
+  reviewed.push({passage:group.passage,supported:[...new Set(supported)],possible:[...new Set(possible)]});
+ }
+ const supported=[...new Set(reviewed.flatMap(x=>x.supported))],possible=[...new Set(reviewed.flatMap(x=>x.possible))].filter(k=>!supported.includes(k));
+ return {reviewed,supported,possible,kind:supported.length?'supported':possible.length?'potential':'noAdditional'};
 }

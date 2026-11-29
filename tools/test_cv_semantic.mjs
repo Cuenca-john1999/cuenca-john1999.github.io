@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {evidenceIndex,splitQueries,rankVectors,validateSuggestions,MODEL} from '../assets/js/cv-semantic.mjs';
+import {evidenceIndex,splitQueries,rankVectors,rankEvidence,validateSuggestions,semanticAssessment,MODEL} from '../assets/js/cv-semantic.mjs';
 import {facts,analyse} from '../assets/js/cv-builder-core.mjs';
 const data=JSON.parse(readFileSync(new URL('../data/market/common-evidence.json',import.meta.url),'utf8'));
 const entries=evidenceIndex(data,facts);
@@ -26,3 +26,9 @@ assert.equal(dup.filter(x=>x.key==='skill:solutions').length,1);
 const q=analyse(data,'PCR is essential.');
 const filtered=validateSuggestions([{key:'skill:pcr',score:.81,passage:'PCR is essential'},{key:'skill:chnos',score:.84,passage:'PCR is essential'}],data,facts,q);
 assert.deepEqual(filtered.map(x=>x.key),['skill:pcr']);
+
+const reviewOffer='PCR is essential. HPLC is required.';const reviewBase=analyse(data,reviewOffer);
+const review=semanticAssessment([{passage:'PCR is essential.',candidates:[{key:'skill:pcr',score:.92},{key:'skill:fake',score:.99}]},{passage:'HPLC is required.',candidates:[{key:'skill:pcr',score:.95},{key:'skill:icp',score:.9}]},{passage:'not in the offer',candidates:[{key:'skill:elisa',score:.99}]}],data,facts,reviewBase,reviewOffer);assert.equal(review.kind,'supported');assert.deepEqual(review.supported,['skill:pcr']);assert(review.possible.includes('skill:icp'));assert(!review.possible.includes('skill:elisa'));assert.equal(review.reviewed.length,2);
+const noMatch=semanticAssessment([{passage:'Unknown task.',candidates:[{key:'skill:pcr',score:.97}]}],data,facts,analyse(data,'Unknown task.'),'Unknown task.');assert.equal(noMatch.kind,'potential');assert.equal(noMatch.supported.length,0);
+assert.equal(splitQueries('We offer:\nPCR training\nELISA courses').length,0);
+const by=rankEvidence([{key:'skill:pcr',lang:'en'},{key:'skill:elisa',lang:'en'}],[[1,0],[0,1]],['PCR','ELISA'],[[1,0],[0,1]]);assert.equal(by.byPassage.length,2);assert.equal(by.byPassage[1].candidates[0].key,'skill:elisa');
