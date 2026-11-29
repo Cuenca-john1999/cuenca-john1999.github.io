@@ -1,6 +1,6 @@
-import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=5';
+import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=fe22e5f5a871';
 import {zip} from './cv-builder-zip.mjs';
-import {assessment,localTranslation} from './cv-fit.mjs?v=9d20bf57b7fa';
+import {assessment,localTranslation} from './cv-fit.mjs?v=68e94b38d4e5';
 import {evidenceIndex,validateSuggestions} from './cv-semantic.mjs?v=3';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
@@ -21,7 +21,7 @@ const presetIds=()=>recommended().slice(0,8);
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function status(s){refs.status.textContent=s;}
 function choose(ids){state.ids=[...new Set(ids)].slice(0,MAX_SKILLS);renderSelection();renderPreview();}
-function runAnalysis(){if(!state.offer.trim()){clearVacancies();return;}cancelSemantic();semantic.rows=[];semantic.offer='';semantic.status='';renderSemantic();state.analysis=analyse(data,state.offer);state.comparison=state.second.trim()?analyse(data,state.second):null;state.role=state.analysis.route;refs.role.value=state.role;choose(recommendedSelection());renderAnalysis();refs.output.hidden=false;translateVacancies();}
+function runAnalysis(){if(!state.offer.trim()){clearVacancies();$('cv-offer').reportValidity();return;}cancelSemantic();semantic.rows=[];semantic.offer='';semantic.status='';renderSemantic();state.analysis=analyse(data,state.offer);state.comparison=state.second.trim()?analyse(data,state.second):null;state.role=state.analysis.route;refs.role.value=state.role;choose(recommendedSelection());renderAnalysis();refs.output.hidden=false;translateVacancies();}
 async function translateVacancies(){const revision=++translationRevision,values=[state.offer,state.second].filter(v=>v.trim()),box=refs.translation;box.replaceChildren();if(!values.length)return;const m=t(),progress=el('p',m.translationWorking,'muted');progress.setAttribute('role','status');box.append(progress);const results=await Promise.all(values.map(v=>localTranslation(v,state.lang)));if(revision!==translationRevision)return;box.replaceChildren();for(let i=0;i<results.length;i++){const result=results[i];if(result.kind==='same')continue;if(result.kind==='translated'){const d=el('details');d.open=true;d.append(el('summary',m.fitTranslated+(i?' · 2':'')),el('p',m.translationNote,'muted'),el('p',result.text,'cv-translated'));box.append(d);}else box.append(el('p',m.translationUnavailable,'muted'));}if(results.some(r=>r.kind==='unavailable')&&globalThis.Translator&&globalThis.LanguageDetector)box.append(btn(m.translationRetry,translateVacancies,'cv-translation-retry'));}
 function renderAnalysis(){
  const box=refs.results;box.replaceChildren();if(!state.analysis)return;
@@ -49,7 +49,7 @@ function recommendedSelection(){
  // Semantic-only suggestions remain advisory until explicitly selected by the visitor.
  return [...new Set([...primary,...others])].slice(0,MAX_SKILLS);
 }
-function applyRecommended(){state.search='';state.topic='';refs.search.value='';refs.topic.value='';choose(recommendedSelection());}
+function applyRecommended(){state.search='';state.topic='';refs.search.value='';refs.topic.value='';choose(recommendedSelection());refs.output.hidden=false;}
 let previewUrl=null;
 function refreshPDFPreview(){
  if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}
@@ -133,7 +133,7 @@ function render(){
  for(const [id,title] of [['general',m.general],...Object.entries(focusRoutes(data)).map(([id,r])=>[id,r.labels[state.lang]])]){const o=el('option',title);o.value=id;role.append(o);}role.value=state.role;role.addEventListener('change',()=>{state.role=role.value;state.all=false;state.topic='';state.search='';refs.search.value='';refs.topic.value='';choose(presetIds());});refs.role=role;
  controls.append(label(m.role,role));profile.append(controls);
  const advanced=el('section',undefined,'cv-vacancy-card');advanced.id='cv-advanced';advanced.append(el('h4',m.advanced));
- const input=field('textarea','cv-offer',state.offer,v=>{state.offer=v;invalidateVacancies();}),other=field('textarea','cv-second-offer',state.second,v=>{state.second=v;invalidateVacancies();});for(const field of [input,other]){field.maxLength=60000;field.autocomplete='off';field.spellcheck=false;field.setAttribute('autocorrect','off');field.setAttribute('autocapitalize','off');}input.placeholder=m.placeholder;input.rows=10;other.rows=6;const det=el('details',undefined,'cv-subdisclosure');det.open=!!state.second;det.append(el('summary',m.second),label(m.second,other));
+ const input=field('textarea','cv-offer',state.offer,v=>{state.offer=v;invalidateVacancies();}),other=field('textarea','cv-second-offer',state.second,v=>{state.second=v;invalidateVacancies();});for(const field of [input,other]){field.maxLength=60000;field.autocomplete='off';field.spellcheck=false;field.setAttribute('autocorrect','off');field.setAttribute('autocapitalize','off');}input.placeholder=m.placeholder;input.required=true;input.rows=10;other.rows=6;const det=el('details',undefined,'cv-subdisclosure');det.open=!!state.second;det.append(el('summary',m.second),label(m.second,other));
  const inner=el('div',undefined,'cv-disclosure-body');const privacy=el('a',m.privacyLink);privacy.href=new URL('privacy.html?lang='+state.lang+'#local-analysis',root).href;privacy.target='_blank';privacy.rel='noopener noreferrer';inner.append(label(m.offer,input),det,btn(m.analyse,runAnalysis,'cv-analyse',true),btn(m.clearOffers,clearVacancies,'cv-clear-offers'),el('p',m.warning,'muted'),privacy);refs.results=el('div');refs.results.id='cv-analysis-results';refs.translation=el('div',undefined,'cv-translation');refs.semantic=el('div',undefined,'cv-panel');refs.semantic.id='cv-semantic';inner.append(refs.translation,refs.results,refs.semantic);advanced.append(inner);app.append(advanced);
  const cols=el('div',undefined,'cv-columns'),left=panel(m.step2),right=panel(m.step3),filter=el('div',undefined,'cv-controls'),search=field('input','cv-skill-search',state.search,v=>{state.search=v;renderSelection();});search.type='search';search.placeholder=m.search;refs.search=search;
  const topic=el('select');topic.id='cv-topic';const any=el('option',m.all);any.value='';topic.append(any);for(const [id,labels] of Object.entries(data.topics)){const o=el('option',labels[state.lang]);o.value=id;topic.append(o);}topic.value=state.topic;topic.addEventListener('change',()=>{state.topic=topic.value;renderSelection();});refs.topic=topic;filter.append(label(m.search,search),label(m.topic,topic));left.append(filter);
