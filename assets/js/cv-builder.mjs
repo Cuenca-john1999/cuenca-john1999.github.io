@@ -1,7 +1,7 @@
-import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=7a7195710699';
+import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=f86fca88e4ae';
 import {zip} from './cv-builder-zip.mjs';
-import {assessment,explainAssessment,localTranslation} from './cv-fit.mjs?v=23b2ec6592df';
-import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=c67344a1dfc8';
+import {assessment,explainAssessment,localTranslation} from './cv-fit.mjs?v=47b21291b35c';
+import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=1bed85c155d9';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
 const fetchJSON=async path=>{const r=await fetch(new URL(path,root));if(!r.ok)throw Error('Load');return r.json();};
@@ -118,7 +118,7 @@ function runSemantic(){
  if(!state.analysis)runAnalysis();else cancelSemantic();
  semantic.offer=offer;semantic.rows=[];semantic.review=null;semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
  try{
-  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=ac7b0241e0b5',import.meta.url),{type:'module'});
+  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=84608db8e47b',import.meta.url),{type:'module'});
   const worker=semanticWorker;
   function fail(){if(worker!==semanticWorker)return;worker.terminate();semanticWorker=null;clearTimeout(semanticTimer);semantic.busy=false;semantic.status=t().semanticError;renderSemantic();}
   worker.onerror=fail;worker.onmessageerror=fail;

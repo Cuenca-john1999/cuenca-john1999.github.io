@@ -1182,5 +1182,364 @@
     "blocked": [],
     "source": "Second synthetic adversarial round",
     "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "immunology-full",
+    "lang": "de",
+    "text": "# Technische Assistenz (BTA / MTA / MTLA / CTA) (m/w/d) – Experimentelle Immunologie und Molekularbiologie\nBonn | Vollzeit | 39 Stunden/Woche | Befristet auf 24 Monate\nReferenznummer: TEST-2026-087\nFür unsere Forschungsgruppe im Bereich Immunologie und entzündungsbedingter Erkrankungen suchen wir zum nächstmöglichen Zeitpunkt eine engagierte technische Assistenz zur Unterstützung unserer experimentellen Laborarbeiten.\n## Ihre Aufgaben\n- Isolierung mononukleärer Zellen aus humanen Blutproben und Aufbereitung spezifischer Immunzellpopulationen.\n- Kultivierung und regelmäßige Versorgung adhärenter humaner Zelllinien.\n- Durchführung molekularbiologischer Untersuchungen zur Analyse der Genexpression.\n- Isolierung und Aufreinigung von RNA aus biologischen Proben.\n- Quantitative Bestimmung von Zytokinen mittels immunologischer Nachweisverfahren.\n- Untersuchung der Proteinexpression mittels Western Blot.\n- Vorbereitung und Durchführung immunhistochemischer und fluoreszenzbasierter Färbungen.\n- Herstellung von Puffern, Reagenzien und Nährmedien.\n- Dokumentation experimenteller Arbeitsschritte und Sicherstellung der Rückverfolgbarkeit von Proben.\n- Pflege der Laborgeräte sowie Unterstützung bei der Organisation des Laborinventars.\n- Einweisung neuer Mitarbeiter in grundlegende Laborabläufe.\n## Ihr Profil\n- Abgeschlossene Berufsausbildung als BTA, MTA, MTLA, CTA oder eine vergleichbare naturwissenschaftliche beziehungsweise biomedizinische Qualifikation.\n- Praktische Erfahrung mit molekularbiologischen oder immunologischen Methoden.\n- Kenntnisse im Umgang mit humanem Probenmaterial.\n- Verständnis grundlegender Qualitäts- und Sicherheitsstandards im Labor.\n- Englischkenntnisse mindestens auf Niveau B2.\n- Deutschkenntnisse sind von Vorteil, jedoch keine zwingende Voraussetzung.\n- Selbstständige, sorgfältige und strukturierte Arbeitsweise sowie Freude an der Zusammenarbeit in einem internationalen Forschungsteam.\n## Wünschenswerte Zusatzqualifikationen\n- Erfahrung mit Durchflusszytometrie.\n- Kenntnisse in der quantitativen Echtzeit-PCR.\n- Erfahrung mit primären Zellkulturen.\n- Kenntnisse elektronischer Laborinformationssysteme.\n- Erfahrung im Umgang mit Versuchstieren.\nVorkenntnisse in GMP, HPLC oder automatisierter Hochdurchsatzsequenzierung sind nicht erforderlich.\n## Wir bieten Ihnen\n- Vergütung nach TV-L E9a.\n- 30 Tage Jahresurlaub.\n- Flexible Arbeitszeiten.\n- Strukturierte Einarbeitung in experimentelle Methoden.\n- Weiterbildungsmöglichkeiten in Durchflusszytometrie, HPLC und Next-Generation Sequencing.\n- Mitarbeit in einem internationalen und interdisziplinären Forschungsteam.\n- Möglichkeit einer Vertragsverlängerung.\nWir freuen uns auf Ihre Bewerbung mit Lebenslauf, Ausbildungsnachweisen und relevantem Qualifikationsnachweis.",
+    "expected": [
+      "skill:cd4-cd14",
+      "skill:hacat",
+      "skill:rna-extraction",
+      "skill:elisa",
+      "skill:ihc",
+      "skill:if",
+      "skill:western-blot"
+    ],
+    "blocked": [],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [
+      "gmp",
+      "hplc",
+      "mtl"
+    ],
+    "gapPriority": {
+      "qpcr": "preferred"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "route": "research",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "neg-list-de",
+    "lang": "de",
+    "text": "GMP, HPLC oder Sequenzierung sind nicht erforderlich.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "neg-list-en",
+    "lang": "en",
+    "text": "GMP, HPLC and sequencing are not required.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "neg-list-es",
+    "lang": "es",
+    "text": "No se requiere GMP, HPLC ni secuenciación.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "qpcr-de",
+    "lang": "de",
+    "text": "Quantitative Echtzeit-PCR erforderlich.",
+    "expected": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "qpcr-en",
+    "lang": "en",
+    "text": "Real-time PCR required.",
+    "expected": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "qpcr-es",
+    "lang": "es",
+    "text": "PCR en tiempo real imprescindible.",
+    "expected": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "both-pcr",
+    "lang": "en",
+    "text": "PCR required. qPCR preferred.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "preferred"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "research-alt",
+    "lang": "de",
+    "text": "Technische Assistenz BTA / MTLA in Forschung. Western Blot.",
+    "expected": [
+      "skill:western-blot"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "mtl"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "route": "research",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "clinical-reg",
+    "lang": "de",
+    "text": "MTLA Pathologie. Anerkennung erforderlich.",
+    "expected": [
+      "skill:ihc"
+    ],
+    "blocked": [],
+    "gaps": [
+      "mtl"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "mtl": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "route": "clinical",
+    "verdict": "fitReview"
+  },
+  {
+    "id": "research-explicit-reg",
+    "lang": "de",
+    "text": "BTA oder MTLA in Forschung. Berufserlaubnis erforderlich.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [
+      "mtl"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "mtl": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "mononuclear-de",
+    "lang": "de",
+    "text": "Isolierung mononukleärer Zellen aus humanen Blutproben.",
+    "expected": [
+      "skill:cd4-cd14",
+      "skill:human-samples"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "adherent-de",
+    "lang": "de",
+    "text": "Kultivierung adhärenter humaner Zelllinien.",
+    "expected": [
+      "skill:hacat"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "rna-de",
+    "lang": "de",
+    "text": "Isolierung und Aufreinigung von RNA.",
+    "expected": [
+      "skill:rna-extraction"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "cytokines-de",
+    "lang": "de",
+    "text": "Quantitative Bestimmung von Zytokinen mittels immunologischer Nachweisverfahren.",
+    "expected": [
+      "skill:elisa"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "stains-de",
+    "lang": "de",
+    "text": "Vorbereitung immunhistochemischer und fluoreszenzbasierter Färbungen.",
+    "expected": [
+      "skill:ihc",
+      "skill:if"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "desired-heading",
+    "lang": "de",
+    "text": "Wünschenswerte Zusatzqualifikationen\nHPLC\nGMP",
+    "expected": [],
+    "blocked": [],
+    "gaps": [
+      "hplc",
+      "gmp"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "hplc": "preferred",
+      "gmp": "preferred"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "german-preferred",
+    "lang": "de",
+    "text": "PCR erforderlich. Deutschkenntnisse sind von Vorteil, jedoch keine zwingende Voraussetzung.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "checkPriority": {
+      "german-language": "preferred"
+    },
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "negative-then-positive",
+    "lang": "en",
+    "text": "GMP, HPLC not required, ELISA essential.",
+    "expected": [
+      "skill:elisa"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "training-not-q",
+    "lang": "en",
+    "text": "We offer:\nReal-time PCR training\nHPLC training",
+    "expected": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "excludedGaps": [
+      "qpcr",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
   }
 ]

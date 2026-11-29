@@ -71,9 +71,11 @@ export const facts={
 export const medicalRolePattern=/\b(?:medizinisch(?:e[rnms]?)?\s+(?:r\s+)?technolog\w*|medizinisch technische[rnms]?\s+assistenz|medizinisch technische[rnms]?\s+laboratoriumsassistent\w*|mtla|mtl|medical laboratory (?:technician|technologist|scientist)|clinical laboratory technician|tecnico(?: superior)? en laboratorio clinico(?: y biomedico)?|tecnico de laboratorio clinico)\b/;
 export function clinicalContext(text){
  const n=normalize(requirementRows(text).filter(x=>x.priority!=='not-required').map(x=>x.passage).join('\n')),medical=medicalRolePattern.test(n);
- const pathology=medical&&/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(n);
+ const research=/\b(?:forschungsgruppe|forschung|research (?:group|technician|laboratory)|investigacion|experimentelle immunologie|molekularbiologie|molecular biology|biologia molecular)\b/.test(n);
+ const alternative=research&&/\b(?:bta|cta)\b/.test(n)&&/\b(?:mta|mtla|mtl)\b/.test(n);
+ const pathology=medical&&!alternative&&/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(n);
  const equivalent=/\b(?:vergleichbar\w* qualifikation|gleichwertig\w* qualifikation|equivalent qualification|comparable qualification|titulacion equivalente|cualificacion comparable)\b/.test(n);
- return {medical,pathology,equivalent};
+ return {medical:medical&&!alternative,pathology,equivalent,researchAlternative:alternative};
 }
 const rules=[
   [
@@ -260,7 +262,7 @@ const rules=[
     ],
     [
       "english\\b.{0,55}\\bb2",
-      "(?:ingles|englisch)\\b.{0,55}\\bb2",
+      "(?:ingles|englisch(?:kenntnisse)?)\\b.{0,55}\\bb2",
       "b2\\b.{0,20}\\b(?:english|ingles|englisch)"
     ],
     [],
@@ -466,6 +468,14 @@ rules.push(
  ["medical-knowledge",["Conocimientos de biomedicina","Biomedical knowledge","Medizinische Grundlagen"],["medizinischer zusammenhange|medizinische zusammenhange|understanding of medical contexts|biomedical knowledge|conocimientos biomedicos|comprension de procesos medicos"],[],null],
  ["team-spirit",["Colaboración y trabajo en equipo","Team collaboration","Teamarbeit"],["teamgeist|team spirit|espiritu de equipo"],[],"handover"]
 );
+rules.push(
+ ["immune-separation",["Aislamiento de células mononucleares y poblaciones inmunitarias","Isolation of mononuclear cells and immune cell populations","Isolierung mononukleärer Zellen und Immunzellpopulationen"],["isolierung mononuklear\\w* zellen|isolier\\w*.{0,45}immunzellpopulation\\w*|isolation of (?:peripheral blood )?mononuclear cells|aislamiento de celulas mononucleares"],["cd4-cd14","human-samples"],null],
+ ["adherent-human-culture",["Cultivo adherente humano","Adherent human cell culture","Adhärente humane Zellkultur"],["adharent\\w* human\\w* zelllinien|adherent human cell lines|cultivo de lineas celulares humanas adherentes"],["hacat"],null],
+ ["rna-preparation",["Aislamiento y purificación de ARN","RNA isolation and purification","RNA-Isolierung und Aufreinigung"],["isolierung und aufreinigung von rna|rna isolierung und aufreinigung|isolation and purification of rna|aislamiento y purificacion de arn"],["rna-extraction"],null],
+ ["cytokine-assay",["Cuantificación inmunológica de citocinas","Immunological cytokine measurement","Immunologische Zytokinbestimmung"],["bestimmung von zytokinen.{0,60}immunolog\\w*|quantif\\w*.{0,45}cytokines.{0,45}immuno\\w*|cuantific\\w*.{0,45}citocinas.{0,45}inmunolog\\w*"],["elisa"],null],
+ ["immunostains",["Tinciones inmunológicas","Immunological staining","Immunologische Färbungen"],["immunhistochemisch\\w*.{0,50}fluoreszenzbasiert\\w* farbung\\w*|immunohistochemical and fluorescence based staining|tinciones inmunohistoquimicas e inmunofluorescentes"],["ihc","if"],null],
+ ["vocational-research",["Formación de laboratorio","Laboratory qualification","Laborberufsabschluss"],["abgeschlossene berufsausbildung als (?:bta|mta|mtla|cta)|vergleichbare naturwissenschaftliche.{0,45}qualifikation|vocational qualification in biomedical science"],[],"qualification"]
+);
 const alerts=[
   [
     "safeguarding",
@@ -540,7 +550,7 @@ const headings=[
  ['benefits',/^(?:we offer|what we offer|our offer|benefits|perks|wir bieten(?: ihnen)?|was wir bieten|unser angebot|vorteile|ofrecemos|que ofrecemos|beneficios|te ofrecemos)$/],
  ['application',/^(?:how to apply|application|apply now|bewerbung|jetzt bewerben|como solicitar|solicitud|como postular)$/],
  ['required',/^(?:required qualifications|required skills|essential criteria|essential requirements|mandatory requirements|minimum qualifications|must have|pflichtanforderungen|zwingende voraussetzungen|muss kriterien|erforderliche qualifikationen|requisitos obligatorios|requisitos imprescindibles|requisitos minimos)$/],
- ['preferred',/^(?:preferred qualifications|preferred skills|preferred|desirable criteria|desirable|nice to have|wunschenswert|von vorteil|wunschqualifikationen|requisitos deseables|se valorara|deseable)$/],
+ ['preferred',/^(?:preferred qualifications|preferred skills|preferred|desirable criteria|desirable|nice to have|wunschenswert|von vorteil|wunschqualifikationen|wunschenswerte zusatzqualifikationen|wunschenswerte qualifikationen|requisitos deseables|se valorara|deseable)$/],
  ['duty',/^(?:duties|responsibilities|tasks|your tasks|your responsibilities|what you will do|diese aufgaben erwarten sie bei uns|ihre aufgaben|aufgaben|tatigkeiten|funciones|tareas|responsabilidades|tus funciones)$/],
  ['unspecified',/^(?:requirements|qualifications|your profile|what we look for|person specification|wir wunschen uns von ihnen|ihr profil|voraussetzungen|anforderungen|qualifikationen|requisitos|perfil|perfil requerido|que buscamos)$/]
 ];
@@ -557,12 +567,17 @@ export function requirementRows(offer){
   if(header){section=header[0];if(colon<0||!raw.slice(colon+1).trim())continue;text=raw.slice(colon+1).trim();n=normalize(text);}
   if(section==='benefits'||section==='application'||/^(?:apply now|starten sie durch|wir freuen uns auf ihre|we look forward to|bewerben sie sich|envia tu|presenta tu candidatura|solicita ahora)\b/.test(n))continue;
   if(/^(?:we offer|our company offers|our offer includes|wir bieten|was wir bieten|ofrecemos|te ofrecemos)\b/.test(n)&&modality(text)==='unspecified')continue;
+  if(/\b(?:von vorteil|wunschenswert|desirable|preferred|deseable|ventaja)\b/.test(n)&&/\b(?:keine zwingende voraussetzung|not mandatory|not essential|no es obligatorio)\b/.test(n)){
+   result.push({passage:text,priority:'preferred'});continue;
+  }
   for(const clause of text.split(/\s+(?:but|however|pero|sin embargo|jedoch|aber)\s+/i)){
    const pieces=clause.split(/\s*,\s*|\s+(?:and|und|y)\s+/i).filter(x=>x.trim());
    const distinct=new Set(pieces.map(modality).filter(x=>x!=='unspecified'));
    const anyTraining=pieces.some(x=>offeredTraining(normalize(x)));
-   const split=distinct.size>1||anyTraining&&pieces.length>1||clause.includes(',')&&pieces.some(x=>modality(x)==='not-required')&&pieces.length>1;
-   for(const part of split?pieces:[clause]){
+   const split=distinct.size>1||anyTraining&&pieces.length>1;
+   const grouped=[];let pending=[];
+   if(split)for(const piece of pieces){if(modality(piece)==='unspecified'&&!offeredTraining(normalize(piece))){pending.push(piece);continue;}grouped.push([...pending,piece].join(', '));pending=[];}if(pending.length)grouped.push(pending.join(', '));
+   for(const part of split?grouped:[clause]){
     const passage=part.trim();if(!passage||offeredTraining(normalize(passage))&&modality(passage)==='unspecified')continue;
     const explicit=modality(passage);result.push({passage,priority:explicit==='unspecified'?section:explicit});
    }
@@ -573,7 +588,7 @@ export function requirementRows(offer){
 export function clauses(offer){return requirementRows(offer).map(x=>x.passage);}
 export function modality(s){
  const n=normalize(s);
- if(/\b(?:not required|not essential|not necessary|no (?:prior )?experience (?:is )?required|no (?:prior )?(?:laboratory|lab) work (?:is )?required|no (?:clinical|professional) registration (?:is )?required|no (?:prior )?[a-z0-9 ]{1,55} experience (?:is )?required|no se requiere|no es (?:necesario|obligatorio|imprescindible)|nicht erforderlich|nicht notwendig|kein(?:e[nrms]?)? .{0,50} erforderlich)\b/.test(n))return 'not-required';
+ if(/\b(?:not required|not essential|not necessary|no (?:prior )?experience (?:is )?required|no (?:prior )?(?:laboratory|lab) work (?:is )?required|no (?:clinical|professional) registration (?:is )?required|no (?:prior )?[a-z0-9 ]{1,55} experience (?:is )?required|no se requiere|no es (?:necesario|obligatorio|imprescindible)|nicht erforderlich|nicht notwendig|nicht zwingend erforderlich|keine zwingende voraussetzung|not mandatory|kein(?:e[nrms]?)? .{0,50} erforderlich)\b/.test(n))return 'not-required';
  if(/\b(?:desirable|preferred|advantageous|nice to have|an advantage|a plus|beneficial|deseable|valorable|se valorara|preferiblemente|ventaja|wunschenswert|von vorteil|idealerweise)\b/.test(n))return 'preferred';
  if(/\b(?:required|essential|mandatory|must|minimum|prerequisite|only candidates|only applicants|nur bewerber|solo candidatos|exclusivamente|obligatori\w*|imprescindible|requisito minimo|debe\w*|erforderlich|zwingend|voraussetzung|mindestens|al menos)\b/.test(n))return 'required';
  if(/\b(?:you will|responsible for|duties include|tasks include|se encargara|sera responsable|funciones incluyen|aufgaben umfassen|sie werden|verantwortlich fur)\b/.test(n))return 'duty';
