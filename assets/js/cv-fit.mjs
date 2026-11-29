@@ -36,6 +36,34 @@ export function assessment(data,result,offer){
  else if(checks.length)verdict='fitLow';
  return {matches,gaps,unknown,direct,partial,field,checks,essential,experienceFacts,supportingFacts,verdict};
 }
+
+// Write a vacancy-specific explanation using only the curated evidence and detected conditions.
+export function explainAssessment(data,result,fit,lang,facts){
+ const skill=id=>data.skills.find(s=>s.id===id),name=id=>skill(id)?.locales[lang].name;
+ const unique=a=>[...new Set(a.filter(Boolean))],join=a=>unique(a).join(', ');
+ const t={
+  es:{practice:(source,names)=>'Las prácticas de laboratorio en '+source+' aportan experiencia relacionada con '+names+'.',training:names=>'La formación técnica incluye '+names+'.',field:names=>'Por la especialidad, también son pertinentes '+names+' (competencias afines, no requisitos expresos).',conditions:names=>'La oferta también plantea '+names+'; estos aspectos se consideran por separado.',other:'Hay otros requisitos en la oferta que requieren una revisión individual.',none:'No se han identificado relaciones suficientes con el catálogo profesional para emitir una valoración automática.',qualification:'La oferta admite una cualificación comparable; su aceptación corresponde al proceso de contratación y, cuando proceda, al reconocimiento profesional.'},
+  en:{practice:(source,names)=>'Laboratory placements at '+source+' provide relevant experience in '+names+'.',training:names=>'The technical training includes '+names+'.',field:names=>'The specialty also makes '+names+' relevant (related skills, not explicit requirements).',conditions:names=>'The vacancy also raises '+names+'; these aspects are considered separately.',other:'Other requirements in the vacancy need individual review.',none:'Too few links with the professional catalogue were identified for an automated assessment.',qualification:'The vacancy allows a comparable qualification; acceptance depends on recruitment and, where applicable, professional recognition.'},
+  de:{practice:(source,names)=>'Die Laborpraktika bei '+source+' vermitteln relevante Erfahrung in '+names+'.',training:names=>'Die fachliche Ausbildung umfasst '+names+'.',field:names=>'Zum Fachgebiet passen außerdem '+names+' (fachlicher Bezug, keine ausdrücklich genannten Anforderungen).',conditions:names=>'Die Anzeige nennt außerdem '+names+'; diese Aspekte werden getrennt betrachtet.',other:'Weitere Anforderungen der Anzeige sind individuell zu prüfen.',none:'Für eine automatische Bewertung wurden zu wenige Bezüge zum beruflichen Katalog erkannt.',qualification:'Die Anzeige lässt eine vergleichbare Qualifikation zu; die Anerkennung im Bewerbungsverfahren und gegebenenfalls die Berufsanerkennung sind gesondert zu klären.'}
+ }[lang];
+ const reasons=[],factIds=[...fit.supportingFacts,...fit.experienceFacts];
+ if(factIds.includes('clinicalQualification'))reasons.push(facts.clinicalQualification[lang]);
+ else if(factIds.includes('qualification'))reasons.push(facts.qualification[lang]);
+ const groups=new Map();
+ for(const h of fit.direct){const s=skill(h.id);if(!s)continue;if(!groups.has(s.source))groups.set(s.source,[]);groups.get(s.source).push(name(h.id));}
+ for(const [source,names] of [...groups].slice(0,2))reasons.push(t.practice(source,join(names.slice(0,3))));
+ if(fit.field.length)reasons.push(t.field(join(fit.field.slice(0,3).map(x=>name(x.id)))));
+ for(const id of fit.experienceFacts.slice(0,2))reasons.push(facts[id][lang]);
+ if(fit.partial.length)reasons.push(t.training(join(fit.partial.slice(0,3).map(x=>name(x.id)))));
+ if(!reasons.length&&factIds.includes('safety'))reasons.push(facts.safety[lang]);
+ if(!reasons.length)reasons.push(t.none);
+ const conditions=unique(fit.checks.filter(x=>x.priority!=='preferred').map(x=>x.label?.[lang])).slice(0,3),notes=[];
+ if(result.clinical?.equivalent&&result.clinical?.medical)notes.push(t.qualification);
+ if(conditions.length)notes.push(t.conditions(join(conditions)));
+ else if(fit.essential.length)notes.push(t.other);
+ return {why:reasons.slice(0,4).join(' '),conditions:notes.join(' ')};
+}
+
 export function translationChunks(text){const out=[];for(const line of String(text).split(/\n+/)){let rest=line.trim();while(rest.length>2500){let cut=rest.lastIndexOf(' ',2500);if(cut<1)cut=2500;out.push(rest.slice(0,cut));rest=rest.slice(cut).trimStart();}if(rest)out.push(rest);}return out;}
 export async function localTranslation(text,target,api=globalThis){
  if(!api.Translator||!api.LanguageDetector)return {kind:'unavailable'};
