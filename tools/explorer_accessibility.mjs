@@ -18,6 +18,16 @@ try{
    const hasCV=await page.locator('[data-cv-builder]').count()>0;if(hasCV)await page.locator('#cv-download-pdf').waitFor({state:'attached'});
    assert.equal(await page.locator('h1').count(),1);
    if(path.endsWith('technical/'))assert.equal(await page.locator('[data-market-skill]').count(),expectedSkills);
+   if(/(?:technical|documents)\/$/.test(path)){
+    assert.equal(await page.locator('.explorer-hub>.market-panel').count()>0,true);
+    assert.equal(await page.locator('.explorer-hub .market-grid').first().evaluate(e=>getComputedStyle(e).display),'grid');
+    assert.equal(await page.locator('.explorer-hub .market-card').first().evaluate(e=>parseFloat(getComputedStyle(e).borderTopWidth)>0),true);
+    assert.equal(await page.locator('.explorer-primary a:visible').count(),5);
+    assert.equal(await page.locator('.explorer-primary a[aria-current=page]').count(),1);
+    await page.locator('.explorer-controls .market-selector summary').click();
+    assert.equal(await page.locator('.explorer-controls .market-menu a:visible').count(),3);
+    await page.locator('.explorer-controls .market-selector summary').click();
+   }
    const supportsTheme=await page.evaluate(()=>typeof window.Theme?.set==='function');
    const themes=supportsTheme?['light','dark']:[await page.locator('html').getAttribute('data-theme')||'default'];
    for(const theme of themes){

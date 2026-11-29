@@ -52,3 +52,41 @@
 /* Preserve readable reference-card labels in both themes. */
 .explorer-page .focus-index,.home-compact .focus-index{color:var(--color-text-muted)}
 :root[data-theme="light"] :is(.explorer-page,.home-compact){--color-accent:#285BB4;--color-accent-secondary:#5B36C8}
+
+/* Explorer pages: share portfolio market components; keep destination navigation visible at every width. */
+.explorer-shell{width:min(var(--layout-container-width,76rem),calc(100% - 2 * clamp(.85rem,3vw,1.5rem)))}
+.explorer-header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.65rem 1rem;padding:1rem 0;align-items:center}
+.explorer-brand{font-size:.95rem;white-space:nowrap;letter-spacing:-.015em}
+.explorer-header .explorer-primary{grid-area:auto;grid-column:auto;order:0;width:auto;min-width:0;justify-content:center;gap:.25rem;flex-wrap:wrap;padding:.3rem;border:1px solid var(--color-border);background:var(--color-surface);letter-spacing:0;text-transform:none;font-size:.82rem;line-height:1.35}
+.explorer-header .explorer-primary a{display:inline-flex!important;align-items:center;justify-content:center;min-height:2.4rem;padding:.45rem .65rem;border-radius:999px;color:var(--color-text-muted);white-space:normal;text-align:center}
+.explorer-header .explorer-primary a:hover,.explorer-header .explorer-primary a[aria-current=page]{color:var(--color-text);background:var(--color-bg)}
+.explorer-header .explorer-primary a[aria-current=page]{box-shadow:inset 0 0 0 1px var(--color-border);font-weight:650}
+.explorer-controls{display:flex;align-items:center;gap:.45rem;justify-content:flex-end;min-width:0}
+.explorer-controls .market-selector{grid-area:auto;justify-self:auto;padding:0;background:var(--color-surface);border-color:var(--color-border);font-size:.82rem;line-height:1.3}
+.explorer-controls .market-selector summary{min-height:2.75rem}
+.explorer-controls .market-menu{z-index:30}
+.explorer-theme-button{display:inline-grid;place-items:center;flex:none;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);cursor:pointer}
+.explorer-theme-button svg{width:1.1rem;height:1.1rem}
+.explorer-theme-button:hover{border-color:var(--color-accent)}
+.explorer-hero{display:grid;gap:.7rem;padding:clamp(1.8rem,4vw,3.25rem) 0 1.5rem}
+.explorer-hero h1{margin:0;font-size:clamp(2rem,4.4vw,3.25rem)}
+.explorer-hero p{margin:0;line-height:1.6}
+.explorer-shortcuts{gap:.4rem;margin-top:.35rem}
+.explorer-shortcuts a{display:inline-flex;align-items:center;min-height:2.5rem;padding:.45rem .8rem;border:1px solid var(--color-border);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text);text-decoration:none;line-height:1.35;overflow-wrap:anywhere}
+.explorer-shortcuts a:hover{border-color:var(--color-accent)}
+.explorer-page .explorer-hub{padding:0 0 1.2rem}
+.explorer-page .explorer-hub>.market-panel{margin:0 0 1rem;gap:1rem}
+.explorer-page .explorer-hub>.market-panel>h3{font-size:1.15rem}
+.explorer-page .explorer-hub .market-grid{gap:.75rem}
+.explorer-page .explorer-hub .market-card{padding:1rem;gap:.6rem;background:var(--color-bg)}
+.explorer-page .explorer-hub .market-card h3{font-size:1rem}
+.explorer-page .explorer-hub .market-card p{font:var(--market-small)}
+.explorer-page .explorer-hub .document-link{font-size:.73rem;letter-spacing:.04em}
+.explorer-page .explorer-hub .package-options{display:grid;gap:.55rem;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--color-border);padding:.8rem;border-radius:var(--radius-md);min-width:0}
+.explorer-page .explorer-hub .package-options label{display:flex;align-items:center;gap:.5rem;min-width:0}
+.explorer-page .explorer-hub .package-options input{flex:none;accent-color:var(--color-accent)}
+.explorer-page .explorer-hub .package-options .document-link{border:0;padding:.35rem 0;border-radius:0;text-transform:none;letter-spacing:0;text-align:left}
+.explorer-page .sequence-section{border-top:1px solid var(--color-border);padding-block:clamp(1.4rem,3vw,2.5rem)}
+.explorer-page .market-section>h2+.market-intro{margin-block:.6rem 1.1rem}
+@media(max-width:1100px){.explorer-header{grid-template-columns:minmax(0,1fr) auto}.explorer-header .explorer-primary{grid-column:1/-1;grid-row:2;width:100%;justify-content:flex-start}.explorer-controls{grid-column:2;grid-row:1}}
+@media(max-width:640px){.explorer-header{gap:.65rem .5rem}.explorer-header .explorer-primary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:var(--radius-lg);gap:.2rem}.explorer-header .explorer-primary a{justify-content:flex-start;text-align:left;font-size:.78rem;padding:.4rem .55rem;border-radius:var(--radius-sm)}.explorer-header .explorer-primary a:last-child{grid-column:1/-1}.explorer-brand{font-size:.85rem}.explorer-controls .market-selector{font-size:.75rem}.explorer-controls .market-selector summary{padding:.4rem .5rem}.explorer-theme-button{width:2.5rem;height:2.5rem}.explorer-page .explorer-hub .package-options{grid-template-columns:1fr}.explorer-shortcuts a{font-size:.78rem}}
