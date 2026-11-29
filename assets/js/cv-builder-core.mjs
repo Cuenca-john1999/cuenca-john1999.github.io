@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=4';
-import {interpret,focusRoutes,facts,clauses,modality,strongest} from './cv-context.mjs?v=3';
+import {interpret,focusRoutes,facts,clauses,modality,strongest} from './cv-context.mjs?v=761b549fb27d';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
 const aliases={
@@ -13,7 +13,7 @@ const aliases={
 "electrophoresis":["electroforesis","electrophoresis","elektrophorese","agarose gel","gel de agarosa"],
 "genotyping":["genotipado","genotyping","genotypisierung"],
 "western-blot":["western blot","immunoblot"],
-"hacat":["HaCaT","cultivo celular","cell culture","zellkultur","adherent cell","adherent mammalian cell culture","cultivo de celulas adherentes","adharante zellkultur"],
+"hacat":["HaCaT","cultivo celular","cell culture","zellkultur","adherent cell","adherent mammalian cell culture","cultivo de celulas adherentes","adharente zellkultur"],
 "cytokine-culture":["cytokine stimulation","estimulacion con citocinas","zytokinstimulation"],
 "human-samples":["human samples","muestras humanas","humanproben"],
 "cd4-cd14":["PBMC","CD4","CD14","peripheral blood mononuclear cells"],

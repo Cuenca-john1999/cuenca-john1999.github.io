@@ -42,9 +42,9 @@ export const facts={
     "de": "Verwaltungs- und Dokumentationsunterstützung; Betriebsdokumentation im Celignis-Praktikum."
   },
   "digital": {
-    "es": "Microsoft Office y Google Workspace (según CV).",
-    "en": "Microsoft Office and Google Workspace (as listed in CV).",
-    "de": "Microsoft Office und Google Workspace (laut Lebenslauf)."
+    "es": "Microsoft Office y Google Workspace.",
+    "en": "Microsoft Office and Google Workspace.",
+    "de": "Microsoft Office und Google Workspace."
   },
   "handover": {
     "es": "Formación de los practicantes de relevo durante las prácticas en Celignis.",
@@ -52,9 +52,9 @@ export const facts={
     "de": "Einarbeitung nachfolgender Praktikanten im Celignis-Praktikum."
   },
   "english": {
-    "es": "Inglés B2 (nivel declarado en CV).",
-    "en": "English B2 (level stated in CV).",
-    "de": "Englisch B2 (Niveau laut Lebenslauf)."
+    "es": "Inglés B2 (certificación oficial no verificada).",
+    "en": "English B2 (official certification not verified).",
+    "de": "Englisch B2 (offizielles Zertifikat nicht verifiziert)."
   },
   "qualification": {
     "es": "Dos titulaciones oficiales españolas de FP en Sanidad y Química.",

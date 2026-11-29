@@ -1,4 +1,4 @@
-import {clauses,modality,normalize} from './cv-context.mjs?v=3';
+import {clauses,modality,normalize} from './cv-context.mjs?v=761b549fb27d';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:hit.kind==='direct'&&levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
