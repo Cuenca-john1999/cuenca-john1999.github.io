@@ -1,4 +1,4 @@
-import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=86a5afb95b4e';
+import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=a9cb3dd9bc74';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
@@ -116,13 +116,19 @@ export function summarySections(data,result,fit,lang,facts){
  en:{qualification:'Qualifications and training',practice:'Relevant practical experience',training:'Complementary knowledge',field:'Related specialty skills',conditions:'Entry conditions and scope',optional:'Desirable criteria',practiceLine:(source,items)=>'During laboratory placements at '+source+': '+items.join(', ')+'.',fieldLine:items=>'The field also makes '+items.join(', ')+' relevant. These are not explicitly requested methods.',conditionsLine:items=>'Review '+items.join(', ')+'.',optionalLine:items=>'The vacancy values '+items.join(', ')+'.',other:'Some duties require an individual review of scope.',qualificationNote:'The qualification is relevant; acceptance or recognition, where applicable, is determined separately.'},
  de:{qualification:'Ausbildung und Abschlüsse',practice:'Relevante Praxiserfahrung',training:'Ergänzende Kenntnisse',field:'Fachgebietsbezogene Kompetenzen',conditions:'Berufszugang und Aufgabenbereich',optional:'Wünschenswerte Kriterien',practiceLine:(source,items)=>'Im Laborpraktikum bei '+source+': '+items.join(', ')+'.',fieldLine:items=>'Zum Fachgebiet passen auch '+items.join(', ')+'. Diese Methoden werden nicht ausdrücklich verlangt.',conditionsLine:items=>'Zu klären sind '+items.join(', ')+'.',optionalLine:items=>'Wünschenswert sind '+items.join(', ')+'.',other:'Bei einigen Aufgaben ist der Umfang individuell zu klären.',qualificationNote:'Der Abschluss ist fachlich relevant; die Annahme oder gegebenenfalls Anerkennung wird gesondert geprüft.'}
  }[lang],sections=[];
- const qualification=fit.supportingFacts.includes('clinicalQualification')?facts.clinicalQualification[lang]:fit.supportingFacts.includes('qualification')?facts.qualification[lang]:'';
+ const qualification=fit.supportingFacts.includes('clinicalQualification')?facts.clinicalQualification[lang]:fit.supportingFacts.includes('qualification')?(result.clinical?.researchAlternative?facts.clinicalQualification[lang]+' '+facts.qualification[lang]:facts.qualification[lang]):'';
  if(qualification)sections.push({title:words.qualification,paragraphs:[qualification,...(result.clinical?.medical||result.clinical?.equivalent?[words.qualificationNote]:[])]});
  const groups=new Map();
  const scope=new Set(data.routes[result.route]?.skills||[]);
  for(const h of fit.direct){const s=sk(h.id);if(!s)continue;if(!groups.has(s.source))groups.set(s.source,[]);groups.get(s.source).push(h);}
  const relevance=rows=>rows.reduce((sum,h)=>sum+(scope.has(h.id)?3:1)+(h.priority==='required'||h.priority==='duty'?1:0),0);
- const practical=[...groups].sort((a,b)=>relevance(b[1])-relevance(a[1])).slice(0,2).map(([source,rows])=>words.practiceLine(source,names(rows.sort((a,b)=>Number(scope.has(b.id))-Number(scope.has(a.id))).slice(0,6))));
+ const practical=[...groups].sort((a,b)=>relevance(b[1])-relevance(a[1])).slice(0,2).flatMap(([source,rows])=>{
+  const ordered=rows.sort((a,b)=>Number(scope.has(b.id))-Number(scope.has(a.id))||Number(b.priority==='required'||b.priority==='duty')-Number(a.priority==='required'||a.priority==='duty'));
+  const emphasis=result.route==='research'?['cd4-cd14','hacat','rna-extraction','elisa','ihc','if','western-blot']:result.route==='clinical'?['human-samples','ihc','if']:[],first=ordered.filter(x=>emphasis.includes(x.id)).sort((a,b)=>emphasis.indexOf(a.id)-emphasis.indexOf(b.id));
+  const merged=uniqueBy([...first,...ordered],x=>x.id),chosen=merged.slice(0,7);
+  const examples=source==='La Princesa'&&result.route==='research'?chosen.slice(0,2):chosen.slice(0,1);
+  return [words.practiceLine(source,names(chosen)),...examples.map(h=>{const v=sk(h.id).locales[lang];return v.name+': '+v.detail;})];
+ });
  // Experience facts add information not already present in the technical groups.
  if(fit.experienceFacts.length)practical.push(...fit.experienceFacts.filter(id=>id!=='administration'||!groups.has('Celignis')).slice(0,1).map(id=>facts[id][lang]));
  if(practical.length)sections.push({title:words.practice,paragraphs:practical});

@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=4';
-import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=86a5afb95b4e';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=a9cb3dd9bc74';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
 const aliases={
@@ -66,6 +66,8 @@ const aliases={
 "buccal-cytology":["buccal cytology","citologia exfoliativa","exfoliativzytologie"]
 };
 export const gaps=[
+{id:"primary-culture",terms:["primary cell culture","primary cell cultures","primare zellkultur","primaren zellkulturen","primarzellkultur","cultivo celular primario","cultivos celulares primarios"],label:{es:"Cultivo de células primarias",en:"Primary cell culture",de:"Primärzellkultur"}},
+{id:"animal-live",terms:["umgang mit versuchstieren","handling of laboratory animals","manejo de animales de experimentacion","animal experimentation licence","versuchstierkunde nachweis"],label:{es:"Experiencia o habilitación en experimentación animal",en:"Laboratory animal experience or authorisation",de:"Versuchstiererfahrung oder Befähigungsnachweis"}},
 {id:"qpcr",terms:["qPCR","RT-qPCR","real time PCR","Echtzeit PCR","quantitative Echtzeit PCR","PCR en tiempo real"],label:{es:"PCR cuantitativa en tiempo real (qPCR)",en:"Quantitative real-time PCR (qPCR)",de:"Quantitative Echtzeit-PCR (qPCR)"}},
 {id:"gmp",terms:["GMP","cGMP","BPF","good manufacturing practice","buenas practicas de fabricacion","gute herstellungspraxis","cleanroom","sala limpia","reinraum"],label:{es:"GMP / salas limpias",en:"GMP / cleanrooms",de:"GMP / Reinraum"}},
 {id:"lal",terms:["LAL","endotoxin","endotoxins","endotoxinas","endotoxine"],label:{es:"LAL / endotoxinas",en:"LAL / endotoxins",de:"LAL / Endotoxine"}},
@@ -86,7 +88,7 @@ export function analyse(data,offer){
    return rows;
  };
  for(const s of data.skills){
-   const terms=[...(aliases[s.id]||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='pcr'||!/\b(?:real time pcr|echtzeit pcr|pcr en tiempo real|qpcr)\b/.test(row.text));
+   const terms=[...(aliases[s.id]||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:real time pcr|echtzeit pcr|pcr en tiempo real|qpcr)\b/.test(row.text));
    if(!rows.length)continue;
    const best=strongest(rows);if(best.priority==='not-required'){notRequired.push({id:s.id,label:Object.fromEntries(['es','en','de'].map(l=>[l,s.locales[l].name])),priority:best.priority,passage:best.passage});continue;}
    const found=[...new Set(rows.filter(x=>x.priority!=='not-required').map(x=>x.term))];

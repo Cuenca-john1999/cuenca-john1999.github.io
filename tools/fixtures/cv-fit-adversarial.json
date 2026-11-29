@@ -1541,5 +1541,253 @@
     "source": "Synthetic regression",
     "set": "fit-adversarial-round3",
     "verdict": "fitInsufficient"
+  },
+  {
+    "id": "expression-de",
+    "lang": "de",
+    "text": "Durchführung molekularbiologischer Untersuchungen zur Analyse der Genexpression.",
+    "expected": [
+      "skill:rna-extraction",
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "related": [
+      "pcr"
+    ],
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "expression-es",
+    "lang": "es",
+    "text": "Análisis de la expresión génica.",
+    "expected": [
+      "skill:rna-extraction",
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "related": [
+      "pcr"
+    ],
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "buffer-de",
+    "lang": "de",
+    "text": "Herstellung von Puffern, Reagenzien und Nährmedien.",
+    "expected": [
+      "skill:solutions",
+      "skill:culture-media-preparation"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "stock-de",
+    "lang": "de",
+    "text": "Organisation des Laborinventars.",
+    "expected": [
+      "fact:inventory"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "handover-de",
+    "lang": "de",
+    "text": "Einweisung neuer Mitarbeiter in grundlegende Laborabläufe.",
+    "expected": [
+      "fact:handover"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "safety-de",
+    "lang": "de",
+    "text": "Qualitäts- und Sicherheitsstandards im Labor.",
+    "expected": [
+      "fact:safety",
+      "skill:academic-sops"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "primary-en",
+    "lang": "en",
+    "text": "Primary cell culture experience required.",
+    "expected": [],
+    "blocked": [
+      "skill:hacat"
+    ],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "primary-de",
+    "lang": "de",
+    "text": "Erfahrung mit primären Zellkulturen.",
+    "expected": [],
+    "blocked": [
+      "skill:hacat"
+    ],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "primary-es",
+    "lang": "es",
+    "text": "Experiencia en cultivos celulares primarios imprescindible.",
+    "expected": [],
+    "blocked": [
+      "skill:hacat"
+    ],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "animal-de",
+    "lang": "de",
+    "text": "Erfahrung im Umgang mit Versuchstieren.",
+    "expected": [
+      "skill:animal-procedures",
+      "skill:animal-functions"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-en",
+    "lang": "en",
+    "text": "Handling of laboratory animals required.",
+    "expected": [
+      "skill:animal-procedures",
+      "skill:animal-functions"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-es",
+    "lang": "es",
+    "text": "Manejo de animales de experimentación obligatorio.",
+    "expected": [
+      "skill:animal-procedures",
+      "skill:animal-functions"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-no",
+    "lang": "en",
+    "text": "Handling of laboratory animals not required. PCR essential.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [
+      "skill:animal-procedures"
+    ],
+    "gaps": [],
+    "excludedGaps": [
+      "animal-live"
+    ],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "qpcr-scope",
+    "lang": "en",
+    "text": "Real-time PCR required. RNA isolation preferred.",
+    "expected": [
+      "skill:rna-extraction"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitReview"
+  },
+  {
+    "id": "mixed-primary",
+    "lang": "en",
+    "text": "HaCaT cell culture required. Primary cell culture preferred.",
+    "expected": [
+      "skill:hacat"
+    ],
+    "blocked": [],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "gapPriority": {
+      "primary-culture": "preferred"
+    },
+    "verdict": "fitPossible"
   }
 ]

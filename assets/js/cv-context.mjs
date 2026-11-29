@@ -476,6 +476,14 @@ rules.push(
  ["immunostains",["Tinciones inmunológicas","Immunological staining","Immunologische Färbungen"],["immunhistochemisch\\w*.{0,50}fluoreszenzbasiert\\w* farbung\\w*|immunohistochemical and fluorescence based staining|tinciones inmunohistoquimicas e inmunofluorescentes"],["ihc","if"],null],
  ["vocational-research",["Formación de laboratorio","Laboratory qualification","Laborberufsabschluss"],["abgeschlossene berufsausbildung als (?:bta|mta|mtla|cta)|vergleichbare naturwissenschaftliche.{0,45}qualifikation|vocational qualification in biomedical science"],[],"qualification"]
 );
+rules.push(
+ ["gene-expression-general",["Análisis de expresión génica","Gene expression analysis","Analyse der Genexpression"],["analyse der genexpression|untersuchung\\w* der genexpression|gene expression analysis|analisis de la expresion genica"],["rna-extraction","pcr"],null],
+ ["buffer-preparation",["Preparación de tampones y reactivos","Buffer and reagent preparation","Puffer- und Reagenzienherstellung"],["herstellung von puffern|puffer\\w* und reagenzien.{0,35}herstell\\w*|preparation of buffers|preparacion de tampones"],["solutions"],null],
+ ["laboratory-inventory",["Organización de material de laboratorio","Laboratory inventory organisation","Organisation des Laborinventars"],["laborinventar\\w*|laborbestand\\w*|laboratory inventory|inventario de laboratorio"],[],"inventory"],
+ ["handover-specific",["Introducción a procedimientos de laboratorio","Introduction to laboratory procedures","Einweisung in Laborabläufe"],["einweisung neuer mitarbeiter|einweisung.{0,50}laborablauf\\w*|induction of new laboratory staff|formacion de nuevos trabajadores"],[],"handover"],
+ ["quality-safety-general",["Seguridad y calidad de laboratorio","Laboratory safety and quality","Qualität und Sicherheit im Labor"],["qualitats und sicherheitsstandards im labor|sicherheitsstandards im labor|laboratory safety and quality standards|normas de calidad y seguridad de laboratorio"],["academic-sops"],"safety"],
+ ["animal-handling-related",["Manejo de animales de experimentación","Laboratory animal handling","Umgang mit Versuchstieren"],["umgang mit versuchstieren|handling of laboratory animals|manejo de animales de experimentacion"],["animal-procedures","animal-functions"],null]
+);
 const alerts=[
   [
     "safeguarding",
