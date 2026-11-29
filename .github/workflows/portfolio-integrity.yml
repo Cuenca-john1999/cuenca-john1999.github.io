@@ -86,6 +86,7 @@ jobs:
           for i in {1..20}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
           node tools/browser_smoke.mjs
           node tools/cv_builder_smoke.mjs
+          node tools/cv_reasoning_smoke.mjs
           node tools/cv_semantic_live.mjs
           node tools/cv_semantic_benchmark.mjs
           node tools/explorer_accessibility.mjs

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {analyse,facts} from '../assets/js/cv-builder-core.mjs';
 import {assessment,detailedAssessment} from '../assets/js/cv-fit.mjs';
-import {makePacket,baselinePlan,validatePlan,materializePlan,evaluateAnchors} from '../assets/js/cv-reasoning.mjs';
+import {makePacket,baselinePlan,validatePlan,materializePlan,evaluateAnchors,trainingBridges} from '../assets/js/cv-reasoning.mjs';
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
 const data=read('../data/market/common-evidence.json');
 const fixtures=read('./fixtures/cv-fit-adversarial.json');
@@ -61,3 +61,22 @@ const baseline=materializePlan(null,p,artificial);
 assert.equal(evaluateAnchors(baseline,['skill:pcr'],['skill:elisa']).recovered,1);
 assert.deepEqual(evaluateAnchors(baseline,['skill:pcr'],['skill:elisa']).blocked,[]);
 console.log('Reasoning validation: '+checked+' vacancy/locale combinations; priority, injection, cross-row, exclusions and fallback checked. No live LLM inference.');
+
+for(const lang of ['es','en','de']){
+ const offer='Real-time PCR required. Primary cell culture required. GMP required. HPLC not required.';
+ const result=analyse(data,offer),fit=assessment(data,result,offer),detail=detailedAssessment(data,result,fit,offer,null,analyse,facts);
+ const bridges=trainingBridges(fit,data,lang);
+ for(const id of ['qpcr','primary-culture','gmp'])assert(bridges.some(b=>b.id===id),id+' training bridge');
+ assert(!bridges.some(b=>b.id==='hplc'));
+ assert(bridges.every(b=>data.skills.some(s=>s.id===b.skill)&&fit.checks.some(c=>c.id===b.id)));
+ const packet=makePacket(detail,data,facts,lang),report=materializePlan(null,packet,detail);
+ assert(report.open.some(r=>r.conditions.some(c=>c.id==='qpcr')));
+ assert(!report.selected.some(a=>a.proof.key==='skill:pcr'));
+}
+for(const c of cohort){
+ const r=analyse(data,c.offer),fit=assessment(data,r,c.offer),detail=detailedAssessment(data,r,fit,c.offer,null,analyse,facts);
+ const p=makePacket(detail,data,facts,c.lang),m=evaluateAnchors(materializePlan(null,p,detail),c.expected,c.blocked);
+ assert.deepEqual(m.blocked,[],c.id+' prohibited anchor');
+ if(c.condition)assert(fit.checks.some(x=>x.id===c.condition),c.id+' expected condition');
+ console.log('Reasoning diagnostic baseline '+c.id+': '+m.recovered+'/'+m.expected+' expected anchors; '+m.keys.join(', '));
+}

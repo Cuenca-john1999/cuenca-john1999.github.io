@@ -1,9 +1,9 @@
 import {analyse,facts} from '../assets/js/cv-builder-core.mjs';
 import {assessment,detailedAssessment} from '../assets/js/cv-fit.mjs';
 import {evidenceIndex,semanticAssessment} from '../assets/js/cv-semantic.mjs';
-import {REASONING_MODELS,makePacket,messagesFor,materializePlan,evaluateAnchors} from '../assets/js/cv-reasoning.mjs';
+import {REASONING_MODELS,makePacket,messagesFor,materializePlan,evaluateAnchors,trainingBridges} from '../assets/js/cv-reasoning.mjs';
 const $=id=>document.getElementById(id),el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
-const [data,cases]=await Promise.all(['../data/market/common-evidence.json','./fixtures/cv-reasoning-holdout.json'].map(async url=>{const r=await fetch(url);if(!r.ok)throw Error('Asset unavailable');return r.json();}));
+const [data,cases,ui]=await Promise.all(['../data/market/common-evidence.json','./fixtures/cv-reasoning-holdout.json','../data/market/cv-builder-ui.json'].map(async url=>{const r=await fetch(url);if(!r.ok)throw Error('Asset unavailable');return r.json();}));
 for(const m of REASONING_MODELS){const o=el('option',m.id+' · ~'+m.memoryMB+' MB estimated VRAM');o.value=m.id;$('model').append(o);}
 for(const c of cases){const o=el('option',c.id+' / '+c.sector);o.value=c.id;$('sample').append(o);}
 let revision=0,active=new Set(),modelWorker=null,busy=false;
@@ -31,21 +31,27 @@ function ask(worker,message,token,timeout=300000){
 }
 function show(report,lang,fit){
  const labels={es:{base:'Conclusión del motor existente',selected:'Argumentos principales',open:'Condiciones y funciones por contrastar',excluded:'Requisitos excluidos',original:'Fragmento original',practice:'Experiencia práctica relacionada',training:'Formación o conocimiento relacionado',explicit:'Técnica mencionada expresamente; no acredita autonomía ni equivalencia profesional.',context:'Relación contextual; no equivale a realizar la función exacta.',trace:'Contraste completo',none:'Sin evidencias suficientes para formular argumentos.'},en:{base:'Existing evaluator conclusion',selected:'Main arguments',open:'Conditions and duties to review',excluded:'Excluded requirements',original:'Original passage',practice:'Relevant practical experience',training:'Related training or knowledge',explicit:'Explicitly named method; this does not establish autonomy or professional equivalence.',context:'Contextual relationship, not proof of the exact duty.',trace:'Full evidence trace',none:'Insufficient evidence for positive arguments.'},de:{base:'Ergebnis des bestehenden Prüfsystems',selected:'Hauptargumente',open:'Zu klärende Bedingungen und Aufgaben',excluded:'Ausgeschlossene Anforderungen',original:'Originalpassage',practice:'Relevante Praxiserfahrung',training:'Relevante Ausbildung oder Kenntnisse',explicit:'Ausdrücklich genannte Methode; kein Nachweis für Selbstständigkeit oder berufliche Gleichwertigkeit.',context:'Fachlicher Bezug, kein Nachweis der exakten Tätigkeit.',trace:'Vollständiger Evidenznachweis',none:'Keine ausreichenden Belege für positive Argumente.'}}[lang];
- const node=el('section');node.append(el('h2',labels.base+' · '+report.verdict),el('p',report.mode==='model'?'Validated model selection':'Deterministic fallback'),el('h3',labels.selected));
+ const copy=ui[lang],mode={es:['Selección validada del modelo','Motor determinista'],en:['Validated model selection','Deterministic baseline'],de:['Validierte Modellauswahl','Deterministische Grundlage']}[lang];
+ const node=el('section');node.lang=lang;node.append(el('h2',labels.base+' · '+copy[report.verdict]),el('p',copy[report.verdict+'Text']),el('p',report.mode==='model'?mode[0]:mode[1]),el('h3',labels.selected));
  for(const {row,proof} of report.selected){
-  const block=el('section');block.append(el('strong',labels[row.state]+' · '+row.priority),el('blockquote',row.passage),el('p',[proof.name,proof.source,proof.level].filter(Boolean).join(' · ')));
+  const block=el('section');block.append(el('strong',[labels[row.state],copy.priorities[row.priority]].filter(Boolean).join(' · ')),el('blockquote',row.passage),el('p',[proof.name,proof.source,proof.level].filter(Boolean).join(' · ')));
   if(proof.detail)block.append(el('p',proof.detail));block.append(el('p',labels[proof.scope]||labels.context));node.append(block);
  }
  if(!report.selected.length)node.append(el('p',labels.none));
- const open=el('ul'),seen=new Set();
+ const open=el('ul'),groups=new Map();
  for(const r of [...report.open,...fit.checks]){
-  const key=r.passage;if(seen.has(key))continue;seen.add(key);
-  const conditions=(r.conditions||[r]).map(x=>x.label?.[lang]).filter(Boolean);
-  open.append(el('li',[r.priority,conditions.join(' · '),r.passage].filter(Boolean).join(' — ')));
+  const key=r.passage;if(!groups.has(key))groups.set(key,{priority:r.priority,labels:new Set()});
+  for(const c of r.conditions||[r]){const label=c.label?.[lang];if(label)groups.get(key).labels.add(label);}
  }
+ for(const [passage,r] of groups)open.append(el('li',[copy.priorities[r.priority],[...r.labels].join(' · '),passage].filter(Boolean).join(' — ')));
  if(open.childElementCount)node.append(el('h3',labels.open),open);
+ const related=trainingBridges(fit,data,lang);
+ if(related.length){
+  node.append(el('h3',{es:'Base transferible y límites',en:'Transferable foundations and limitations',de:'Übertragbare Grundlagen und Grenzen'}[lang]));
+  for(const b of related){const section=el('section');section.append(el('strong',b.label),el('p',[b.name,b.source,b.level].join(' · ')),el('p',b.explanation));node.append(section);}
+ }
  if(report.excluded.length){const l=el('ul');for(const r of report.excluded)l.append(el('li',r.passage));node.append(el('h3',labels.excluded),l);}
- const details=el('details');details.append(el('summary',labels.trace));for(const r of report.rows){const p=el('p',r.state+' · '+r.priority+' — '+r.passage+' — '+r.proofs.map(x=>x.key).join(', '));details.append(p);}node.append(details);return node;
+ const details=el('details');details.append(el('summary',labels.trace));for(const r of report.rows){const p=el('p',[copy.deepStates[r.state],copy.priorities[r.priority]].filter(Boolean).join(' · ')+' — '+r.passage+' — '+r.proofs.map(x=>x.key).join(', '));details.append(p);}node.append(details);return node;
 }
 async function evaluate(offer,lang,token,withModel,withSemantic){
  const r=analyse(data,offer),fit=assessment(data,r,offer);let review=null;
