@@ -19,7 +19,7 @@ def render(h,l,k):
     body=re.sub(r'(href|src|value)="([^"]+)"',rewrite,body).replace(" data-sequence-section","").replace('class="sequence-section ','class="sequence-section is-sequence-revealed ')
     styles="\n".join(f'<link rel="stylesheet" href="../{x}">' for x in re.findall(r'<link rel="stylesheet" href="([^"]+)">',h) if "cv-builder.css" not in x)
     themes=re.search(r'<script src="([^"]*assets/js/theme\.js[^"]+)"></script>',h).group(1);cur=' aria-current="page"'
-    nav=f'<a href="../">{e(m[3])}</a><a href="../#cv-builder">CV Builder</a><a href="../technical/"{cur if k=="technical" else ""}>{e(m[0])}</a><a href="../documents/"{cur if k=="documents" else ""}>{e(m[1])}</a><a href="../workbench/">{e(m[2])}</a>'
+    nav=f'<a href="../">{e(m[3])}</a><a href="../#cv-builder">{e({"en":"Candidate fit","es":"Evaluar encaje","de":"Profilabgleich"}[l])}</a><a href="../technical/"{cur if k=="technical" else ""}>{e(m[0])}</a><a href="../documents/"{cur if k=="documents" else ""}>{e(m[1])}</a><a href="../workbench/">{e(m[2])}</a>'
     langs=" ".join(f'<a href="{root+("" if x=="en" else x+"/")+k+"/"}"{cur if x==l else ""}>{x.upper()}</a>' for x in ("en","es","de"))
     alts="\n".join(f'<link rel="alternate" hreflang="{x}" href="{BASE+("" if x=="en" else x+"/")+k+"/"}">' for x in ("en","es","de"))
     locale={"en":{"skip":"Skip to content","theme":"Switch theme","privacy":"Privacy","qual":"Qualifications and Europass","references":"References"},"es":{"skip":"Saltar al contenido","theme":"Cambiar tema","privacy":"Privacidad","qual":"Titulaciones y Europass","references":"Referencias"},"de":{"skip":"Zum Inhalt springen","theme":"Design wechseln","privacy":"Datenschutz","qual":"Abschlüsse und Europass","references":"Referenzen"}}

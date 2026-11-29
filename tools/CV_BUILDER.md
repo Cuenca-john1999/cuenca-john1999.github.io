@@ -51,3 +51,5 @@ The vacancy edit handler avoids rebuilding the PDF preview on every keystroke; c
 
 ## Vacancy-first interface
 Market fixes the language of the assessment and PDF. The main action assesses the original offer and preselects matches. Training and related evidence are distinguished from direct placement evidence; explicit unmatched clauses require review. Manual customisation remains available. The real PDF is the only document preview. The QR links to the public portfolio. Native browser translation is attempted locally after the analysis action when supported; otherwise the original is retained and matched evidence is localized. Deep semantic analysis remains user-triggered due to the model download.
+
+The assessment layer separately flags explicit requests for experience duration, university degrees, language proficiency and shift availability, even when a technical match exists in the same sentence. These are review flags, not negative hiring decisions. Native translation fallback and requirement-level behavior have dedicated unit tests. The privacy notice describes local language assets in addition to the semantic model.
