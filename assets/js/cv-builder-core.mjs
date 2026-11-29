@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=4';
-import {interpret,focusRoutes,facts,clauses,modality,strongest} from './cv-context.mjs?v=76d51b5f9abe';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=4b86b9faba43';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
 const aliases={
@@ -49,7 +49,7 @@ const aliases={
 "microbial-isolation-identification":["microbial identification","bacterial identification","identificacion bacteriana","API 20 E","keimisolierung"],
 "soil-microbiology":["soil microbiology","microbiologia de suelos","bodenmikrobiologie"],
 "urinalysis":["urinalysis","urine sediment","analisis de orina","sedimento urinario","urinanalytik"],
-"capillary-blood-smear":["blood smear","capillary sampling","frotis sanguineo","puncion capilar","blutausstrich","peripheral blood films","extension de sangre periferica","peripherer blutausstrich"],
+"capillary-blood-smear":["blood smear","blood smears","blood film","blood films","capillary sampling","frotis sanguineo","puncion capilar","blutausstrich","peripheral blood films","extension de sangre periferica","peripherer blutausstrich"],
 "uv-vis-spectrophotometry":["UV-Vis","UV/Vis","spectrophotometry","espectrofotometria","spektrophotometrie"],
 "bradford-protein":["Bradford","protein quantification","cuantificacion de proteinas"],
 "gravimetry":["gravimetry","gravimetria","gravimetrie"],
@@ -78,7 +78,7 @@ function contains(text,term){const q=norm(term);return q.length>=2&&(' '+text+' 
 export function analyse(data,offer){
  const context=interpret(offer),matches=new Map(),allowed=new Set(data.skills.map(s=>s.id)),notRequired=[...context.notRequired];
  // Split comma-separated requirements for term-level modality; preserve full clauses for task interpretation.
- const chunks=clauses(offer).flatMap(s=>s.split(/\s*,\s*/)).map(s=>({text:norm(s),passage:s.slice(0,400),priority:modality(s)}));
+ const chunks=requirementRows(offer).map(({passage,priority})=>({text:norm(passage),passage:passage.slice(0,400),priority}));
  const weight={required:4,duty:3,preferred:1,unspecified:2,'not-required':0};
  const termHits=terms=>{
    const rows=[];for(const term of terms)for(const chunk of chunks)if(contains(chunk.text,term))rows.push({...chunk,term});
@@ -97,7 +97,7 @@ export function analyse(data,offer){
    if(row.kind==='field'&&!hit.fieldContext)row.kind='related';row.score+=Math.max(1,5-i)+weight[hit.priority];row.reasons.push(hit.id);row.priority=strongest([row,hit]).priority;matches.set(id,row);
  }}
  const ranked=[...matches.values()].sort((a,b)=>b.score-a.score||Number(b.kind==='direct')-Number(a.kind==='direct')||a.id.localeCompare(b.id));
- const text=norm(offer),roleHints={analytical:/\b(?:instrumentelle analytik|analytische chemie|analysengerat\w*|analytical chemistry|instrumental analysis|analisis fisicoquimic\w*|ensayos fisicoquimic\w*|quimica analitica)\b/,food:/\b(?:food laboratory|food microbiology|lebensmittelmikrobiologie|industria alimentaria|microbiologia alimentaria)\b/,environment:/\b(?:biomass analysis|biomasseanalytik|analisis de biomasa)\b/,clinical:/\b(?:klinische chemie|clinical diagnostics|diagnostico clinico)\b/};
+ const text=norm(chunks.filter(x=>x.priority!=='not-required').map(x=>x.passage).join(' ')),roleHints={analytical:/\b(?:instrumentelle analytik|analytische chemie|analysengerat\w*|analytical chemistry|instrumental analysis|analisis fisicoquimic\w*|ensayos fisicoquimic\w*|quimica analitica)\b/,food:/\b(?:food laboratory|food microbiology|lebensmittelmikrobiologie|industria alimentaria|microbiologia alimentaria)\b/,environment:/\b(?:biomass analysis|biomasseanalytik|analisis de biomasa)\b/,clinical:/\b(?:klinische chemie|clinical diagnostics|diagnostico clinico)\b/};
  const routeScores=Object.entries(data.routes).map(([id,r])=>[id,ranked.filter(x=>r.skills.includes(x.id)).reduce((n,x)=>n+x.score,0)+(roleHints[id]?.test(text)?24:0)]).sort((a,b)=>b[1]-a[1]);
  const gapHits=[];for(const g of gaps){const rows=termHits(g.terms);if(!rows.length)continue;const best=strongest(rows),item={...g,priority:best.priority,passage:best.passage};if(best.priority==='not-required')notRequired.push(item);else gapHits.push(item);}
  return {matches:ranked,gaps:[...gapHits,...context.gaps],notRequired,route:context.school?'school':context.clinical.medical?'clinical':routeScores[0]?.[1]>0?routeScores[0][0]:'general',context:context.hits,clinical:context.clinical,factIds:context.factIds};

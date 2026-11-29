@@ -1,11 +1,11 @@
-import {clauses,modality,normalize} from './cv-context.mjs?v=76d51b5f9abe';
+import {requirementRows,normalize} from './cv-context.mjs?v=4b86b9faba43';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
  const gaps=(result.gaps||[]).map(hit=>({...hit,status:'gap'}));
  const seen=[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>normalize(hit.passage||'')).filter(Boolean);
  const constraints=[
- ['duration',/\b(?:\d+\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\b|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
+ ['duration',/\b(?:\d+\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\s+(?:of\s+)?(?:relevant\s+|professional\s+|practical\s+|laboratory\s+|work\s+)?(?:experience|berufserfahrung|de experiencia|experiencia)|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
  ['qualification',/\b(?:bachelor|master degree|masterabschluss|phd|doctorate|doctorado|hochschulabschluss|universitatsabschluss|grado universitario|titulacion universitaria)\b/,{es:'Titulación universitaria solicitada',en:'Requested university qualification',de:'Geforderter Hochschulabschluss'}],
  ['availability',/\b(?:shift work|night shifts?|weekend shifts?|schichtdienst|schichtarbeit|nachtschicht|turnos rotativos|turno nocturno|turnos de noche|fines de semana)\b/,{es:'Disponibilidad de horarios y turnos',en:'Schedule and shift availability',de:'Verfügbarkeit für Arbeitszeiten und Schichten'}],
  ['language',/\b(?:fluent|native speaker|business fluent|verhandlungssicher|fliessend|muttersprache|nivel nativo|fluidez|[abc][12])\b/,{es:'Nivel lingüístico solicitado',en:'Requested language proficiency',de:'Gefordertes Sprachniveau'}]
@@ -13,15 +13,15 @@ export function assessment(data,result,offer){
  const unknown=[];
  constraints.push(['german-language',/\b(?:gute\w* deutschkenntnisse|deutschkenntnisse|kenntnisse der deutschen sprache|german language skills|good german|conocimientos de aleman)\b/,{es:'Conocimientos de alemán',en:'German language skills',de:'Deutschkenntnisse'}],['laboratory-it',/\b(?:labor edv(?: systeme[n]?)?|laborinformationssystem\w*|laboratory information system\w*|lims|sistemas informaticos de laboratorio)\b/,{es:'Sistemas informáticos de laboratorio',en:'Laboratory information systems',de:'Labor-EDV-Systeme'}]);
  constraints.push(['licence',/\b(?:driving licen[cs]e|driver s licen[cs]e|fuhrerschein|permiso de conducir|carne de conducir)\b/,{es:'Permiso de conducir',en:'Driving licence',de:'Führerschein'}]);
- for(const passage of clauses(offer)){
-  const priority=modality(passage),n=normalize(passage);if(priority==='not-required')continue;
+ for(const {passage,priority} of requirementRows(offer)){
+  const n=normalize(passage);if(priority==='not-required')continue;
   const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch)\b.{0,55}\bb2\b/.test(n)&&!/\b(?:[ac][12]|fluent|fliessend|fluidez|native|verhandlungssicher)\b/.test(n)));
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
-  if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n))unknown.push({passage,priority,status:'unknown'});
+  if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n||s.length>=12&&n.startsWith(s)))unknown.push({passage,priority,status:'unknown'});
  }
  const direct=matches.filter(x=>x.status==='direct'&&x.kind!=='field'),partial=matches.filter(x=>x.status==='partial'&&x.kind!=='field'),field=matches.filter(x=>x.kind==='field');
  const unique=rows=>[...new Map(rows.map(x=>[(x.id||'')+'|'+normalize(x.passage||''),x])).values()];
- const checks=unique([...gaps,...unknown]);
+ const checks=unique([...gaps,...unknown.filter(x=>!(x.id==='qualification'&&gaps.some(g=>g.id==='degree'&&normalize(g.passage)===normalize(x.passage))))]);
  const administrative=new Set(['safeguarding','licence','availability','language','german-language','mtl']);
  const essential=checks.filter(x=>x.priority==='required'&&!administrative.has(x.id));
  const experienceFacts=(result.factIds||[]).filter(x=>['teaching','inventory','administration','handover'].includes(x));

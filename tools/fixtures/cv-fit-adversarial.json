@@ -1,0 +1,728 @@
+[
+  {
+    "id": "bio-en",
+    "lang": "en",
+    "text": "Research technician. Maintain adherent mammalian cell cultures, extract RNA and perform PCR and ELISA.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:hacat",
+      "skill:rna-extraction",
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:culture-media-preparation"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "bio-de",
+    "lang": "de",
+    "text": "BTA für Forschung: Zellkultur, RNA-Isolierung, PCR und Western Blot.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:hacat",
+      "skill:rna-extraction",
+      "skill:pcr",
+      "skill:western-blot"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "bio-es",
+    "lang": "es",
+    "text": "Técnico de investigación. Aislar células inmunes de sangre. PCR y ELISA.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:cd4-cd14",
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "clinical-de",
+    "lang": "de",
+    "text": "MTLA in der Pathologie. Abgeschlossene Ausbildung oder vergleichbare Qualifikation. Gute Deutschkenntnisse.",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:ihc",
+      "skill:if",
+      "skill:human-samples"
+    ],
+    "gaps": [
+      "mtl"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "clinical-es",
+    "lang": "es",
+    "text": "Técnico Superior en Laboratorio Clínico y Biomédico. Hematología y análisis de orina.",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:haematology",
+      "skill:urinalysis"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "clinical-en",
+    "lang": "en",
+    "text": "Clinical laboratory technician. Medical laboratory qualification. Blood smears and clinical chemistry.",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:capillary-blood-smear",
+      "skill:biochemistry"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "analytical-de",
+    "lang": "de",
+    "text": "CTA: ICP, NIR, Thermogravimetrie und Elementaranalyse.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:icp",
+      "skill:nir",
+      "skill:tga",
+      "skill:chnos"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "analytical-en",
+    "lang": "en",
+    "text": "Laboratory analyst for biomass: moisture, ash content, volatile matter, TGA and CHNOS.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:moisture-ash",
+      "skill:volatile-matter",
+      "skill:tga",
+      "skill:chnos"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "food-es",
+    "lang": "es",
+    "text": "Laboratorio de alimentos: microbiología alimentaria, recuento UFC, preparación de medios.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:food-microbiology",
+      "skill:microbial-enumeration",
+      "skill:culture-media-preparation"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "qc-en",
+    "lang": "en",
+    "text": "Environmental monitoring and colony counting. GMP required. LAL preferred.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:microbial-environmental-sampling",
+      "skill:microbial-enumeration"
+    ],
+    "gaps": [
+      "gmp",
+      "lal"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "required",
+      "lal": "preferred"
+    }
+  },
+  {
+    "id": "qc-de",
+    "lang": "de",
+    "text": "Umgebungsmonitoring, KBE und Nährmedien. GMP wünschenswert.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:microbial-environmental-sampling",
+      "skill:microbial-enumeration",
+      "skill:culture-media-preparation"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "school-es",
+    "lang": "es",
+    "text": "Laboratorio escolar: preparar disoluciones, revisar equipos, gestionar inventario, apoyar docentes.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:solutions",
+      "skill:instrumentation",
+      "fact:inventory",
+      "fact:teaching"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "school-en",
+    "lang": "en",
+    "text": "School science technician. Prepare experiments and maintain equipment. Safeguarding policy.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:solutions",
+      "skill:instrumentation",
+      "fact:teaching"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "excludedGaps": [
+      "safeguarding"
+    ]
+  },
+  {
+    "id": "school-de",
+    "lang": "de",
+    "text": "Schule: Experimente vorbereiten, Geräte warten, Laborbedarf verwalten.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:solutions",
+      "skill:instrumentation",
+      "fact:teaching",
+      "fact:inventory"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "unrelated",
+    "lang": "en",
+    "text": "Senior software engineer. Kubernetes and JavaScript required.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:ihc"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true
+  },
+  {
+    "id": "benefits-en",
+    "lang": "en",
+    "text": "We offer:\nPCR training provided\nELISA training opportunities\nFlexible hours",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "benefits-de",
+    "lang": "de",
+    "text": "Wir bieten Ihnen:\nPCR Schulung\nELISA Weiterbildung\n30 Tage Urlaub",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "negation-en",
+    "lang": "en",
+    "text": "PCR not required, ELISA essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "negation-es",
+    "lang": "es",
+    "text": "No se requiere PCR, pero ELISA es imprescindible.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "negation-de",
+    "lang": "de",
+    "text": "PCR nicht erforderlich, ELISA zwingend.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "mixed-en",
+    "lang": "en",
+    "text": "PCR required, GMP preferred.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "preferred"
+    },
+    "skillPriority": {
+      "pcr": "required"
+    }
+  },
+  {
+    "id": "mixed-de",
+    "lang": "de",
+    "text": "PCR zwingend, GMP von Vorteil.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "preferred"
+    },
+    "skillPriority": {
+      "pcr": "required"
+    }
+  },
+  {
+    "id": "years",
+    "lang": "en",
+    "text": "PCR required. Minimum 5 years of experience required.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "checkIds": [
+      "duration"
+    ]
+  },
+  {
+    "id": "degree",
+    "lang": "en",
+    "text": "PCR essential. Bachelor's degree required.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "degree"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "language",
+    "lang": "en",
+    "text": "PCR required. English B2 required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "fact:english"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noChecks": true
+  },
+  {
+    "id": "german",
+    "lang": "de",
+    "text": "PCR required. Gute Deutschkenntnisse.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "checkIds": [
+      "german-language"
+    ]
+  },
+  {
+    "id": "exclusive",
+    "lang": "en",
+    "text": "Only candidates with a PhD and HPLC experience will be considered.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [
+      "hplc"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "checkIds": [
+      "qualification"
+    ]
+  },
+  {
+    "id": "academic",
+    "lang": "en",
+    "text": "Haematology required. Urinalysis required.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:haematology",
+      "skill:urinalysis"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "unknown",
+    "lang": "en",
+    "text": "Laboratory technician. Must have experience with MALDI-TOF.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true
+  },
+  {
+    "id": "ambiguous",
+    "lang": "en",
+    "text": "School of Medicine research laboratory. PCR and ELISA.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "fact:teaching"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "short",
+    "lang": "en",
+    "text": "Welcome to our company.",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "empty",
+    "lang": "en",
+    "text": "",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "benefit-years",
+    "lang": "en",
+    "text": "We offer:\n30 days holiday\n3 years of fixed-term employment\nPCR training",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "header",
+    "lang": "en",
+    "text": "Required qualifications:\nPCR\nGMP\nDesirable:\nELISA",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "preferred"
+    },
+    "gapPriority": {
+      "gmp": "required"
+    }
+  },
+  {
+    "id": "duplicate",
+    "lang": "en",
+    "text": "PCR required. PCR required. ELISA required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noChecks": true
+  },
+  {
+    "id": "not-required-role",
+    "lang": "en",
+    "text": "MTLA not required. Software developer. JavaScript required.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "fact:clinicalQualification",
+      "skill:ihc"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "excludedGaps": [
+      "mtl"
+    ]
+  },
+  {
+    "id": "combined",
+    "lang": "en",
+    "text": "PCR and ELISA required; GMP not required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "excludedGaps": [
+      "gmp"
+    ],
+    "noChecks": true
+  },
+  {
+    "id": "mixed-country",
+    "lang": "es",
+    "text": "Técnico de laboratorio. Zellkultur, PCR, ELISA. German B2 required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:hacat",
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "language"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "header-de",
+    "lang": "de",
+    "text": "Zwingende Voraussetzungen:\nPCR\nGMP\nWünschenswert:\nELISA\nWir bieten:\nHPLC Weiterbildung",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "preferred"
+    },
+    "gapPriority": {
+      "gmp": "required"
+    },
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "header-es",
+    "lang": "es",
+    "text": "Requisitos obligatorios:\nPCR\nELISA\nRequisitos deseables:\nGMP\nBeneficios:\nCursos de HPLC",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    },
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "nontechnical",
+    "lang": "en",
+    "text": "Office assistant. Microsoft Office. No laboratory work required.",
+    "verdict": "fitInsufficient",
+    "expected": [
+      "fact:digital"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true
+  },
+  {
+    "id": "mandatory-comma",
+    "lang": "en",
+    "text": "PCR, ELISA required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    }
+  },
+  {
+    "id": "benefit-to-duties",
+    "lang": "en",
+    "text": "We offer:\nPCR training\nResponsibilities:\nPerform ELISA and Western blot.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa",
+      "skill:western-blot"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "elisa": "duty"
+    }
+  }
+]

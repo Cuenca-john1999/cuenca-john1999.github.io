@@ -70,7 +70,7 @@ export const facts={
 // Profession names and fields are separate from method-level requirements.
 export const medicalRolePattern=/\b(?:medizinisch(?:e[rnms]?)?\s+(?:r\s+)?technolog\w*|medizinisch technische[rnms]?\s+assistenz|medizinisch technische[rnms]?\s+laboratoriumsassistent\w*|mtla|mtl|medical laboratory (?:technician|technologist|scientist)|clinical laboratory technician|tecnico(?: superior)? en laboratorio clinico(?: y biomedico)?|tecnico de laboratorio clinico)\b/;
 export function clinicalContext(text){
- const n=normalize(text),medical=medicalRolePattern.test(n);
+ const n=normalize(requirementRows(text).filter(x=>x.priority!=='not-required').map(x=>x.passage).join('\n')),medical=medicalRolePattern.test(n);
  const pathology=medical&&/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(n);
  const equivalent=/\b(?:vergleichbar\w* qualifikation|gleichwertig\w* qualifikation|equivalent qualification|comparable qualification|titulacion equivalente|cualificacion comparable)\b/.test(n);
  return {medical,pathology,equivalent};
@@ -535,21 +535,50 @@ export function passages(offer){
 }
 
 // Modality is a conservative clause-level hint, not a legal or eligibility determination.
-export function clauses(offer){return passages(offer).flatMap(s=>s.split(/\s+(?:but|however|pero|sin embargo|jedoch|aber)\s+/i).map(x=>x.trim()).filter(Boolean));}
+// Separate requirements from benefits and instructions, retaining section intent.
+const headings=[
+ ['benefits',/^(?:we offer|what we offer|our offer|benefits|perks|wir bieten(?: ihnen)?|was wir bieten|unser angebot|vorteile|ofrecemos|que ofrecemos|beneficios|te ofrecemos)$/],
+ ['application',/^(?:how to apply|application|apply now|bewerbung|jetzt bewerben|como solicitar|solicitud|como postular)$/],
+ ['required',/^(?:required qualifications|required skills|essential criteria|essential requirements|mandatory requirements|minimum qualifications|must have|pflichtanforderungen|zwingende voraussetzungen|muss kriterien|erforderliche qualifikationen|requisitos obligatorios|requisitos imprescindibles|requisitos minimos)$/],
+ ['preferred',/^(?:preferred qualifications|preferred skills|preferred|desirable criteria|desirable|nice to have|wunschenswert|von vorteil|wunschqualifikationen|requisitos deseables|se valorara|deseable)$/],
+ ['duty',/^(?:duties|responsibilities|tasks|your tasks|your responsibilities|what you will do|diese aufgaben erwarten sie bei uns|ihre aufgaben|aufgaben|tatigkeiten|funciones|tareas|responsabilidades|tus funciones)$/],
+ ['unspecified',/^(?:requirements|qualifications|your profile|what we look for|person specification|wir wunschen uns von ihnen|ihr profil|voraussetzungen|anforderungen|qualifikationen|requisitos|perfil|perfil requerido|que buscamos)$/]
+];
+export function requirementRows(offer){
+ let section='unspecified';const result=[];
+ for(const raw of passages(String(offer).slice(0,60000))){
+  const n=normalize(raw),header=headings.find(([,pattern])=>pattern.test(n));
+  if(header){section=header[0];continue;}
+  if(section==='benefits'||section==='application'||/^(?:apply now|starten sie durch|wir freuen uns auf ihre|we look forward to|bewerben sie sich|envia tu|presenta tu candidatura|solicita ahora)\b/.test(n))continue;
+  if(/^(?:we offer|our company offers|our offer includes|wir bieten|was wir bieten|ofrecemos|te ofrecemos)\b/.test(n)&&modality(raw)==='unspecified')continue;
+  if(/\b(?:training (?:is )?provided|training opportunities|training will be provided|schulung wird angeboten|weiterbildungsmoglichkeiten|formacion (?:a cargo|ofrecida|incluida))\b/.test(n)&&modality(raw)==='unspecified')continue;
+  for(const clause of raw.split(/\s+(?:but|however|pero|sin embargo|jedoch|aber)\s+/i)){
+   const pieces=clause.split(/\s*,\s*/).filter(x=>x.trim());
+   const distinct=new Set(pieces.map(modality).filter(x=>x!=='unspecified'));
+   const split=distinct.size>1||pieces.some(x=>modality(x)==='not-required')&&pieces.length>1;
+   for(const part of split?pieces:[clause]){
+    const passage=part.trim();if(!passage)continue;
+    const explicit=modality(passage);result.push({passage,priority:explicit==='unspecified'?section:explicit});
+   }
+  }
+ }
+ return result;
+}
+export function clauses(offer){return requirementRows(offer).map(x=>x.passage);}
 export function modality(s){
  const n=normalize(s);
- if(/\b(?:not required|not essential|not necessary|no (?:prior )?experience (?:is )?required|no (?:prior )?[a-z0-9 ]{1,55} experience (?:is )?required|no se requiere|no es (?:necesario|obligatorio|imprescindible)|nicht erforderlich|nicht notwendig|keine .{0,50} erforderlich)\b/.test(n))return 'not-required';
+ if(/\b(?:not required|not essential|not necessary|no (?:prior )?experience (?:is )?required|no (?:prior )?(?:laboratory|lab) work (?:is )?required|no (?:prior )?[a-z0-9 ]{1,55} experience (?:is )?required|no se requiere|no es (?:necesario|obligatorio|imprescindible)|nicht erforderlich|nicht notwendig|keine .{0,50} erforderlich)\b/.test(n))return 'not-required';
  if(/\b(?:desirable|preferred|advantageous|nice to have|an advantage|a plus|beneficial|deseable|valorable|se valorara|preferiblemente|ventaja|wunschenswert|von vorteil|idealerweise)\b/.test(n))return 'preferred';
- if(/\b(?:required|essential|mandatory|must|minimum|prerequisite|obligatori\w*|imprescindible|requisito minimo|debe\w*|erforderlich|zwingend|voraussetzung|mindestens)\b/.test(n))return 'required';
+ if(/\b(?:required|essential|mandatory|must|minimum|prerequisite|only candidates|only applicants|nur bewerber|solo candidatos|exclusivamente|obligatori\w*|imprescindible|requisito minimo|debe\w*|erforderlich|zwingend|voraussetzung|mindestens)\b/.test(n))return 'required';
  if(/\b(?:you will|responsible for|duties include|tasks include|se encargara|sera responsable|funciones incluyen|aufgaben umfassen|sie werden|verantwortlich fur)\b/.test(n))return 'duty';
  return 'unspecified';
 }
 const rank={required:4,duty:3,preferred:2,unspecified:1,'not-required':0};
 export function strongest(items){return items.slice().sort((a,b)=>rank[b.priority]-rank[a.priority])[0];}
 export function interpret(offer){
- const chunks=clauses(offer),hits=[],gaps=[],notRequired=[];
+ const rows=requirementRows(offer),chunks=rows.map(x=>x.passage),hits=[],gaps=[],notRequired=[];
  for(const [id,labels,patterns,skills=[],fact=null] of [...rules,...alerts]){
-   const found=chunks.filter(s=>patterns.some(p=>new RegExp('\\b(?:'+p+')\\b','i').test(normalize(s)))).map(s=>({passage:s.slice(0,400),priority:modality(s)}));
+   const found=rows.filter(({passage:s})=>patterns.some(p=>new RegExp('\\b(?:'+p+')\\b','i').test(normalize(s)))&&!(id==='cultures'&&/\b(?:mammalian|keratinocyte\w*|human cell\w*|celulas de mamifero|saugerzellen)\b/.test(normalize(s))&&!/\b(?:culture media|microbial|bacterial|medios de cultivo|nahrmedien)\b/.test(normalize(s)))).map(({passage:s,priority})=>({passage:s.slice(0,400),priority}));
    if(!found.length)continue;
    const best=strongest(found),item={id,label:locale(labels),...best,skills,fact};
    if(best.priority==='not-required'){notRequired.push(item);continue;}
@@ -562,7 +591,7 @@ export function interpret(offer){
  const clinical=clinicalContext(offer);
  // The role establishes relevant field context, not an asserted list of requested methods.
  if(clinical.medical){
-   const passage=chunks.find(s=>medicalRolePattern.test(normalize(s)))||'';
+   const passage=rows.find(x=>x.priority!=='not-required'&&medicalRolePattern.test(normalize(x.passage)))?.passage||'';
    if(!hits.some(h=>h.fact==='clinicalQualification'))hits.push({id:'clinical-profile',label:locale(['Perfil de laboratorio clínico','Clinical laboratory background','Medizinischer Laborhintergrund']),passage:passage.slice(0,400),priority:'unspecified',skills:[],fact:'clinicalQualification'});
    if(clinical.pathology){
      const source=chunks.find(s=>/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(normalize(s)))||passage;
@@ -571,7 +600,7 @@ export function interpret(offer){
      hits.push({id:'clinical-context',label:locale(['Competencias afines al laboratorio clínico','Skills relevant to clinical laboratory work','Für das medizinische Labor relevante Kompetenzen']),passage:passage.slice(0,400),priority:'unspecified',skills:['sample-management','human-samples','immunodiagnostics','haematology','biochemistry'],fact:null,fieldContext:true});
    }
  }
- const educationText=normalize(offer).replace(/\bschool of (?:medicine|engineering|health|public health|biological sciences|pharmacy)\b/g,'');
+ const educationText=normalize(rows.filter(x=>x.priority!=='not-required').map(x=>x.passage).join(' ')).replace(/\bschool of (?:medicine|engineering|health|public health|biological sciences|pharmacy)\b/g,'');
  const school=hits.some(x=>x.id==='school')&&/\b(?:school|pupils|classroom|teachers|science lessons|colegio|centro educativo|alumnado|docentes|schul\w*|lehrkrafte)\b/.test(educationText)&&(hits.some(x=>['experiments','stock','maintenance','safety','teaching-preparation','stock-replenishment','instrument-upkeep'].includes(x.id))||/\b(school science laboratory|school laboratory technician|science technician|schullabor|laboratorio escolar)\b/.test(normalize(offer)));
  return {hits:school?hits:hits.filter(h=>h.id!=='school'),gaps,notRequired,school,clinical,factIds:[...new Set(hits.filter(h=>h.id!=='school'||school).map(h=>h.fact).filter(Boolean))]};
 }
