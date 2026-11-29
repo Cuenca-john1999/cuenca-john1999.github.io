@@ -724,5 +724,463 @@
     "skillPriority": {
       "elisa": "duty"
     }
+  },
+  {
+    "id": "and-neg-en",
+    "lang": "en",
+    "text": "PCR is not required and ELISA is essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "and-neg-es",
+    "lang": "es",
+    "text": "No se requiere PCR y ELISA es obligatoria.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "and-neg-de",
+    "lang": "de",
+    "text": "PCR ist nicht erforderlich und ELISA ist zwingend.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "and-mixed",
+    "lang": "en",
+    "text": "PCR required and GMP preferred.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "and-mixed-de",
+    "lang": "de",
+    "text": "PCR zwingend und GMP von Vorteil.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "and-mixed-es",
+    "lang": "es",
+    "text": "PCR obligatorio y GMP deseable.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "shared-neg",
+    "lang": "en",
+    "text": "PCR and ELISA are not required.",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "shared-pos",
+    "lang": "en",
+    "text": "PCR and ELISA are required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    }
+  },
+  {
+    "id": "no-exp",
+    "lang": "en",
+    "text": "No prior PCR experience required. ELISA essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "training-mix",
+    "lang": "en",
+    "text": "PCR is required and GMP training is provided.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "gmp"
+    ]
+  },
+  {
+    "id": "training-mix-de",
+    "lang": "de",
+    "text": "PCR ist erforderlich und HPLC-Schulung wird angeboten.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "training-mix-es",
+    "lang": "es",
+    "text": "PCR obligatorio y formación ofrecida en HPLC.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "inline-required",
+    "lang": "en",
+    "text": "Required qualifications: PCR, ELISA. Desirable: GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "inline-de",
+    "lang": "de",
+    "text": "Zwingende Voraussetzungen: PCR. Wünschenswert: GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "inline-es",
+    "lang": "es",
+    "text": "Requisitos obligatorios: PCR, ELISA. Requisitos deseables: GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "alternative",
+    "lang": "en",
+    "text": "Bachelor's degree or vocational laboratory qualification required. PCR essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "fact:qualification"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "degree"
+    ],
+    "noChecks": true
+  },
+  {
+    "id": "duration-de",
+    "lang": "de",
+    "text": "PCR erforderlich. Mindestens 3 Jahre Berufserfahrung.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "checkIds": [
+      "duration"
+    ]
+  },
+  {
+    "id": "duration-es",
+    "lang": "es",
+    "text": "PCR imprescindible. Al menos 3 años de experiencia profesional.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "checkIds": [
+      "duration"
+    ]
+  },
+  {
+    "id": "degree-de",
+    "lang": "de",
+    "text": "Abgeschlossenes Studium der Biologie zwingend. PCR erforderlich.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "degree"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "research-no",
+    "lang": "en",
+    "text": "Research technician. Immunohistochemistry desirable. No clinical registration required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:ihc"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "mtl"
+    ],
+    "noChecks": true
+  },
+  {
+    "id": "mtl-benefits",
+    "lang": "en",
+    "text": "We offer:\nMTLA recognition support\nTraining in PCR\nApply now",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "fact:clinicalQualification"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "mixed-header",
+    "lang": "es",
+    "text": "Requisitos: PCR y ELISA.\nOfrecemos: formación en GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "gmp"
+    ]
+  },
+  {
+    "id": "title-only",
+    "lang": "en",
+    "text": "Laboratory technician (chemistry)",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true
+  },
+  {
+    "id": "clinical-title",
+    "lang": "de",
+    "text": "Medizinische Technologin für Laboratoriumsmedizin",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:sample-management",
+      "skill:human-samples"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "fake-topic",
+    "lang": "en",
+    "text": "Software engineer for a pathology laboratory. JavaScript and Python required.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:ihc",
+      "fact:clinicalQualification"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true
+  },
+  {
+    "id": "years-contract",
+    "lang": "en",
+    "text": "Research technician. Fixed-term contract 3 years. PCR required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noChecks": true
+  },
+  {
+    "id": "eligibility",
+    "lang": "en",
+    "text": "PCR required. Professional registration mandatory.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "mtl"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
   }
 ]

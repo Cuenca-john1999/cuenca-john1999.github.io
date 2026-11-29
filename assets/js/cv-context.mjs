@@ -511,7 +511,7 @@ alerts.push(...[
       "Geforderter Hochschulabschluss"
     ],
     [
-      "bachelor(?:s| s)? degree|master(?:s| s)? degree|university degree|grado universitario|licenciatura|hochschulabschluss|universitatsabschluss"
+      "bachelor(?:s| s)? degree|master(?:s| s)? degree|university degree|grado universitario|licenciatura|hochschulabschluss|universitatsabschluss|abgeschlossen(?:es|en|er)? studium"
     ]
   ],
   [
@@ -544,20 +544,26 @@ const headings=[
  ['duty',/^(?:duties|responsibilities|tasks|your tasks|your responsibilities|what you will do|diese aufgaben erwarten sie bei uns|ihre aufgaben|aufgaben|tatigkeiten|funciones|tareas|responsabilidades|tus funciones)$/],
  ['unspecified',/^(?:requirements|qualifications|your profile|what we look for|person specification|wir wunschen uns von ihnen|ihr profil|voraussetzungen|anforderungen|qualifikationen|requisitos|perfil|perfil requerido|que buscamos)$/]
 ];
+const offeredTraining=n=>/\b(?:training (?:is )?provided|training opportunities|training will be provided|schulung wird angeboten|weiterbildungsmoglichkeiten|formacion (?:a cargo|ofrecida|incluida))\b/.test(n);
+export function allowsVocational(passage){
+ const n=normalize(passage);
+ return /\b(?:or|oder|o)\s+(?:an? |eine?r? |una? )?(?:vocational (?:laboratory )?(?:qualification|training|diploma)|berufsausbildung|berufsabschluss|formacion profesional|titulacion de fp|fp)\b/.test(n);
+}
 export function requirementRows(offer){
  let section='unspecified';const result=[];
  for(const raw of passages(String(offer).slice(0,60000))){
-  const n=normalize(raw),header=headings.find(([,pattern])=>pattern.test(n));
-  if(header){section=header[0];continue;}
+  let text=raw,n=normalize(raw);
+  const colon=raw.indexOf(':'),header=headings.find(([,pattern])=>pattern.test(n)||colon>=0&&pattern.test(normalize(raw.slice(0,colon))));
+  if(header){section=header[0];if(colon<0||!raw.slice(colon+1).trim())continue;text=raw.slice(colon+1).trim();n=normalize(text);}
   if(section==='benefits'||section==='application'||/^(?:apply now|starten sie durch|wir freuen uns auf ihre|we look forward to|bewerben sie sich|envia tu|presenta tu candidatura|solicita ahora)\b/.test(n))continue;
-  if(/^(?:we offer|our company offers|our offer includes|wir bieten|was wir bieten|ofrecemos|te ofrecemos)\b/.test(n)&&modality(raw)==='unspecified')continue;
-  if(/\b(?:training (?:is )?provided|training opportunities|training will be provided|schulung wird angeboten|weiterbildungsmoglichkeiten|formacion (?:a cargo|ofrecida|incluida))\b/.test(n)&&modality(raw)==='unspecified')continue;
-  for(const clause of raw.split(/\s+(?:but|however|pero|sin embargo|jedoch|aber)\s+/i)){
-   const pieces=clause.split(/\s*,\s*/).filter(x=>x.trim());
+  if(/^(?:we offer|our company offers|our offer includes|wir bieten|was wir bieten|ofrecemos|te ofrecemos)\b/.test(n)&&modality(text)==='unspecified')continue;
+  for(const clause of text.split(/\s+(?:but|however|pero|sin embargo|jedoch|aber)\s+/i)){
+   const pieces=clause.split(/\s*,\s*|\s+(?:and|und|y)\s+/i).filter(x=>x.trim());
    const distinct=new Set(pieces.map(modality).filter(x=>x!=='unspecified'));
-   const split=distinct.size>1||pieces.some(x=>modality(x)==='not-required')&&pieces.length>1;
+   const anyTraining=pieces.some(x=>offeredTraining(normalize(x)));
+   const split=distinct.size>1||anyTraining&&pieces.length>1||clause.includes(',')&&pieces.some(x=>modality(x)==='not-required')&&pieces.length>1;
    for(const part of split?pieces:[clause]){
-    const passage=part.trim();if(!passage)continue;
+    const passage=part.trim();if(!passage||offeredTraining(normalize(passage))&&modality(passage)==='unspecified')continue;
     const explicit=modality(passage);result.push({passage,priority:explicit==='unspecified'?section:explicit});
    }
   }
@@ -567,9 +573,9 @@ export function requirementRows(offer){
 export function clauses(offer){return requirementRows(offer).map(x=>x.passage);}
 export function modality(s){
  const n=normalize(s);
- if(/\b(?:not required|not essential|not necessary|no (?:prior )?experience (?:is )?required|no (?:prior )?(?:laboratory|lab) work (?:is )?required|no (?:prior )?[a-z0-9 ]{1,55} experience (?:is )?required|no se requiere|no es (?:necesario|obligatorio|imprescindible)|nicht erforderlich|nicht notwendig|keine .{0,50} erforderlich)\b/.test(n))return 'not-required';
+ if(/\b(?:not required|not essential|not necessary|no (?:prior )?experience (?:is )?required|no (?:prior )?(?:laboratory|lab) work (?:is )?required|no (?:clinical|professional) registration (?:is )?required|no (?:prior )?[a-z0-9 ]{1,55} experience (?:is )?required|no se requiere|no es (?:necesario|obligatorio|imprescindible)|nicht erforderlich|nicht notwendig|kein(?:e[nrms]?)? .{0,50} erforderlich)\b/.test(n))return 'not-required';
  if(/\b(?:desirable|preferred|advantageous|nice to have|an advantage|a plus|beneficial|deseable|valorable|se valorara|preferiblemente|ventaja|wunschenswert|von vorteil|idealerweise)\b/.test(n))return 'preferred';
- if(/\b(?:required|essential|mandatory|must|minimum|prerequisite|only candidates|only applicants|nur bewerber|solo candidatos|exclusivamente|obligatori\w*|imprescindible|requisito minimo|debe\w*|erforderlich|zwingend|voraussetzung|mindestens)\b/.test(n))return 'required';
+ if(/\b(?:required|essential|mandatory|must|minimum|prerequisite|only candidates|only applicants|nur bewerber|solo candidatos|exclusivamente|obligatori\w*|imprescindible|requisito minimo|debe\w*|erforderlich|zwingend|voraussetzung|mindestens|al menos)\b/.test(n))return 'required';
  if(/\b(?:you will|responsible for|duties include|tasks include|se encargara|sera responsable|funciones incluyen|aufgaben umfassen|sie werden|verantwortlich fur)\b/.test(n))return 'duty';
  return 'unspecified';
 }
@@ -583,6 +589,7 @@ export function interpret(offer){
    const best=strongest(found),item={id,label:locale(labels),...best,skills,fact};
    if(best.priority==='not-required'){notRequired.push(item);continue;}
    if(alerts.some(a=>a[0]===id)){
+     if(id==='degree'&&allowsVocational(best.passage))continue;
      // A general safeguarding policy is not an individual credential requirement.
      if(id==='safeguarding'&&best.priority==='unspecified'&&!/\b(?:dbs check|enhanced dbs|clearance|certificate|certificado|fuhrungszeugnis)\b/.test(normalize(best.passage)))continue;
      gaps.push(item);

@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=4';
-import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=4b86b9faba43';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=c7dd875b45f2';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
 const aliases={

@@ -1,4 +1,4 @@
-import {requirementRows,normalize} from './cv-context.mjs?v=4b86b9faba43';
+import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=c7dd875b45f2';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
@@ -15,7 +15,7 @@ export function assessment(data,result,offer){
  constraints.push(['licence',/\b(?:driving licen[cs]e|driver s licen[cs]e|fuhrerschein|permiso de conducir|carne de conducir)\b/,{es:'Permiso de conducir',en:'Driving licence',de:'Führerschein'}]);
  for(const {passage,priority} of requirementRows(offer)){
   const n=normalize(passage);if(priority==='not-required')continue;
-  const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch)\b.{0,55}\bb2\b/.test(n)&&!/\b(?:[ac][12]|fluent|fliessend|fluidez|native|verhandlungssicher)\b/.test(n)));
+  const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='qualification'&&allowsVocational(passage))&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch)\b.{0,55}\bb2\b/.test(n)&&!/\b(?:[ac][12]|fluent|fliessend|fluidez|native|verhandlungssicher)\b/.test(n)));
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
   if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n||s.length>=12&&n.startsWith(s)))unknown.push({passage,priority,status:'unknown'});
  }
@@ -31,7 +31,7 @@ export function assessment(data,result,offer){
  // Recruitment conditions are listed separately, not used as negative character claims.
  let verdict='fitInsufficient';
  if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
- else if(direct.length||experienceFacts.length)verdict=essential.length?'fitReview':'fitPossible';
+ else if(direct.length||experienceFacts.length)verdict=essential.length||checks.some(x=>x.id==='mtl'&&x.priority==='required')?'fitReview':'fitPossible';
  else if(partial.length||field.length||supportingFacts.includes('qualification')||supportingFacts.includes('safety'))verdict='fitPartialVerdict';
  else if(checks.length)verdict='fitLow';
  return {matches,gaps,unknown,direct,partial,field,checks,essential,experienceFacts,supportingFacts,verdict};
