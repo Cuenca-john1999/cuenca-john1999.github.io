@@ -12,5 +12,8 @@ try{
  const status=await page.locator('#cv-semantic-status').innerText();
  console.log(status);assert.match(status,/Semantic analysis complete/);
  assert(await page.locator('[data-semantic-skill]').count()>0);
- await page.locator('#cv-semantic-run').click();await page.locator('#cv-semantic-cancel').click();assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
+ // The cached worker can finish before a second Playwright pointer action.
+ // Dispatch both UI actions within one browser task to test cancellation deterministically.
+ await page.evaluate(()=>{document.querySelector('#cv-semantic-run').click();const cancel=document.querySelector('#cv-semantic-cancel');if(!cancel)throw Error('Cancel action not available');cancel.click();});
+ assert.equal(await page.locator('#cv-semantic-cancel').count(),0);assert.equal(await page.locator('#cv-semantic-run').isEnabled(),true);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
 }finally{await browser.close();}
