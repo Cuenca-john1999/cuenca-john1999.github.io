@@ -122,23 +122,26 @@ export function summarySections(data,result,fit,lang,facts){
  const scope=new Set(data.routes[result.route]?.skills||[]);
  for(const h of fit.direct){const s=sk(h.id);if(!s)continue;if(!groups.has(s.source))groups.set(s.source,[]);groups.get(s.source).push(h);}
  const relevance=rows=>rows.reduce((sum,h)=>sum+(scope.has(h.id)?3:1)+(h.priority==='required'||h.priority==='duty'?1:0),0);
+ const sourceCards=[];
  const practical=[...groups].sort((a,b)=>relevance(b[1])-relevance(a[1])).slice(0,2).flatMap(([source,rows])=>{
   const ordered=rows.sort((a,b)=>Number(scope.has(b.id))-Number(scope.has(a.id))||Number(b.priority==='required'||b.priority==='duty')-Number(a.priority==='required'||a.priority==='duty'));
   const emphasis=result.route==='research'?['cd4-cd14','hacat','rna-extraction','elisa','ihc','if','western-blot']:result.route==='clinical'?['human-samples','ihc','if']:[],first=ordered.filter(x=>emphasis.includes(x.id)).sort((a,b)=>emphasis.indexOf(a.id)-emphasis.indexOf(b.id));
   const merged=uniqueBy([...first,...ordered],x=>x.id),chosen=merged.slice(0,7);
   const examples=source==='La Princesa'&&result.route==='research'?chosen.slice(0,2):chosen.slice(0,1);
+  sourceCards.push({source,items:chosen.map(h=>{const v=sk(h.id).locales[lang];return {name:v.name,detail:examples.includes(h)?v.detail:''};})});
   return [words.practiceLine(source,names(chosen)),...examples.map(h=>{const v=sk(h.id).locales[lang];return v.name+': '+v.detail;})];
  });
  // Experience facts add information not already present in the technical groups.
- if(fit.experienceFacts.length)practical.push(...fit.experienceFacts.filter(id=>id!=='administration'||!groups.has('Celignis')).slice(0,1).map(id=>facts[id][lang]));
- if(practical.length)sections.push({title:words.practice,paragraphs:practical});
+ const experienceNotes=fit.experienceFacts.filter(id=>id!=='administration'||!groups.has('Celignis')).slice(0,1).map(id=>facts[id][lang]);
+ practical.push(...experienceNotes);
+ if(practical.length)sections.push({kind:'practice',title:words.practice,paragraphs:practical,cards:sourceCards,notes:experienceNotes});
  const academic=names(fit.partial).slice(0,5);
  const extra=fit.supportingFacts.filter(id=>['english','safety','digital'].includes(id)).map(id=>facts[id][lang]);
- if(academic.length||extra.length)sections.push({title:words.training,paragraphs:[...(academic.length?[academic.join(', ')+'.']:[]),...extra]});
+ if(academic.length||extra.length)sections.push({kind:'training',title:words.training,paragraphs:[...(academic.length?[academic.join(', ')+'.']:[]),...extra],items:academic,notes:extra});
  if(fit.field.length)sections.push({title:words.field,paragraphs:[words.fieldLine(names(fit.field).slice(0,4))]});
  const mandatory=unique(fit.checks.filter(x=>x.priority!=='preferred').map(x=>x.label?.[lang])),preferred=unique(fit.checks.filter(x=>x.priority==='preferred').map(x=>x.label?.[lang]));
  if(mandatory.length||fit.essential.some(x=>!x.label))sections.push({title:words.conditions,paragraphs:[...(mandatory.length?[words.conditionsLine(mandatory.slice(0,4))]:[]),...(fit.essential.some(x=>!x.label)?[words.other]:[])]});
- if(preferred.length)sections.push({title:words.optional,paragraphs:[words.optionalLine(preferred.slice(0,5))]});
+ if(preferred.length)sections.push({kind:'optional',title:words.optional,paragraphs:[words.optionalLine(preferred.slice(0,5))],items:preferred.slice(0,5)});
  return sections;
 }
 

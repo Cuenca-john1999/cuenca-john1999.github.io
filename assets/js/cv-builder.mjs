@@ -1,6 +1,6 @@
 import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=a1c129e42139';
 import {zip} from './cv-builder-zip.mjs';
-import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=8782846305a9';
+import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=ad20e7e4a14d';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=a8d99130326c';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
@@ -41,7 +41,22 @@ function renderAnalysis(){
   const explanation=explainAssessment(data,result,fit,lang,facts);
   overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',m[fit.verdict+'Text'],'cv-fit-lead'));
   const reason=el('div',undefined,'cv-fit-reason'),sections=summarySections(data,result,fit,lang,facts);
-  for(const section of sections){const part=el('section',undefined,'cv-fit-section');part.append(el('h4',section.title));for(const para of section.paragraphs)part.append(el('p',para));reason.append(part);}
+  for(const section of sections){
+   const part=el('section',undefined,'cv-fit-section');part.dataset.kind=section.kind||'standard';part.append(el('h4',section.title));
+   if(section.cards){
+    const cards=el('div',undefined,'cv-fit-source-grid');
+    for(const card of section.cards){const article=el('article',undefined,'cv-fit-source');article.append(el('h5',card.source));
+     const items=el('ul',undefined,'cv-fit-evidence-list');
+     for(const item of card.items){const li=el('li');li.append(el('strong',item.name));if(item.detail)li.append(el('p',item.detail));items.append(li);}
+     article.append(items);cards.append(article);
+    }
+    if(cards.childElementCount)part.append(cards);for(const note of section.notes||[])part.append(el('p',note,'cv-fit-context-note'));
+   }else if(section.items){
+    if(section.items.length){const items=el('ul',undefined,'cv-fit-evidence-list cv-fit-compact-list');for(const item of section.items)items.append(el('li',item));part.append(items);}
+    for(const note of section.notes||[])part.append(el('p',note,'cv-fit-context-note'));
+   }else for(const para of section.paragraphs)part.append(el('p',para));
+   reason.append(part);
+  }
   if(!sections.length)reason.append(el('p',explanation.why));overview.append(reason);
   if(result===state.analysis){const brief=el('p',undefined,'cv-fit-summary-line');brief.id='cv-semantic-brief';brief.hidden=true;overview.append(brief);}
   overview.append(el('p',m.fitNote,'muted'));block.append(overview);
