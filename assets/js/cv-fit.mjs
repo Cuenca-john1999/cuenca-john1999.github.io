@@ -138,7 +138,7 @@ export function summarySections(data,result,fit,lang,facts){
  if(fit.field.length)sections.push({title:words.field,paragraphs:[words.fieldLine(names(fit.field).slice(0,4))]});
  const mandatory=unique(fit.checks.filter(x=>x.priority!=='preferred').map(x=>x.label?.[lang])),preferred=unique(fit.checks.filter(x=>x.priority==='preferred').map(x=>x.label?.[lang]));
  if(mandatory.length||fit.essential.some(x=>!x.label))sections.push({title:words.conditions,paragraphs:[...(mandatory.length?[words.conditionsLine(mandatory.slice(0,4))]:[]),...(fit.essential.some(x=>!x.label)?[words.other]:[])]});
- if(preferred.length)sections.push({title:words.optional,paragraphs:[words.optionalLine(preferred.slice(0,4))]});
+ if(preferred.length)sections.push({title:words.optional,paragraphs:[words.optionalLine(preferred.slice(0,5))]});
  return sections;
 }
 

@@ -1,10 +1,10 @@
-import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=8a8ef92b40cd';
+import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=a1c129e42139';
 import {zip} from './cv-builder-zip.mjs';
-import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=b330d9ad85c5';
+import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=8782846305a9';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=a8d99130326c';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
-const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=fit-report-20261129',root));if(!r.ok)throw Error('Load');return r.json();};
+const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=fit-report-20261129b',root));if(!r.ok)throw Error('Load');return r.json();};
 let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')||document.documentElement.lang;if(!['es','en','de'].includes(lang))lang='en';
 const standalone=mount?.dataset.cvStandalone==='true';
 const state={lang,role:'general',ids:[],offer:'',second:'',search:'',analysis:null,comparison:null,docs:new Set(),all:false,topic:'',advanced:false,extra:false,details:false};
@@ -94,6 +94,10 @@ function renderSemantic(){
   const counts=el('div',undefined,'cv-fit-counts');
   for(const [label,value] of [[m.deepPractice,detail.practical.length],[m.deepTraining,detail.training.length],[m.deepOpen,detail.open.length]]){const cell=el('div');cell.append(el('strong',String(value)),el('span',label));counts.append(cell);}
   report.append(counts,el('p',m.deepCountNote,'muted'));
+  if(detail.open.length&&detail.open.every(x=>x.priority==='preferred'))report.append(el('p',m.deepOnlyDesired,'cv-fit-lead'));
+  else if(detail.open.some(x=>x.priority==='required'))report.append(el('p',m.deepRequiredReview,'cv-fit-lead'));
+  if(detail.semanticCount)report.append(el('p',m.deepModelLinks.replace('{n}',String(detail.semanticCount)),'muted'));
+  else report.append(el('p',m.deepNoModelLinks,'muted'));
   function item(row,full=false){
    const node=el('section',undefined,'cv-deep-row'),heading=row.label?.[state.lang]||row.proofs[0]&&keyName(row.proofs[0].key)||m.fitUnknown;
    const header=el('div',undefined,'cv-deep-row-header');header.append(el('h5',heading),el('span',m.deepStates[row.state],'cv-deep-status'));node.append(header);

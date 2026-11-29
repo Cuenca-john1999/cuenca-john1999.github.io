@@ -183,7 +183,11 @@
       "open": "Esta condición se contrasta independientemente de las competencias técnicas.",
       "potential": "El modelo detecta una similitud, pero no es suficiente para afirmar cumplimiento.",
       "limited": "La evidencia relacionada no establece por sí sola el alcance exacto."
-    }
+    },
+    "deepOnlyDesired": "Los aspectos por contrastar identificados son deseables según la oferta; no se consideran requisitos obligatorios.",
+    "deepRequiredReview": "Entre los requisitos identificados hay condiciones obligatorias que necesitan una comprobación específica; la pertinencia técnica no equivale al cumplimiento integral.",
+    "deepModelLinks": "La revisión semántica ha localizado relaciones con evidencias en {n} de los fragmentos comparados.",
+    "deepNoModelLinks": "El modelo no ha localizado relaciones adicionales corroborables para estos fragmentos; el contraste documental se mantiene."
   },
   "en": {
     "title": "Candidate fit assessment",
@@ -369,7 +373,11 @@
       "open": "This condition is reviewed independently of technical skills.",
       "potential": "The model finds a similarity, insufficient to establish fulfilment.",
       "limited": "Related evidence alone does not establish the precise scope."
-    }
+    },
+    "deepOnlyDesired": "The identified points to review are desirable criteria in this vacancy, not mandatory requirements.",
+    "deepRequiredReview": "Some identified mandatory conditions need specific confirmation; technical relevance does not establish full compliance.",
+    "deepModelLinks": "The semantic review located evidence relationships in {n} of the compared passages.",
+    "deepNoModelLinks": "The model did not locate additional corroborable relationships for these passages; the evidence comparison remains."
   },
   "de": {
     "title": "Beruflicher Profilabgleich",
@@ -555,6 +563,10 @@
       "open": "Diese Bedingung wird getrennt von fachlichen Kompetenzen geprüft.",
       "potential": "Das Modell erkennt Ähnlichkeit, aber keinen hinreichenden Erfüllungsnachweis.",
       "limited": "Ein verwandter Nachweis belegt nicht allein den genauen Umfang."
-    }
+    },
+    "deepOnlyDesired": "Die erkannten offenen Punkte sind laut Anzeige wünschenswerte Kriterien, keine zwingenden Anforderungen.",
+    "deepRequiredReview": "Einige erkannte Pflichtanforderungen sind gesondert zu klären; fachliche Relevanz belegt keine vollständige Erfüllung.",
+    "deepModelLinks": "Die semantische Prüfung fand Nachweisbezüge in {n} der verglichenen Abschnitte.",
+    "deepNoModelLinks": "Das Modell hat keine weiteren überprüfbaren Bezüge zu diesen Abschnitten gefunden; der Nachweisabgleich bleibt bestehen."
   }
 }

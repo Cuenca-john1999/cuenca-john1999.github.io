@@ -1789,5 +1789,45 @@
       "primary-culture": "preferred"
     },
     "verdict": "fitPossible"
+  },
+  {
+    "id": "animal-experience-not-licence",
+    "lang": "en",
+    "text": "Handling of laboratory animals preferred.",
+    "expected": [
+      "skill:animal-procedures"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [
+      "animal-authorisation"
+    ],
+    "gapPriority": {
+      "animal-live": "preferred"
+    },
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-licence-explicit",
+    "lang": "en",
+    "text": "Animal experimentation licence required.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [
+      "animal-authorisation"
+    ],
+    "excludedGaps": [
+      "animal-live"
+    ],
+    "gapPriority": {
+      "animal-authorisation": "required"
+    },
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
   }
 ]

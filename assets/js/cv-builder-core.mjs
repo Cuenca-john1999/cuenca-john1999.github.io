@@ -67,7 +67,8 @@ const aliases={
 };
 export const gaps=[
 {id:"primary-culture",terms:["primary cell culture","primary cell cultures","primare zellkultur","primaren zellkulturen","primarzellkultur","cultivo celular primario","cultivos celulares primarios"],label:{es:"Cultivo de células primarias",en:"Primary cell culture",de:"Primärzellkultur"}},
-{id:"animal-live",terms:["umgang mit versuchstieren","handling of laboratory animals","manejo de animales de experimentacion","animal experimentation licence","versuchstierkunde nachweis"],label:{es:"Experiencia o habilitación en experimentación animal",en:"Laboratory animal experience or authorisation",de:"Versuchstiererfahrung oder Befähigungsnachweis"}},
+{id:"animal-live",terms:["umgang mit versuchstieren","handling of laboratory animals","manejo de animales de experimentacion"],label:{es:"Experiencia en manejo de animales de experimentación",en:"Laboratory animal handling experience",de:"Erfahrung im Umgang mit Versuchstieren"}},
+{id:"animal-authorisation",terms:["animal experimentation licence","animal experimentation license","versuchstierkunde nachweis","autorizacion de experimentacion animal"],label:{es:"Habilitación en experimentación animal",en:"Animal experimentation authorisation",de:"Befähigungsnachweis in der Versuchstierkunde"}},
 {id:"qpcr",terms:["qPCR","RT-qPCR","real time PCR","Echtzeit PCR","quantitative Echtzeit PCR","PCR en tiempo real"],label:{es:"PCR cuantitativa en tiempo real (qPCR)",en:"Quantitative real-time PCR (qPCR)",de:"Quantitative Echtzeit-PCR (qPCR)"}},
 {id:"gmp",terms:["GMP","cGMP","BPF","good manufacturing practice","buenas practicas de fabricacion","gute herstellungspraxis","cleanroom","sala limpia","reinraum"],label:{es:"GMP / salas limpias",en:"GMP / cleanrooms",de:"GMP / Reinraum"}},
 {id:"lal",terms:["LAL","endotoxin","endotoxins","endotoxinas","endotoxine"],label:{es:"LAL / endotoxinas",en:"LAL / endotoxins",de:"LAL / Endotoxine"}},
