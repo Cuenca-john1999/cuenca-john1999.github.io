@@ -64,6 +64,78 @@ export function explainAssessment(data,result,fit,lang,facts){
  return {why:reasons.slice(0,4).join(' '),conditions:notes.join(' ')};
 }
 
+
+// Requirement-level assessment. Model similarities are advisory; evidence and
+// qualifications are drawn only from the catalogue. No hiring probability.
+const uniqueBy=(items,key)=>[...new Map(items.map(x=>[key(x),x])).values()];
+const samePassage=(a,b)=>{a=normalize(a);b=normalize(b);return !!a&&!!b&&(a===b||Math.min(a.length,b.length)>=14&&(a.includes(b)||b.includes(a)));};
+const rankPriority={required:4,duty:3,unspecified:2,preferred:1,'not-required':0};
+export function detailedAssessment(data,result,fit,offer,review,analyse,facts){
+ const catalogue=new Map(data.skills.map(s=>[s.id,s]));
+ const allowed=new Set(result.matches.filter(x=>x.kind!=='field').map(x=>x.id));
+ const factSet=new Set(result.factIds);
+ const rows=[],excluded=[],seen=new Set();
+ for(const requirement of requirementRows(offer)){
+  const {passage,priority}=requirement,n=normalize(passage);
+  if(!n||seen.has(n))continue;seen.add(n);
+  if(priority==='not-required'){excluded.push({passage,priority});continue;}
+  const local=analyse(data,passage);
+  const matching=local.matches.filter(h=>h.kind!=='field'&&allowed.has(h.id));
+  const explicitChecks=fit.checks.filter(h=>samePassage(h.passage,passage));
+  const localFacts=local.factIds.filter(id=>factSet.has(id));
+  const contextual=local.context.filter(h=>!h.fieldContext&&h.id!=='clinical-profile'&&(h.skills.some(id=>allowed.has(id))||h.fact&&factSet.has(h.fact)));
+  const semanticRows=(review?.reviewed||[]).filter(h=>samePassage(h.passage,passage));
+  // For short strings require literal equality; unrelated passages cannot confirm a skill.
+  const semanticKeys=new Set(semanticRows.flatMap(x=>[...x.supported,...x.possible]));
+  const proofs=uniqueBy([...matching.map(h=>({key:'skill:'+h.id,id:h.id,relation:h.kind==='direct'?'explicit':'context',level:catalogue.get(h.id)?.locales.es.level==='Prácticas de laboratorio'?'practice':'training',semantic:semanticKeys.has('skill:'+h.id)})),...localFacts.map(id=>({key:'fact:'+id,id,relation:'context',level:['teaching','inventory','administration','handover'].includes(id)?'practice':'fact',semantic:semanticKeys.has('fact:'+id)}))],x=>x.key);
+  // Unverified semantic links are only visible in the full trace and never
+  // convert an explicit unsupported method into an established match.
+  const proofSet=new Set(proofs.map(x=>x.key));
+  const hypotheses=[...new Set(semanticRows.flatMap(x=>[...x.possible,...x.supported]))].filter(k=>!proofSet.has(k)&&(k.startsWith('skill:')?catalogue.has(k.slice(6)):Object.hasOwn(facts,k.slice(5))));
+  if(!proofs.length&&!explicitChecks.length&&!['required','preferred','duty'].includes(priority))continue;
+  const conditions=uniqueBy(explicitChecks.filter(h=>h.id),h=>h.id);
+  const state=conditions.length?(proofs.length?'limited':'open'):proofs.some(h=>h.level==='practice')?'practice':proofs.length?'training':hypotheses.length?'potential':'unresolved';
+  const label=conditions[0]?.label||contextual[0]?.label||null;
+  rows.push({passage,priority,state,label,proofs,conditions,hypotheses,semantic:proofs.some(h=>h.semantic),weight:(rankPriority[priority]||0)*10+(proofs.some(x=>x.level==='practice')?5:0)+(proofs.some(x=>x.level==='fact')?2:0)});
+ }
+ // Key examples first: core scientific work before support operations.
+ const relevant=new Set(data.routes[result.route]?.skills||[]);
+ const focus=x=>x.proofs.filter(h=>h.key.startsWith('skill:')&&relevant.has(h.id)).length;
+ const order=(a,b)=>b.weight-a.weight||focus(b)-focus(a);
+ const practical=rows.filter(x=>x.state==='practice').sort(order),training=rows.filter(x=>x.state==='training').sort(order),open=rows.filter(x=>['limited','open','potential','unresolved'].includes(x.state)).sort(order);
+ const examples=practical.slice(0,3);
+ if(examples.length<3)examples.push(...training.slice(0,3-examples.length));
+ if(open.length)examples.push(open[0]);
+ return {rows,excluded,examples,practical,training,open,semanticCount:rows.filter(x=>x.semantic).length,verdict:fit.verdict};
+}
+// Compact narrative blocks, explicitly separating context from actual practice.
+export function summarySections(data,result,fit,lang,facts){
+ const sk=id=>data.skills.find(s=>s.id===id),unique=a=>[...new Set(a.filter(Boolean))],names=hits=>unique(hits.map(h=>sk(h.id)?.locales[lang].name));
+ const words={
+ es:{qualification:'Formación y titulación',practice:'Experiencia práctica relacionada',training:'Conocimientos complementarios',field:'Competencias afines a la especialidad',conditions:'Condiciones de incorporación y alcance',optional:'Aspectos deseables',practiceLine:(source,items)=>'Durante las prácticas en '+source+': '+items.join(', ')+'.',fieldLine:items=>'Por el ámbito del puesto, también pueden resultar útiles '+items.join(', ')+'. No son técnicas expresamente solicitadas.',conditionsLine:items=>'Conviene contrastar '+items.join(', ')+'.',optionalLine:items=>'La oferta valora '+items.join(', ')+'.',other:'Hay funciones cuyo alcance requiere una revisión individual.',qualificationNote:'La cualificación es pertinente; su aceptación o reconocimiento, cuando corresponda, se determina por separado.'},
+ en:{qualification:'Qualifications and training',practice:'Relevant practical experience',training:'Complementary knowledge',field:'Related specialty skills',conditions:'Entry conditions and scope',optional:'Desirable criteria',practiceLine:(source,items)=>'During laboratory placements at '+source+': '+items.join(', ')+'.',fieldLine:items=>'The field also makes '+items.join(', ')+' relevant. These are not explicitly requested methods.',conditionsLine:items=>'Review '+items.join(', ')+'.',optionalLine:items=>'The vacancy values '+items.join(', ')+'.',other:'Some duties require an individual review of scope.',qualificationNote:'The qualification is relevant; acceptance or recognition, where applicable, is determined separately.'},
+ de:{qualification:'Ausbildung und Abschlüsse',practice:'Relevante Praxiserfahrung',training:'Ergänzende Kenntnisse',field:'Fachgebietsbezogene Kompetenzen',conditions:'Berufszugang und Aufgabenbereich',optional:'Wünschenswerte Kriterien',practiceLine:(source,items)=>'Im Laborpraktikum bei '+source+': '+items.join(', ')+'.',fieldLine:items=>'Zum Fachgebiet passen auch '+items.join(', ')+'. Diese Methoden werden nicht ausdrücklich verlangt.',conditionsLine:items=>'Zu klären sind '+items.join(', ')+'.',optionalLine:items=>'Wünschenswert sind '+items.join(', ')+'.',other:'Bei einigen Aufgaben ist der Umfang individuell zu klären.',qualificationNote:'Der Abschluss ist fachlich relevant; die Annahme oder gegebenenfalls Anerkennung wird gesondert geprüft.'}
+ }[lang],sections=[];
+ const qualification=fit.supportingFacts.includes('clinicalQualification')?facts.clinicalQualification[lang]:fit.supportingFacts.includes('qualification')?facts.qualification[lang]:'';
+ if(qualification)sections.push({title:words.qualification,paragraphs:[qualification,...(result.clinical?.medical||result.clinical?.equivalent?[words.qualificationNote]:[])]});
+ const groups=new Map();
+ const scope=new Set(data.routes[result.route]?.skills||[]);
+ for(const h of fit.direct){const s=sk(h.id);if(!s)continue;if(!groups.has(s.source))groups.set(s.source,[]);groups.get(s.source).push(h);}
+ const relevance=rows=>rows.reduce((sum,h)=>sum+(scope.has(h.id)?3:1)+(h.priority==='required'||h.priority==='duty'?1:0),0);
+ const practical=[...groups].sort((a,b)=>relevance(b[1])-relevance(a[1])).slice(0,2).map(([source,rows])=>words.practiceLine(source,names(rows.sort((a,b)=>Number(scope.has(b.id))-Number(scope.has(a.id))).slice(0,6))));
+ // Experience facts add information not already present in the technical groups.
+ if(fit.experienceFacts.length)practical.push(...fit.experienceFacts.filter(id=>id!=='administration'||!groups.has('Celignis')).slice(0,1).map(id=>facts[id][lang]));
+ if(practical.length)sections.push({title:words.practice,paragraphs:practical});
+ const academic=names(fit.partial).slice(0,5);
+ const extra=fit.supportingFacts.filter(id=>['english','safety','digital'].includes(id)).map(id=>facts[id][lang]);
+ if(academic.length||extra.length)sections.push({title:words.training,paragraphs:[...(academic.length?[academic.join(', ')+'.']:[]),...extra]});
+ if(fit.field.length)sections.push({title:words.field,paragraphs:[words.fieldLine(names(fit.field).slice(0,4))]});
+ const mandatory=unique(fit.checks.filter(x=>x.priority!=='preferred').map(x=>x.label?.[lang])),preferred=unique(fit.checks.filter(x=>x.priority==='preferred').map(x=>x.label?.[lang]));
+ if(mandatory.length||fit.essential.some(x=>!x.label))sections.push({title:words.conditions,paragraphs:[...(mandatory.length?[words.conditionsLine(mandatory.slice(0,4))]:[]),...(fit.essential.some(x=>!x.label)?[words.other]:[])]});
+ if(preferred.length)sections.push({title:words.optional,paragraphs:[words.optionalLine(preferred.slice(0,4))]});
+ return sections;
+}
+
 export function translationChunks(text){const out=[];for(const line of String(text).split(/\n+/)){let rest=line.trim();while(rest.length>2500){let cut=rest.lastIndexOf(' ',2500);if(cut<1)cut=2500;out.push(rest.slice(0,cut));rest=rest.slice(cut).trimStart();}if(rest)out.push(rest);}return out;}
 export async function localTranslation(text,target,api=globalThis){
  if(!api.Translator||!api.LanguageDetector)return {kind:'unavailable'};

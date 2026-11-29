@@ -11,7 +11,7 @@ try{
  await page.waitForFunction(()=>!document.querySelector('#cv-semantic-run')?.disabled,{},{timeout:310000});
  const status=await page.locator('#cv-semantic-status').innerText();
  console.log(status);assert.match(status,/Semantic analysis complete/);
- assert(await page.locator('[data-semantic-skill]').count()>0);assert.equal(await page.locator('#cv-semantic-assessment').count(),1);assert.match(await page.locator('#cv-semantic-assessment').innerText(),/Semantic fit assessment/);
+ assert(await page.locator('[data-semantic-skill]').count()>0);assert.equal(await page.locator('#cv-semantic-assessment').count(),1);assert.match(await page.locator('#cv-semantic-assessment').innerText(),/Semantic fit assessment/);assert.equal(await page.locator('#cv-semantic-assessment .cv-fit-counts>div').count(),3);assert(await page.locator('#cv-semantic-assessment .cv-deep-row').count()>0);assert.match(await page.locator('#cv-semantic-assessment').innerText(),/Laboratory|laboratory|Teaching|teaching/);
  // The cached worker can finish before a second Playwright pointer action.
  // Dispatch both UI actions within one browser task to test cancellation deterministically.
  await page.evaluate(()=>{document.querySelector('#cv-semantic-run').click();const cancel=document.querySelector('#cv-semantic-cancel');if(!cancel)throw Error('Cancel action not available');cancel.click();});

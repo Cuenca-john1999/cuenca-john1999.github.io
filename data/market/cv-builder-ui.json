@@ -154,7 +154,36 @@
     "semanticSupported": "Relaciones corroboradas",
     "semanticPotential": "Relaciones que requieren interpretación",
     "semanticConditions": "Las condiciones de la oferta siguen siendo independientes de la similitud semántica.",
-    "semanticTrace": "Ver relaciones con los fragmentos originales"
+    "semanticTrace": "Ver relaciones con los fragmentos originales",
+    "deepMethod": "Se contrastan las funciones y los requisitos identificados con las evidencias de formación y experiencia. El modelo aporta relaciones semánticas; una relación contextual no demuestra el uso de una técnica idéntica.",
+    "deepPractice": "Funciones con experiencia relacionada",
+    "deepTraining": "Funciones con formación o titulación",
+    "deepOpen": "Aspectos para contrastar",
+    "deepCountNote": "Recuento de fragmentos reconocidos, no porcentaje de cumplimiento ni evaluación exhaustiva.",
+    "deepExamples": "Relación entre las funciones y la trayectoria",
+    "deepAll": "Ver el contraste completo por requisito",
+    "deepCondition": "Alcance o condición específica",
+    "deepSemanticLink": "Relación localizada también en la revisión semántica.",
+    "deepExcluded": "Los requisitos expresamente no exigidos se han excluido de la valoración.",
+    "deepReady": "Evaluación en profundidad disponible más abajo.",
+    "deepStates": {
+      "practice": "Experiencia relacionada",
+      "training": "Formación o cualificación pertinente",
+      "limited": "Evidencia relacionada y alcance por confirmar",
+      "open": "Condición específica",
+      "potential": "Relación potencial",
+      "unresolved": "Revisión individual"
+    },
+    "deepRelations": {
+      "explicit": "Técnica mencionada en el anuncio",
+      "context": "Relación con la función, no equivalencia automática"
+    },
+    "deepStatesText": {
+      "unresolved": "El análisis no identifica una evidencia específica para este fragmento; no implica una carencia personal.",
+      "open": "Esta condición se contrasta independientemente de las competencias técnicas.",
+      "potential": "El modelo detecta una similitud, pero no es suficiente para afirmar cumplimiento.",
+      "limited": "La evidencia relacionada no establece por sí sola el alcance exacto."
+    }
   },
   "en": {
     "title": "Candidate fit assessment",
@@ -311,7 +340,36 @@
     "semanticSupported": "Corroborated relationships",
     "semanticPotential": "Relationships requiring interpretation",
     "semanticConditions": "Vacancy conditions remain separate from semantic similarity.",
-    "semanticTrace": "View links to original passages"
+    "semanticTrace": "View links to original passages",
+    "deepMethod": "Identified duties and requirements are compared with training and experience evidence. The model retrieves semantic relationships; a contextual relationship does not establish use of an identical method.",
+    "deepPractice": "Duties with related experience",
+    "deepTraining": "Duties with relevant training or qualifications",
+    "deepOpen": "Points to review",
+    "deepCountNote": "Counts of recognised passages, not a compliance percentage or exhaustive assessment.",
+    "deepExamples": "How the background relates to the duties",
+    "deepAll": "View the complete requirement comparison",
+    "deepCondition": "Specific scope or condition",
+    "deepSemanticLink": "Relationship also located in the semantic review.",
+    "deepExcluded": "Explicitly non-required criteria are excluded from the assessment.",
+    "deepReady": "In-depth assessment available below.",
+    "deepStates": {
+      "practice": "Related experience",
+      "training": "Relevant training or qualification",
+      "limited": "Related evidence; scope to confirm",
+      "open": "Specific condition",
+      "potential": "Potential relationship",
+      "unresolved": "Individual review"
+    },
+    "deepRelations": {
+      "explicit": "Method mentioned in the vacancy",
+      "context": "Relationship to the duty, not automatic equivalence"
+    },
+    "deepStatesText": {
+      "unresolved": "The analysis found no specific evidence for this passage; this does not imply a personal shortcoming.",
+      "open": "This condition is reviewed independently of technical skills.",
+      "potential": "The model finds a similarity, insufficient to establish fulfilment.",
+      "limited": "Related evidence alone does not establish the precise scope."
+    }
   },
   "de": {
     "title": "Beruflicher Profilabgleich",
@@ -468,6 +526,35 @@
     "semanticSupported": "Bestätigte Zusammenhänge",
     "semanticPotential": "Zu interpretierende Zusammenhänge",
     "semanticConditions": "Die Bedingungen der Anzeige bleiben unabhängig von semantischer Ähnlichkeit.",
-    "semanticTrace": "Bezüge zu Originaltexten anzeigen"
+    "semanticTrace": "Bezüge zu Originaltexten anzeigen",
+    "deepMethod": "Erkannte Aufgaben und Anforderungen werden mit Ausbildungs- und Erfahrungsnachweisen verglichen. Das Modell findet semantische Bezüge; ein fachlicher Bezug belegt nicht die Anwendung einer identischen Methode.",
+    "deepPractice": "Aufgaben mit relevanter Erfahrung",
+    "deepTraining": "Aufgaben mit relevanter Ausbildung",
+    "deepOpen": "Zu prüfende Punkte",
+    "deepCountNote": "Anzahl erkannter Textabschnitte, kein Erfüllungsprozentsatz und keine vollständige Eignungsprüfung.",
+    "deepExamples": "Bezug zwischen Aufgaben und beruflichem Werdegang",
+    "deepAll": "Vollständigen Anforderungsabgleich anzeigen",
+    "deepCondition": "Besonderer Umfang oder Bedingung",
+    "deepSemanticLink": "Bezug auch in der semantischen Prüfung erkannt.",
+    "deepExcluded": "Ausdrücklich nicht erforderliche Kriterien bleiben unberücksichtigt.",
+    "deepReady": "Vertiefter Profilabgleich weiter unten verfügbar.",
+    "deepStates": {
+      "practice": "Relevante Erfahrung",
+      "training": "Relevante Ausbildung oder Qualifikation",
+      "limited": "Passender Nachweis; Umfang zu klären",
+      "open": "Besondere Bedingung",
+      "potential": "Möglicher Bezug",
+      "unresolved": "Individuelle Prüfung"
+    },
+    "deepRelations": {
+      "explicit": "In der Anzeige genannte Methode",
+      "context": "Fachlicher Aufgabenbezug, keine automatische Gleichwertigkeit"
+    },
+    "deepStatesText": {
+      "unresolved": "Für diesen Abschnitt wurde kein spezifischer Nachweis erkannt; daraus folgt kein persönliches Defizit.",
+      "open": "Diese Bedingung wird getrennt von fachlichen Kompetenzen geprüft.",
+      "potential": "Das Modell erkennt Ähnlichkeit, aber keinen hinreichenden Erfüllungsnachweis.",
+      "limited": "Ein verwandter Nachweis belegt nicht allein den genauen Umfang."
+    }
   }
 }

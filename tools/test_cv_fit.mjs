@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {analyse,facts} from '../assets/js/cv-builder-core.mjs';
-import {assessment,explainAssessment,localTranslation,translationChunks} from '../assets/js/cv-fit.mjs';
+import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation,translationChunks} from '../assets/js/cv-fit.mjs';
 const data=JSON.parse(readFileSync(new URL('../data/market/common-evidence.json',import.meta.url),'utf8'));
 const offer='PCR required. Haematology required. GMP required. A driving licence is mandatory. PCR and 5 years of experience required.';
 const result=assessment(data,analyse(data,offer),offer);
@@ -43,3 +43,11 @@ console.log(adversarial.length+' additional adversarial vacancy regressions pass
 
 for(const lang of ['es','en','de']){const r=analyse(data,'PCR required. ELISA required.'),fit=assessment(data,r,'PCR required. ELISA required.'),reason=explainAssessment(data,r,fit,lang,facts);assert(reason.why.includes('PCR'));assert(reason.why.includes('ELISA'));assert(reason.why.includes('La Princesa'));assert(!reason.why.includes('undefined'));}
 const pathExplanation=explainAssessment(data,pathologyResult,pathologyFit,'es',facts);assert(pathExplanation.why.includes('Laboratorio Clínico y Biomédico'));assert(pathExplanation.why.includes('Inmunohistoquímica'));assert(pathExplanation.conditions.includes('alemán'));assert(pathExplanation.conditions.includes('informáticos'));
+
+// Requirement-level report assertions in all three locales; false model links must not become proof.
+const imm=adversarial.find(c=>c.id==='immunology-full').text,immResult=analyse(data,imm),immFit=assessment(data,immResult,imm);
+for(const lang of ['es','en','de']){const sections=summarySections(data,immResult,immFit,lang,facts);assert(sections.some(s=>s.paragraphs.some(p=>p.includes('La Princesa'))));assert(!JSON.stringify(sections).includes('undefined'));assert(sections.findIndex(s=>s.paragraphs.some(p=>p.includes('La Princesa')))<=sections.findIndex(s=>s.paragraphs.some(p=>p.includes('Celignis'))));}
+const deep=detailedAssessment(data,immResult,immFit,imm,null,analyse,facts);assert(deep.practical.some(r=>r.proofs.some(x=>x.id==='cd4-cd14')));assert(deep.excluded.some(r=>r.passage.includes('GMP')));assert(deep.open.some(r=>r.conditions.some(x=>x.id==='qpcr')));assert(!deep.rows.some(r=>r.conditions.some(x=>x.id==='gmp'||x.id==='mtl')));assert(deep.examples.length<=4);
+const qOffer='Real-time PCR required. ELISA essential.',qResult=analyse(data,qOffer),qFit=assessment(data,qResult,qOffer);const qDeep=detailedAssessment(data,qResult,qFit,qOffer,{reviewed:[{passage:'Real-time PCR required.',supported:['skill:pcr'],possible:['skill:elisa']}]},analyse,facts);assert(!qDeep.rows.find(r=>r.conditions.some(x=>x.id==='qpcr')).proofs.some(p=>p.id==='pcr'));assert(qDeep.rows.find(r=>r.conditions.some(x=>x.id==='qpcr')).state==='open');
+for(const c of adversarial){const r=analyse(data,c.text),f=assessment(data,r,c.text),d=detailedAssessment(data,r,f,c.text,null,analyse,facts);assert(d.rows.every(row=>row.priority!=='not-required'));assert(d.rows.every(row=>row.proofs.every(p=>p.key.startsWith('skill:')?data.skills.some(s=>s.id===p.id):Object.hasOwn(facts,p.id))));assert.equal(d.verdict,f.verdict);assert(d.examples.length<=4);}
+console.log('Requirement-level reports checked for '+adversarial.length+' vacancies');

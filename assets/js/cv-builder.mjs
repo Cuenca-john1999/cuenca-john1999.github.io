@@ -1,10 +1,10 @@
 import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=f86fca88e4ae';
 import {zip} from './cv-builder-zip.mjs';
-import {assessment,explainAssessment,localTranslation} from './cv-fit.mjs?v=47b21291b35c';
+import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=2a15450ebc90';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=1bed85c155d9';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
-const fetchJSON=async path=>{const r=await fetch(new URL(path,root));if(!r.ok)throw Error('Load');return r.json();};
+const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=fit-report-20261129',root));if(!r.ok)throw Error('Load');return r.json();};
 let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')||document.documentElement.lang;if(!['es','en','de'].includes(lang))lang='en';
 const standalone=mount?.dataset.cvStandalone==='true';
 const state={lang,role:'general',ids:[],offer:'',second:'',search:'',analysis:null,comparison:null,docs:new Set(),all:false,topic:'',advanced:false,extra:false,details:false};
@@ -39,8 +39,10 @@ function renderAnalysis(){
   overview.setAttribute('aria-label',m.fitTitle);overview.tabIndex=-1;overview.dataset.verdict=fit.verdict;
   if(state.comparison)overview.append(el('p',title,'muted'));
   const explanation=explainAssessment(data,result,fit,lang,facts);
-  overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',explanation.why,'cv-fit-reason'));
-  if(explanation.conditions)overview.append(el('p',explanation.conditions,'muted'));
+  overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',m[fit.verdict+'Text'],'cv-fit-lead'));
+  const reason=el('div',undefined,'cv-fit-reason'),sections=summarySections(data,result,fit,lang,facts);
+  for(const section of sections){const part=el('section',undefined,'cv-fit-section');part.append(el('h4',section.title));for(const para of section.paragraphs)part.append(el('p',para));reason.append(part);}
+  if(!sections.length)reason.append(el('p',explanation.why));overview.append(reason);
   if(result===state.analysis){const brief=el('p',undefined,'cv-fit-summary-line');brief.id='cv-semantic-brief';brief.hidden=true;overview.append(brief);}
   overview.append(el('p',m.fitNote,'muted'));block.append(overview);
   const details=el('details',undefined,'cv-fit-detail'),body=el('div',undefined,'cv-fit-detail-body');
@@ -77,7 +79,7 @@ function refreshPDFPreview(){
  if(!refs.pdfFrame||!refs.pdfDetails?.open||!state.ids.length){if(refs.pdfFrame)refs.pdfFrame.removeAttribute('data');return;}
  try{previewUrl=URL.createObjectURL(pdfBlob());refs.pdfFrame.data=previewUrl;}catch(e){status(t().error);}
 }
-function updateSemanticBrief(){const brief=$('cv-semantic-brief'),deep=$('cv-fit-deep');if(deep)deep.disabled=semantic.busy;if(brief){brief.hidden=!semantic.review;brief.textContent=semantic.review?t()['semanticVerdict_'+semantic.review.kind]:'';}}
+function updateSemanticBrief(){const brief=$('cv-semantic-brief'),deep=$('cv-fit-deep');if(deep)deep.disabled=semantic.busy;if(brief){brief.hidden=!semantic.review;brief.textContent=semantic.review?t().deepReady:'';}}
 function renderSemantic(){
  if(!refs.semantic)return;updateSemanticBrief();const m=t(),box=refs.semantic;box.replaceChildren();
  const run=btn(m.semanticRun,runSemantic,'cv-semantic-run',false);run.disabled=semantic.busy;box.append(run);
@@ -86,18 +88,32 @@ function renderSemantic(){
  const status=el('p',semantic.status,'muted');status.id='cv-semantic-status';status.setAttribute('role','status');box.append(status);
  if(semantic.review){
   const review=semantic.review,report=el('section',undefined,'cv-fit-overview');report.id='cv-semantic-assessment';
-  const base=assessment(data,state.analysis,state.offer),keyName=key=>{const [kind,id]=key.split(':');return kind==='skill'?skill(id).locales[state.lang].name:t().factNames[id]||facts[id][state.lang];};
-  report.append(el('p',m.semanticFitTitle,'cv-fit-kicker'),el('h4',m['semanticVerdict_'+review.kind],'cv-verdict'),el('p',m['semanticReason_'+review.kind]));
-  if(review.supported.length)report.append(el('p',m.semanticSupported+': '+review.supported.slice(0,5).map(keyName).join(' · ')));
-  if(review.possible.length)report.append(el('p',m.semanticPotential+': '+review.possible.slice(0,4).map(keyName).join(' · '),'muted'));
-  if(base.checks.some(x=>x.priority!=='preferred'))report.append(el('p',m.semanticConditions,'muted'));
-  const trace=el('details',undefined,'cv-fit-detail');trace.append(el('summary',m.semanticTrace));
-  for(const item of review.reviewed.filter(x=>x.supported.length||x.possible.length)){
-   const row=el('details',undefined,'cv-fit-item');row.append(el('summary',item.passage.slice(0,110)+(item.passage.length>110?'…':'')),el('p',item.passage,'muted'));
-   if(item.supported.length)row.append(el('p',m.semanticSupported+': '+item.supported.map(keyName).join(' · ')));
-   if(item.possible.length)row.append(el('p',m.semanticPotential+': '+item.possible.map(keyName).join(' · '),'muted'));
-   trace.append(row);
+  const base=assessment(data,state.analysis,state.offer),detail=detailedAssessment(data,state.analysis,base,state.offer,review,analyse,facts),keyName=key=>{const [kind,id]=key.split(':');return kind==='skill'?skill(id).locales[state.lang].name:t().factNames[id]||facts[id][state.lang];};
+  report.dataset.verdict=base.verdict;
+  report.append(el('p',m.semanticFitTitle,'cv-fit-kicker'),el('h4',m[base.verdict],'cv-verdict'),el('p',m[base.verdict+'Text'],'cv-fit-lead'),el('p',m.deepMethod,'muted'));
+  const counts=el('div',undefined,'cv-fit-counts');
+  for(const [label,value] of [[m.deepPractice,detail.practical.length],[m.deepTraining,detail.training.length],[m.deepOpen,detail.open.length]]){const cell=el('div');cell.append(el('strong',String(value)),el('span',label));counts.append(cell);}
+  report.append(counts,el('p',m.deepCountNote,'muted'));
+  function item(row,full=false){
+   const node=el('section',undefined,'cv-deep-row'),heading=row.label?.[state.lang]||row.proofs[0]&&keyName(row.proofs[0].key)||m.fitUnknown;
+   const header=el('div',undefined,'cv-deep-row-header');header.append(el('h5',heading),el('span',m.deepStates[row.state],'cv-deep-status'));node.append(header);
+   if(m.priorities[row.priority])node.append(el('p',m.priorities[row.priority],'muted'));
+   for(const h of row.proofs.slice(0,full?row.proofs.length:2)){
+    const proof=el('div',undefined,'cv-deep-proof');
+    if(h.key.startsWith('skill:')){const s=skill(h.id),v=s.locales[state.lang];proof.append(el('strong',v.name+' · '+s.source),el('p',v.detail),el('p',v.level+' · '+m.deepRelations[h.relation],'muted'));}
+    else proof.append(el('p',facts[h.id][state.lang]));
+    if(h.semantic)proof.append(el('p',m.deepSemanticLink,'muted'));node.append(proof);
+   }
+   if(row.conditions.length)node.append(el('p',m.deepCondition+': '+row.conditions.map(x=>x.label?.[state.lang]).filter(Boolean).join(' · ')));
+   if(!row.proofs.length)node.append(el('p',m.deepStatesText[row.state]||m.deepStatesText.unresolved,'muted'));
+   if(full&&row.hypotheses.length)node.append(el('p',m.semanticPotential+': '+row.hypotheses.map(keyName).join(' · '),'muted'));
+   const original=el('details',undefined,'cv-fit-item');original.append(el('summary',m.semanticPassage),el('p',row.passage,'muted'));node.append(original);return node;
   }
+  if(detail.examples.length){report.append(el('h4',m.deepExamples));for(const row of detail.examples)report.append(item(row));}
+  if(detail.excluded.length)report.append(el('p',m.deepExcluded,'muted'));
+  const trace=el('details',undefined,'cv-fit-detail');trace.append(el('summary',m.deepAll+' ('+detail.rows.length+')'));
+  for(const row of detail.rows)trace.append(item(row,true));
+  if(detail.excluded.length){const ex=el('details',undefined,'cv-fit-group');ex.append(el('summary',m.notRequired),list(detail.excluded.map(x=>x.passage)));trace.append(ex);}
   if(trace.childElementCount>1)report.append(trace);box.append(report);
  }
  if(!semantic.rows.length)return;
