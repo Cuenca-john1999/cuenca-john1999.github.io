@@ -115,7 +115,7 @@
     "noTailored": "No se han identificado suficientes competencias para un CV específico. Revisa la oferta o personaliza la selección.",
     "fitPartialVerdict": "Encaje parcial",
     "fitLow": "No se acredita el encaje",
-    "fitPossibleText": "El perfil tiene experiencia práctica relacionada con la oferta. No se han detectado condiciones pendientes que impidan recomendar una entrevista.",
+    "fitPossibleText": "Hay experiencia práctica relacionada con la oferta. Entre los requisitos reconocidos no se han detectado obstáculos explícitos.",
     "fitReviewText": "Hay experiencia relevante, pero algunos requisitos importantes todavía necesitan confirmación.",
     "fitPartialVerdictText": "La formación o las competencias relacionadas permiten valorar la candidatura, pero no demuestran por sí solas experiencia equivalente.",
     "fitLowText": "No se ha identificado experiencia directamente relacionada y existen requisitos pendientes. No se recomienda concluir que cumple la oferta.",
@@ -127,7 +127,7 @@
     "fitSemantic": "Análisis semántico avanzado",
     "fitComparison": "Comparación de ofertas",
     "fitOptional": "Requisitos deseables",
-    "fitNoChecks": "No se detectaron requisitos esenciales pendientes.",
+    "fitNoChecks": "No se detectaron otros requisitos esenciales pendientes.",
     "fitOtherCount": "más"
   },
   "en": {
@@ -246,7 +246,7 @@
     "noTailored": "Not enough identified skills for a role-specific CV. Review the vacancy or customise the selection.",
     "fitPartialVerdict": "Partial fit",
     "fitLow": "Fit not established",
-    "fitPossibleText": "The profile has practical experience relevant to the vacancy. No outstanding conditions were detected that would prevent recommending an interview.",
+    "fitPossibleText": "The profile has practical experience relevant to the vacancy. No explicit obstacles were detected among the recognised requirements.",
     "fitReviewText": "Relevant experience is present, but important requirements still need confirmation.",
     "fitPartialVerdictText": "Training or related skills support reviewing the application, but do not establish equivalent experience on their own.",
     "fitLowText": "No directly relevant experience was identified and requirements remain open. The assessment does not support concluding that the vacancy is met.",
@@ -258,7 +258,7 @@
     "fitSemantic": "Advanced semantic analysis",
     "fitComparison": "Vacancy comparison",
     "fitOptional": "Desirable requirements",
-    "fitNoChecks": "No outstanding essential requirements were detected.",
+    "fitNoChecks": "No other outstanding essential requirements were detected.",
     "fitOtherCount": "more"
   },
   "de": {
@@ -377,7 +377,7 @@
     "noTailored": "Nicht genügend passende Kompetenzen erkannt. Anzeige prüfen oder Auswahl manuell anpassen.",
     "fitPartialVerdict": "Teilweise passend",
     "fitLow": "Eignung nicht belegt",
-    "fitPossibleText": "Das Profil enthält stellenrelevante praktische Erfahrung. Es wurden keine offenen Bedingungen erkannt, die gegen eine Empfehlung zum Gespräch sprechen.",
+    "fitPossibleText": "Das Profil enthält stellenrelevante praktische Erfahrung. Unter den erkannten Anforderungen wurden keine ausdrücklichen Hindernisse festgestellt.",
     "fitReviewText": "Relevante Erfahrung ist vorhanden, wichtige Anforderungen müssen jedoch noch bestätigt werden.",
     "fitPartialVerdictText": "Ausbildung oder verwandte Kompetenzen sprechen für eine Prüfung der Bewerbung, belegen allein jedoch keine gleichwertige Erfahrung.",
     "fitLowText": "Direkt relevante Erfahrung wurde nicht erkannt und Anforderungen sind offen. Eine vollständige Erfüllung lässt sich nicht ableiten.",
@@ -389,7 +389,7 @@
     "fitSemantic": "Vertiefte semantische Analyse",
     "fitComparison": "Anzeigenvergleich",
     "fitOptional": "Wünschenswerte Anforderungen",
-    "fitNoChecks": "Keine offenen wesentlichen Anforderungen erkannt.",
+    "fitNoChecks": "Keine weiteren offenen wesentlichen Anforderungen erkannt.",
     "fitOtherCount": "weitere"
   }
 }
