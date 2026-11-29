@@ -8,7 +8,7 @@ const result=assessment(data,analyse(data,offer),offer);
 assert.equal(result.matches.find(r=>r.id==='pcr').status,'direct');
 assert.equal(result.matches.find(r=>r.id==='haematology').status,'partial');
 assert(result.gaps.some(r=>r.id==='gmp'));
-assert(result.unknown.some(r=>r.passage.includes('driving licence')));
+assert(result.unknown.some(r=>r.id==='licence'));
 assert(result.unknown.some(r=>r.id==='duration'));
 assert.equal(result.verdict,'fitReview');
 assert.equal((await localTranslation('English','es',{})).kind,'unavailable');
@@ -18,3 +18,5 @@ assert.match((await localTranslation('English text','de',api)).text,/^de:/);
 assert(translationChunks('x'.repeat(6000)).every(x=>x.length<=2500));
 for(const [text,id] of [['isolation of ribonucleic acid','rna-extraction'],['ensayo inmunoabsorbente ligado a enzimas','elisa'],['peripherer blutausstrich','capillary-blood-smear']])assert(analyse(data,text).matches.some(x=>x.id===id),id);
 console.log('Candidate fit and translation fallback checks passed');
+
+for(const [offer,verdict] of [['PCR required. ELISA required.','fitPossible'],['PCR required. GMP required.','fitReview'],['Haematology required.','fitPartialVerdict'],['GMP required.','fitLow'],['Welcome to our company.','fitInsufficient'],['PCR required. GMP preferred.','fitPossible']])assert.equal(assessment(data,analyse(data,offer),offer).verdict,verdict,offer);

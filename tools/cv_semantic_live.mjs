@@ -7,7 +7,7 @@ try{
  await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:8765/')+'cv-builder/?lang=en');
  await page.locator('#cv-offer').waitFor();
  await page.locator('#cv-offer').fill('Prepare liquid reagents and laboratory solutions. Assist with science lessons, organise apparatus and teaching materials. Maintain inventory.');
- await page.locator('#cv-semantic-run').click();
+ await page.locator('#cv-semantic-details>summary').click();await page.locator('#cv-semantic-run').click();
  await page.waitForFunction(()=>!document.querySelector('#cv-semantic-run')?.disabled,{},{timeout:310000});
  const status=await page.locator('#cv-semantic-status').innerText();
  console.log(status);assert.match(status,/Semantic analysis complete/);

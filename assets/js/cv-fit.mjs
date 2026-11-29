@@ -11,13 +11,24 @@ export function assessment(data,result,offer){
  ['language',/\b(?:fluent|native speaker|business fluent|verhandlungssicher|fliessend|muttersprache|nivel nativo|fluidez|[abc][12])\b/,{es:'Nivel lingüístico solicitado',en:'Requested language proficiency',de:'Gefordertes Sprachniveau'}]
  ];
  const unknown=[];
+ constraints.push(['licence',/\b(?:driving licen[cs]e|driver s licen[cs]e|fuhrerschein|permiso de conducir|carne de conducir)\b/,{es:'Permiso de conducir',en:'Driving licence',de:'Führerschein'}]);
  for(const passage of clauses(offer)){
   const priority=modality(passage),n=normalize(passage);if(priority==='not-required')continue;
   const specific=constraints.filter(([,pattern])=>pattern.test(n));
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
   if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n))unknown.push({passage,priority,status:'unknown'});
  }
- return {matches,gaps,unknown,verdict:gaps.length||unknown.length||matches.some(x=>x.status==='partial'&&x.priority==='required')?'fitReview':matches.length?'fitPossible':'fitInsufficient'};
+ const direct=matches.filter(x=>x.status==='direct'),partial=matches.filter(x=>x.status==='partial');
+ const unique=rows=>[...new Map(rows.map(x=>[(x.id||'')+'|'+normalize(x.passage||''),x])).values()];
+ const checks=unique([...gaps,...unknown]);
+ const essential=checks.filter(x=>x.priority!=='preferred');
+ const essentialPartial=partial.some(x=>x.priority==='required');
+ // This is an evidence-based screening conclusion, not a legal hiring determination.
+ let verdict='fitInsufficient';
+ if(direct.length)verdict=essential.length||essentialPartial?'fitReview':'fitPossible';
+ else if(partial.length)verdict='fitPartialVerdict';
+ else if(essential.length)verdict='fitLow';
+ return {matches,gaps,unknown,direct,partial,checks,essential,verdict};
 }
 export function translationChunks(text){const out=[];for(const line of String(text).split(/\n+/)){let rest=line.trim();while(rest.length>2500){let cut=rest.lastIndexOf(' ',2500);if(cut<1)cut=2500;out.push(rest.slice(0,cut));rest=rest.slice(cut).trimStart();}if(rest)out.push(rest);}return out;}
 export async function localTranslation(text,target,api=globalThis){
