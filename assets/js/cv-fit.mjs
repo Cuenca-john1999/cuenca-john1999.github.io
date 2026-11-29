@@ -1,0 +1,20 @@
+import {clauses,modality,normalize} from './cv-context.mjs?v=3';
+export function assessment(data,result,offer){
+ const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
+ const matches=(result.matches||[]).map(hit=>({...hit,status:hit.kind==='direct'&&levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
+ const gaps=(result.gaps||[]).map(hit=>({...hit,status:'gap'}));
+ const seen=[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>normalize(hit.passage||'')).filter(Boolean);
+ const unknown=clauses(offer).filter(p=>['required','preferred','duty'].includes(modality(p))&&!seen.some(s=>normalize(p).includes(s)||s.includes(normalize(p)))).map(passage=>({passage,priority:modality(passage),status:'unknown'}));
+ return {matches,gaps,unknown,verdict:gaps.length||unknown.length||matches.some(x=>x.status==='partial'&&x.priority==='required')?'fitReview':matches.length?'fitPossible':'fitInsufficient'};
+}
+export function translationChunks(text){const out=[];for(const line of String(text).split(/\n+/)){let rest=line.trim();while(rest.length>2500){let cut=rest.lastIndexOf(' ',2500);if(cut<1)cut=2500;out.push(rest.slice(0,cut));rest=rest.slice(cut).trimStart();}if(rest)out.push(rest);}return out;}
+export async function localTranslation(text,target,api=globalThis){
+ if(!api.Translator||!api.LanguageDetector)return {kind:'unavailable'};
+ let detector,translator;
+ try{detector=await api.LanguageDetector.create();const best=(await detector.detect(text.slice(0,12000)))[0];
+ if(!best||best.confidence<.55||!best.detectedLanguage||best.detectedLanguage==='und')return {kind:'unavailable'};
+ const sourceLanguage=best.detectedLanguage.split('-')[0];if(sourceLanguage===target)return {kind:'same'};
+ const options={sourceLanguage,targetLanguage:target};if(await api.Translator.availability(options)==='unavailable')return {kind:'unavailable'};
+ translator=await api.Translator.create(options);const parts=[];for(const chunk of translationChunks(text))parts.push(await translator.translate(chunk));return {kind:'translated',text:parts.join('\n')};
+ }catch{return {kind:'unavailable'};}finally{detector?.destroy?.();translator?.destroy?.();}
+}

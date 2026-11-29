@@ -23,7 +23,7 @@ try{
    for(const theme of themes){
     if(supportsTheme){await page.evaluate(theme=>window.Theme.set(theme),theme);assert.equal(await page.locator('html').getAttribute('data-theme'),theme);}
     await audit(page,path,theme);
-    if(hasCV){await page.evaluate(()=>{for(const id of ['home-cv','cv-advanced','cv-extra','cv-preview-details']){const d=document.getElementById(id);if(d)d.open=true;}});await audit(page,path,theme,'expanded-cv');await page.evaluate(()=>{for(const id of ['home-cv','cv-advanced','cv-extra','cv-preview-details']){const d=document.getElementById(id);if(d)d.open=false;}});}
+    if(hasCV){await page.evaluate(()=>{for(const id of ['home-cv','cv-manual','cv-extra']){const d=document.getElementById(id);if(d)d.open=true;}});await audit(page,path,theme,'expanded-cv');await page.evaluate(()=>{for(const id of ['home-cv','cv-manual','cv-extra']){const d=document.getElementById(id);if(d)d.open=false;}});}
    }
   }finally{await page.close();}
  }
