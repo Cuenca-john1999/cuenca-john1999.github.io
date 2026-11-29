@@ -52,9 +52,9 @@ export const facts={
     "de": "Einarbeitung nachfolgender Praktikanten im Celignis-Praktikum."
   },
   "english": {
-    "es": "Inglés B2 (certificación oficial no verificada).",
-    "en": "English B2 (official certification not verified).",
-    "de": "Englisch B2 (offizielles Zertifikat nicht verifiziert)."
+    "es": "Inglés B2.",
+    "en": "English B2.",
+    "de": "Englisch B2."
   },
   "qualification": {
     "es": "Dos titulaciones oficiales españolas de FP en Sanidad y Química.",
@@ -450,9 +450,9 @@ const alerts=[
   [
     "safeguarding",
     [
-      "Protección de menores: acreditación específica no demostrada",
-      "Safeguarding: specific training or clearance not documented",
-      "Kinderschutz: spezifischer Nachweis nicht belegt"
+      "Protección de menores y requisitos de incorporación",
+      "Safeguarding and recruitment requirements",
+      "Kinderschutz und Einstellungsvoraussetzungen"
     ],
     [
       "safeguarding|child protection|dbs check|enhanced dbs|welfare of children|proteccion de menores|proteccion infantil|kinderschutz|erweitertes fuhrungszeugnis"
@@ -461,9 +461,9 @@ const alerts=[
   [
     "risk-assessment",
     [
-      "Evaluaciones de riesgos: formación relacionada, responsabilidad no demostrada",
-      "Risk assessments: related training, responsibility not documented",
-      "Gefährdungsbeurteilung: verwandte Ausbildung, Verantwortung nicht belegt"
+      "Evaluación de riesgos laborales",
+      "Occupational risk assessments",
+      "Gefährdungsbeurteilung"
     ],
     [
       "risk assessments?|evaluacion de riesgos|evaluaciones de riesgos|gefahrdungsbeurteilung\\w*"
@@ -472,9 +472,9 @@ const alerts=[
   [
     "chemical-waste",
     [
-      "Gestión autónoma de residuos y almacén químico: verificar alcance",
-      "Independent chemical storage and waste management: verify scope",
-      "Eigenständige Gefahrstofflagerung und Abfallentsorgung: Umfang prüfen"
+      "Almacenamiento y gestión de residuos químicos",
+      "Chemical storage and waste management",
+      "Gefahrstofflagerung und Abfallentsorgung"
     ],
     [
       "storage and disposal of chemicals|chemical waste|disposal of chemicals|chemical storage|residuos quimicos|almacenamiento de reactivos|gefahrstofflagerung|chemikalienentsorgung"
@@ -486,9 +486,9 @@ alerts.push(...[
   [
     "degree",
     [
-      "Grado universitario solicitado: comprobar si acepta FP",
-      "University degree requested: check whether vocational qualifications are accepted",
-      "Hochschulabschluss verlangt: prüfen, ob Berufsabschluss akzeptiert wird"
+      "Titulación universitaria solicitada",
+      "Requested university qualification",
+      "Geforderter Hochschulabschluss"
     ],
     [
       "bachelor(?:s| s)? degree|master(?:s| s)? degree|university degree|grado universitario|licenciatura|hochschulabschluss|universitatsabschluss"
@@ -497,9 +497,9 @@ alerts.push(...[
   [
     "validation",
     [
-      "Validación de métodos o resultados: autonomía no acreditada",
-      "Method or result validation: independent responsibility not documented",
-      "Methoden- oder Ergebnisvalidierung: eigenständige Verantwortung nicht belegt"
+      "Validación de métodos o resultados",
+      "Method or result validation",
+      "Methoden- oder Ergebnisvalidierung"
     ],
     [
       "technical validation|method validation|validat\\w* analytical methods|validacion tecnica|validacion de metodos|validacion de resultados|technische validierung|methodenvalidierung|validierung analytischer"
@@ -533,7 +533,11 @@ export function interpret(offer){
    if(!found.length)continue;
    const best=strongest(found),item={id,label:locale(labels),...best,skills,fact};
    if(best.priority==='not-required'){notRequired.push(item);continue;}
-   if(alerts.some(a=>a[0]===id))gaps.push(item);else hits.push(item);
+   if(alerts.some(a=>a[0]===id)){
+     // A general safeguarding policy is not an individual credential requirement.
+     if(id==='safeguarding'&&best.priority==='unspecified'&&!/\b(?:dbs check|enhanced dbs|clearance|certificate|certificado|fuhrungszeugnis)\b/.test(normalize(best.passage)))continue;
+     gaps.push(item);
+   }else hits.push(item);
  }
  const educationText=normalize(offer).replace(/\bschool of (?:medicine|engineering|health|public health|biological sciences|pharmacy)\b/g,'');
  const school=hits.some(x=>x.id==='school')&&/\b(?:school|pupils|classroom|teachers|science lessons|colegio|centro educativo|alumnado|docentes|schul\w*|lehrkrafte)\b/.test(educationText)&&(hits.some(x=>['experiments','stock','maintenance','safety','teaching-preparation','stock-replenishment','instrument-upkeep'].includes(x.id))||/\b(school science laboratory|school laboratory technician|science technician|schullabor|laboratorio escolar)\b/.test(normalize(offer)));

@@ -20,3 +20,9 @@ for(const [text,id] of [['isolation of ribonucleic acid','rna-extraction'],['ens
 console.log('Candidate fit and translation fallback checks passed');
 
 for(const [offer,verdict] of [['PCR required. ELISA required.','fitPossible'],['PCR required. GMP required.','fitReview'],['Haematology required.','fitPartialVerdict'],['GMP required.','fitLow'],['Welcome to our company.','fitInsufficient'],['PCR required. GMP preferred.','fitPossible']])assert.equal(assessment(data,analyse(data,offer),offer).verdict,verdict,offer);
+
+const schoolOffer='Our school science department needs someone to assemble apparatus for practical experiments, make solutions, maintain equipment, manage inventory and follow health and safety regulations. Support teachers and students. Safeguarding and risk assessments are required.';
+const schoolFit=assessment(data,analyse(data,schoolOffer),schoolOffer);
+assert(schoolFit.direct.some(x=>x.id==='instrumentation'));assert(schoolFit.experienceFacts.includes('teaching'));assert(schoolFit.experienceFacts.includes('inventory'));assert(['fitPossible','fitReview'].includes(schoolFit.verdict));assert(!schoolFit.essential.some(x=>x.id==='safeguarding'));assert(!analyse(data,'We are committed to safeguarding children.').gaps.some(x=>x.id==='safeguarding'));
+assert.equal(assessment(data,analyse(data,'PCR required. Enhanced DBS check required.'),'PCR required. Enhanced DBS check required.').verdict,'fitPossible');
+for(const row of schoolFit.checks)for(const label of Object.values(row.label||{}))assert(!/no demostrada|no acreditada|not documented|nicht belegt|gestión autónoma/i.test(label));

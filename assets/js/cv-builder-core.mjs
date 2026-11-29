@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=4';
-import {interpret,focusRoutes,facts,clauses,modality,strongest} from './cv-context.mjs?v=761b549fb27d';
+import {interpret,focusRoutes,facts,clauses,modality,strongest} from './cv-context.mjs?v=953278c043dc';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
 const aliases={
@@ -69,9 +69,9 @@ export const gaps=[
 {id:"gmp",terms:["GMP","cGMP","BPF","good manufacturing practice","buenas practicas de fabricacion","gute herstellungspraxis","cleanroom","sala limpia","reinraum"],label:{es:"GMP / salas limpias",en:"GMP / cleanrooms",de:"GMP / Reinraum"}},
 {id:"lal",terms:["LAL","endotoxin","endotoxins","endotoxinas","endotoxine"],label:{es:"LAL / endotoxinas",en:"LAL / endotoxins",de:"LAL / Endotoxine"}},
 {id:"bioburden",terms:["bioburden","pharmacopoeial sterility","sterility testing","esterilidad farmacopeica","sterilitatstest","arzneibuch"],label:{es:"Bioburden / ensayos farmacopéicos de esterilidad",en:"Bioburden / pharmacopoeial sterility tests",de:"Bioburden / Arzneibuch-Sterilitätsprüfung"}},
-{id:"mtl",terms:["MTL","MTLA","anerkennung","berufserlaubnis","clinical registration","professional registration"],label:{es:"Reconocimiento o habilitación profesional: verificar según puesto y país",en:"Professional recognition or registration: check role and country",de:"Berufsanerkennung / Berufserlaubnis: Stelle und Land prüfen"}},
+{id:"mtl",terms:["MTL","MTLA","anerkennung","berufserlaubnis","clinical registration","professional registration"],label:{es:"Reconocimiento o habilitación profesional",en:"Professional recognition or registration",de:"Berufsanerkennung / Berufserlaubnis"}},
 {id:"hplc",terms:["HPLC","UHPLC","UPLC","GC-MS","LC-MS"],label:{es:"HPLC / técnicas cromatográficas instrumentales específicas",en:"HPLC / specific instrumental chromatography",de:"HPLC / spezifische instrumentelle Chromatografie"}},
-{id:"language",terms:["German B2","Deutsch B2","aleman B2","German C1","Deutsch C1","aleman C1","English C1","Englisch C1","ingles C1"],label:{es:"Nivel de idioma superior al documentado: revisar",en:"Language level above documented level: review",de:"Sprachniveau über dem dokumentierten Niveau: prüfen"}}
+{id:"language",terms:["German B2","Deutsch B2","aleman B2","German C1","Deutsch C1","aleman C1","English C1","Englisch C1","ingles C1"],label:{es:"Nivel lingüístico solicitado",en:"Requested language proficiency",de:"Gefordertes Sprachniveau"}}
 ];
 const norm=s=>String(s).replace(/ß/g,"ss").normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function contains(text,term){const q=norm(term);return q.length>=2&&(' '+text+' ').includes(' '+q+' ');}

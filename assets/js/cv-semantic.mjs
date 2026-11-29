@@ -1,5 +1,5 @@
 // Pure retrieval logic. Scores are ranking signals, never probabilities of competence.
-import {clauses,modality,focusRoutes,normalize} from './cv-context.mjs?v=761b549fb27d';
+import {clauses,modality,focusRoutes,normalize} from './cv-context.mjs?v=953278c043dc';
 export const MODEL={id:'Xenova/multilingual-e5-small',revision:'761b726dd34fb83930e26aab4e9ac3899aa1fa78',dtype:'int8',dimensions:384};
 export const THRESHOLD=.79; // provisional, to be calibrated on independent vacancies
 export function evidenceIndex(data,facts){
