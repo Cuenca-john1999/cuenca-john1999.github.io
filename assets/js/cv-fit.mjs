@@ -1,4 +1,4 @@
-import {clauses,modality,normalize} from './cv-context.mjs?v=953278c043dc';
+import {clauses,modality,normalize} from './cv-context.mjs?v=76d51b5f9abe';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
@@ -11,6 +11,7 @@ export function assessment(data,result,offer){
  ['language',/\b(?:fluent|native speaker|business fluent|verhandlungssicher|fliessend|muttersprache|nivel nativo|fluidez|[abc][12])\b/,{es:'Nivel lingüístico solicitado',en:'Requested language proficiency',de:'Gefordertes Sprachniveau'}]
  ];
  const unknown=[];
+ constraints.push(['german-language',/\b(?:gute\w* deutschkenntnisse|deutschkenntnisse|kenntnisse der deutschen sprache|german language skills|good german|conocimientos de aleman)\b/,{es:'Conocimientos de alemán',en:'German language skills',de:'Deutschkenntnisse'}],['laboratory-it',/\b(?:labor edv(?: systeme[n]?)?|laborinformationssystem\w*|laboratory information system\w*|lims|sistemas informaticos de laboratorio)\b/,{es:'Sistemas informáticos de laboratorio',en:'Laboratory information systems',de:'Labor-EDV-Systeme'}]);
  constraints.push(['licence',/\b(?:driving licen[cs]e|driver s licen[cs]e|fuhrerschein|permiso de conducir|carne de conducir)\b/,{es:'Permiso de conducir',en:'Driving licence',de:'Führerschein'}]);
  for(const passage of clauses(offer)){
   const priority=modality(passage),n=normalize(passage);if(priority==='not-required')continue;
@@ -18,10 +19,10 @@ export function assessment(data,result,offer){
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
   if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n))unknown.push({passage,priority,status:'unknown'});
  }
- const direct=matches.filter(x=>x.status==='direct'),partial=matches.filter(x=>x.status==='partial');
+ const direct=matches.filter(x=>x.status==='direct'&&x.kind!=='field'),partial=matches.filter(x=>x.status==='partial'&&x.kind!=='field'),field=matches.filter(x=>x.kind==='field');
  const unique=rows=>[...new Map(rows.map(x=>[(x.id||'')+'|'+normalize(x.passage||''),x])).values()];
  const checks=unique([...gaps,...unknown]);
- const administrative=new Set(['safeguarding','licence','availability','language','mtl']);
+ const administrative=new Set(['safeguarding','licence','availability','language','german-language','mtl']);
  const essential=checks.filter(x=>x.priority==='required'&&!administrative.has(x.id));
  const experienceFacts=(result.factIds||[]).filter(x=>['teaching','inventory','administration','handover'].includes(x));
  const supportingFacts=(result.factIds||[]).filter(x=>!experienceFacts.includes(x));
@@ -29,10 +30,11 @@ export function assessment(data,result,offer){
  // relationship does not establish identical duties or independent responsibility.
  // Recruitment conditions are listed separately, not used as negative character claims.
  let verdict='fitInsufficient';
- if(direct.length||experienceFacts.length)verdict=essential.length?'fitReview':'fitPossible';
- else if(partial.length||supportingFacts.includes('qualification')||supportingFacts.includes('safety'))verdict='fitPartialVerdict';
+ if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
+ else if(direct.length||experienceFacts.length)verdict=essential.length?'fitReview':'fitPossible';
+ else if(partial.length||field.length||supportingFacts.includes('qualification')||supportingFacts.includes('safety'))verdict='fitPartialVerdict';
  else if(checks.length)verdict='fitLow';
- return {matches,gaps,unknown,direct,partial,checks,essential,experienceFacts,supportingFacts,verdict};
+ return {matches,gaps,unknown,direct,partial,field,checks,essential,experienceFacts,supportingFacts,verdict};
 }
 export function translationChunks(text){const out=[];for(const line of String(text).split(/\n+/)){let rest=line.trim();while(rest.length>2500){let cut=rest.lastIndexOf(' ',2500);if(cut<1)cut=2500;out.push(rest.slice(0,cut));rest=rest.slice(cut).trimStart();}if(rest)out.push(rest);}return out;}
 export async function localTranslation(text,target,api=globalThis){

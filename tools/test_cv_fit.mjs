@@ -26,3 +26,13 @@ const schoolFit=assessment(data,analyse(data,schoolOffer),schoolOffer);
 assert(schoolFit.direct.some(x=>x.id==='instrumentation'));assert(schoolFit.experienceFacts.includes('teaching'));assert(schoolFit.experienceFacts.includes('inventory'));assert(['fitPossible','fitReview'].includes(schoolFit.verdict));assert(!schoolFit.essential.some(x=>x.id==='safeguarding'));assert(!analyse(data,'We are committed to safeguarding children.').gaps.some(x=>x.id==='safeguarding'));
 assert.equal(assessment(data,analyse(data,'PCR required. Enhanced DBS check required.'),'PCR required. Enhanced DBS check required.').verdict,'fitPossible');
 for(const row of schoolFit.checks)for(const label of Object.values(row.label||{}))assert(!/no demostrada|no acreditada|not documented|nicht belegt|gestión autónoma/i.test(label));
+
+// Regression: real MT/MTLA vacancy without named methods.
+const pathologyOffer=readFileSync(new URL('./fixtures/cv-pathology-42988.txt',import.meta.url),'utf8');
+const pathologyResult=analyse(data,pathologyOffer),pathologyFit=assessment(data,pathologyResult,pathologyOffer);
+assert.equal(pathologyResult.route,'clinical');assert.equal(pathologyResult.clinical.pathology,true);assert.equal(pathologyResult.clinical.equivalent,true);
+assert.equal(pathologyFit.verdict,'fitReview');assert(pathologyFit.supportingFacts.includes('clinicalQualification'));
+assert(pathologyFit.field.some(x=>x.id==='ihc'));assert(pathologyFit.field.some(x=>x.id==='if'));assert(pathologyFit.field.some(x=>x.id==='human-samples'));assert(pathologyFit.direct.some(x=>x.id==='instrumentation'));
+assert(pathologyFit.checks.some(x=>x.id==='german-language'));assert(pathologyFit.checks.some(x=>x.id==='laboratory-it'));assert(pathologyFit.checks.some(x=>x.id==='mtl'));
+assert(!pathologyResult.matches.some(x=>x.id==='pcr'));assert(!analyse(data,'Plant pathology research. PCR required.').clinical.pathology);
+assert.equal(assessment(data,analyse(data,'Medizinischer Technologe (MTLA).'),'Medizinischer Technologe (MTLA).').verdict,'fitReview');

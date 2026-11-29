@@ -56,12 +56,25 @@ export const facts={
     "en": "English B2.",
     "de": "Englisch B2."
   },
+  "clinicalQualification": {
+    "es":"Técnico Superior en Laboratorio Clínico y Biomédico (titulación oficial española de FP).",
+    "en":"Técnico Superior en Laboratorio Clínico y Biomédico (official Spanish higher vocational qualification in clinical and biomedical laboratory work).",
+    "de":"Técnico Superior en Laboratorio Clínico y Biomédico (offizieller spanischer höherer Berufsabschluss im klinischen und biomedizinischen Laborbereich)."
+  },
   "qualification": {
     "es": "Dos titulaciones oficiales españolas de FP en Sanidad y Química.",
     "en": "Two official Spanish vocational qualifications in healthcare and chemistry.",
     "de": "Zwei offizielle spanische Berufsabschlüsse im Gesundheits- und Chemiebereich."
   }
 };
+// Profession names and fields are separate from method-level requirements.
+export const medicalRolePattern=/\b(?:medizinisch(?:e[rnms]?)?\s+(?:r\s+)?technolog\w*|medizinisch technische[rnms]?\s+assistenz|medizinisch technische[rnms]?\s+laboratoriumsassistent\w*|mtla|mtl|medical laboratory (?:technician|technologist|scientist)|clinical laboratory technician|tecnico(?: superior)? en laboratorio clinico(?: y biomedico)?|tecnico de laboratorio clinico)\b/;
+export function clinicalContext(text){
+ const n=normalize(text),medical=medicalRolePattern.test(n);
+ const pathology=medical&&/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(n);
+ const equivalent=/\b(?:vergleichbar\w* qualifikation|gleichwertig\w* qualifikation|equivalent qualification|comparable qualification|titulacion equivalente|cualificacion comparable)\b/.test(n);
+ return {medical,pathology,equivalent};
+}
 const rules=[
   [
     "school",
@@ -446,6 +459,13 @@ rules.push(...[
     "inventory"
   ]
 ]);
+rules.push(
+ ["medical-qualification",["Titulación de laboratorio clínico","Clinical laboratory qualification","Berufsabschluss im medizinischen Laborbereich"],["(?:abgeschlossene|abgeschlossener|abgeschlossen|erfolgreich abgeschlossene) ausbildung.{0,100}medizinisch.{0,40}(?:technolog\\w*|assistenz|laboratoriumsassistent\\w*)","(?:qualified|qualification|training|degree).{0,70}(?:medical laboratory|clinical laboratory)|(?:medical laboratory|clinical laboratory).{0,70}(?:qualification|training)","titulacion.{0,60}laboratorio clinico|tecnico superior en laboratorio clinico"],[], "clinicalQualification"],
+ ["analytical-methods-general",["Métodos analíticos de laboratorio","Laboratory analytical methods","Analytische Laborverfahren"],["moderne\\w* analyseverfahren|analytische verfahren|analysenmethoden|modern analytical methods|laboratory analytical techniques|metodos analiticos modernos|tecnicas analiticas de laboratorio"],[],null],
+ ["analytical-equipment-general",["Manejo de instrumentación de laboratorio","Laboratory instrument operation","Umgang mit Laborgeräten"],["analysegerat\\w*|analysengerat\\w*|laborgerat\\w*|laboratory instruments|analytical equipment|equipos de analisis|instrumentacion de laboratorio"],["instrumentation"],null],
+ ["medical-knowledge",["Conocimientos de biomedicina","Biomedical knowledge","Medizinische Grundlagen"],["medizinischer zusammenhange|medizinische zusammenhange|understanding of medical contexts|biomedical knowledge|conocimientos biomedicos|comprension de procesos medicos"],[],null],
+ ["team-spirit",["Colaboración y trabajo en equipo","Team collaboration","Teamarbeit"],["teamgeist|team spirit|espiritu de equipo"],[],"handover"]
+);
 const alerts=[
   [
     "safeguarding",
@@ -539,7 +559,19 @@ export function interpret(offer){
      gaps.push(item);
    }else hits.push(item);
  }
+ const clinical=clinicalContext(offer);
+ // The role establishes relevant field context, not an asserted list of requested methods.
+ if(clinical.medical){
+   const passage=chunks.find(s=>medicalRolePattern.test(normalize(s)))||'';
+   if(!hits.some(h=>h.fact==='clinicalQualification'))hits.push({id:'clinical-profile',label:locale(['Perfil de laboratorio clínico','Clinical laboratory background','Medizinischer Laborhintergrund']),passage:passage.slice(0,400),priority:'unspecified',skills:[],fact:'clinicalQualification'});
+   if(clinical.pathology){
+     const source=chunks.find(s=>/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(normalize(s)))||passage;
+     hits.push({id:'pathology-context',label:locale(['Competencias afines al área de patología','Skills relevant to pathology','Für die Pathologie relevante Kompetenzen']),passage:source.slice(0,400),priority:'unspecified',skills:['ihc','if','human-samples','microscopy','buccal-cytology','sample-management'],fact:null,fieldContext:true});
+   }else{
+     hits.push({id:'clinical-context',label:locale(['Competencias afines al laboratorio clínico','Skills relevant to clinical laboratory work','Für das medizinische Labor relevante Kompetenzen']),passage:passage.slice(0,400),priority:'unspecified',skills:['sample-management','human-samples','immunodiagnostics','haematology','biochemistry'],fact:null,fieldContext:true});
+   }
+ }
  const educationText=normalize(offer).replace(/\bschool of (?:medicine|engineering|health|public health|biological sciences|pharmacy)\b/g,'');
  const school=hits.some(x=>x.id==='school')&&/\b(?:school|pupils|classroom|teachers|science lessons|colegio|centro educativo|alumnado|docentes|schul\w*|lehrkrafte)\b/.test(educationText)&&(hits.some(x=>['experiments','stock','maintenance','safety','teaching-preparation','stock-replenishment','instrument-upkeep'].includes(x.id))||/\b(school science laboratory|school laboratory technician|science technician|schullabor|laboratorio escolar)\b/.test(normalize(offer)));
- return {hits:school?hits:hits.filter(h=>h.id!=='school'),gaps,notRequired,school,factIds:[...new Set(hits.filter(h=>h.id!=='school'||school).map(h=>h.fact).filter(Boolean))]};
+ return {hits:school?hits:hits.filter(h=>h.id!=='school'),gaps,notRequired,school,clinical,factIds:[...new Set(hits.filter(h=>h.id!=='school'||school).map(h=>h.fact).filter(Boolean))]};
 }

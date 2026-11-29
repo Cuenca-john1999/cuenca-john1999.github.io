@@ -1,7 +1,7 @@
-import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=f1e78ad5e7ca';
+import {analyse,compose,generate,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=020acb3088d4';
 import {zip} from './cv-builder-zip.mjs';
-import {assessment,localTranslation} from './cv-fit.mjs?v=cc40fe9ae815';
-import {evidenceIndex,validateSuggestions} from './cv-semantic.mjs?v=9bec44ab2178';
+import {assessment,localTranslation} from './cv-fit.mjs?v=61cb218c4619';
+import {evidenceIndex,validateSuggestions} from './cv-semantic.mjs?v=f658618e47f2';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
 const fetchJSON=async path=>{const r=await fetch(new URL(path,root));if(!r.ok)throw Error('Load');return r.json();};
@@ -31,21 +31,22 @@ function renderAnalysis(){
  const checkName=hit=>hit.label?.[lang]||m.fitUnknown;
  const shortNames=(rows,name)=>{const names=[...new Set(rows.map(name))];return names.slice(0,3).join(' · ')+(names.length>3?' · +'+(names.length-3)+' '+m.fitOtherCount:'');};
  function group(title,rows,render){if(!rows.length)return null;const d=el('details',undefined,'cv-fit-group');d.append(el('summary',title+' ('+rows.length+')'));const body=el('div',undefined,'cv-fit-group-body');for(const hit of rows)body.append(render(hit));d.append(body);return d;}
- function evidence(hit){const s=skill(hit.id),v=s.locales[lang],d=el('details',undefined,'cv-fit-item');d.append(el('summary',v.name),el('p',v.level+' · '+s.source,'muted'),el('p',v.detail),el('p',m.priorities[hit.priority]+' · '+hit.passage,'muted'));return d;}
+ function evidence(hit){const s=skill(hit.id),v=s.locales[lang],d=el('details',undefined,'cv-fit-item');d.append(el('summary',v.name),el('p',v.level+' · '+s.source,'muted'),el('p',v.detail),el('p',(hit.kind==='field'?m.fieldContextNote:m.priorities[hit.priority])+' · '+hit.passage,'muted'));return d;}
  function check(hit){const d=el('details',undefined,'cv-fit-item');const title=hit.label?.[lang]||hit.passage.slice(0,100)+(hit.passage.length>100?'…':'');d.append(el('summary',title),el('p',m.priorities[hit.priority]+' · '+hit.passage,'muted'));return d;}
  function show(result,title,offer){
   const fit=assessment(data,result,offer),block=el('div',undefined,'cv-fit-report'),overview=el('section',undefined,'cv-fit-overview');
   overview.setAttribute('aria-label',m.fitTitle);overview.tabIndex=-1;overview.dataset.verdict=fit.verdict;
   if(state.comparison)overview.append(el('p',title,'muted'));
-  overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',m[fit.verdict+'Text']));
-  for(const [label,rows,name] of [[m.fitDirect,[...fit.experienceFacts.map(id=>({fact:id})),...fit.direct],hit=>hit.fact?factLabel(hit.fact):skillName(hit)],[m.fitPartial,[...fit.supportingFacts.map(id=>({fact:id})),...fit.partial],hit=>hit.fact?factLabel(hit.fact):skillName(hit)]]){
+  overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',result.clinical?.medical?m.clinicalFitText:m[fit.verdict+'Text']));
+  if(result.clinical?.equivalent&&result.clinical?.medical)overview.append(el('p',m.comparableQualification,'muted'));
+  for(const [label,rows,name] of [[m.fitDirect,[...fit.experienceFacts.map(id=>({fact:id})),...fit.direct],hit=>hit.fact?factLabel(hit.fact):skillName(hit)],[m.fitPartial,[...fit.supportingFacts.map(id=>({fact:id})),...fit.partial],hit=>hit.fact?factLabel(hit.fact):skillName(hit)],[m.fieldSkills,fit.field,skillName]]){
    if(!rows.length)continue;const line=el('p',undefined,'cv-fit-summary-line');line.append(el('strong',label),el('span',shortNames(rows,name)));overview.append(line);
   }
   
   overview.append(el('p',m.fitNote,'muted'));block.append(overview);
   const details=el('details',undefined,'cv-fit-detail'),body=el('div',undefined,'cv-fit-detail-body');
   details.append(el('summary',m.fitMore),body);
-  for(const g of [group(m.fitDirect,fit.direct,evidence),group(m.fitPartial,fit.partial,evidence),group(m.fitGap,fit.checks.filter(x=>x.priority!=='preferred'),check),group(m.fitOptional,fit.checks.filter(x=>x.priority==='preferred'),check)])if(g)body.append(g);
+  for(const g of [group(m.fitDirect,fit.direct,evidence),group(m.fitPartial,fit.partial,evidence),group(m.fieldSkills,fit.field,evidence),group(m.fitGap,fit.checks.filter(x=>x.priority!=='preferred'),check),group(m.fitOptional,fit.checks.filter(x=>x.priority==='preferred'),check)])if(g)body.append(g);
   if(result.factIds?.length){const d=el('details',undefined,'cv-fit-group');d.append(el('summary',m.transferable+' ('+result.factIds.length+')'),list(result.factIds.map(id=>facts[id][lang])));body.append(d);}
   if(result.context?.length){const d=group(m.tasks,result.context,c=>{const row=el('details',undefined,'cv-fit-item');row.append(el('summary',c.label[lang]),el('p',m.priorities[c.priority]+' · '+c.passage,'muted'));return row;});body.append(d);}
   if(result.notRequired?.length){const d=el('details',undefined,'cv-fit-group');d.append(el('summary',m.notRequired),list(result.notRequired.map(g=>g.label[lang])));body.append(d);}
@@ -100,7 +101,7 @@ function runSemantic(){
  if(!state.analysis)runAnalysis();else cancelSemantic();
  semantic.offer=offer;semantic.rows=[];semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
  try{
-  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=e5081d16e3b5',import.meta.url),{type:'module'});
+  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=ee410e388082',import.meta.url),{type:'module'});
   const worker=semanticWorker;
   function fail(){if(worker!==semanticWorker)return;worker.terminate();semanticWorker=null;clearTimeout(semanticTimer);semantic.busy=false;semantic.status=t().semanticError;renderSemantic();}
   worker.onerror=fail;worker.onmessageerror=fail;

@@ -137,8 +137,13 @@
       "safety": "Prevención de riesgos laborales",
       "qualification": "Titulaciones oficiales de laboratorio",
       "digital": "Ofimática",
-      "english": "Inglés B2"
-    }
+      "english": "Inglés B2",
+      "clinicalQualification": "Técnico Superior en Laboratorio Clínico y Biomédico"
+    },
+    "clinicalFitText": "La titulación oficial española en Laboratorio Clínico y Biomédico y la experiencia práctica de laboratorio son pertinentes para esta oferta. Los requisitos de acceso profesional e idioma se revisan por separado.",
+    "comparableQualification": "La oferta contempla una cualificación comparable; esto no implica un reconocimiento profesional automático.",
+    "fieldSkills": "Competencias afines a la especialidad",
+    "fieldContextNote": "Relacionada con el área del puesto; no solicitada expresamente en este fragmento"
   },
   "en": {
     "title": "Candidate fit assessment",
@@ -278,8 +283,13 @@
       "safety": "Occupational safety training",
       "qualification": "Official laboratory qualifications",
       "digital": "Office software",
-      "english": "English B2"
-    }
+      "english": "English B2",
+      "clinicalQualification": "Official Spanish clinical and biomedical laboratory qualification"
+    },
+    "clinicalFitText": "The official Spanish clinical and biomedical laboratory qualification and practical laboratory experience are relevant to this vacancy. Professional entry and language requirements are considered separately.",
+    "comparableQualification": "The vacancy allows a comparable qualification; this does not establish automatic professional recognition.",
+    "fieldSkills": "Skills relevant to the specialty",
+    "fieldContextNote": "Related to the field, not explicitly requested in this passage"
   },
   "de": {
     "title": "Beruflicher Profilabgleich",
@@ -419,7 +429,12 @@
       "safety": "Arbeitsschutz",
       "qualification": "Offizielle Laborabschlüsse",
       "digital": "Bürosoftware",
-      "english": "Englisch B2"
-    }
+      "english": "Englisch B2",
+      "clinicalQualification": "Offizieller spanischer Berufsabschluss im klinischen und biomedizinischen Laborbereich"
+    },
+    "clinicalFitText": "Der offizielle spanische Berufsabschluss im klinischen und biomedizinischen Laborbereich und die praktische Laborerfahrung sind für die Stelle relevant. Berufszugang und Sprachvoraussetzungen werden getrennt betrachtet.",
+    "comparableQualification": "Die Anzeige sieht eine vergleichbare Qualifikation vor; daraus folgt keine automatische Berufsanerkennung.",
+    "fieldSkills": "Fachgebietsbezogene Kompetenzen",
+    "fieldContextNote": "Bezug zum Fachgebiet, in diesem Ausschnitt nicht ausdrücklich verlangt"
   }
 }
