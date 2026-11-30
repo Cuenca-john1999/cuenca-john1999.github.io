@@ -93,3 +93,6 @@ The 15 existing public static CV downloads now use exactly the same editorial pr
 
 ## Full technical inventories in editorial presets
 The twelve quick-selection highlights remain the starting point for manual tailoring. Each editorial preset now has its own substantially larger, curated inventory of relevant skills and knowledge in the two-page PDF. The PDF renderer, comparison and text-integrity audit use that full inventory; the preview exposes all included names grouped by evidence level. Pending-source entries are excluded from the editorial inventories. Manual CVs and CVA retain their existing selection rules. All public static CV downloads are regenerated from the same model. Languages and digital skills have their own heading in the editorial PDF.
+
+## Public CV library
+Nine editorial CVs per language are available with separate browser-view and download links. `data/market/cv-public-models.json` defines the public names and labels, and the deterministic dossier generator emits all 27 PDFs. The previous five public URLs per language remain compatible aliases. The interactive filenames are localized, include the professional name, specialty and language, and distinguish complete CVs from the AEI review draft. Tests compare all named files byte-for-byte with the editorial renderer and check preview/download links in each locale.

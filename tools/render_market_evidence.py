@@ -63,9 +63,13 @@ def hub(lang):
     route_cards = "\n".join(f'                    <article class="market-card"><h3>{e(route["labels"][lang])}</h3><p>{e(r["routeIntro"])}</p><a class="document-link" href="?focus={a(key)}#{a(t["skills"])}">{e(r["view"])}</a></article>' for key, route in DATA["routes"].items())
     cv = json.loads((ROOT / "data/market/cv.json").read_text(encoding="utf-8"))[lang]
     cv_cards = []
-    for role, label in cv["labels"].items():
-        url = root + (f"Jhon_M_Cuenca_CV_{lang.upper()}.pdf" if role == "general" else f"{lang}/cv-{role}.pdf")
-        cv_cards.append(f'                    <article class="market-card"><h3>{e(label)}</h3><a class="document-link" href="{a(url)}" download>{e(cv["download"])}</a></article>')
+    models = json.loads((ROOT / "data/market/cv-public-models.json").read_text(encoding="utf-8"))
+    preview = {"es":"Ver PDF","en":"View PDF","de":"PDF ansehen"}[lang]
+    download = {"es":"Descargar PDF","en":"Download PDF","de":"PDF herunterladen"}[lang]
+    for role, model in models.items():
+        item = model[lang]
+        url = root + lang + "/" + item["filename"]
+        cv_cards.append(f'                    <article class="market-card" data-public-cv="{a(role)}"><h3>{e(item["label"])}</h3><div class="market-actions"><a class="document-link" href="{a(url)}" target="_blank" rel="noopener noreferrer" data-cv-preview>{e(preview)}</a><a class="document-link" href="{a(url)}" download="{a(item["filename"])}" data-cv-download>{e(download)}</a></div></article>')
     cv_cards = "\n".join(cv_cards)
     builder = json.loads((ROOT / "data/market/cv-builder-ui.json").read_text(encoding="utf-8"))[lang]
     builder_url = ("" if lang == "en" else "../") + "cv-builder/?lang=" + lang

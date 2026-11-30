@@ -9,9 +9,13 @@ const read=p=>readFileSync(resolve(root,p),'utf8');
 const files=buildDossiers(read);
 const data=JSON.parse(read('data/market/common-evidence.json')),cv=JSON.parse(read('data/market/cv.json'));
 // Public static CVs and the interactive preset use exactly the same composition.
-for(const lang of ['es','en','de'])for(const route of Object.keys(cv.selections)){
+const models=JSON.parse(read('data/market/cv-public-models.json'));
+for(const lang of ['es','en','de'])for(const route of Object.keys(models)){
  const path=route==='general'?'assets/documents/Jhon_M_Cuenca_CV_'+lang.toUpperCase()+'.pdf':'assets/documents/'+lang+'/cv-'+route+'.pdf';
- files[path]=generate(data,cv,composePreset(data,cv,lang,route));
+ const pdf=generate(data,cv,composePreset(data,cv,lang,route));
+ files['assets/documents/'+lang+'/'+models[route][lang].filename]=pdf;
+ // Retain original five URLs for existing links and shared documents.
+ if(Object.hasOwn(cv.selections,route))files[path]=pdf;
 }
 for(const [p,content] of Object.entries(files)){const path=resolve(root,p);if(process.argv.includes('--check')){if(readFileSync(path,'utf8')!==content)throw Error('Stale dossier: '+p);}else writeFileSync(path,content,'ascii');}
 console.log('Verified/generated '+Object.keys(files).length+' public dossiers and CVs.');

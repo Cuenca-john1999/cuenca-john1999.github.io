@@ -77,7 +77,7 @@ const {availableCVFormats,getCVFormat,renderCVFormat,cvFormatFilename,formatDesc
 const formatCopy=read('cv-builder-ui.json');
 assert.deepEqual(availableCVFormats().map(f=>f.id),['classic','extended','abbreviated']);
 assert.throws(()=>getCVFormat('toString'),/unavailable/);
-for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),'JMC-CV-'+lang+'-research.pdf');assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);const draft=renderCVFormat(data,cv,m,'abbreviated');assert(draft.startsWith('%PDF-1.4'));assert(draft.includes('BORRADOR DE REVISI'));assert.match(draft,/\/Count [1-4]\b/);assert.equal(cvFormatFilename(m,'abbreviated'),'JMC-CV-es-research-CVA-draft.pdf');}
+for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),({es:'Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf',en:'Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf',de:'Jhon-M-Cuenca_CV_Biomedizinische-Forschung_DE.pdf'})[lang]);assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);const draft=renderCVFormat(data,cv,m,'abbreviated');assert(draft.startsWith('%PDF-1.4'));assert(draft.includes('BORRADOR DE REVISI'));assert.match(draft,/\/Count [1-4]\b/);assert.equal(cvFormatFilename(m,'abbreviated'),'Jhon-M-Cuenca_CVA_AEI-2026_Borrador_ES.pdf');}
 for(const lang of ['es','en','de']){
  const all=data.skills.map(s=>s.id),model=composeExtended(data,cv,lang,'general',all);
  assert.deepEqual(model.extendedIds,all);assert.equal(model.ids.length,8);
@@ -85,7 +85,7 @@ for(const lang of ['es','en','de']){
  const streams=[...pdf.matchAll(/stream\n([\s\S]*?)endstream/g)].slice(2);
  const numbers=streams.flatMap(s=>[...s[1].matchAll(/Tm \((\d+)\. /g)].map(m=>Number(m[1])));
  assert.deepEqual(numbers,all.map((_,i)=>i+1),'Every selected skill must have its own appendix row');
- assert.equal(cvFormatFilename(model,'extended'),'JMC-CV-'+lang+'-general-complete.pdf');
+ assert.equal(cvFormatFilename(model,'extended'),({es:'Jhon-M-Cuenca_CV_Perfil-General_Completo_ES.pdf',en:'Jhon-M-Cuenca_CV_General-Laboratory_Complete_EN.pdf',de:'Jhon-M-Cuenca_CV_Labor-Allgemein_Vollstaendig_DE.pdf'})[lang]);
 }
 assert.throws(()=>composeExtended(data,cv,'es','general',['fake-id']));
 console.log('CV format dispatch: standard PDF compatibility, complete CV inventory and CVA review draft passed.');
@@ -153,3 +153,7 @@ console.log('Curriculum-versus-practical PCR and chromatography checks passed.')
   const pdf=generate(data,cv,m);assert(checkCVPDF(data,m.inventoryIds,lang,pdf,'classic').valid,lang+' '+route);
  }
  console.log('27 editorial CV presets: profile, evidence highlights, placement narratives and PDF extraction checked.');
+
+const publicModels=read('cv-public-models.json');assert.equal(Object.keys(publicModels).length,9);
+for(const [route,locales] of Object.entries(publicModels))for(const lang of ['es','en','de']){const m=composePreset(data,cv,lang,route),file=locales[lang].filename;assert.equal(cvFormatFilename(m),file);assert.equal(readFileSync(new URL('../assets/documents/'+lang+'/'+file,import.meta.url),'ascii'),generate(data,cv,m));}
+console.log('All 27 named public CVs match their editorial generator.');

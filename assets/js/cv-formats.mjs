@@ -14,4 +14,12 @@ export function getCVFormat(id=DEFAULT_CV_FORMAT){const f=Object.hasOwn(formats,
 export function formatDescription(id,lang,copy){const f=getCVFormat(id);return f.description?.[lang]??copy.format;}
 export function formatQRNote(id,lang,copy){const f=getCVFormat(id);return f.qrNote?.[lang]??copy.qrNote;}
 export function renderCVFormat(data,cv,model,id=DEFAULT_CV_FORMAT){return getCVFormat(id).render(data,cv,model);}
-export function cvFormatFilename(model,id=DEFAULT_CV_FORMAT){const f=getCVFormat(id);return 'JMC-CV-'+(id==='abbreviated'?'es':model.lang)+'-'+(model.route||model.role)+f.suffix+'.pdf';}
+const filenameSlugs={"es":{"general":"Perfil-General","clinical":"Diagnostico-Clinico","research":"Investigacion-Biomedica","pharma":"Microbiologia-y-Calidad","analytical":"Quimica-Analitica","food":"Industria-Alimentaria","environment":"Medioambiente-y-Biomasa","quality":"Calidad-y-Metrologia","school":"Apoyo-Ensenanza-Cientifica"},"en":{"general":"General-Laboratory","clinical":"Clinical-Diagnostics","research":"Biomedical-Research","pharma":"Microbiology-and-Quality","analytical":"Analytical-Chemistry","food":"Food-Laboratories","environment":"Environment-and-Biomass","quality":"Quality-and-Metrology","school":"Science-Education-Support"},"de":{"general":"Labor-Allgemein","clinical":"Klinische-Diagnostik","research":"Biomedizinische-Forschung","pharma":"Mikrobiologie-und-Qualitaet","analytical":"Analytische-Chemie","food":"Lebensmittellabore","environment":"Umwelt-und-Biomasse","quality":"Qualitaet-und-Messtechnik","school":"Naturwissenschaftlicher-Unterricht"}};
+export function cvFormatFilename(model,id=DEFAULT_CV_FORMAT){
+ getCVFormat(id);
+ if(id==='abbreviated')return 'Jhon-M-Cuenca_CVA_AEI-2026_Borrador_ES.pdf';
+ const lang=model.lang,route=model.route||model.role,slug=filenameSlugs[lang]?.[route];
+ if(!slug)throw Error('Unknown CV filename profile');
+ const suffix=id==='extended'?({es:'_Completo',en:'_Complete',de:'_Vollstaendig'})[lang]:'';
+ return 'Jhon-M-Cuenca_CV_'+slug+suffix+'_'+lang.toUpperCase()+'.pdf';
+}
