@@ -68,3 +68,10 @@ assert.throws(()=>renderCVADraft(data,cv,{...cvaModel,cva:{c1:Array(10).fill('Co
 const cvaDraft=buildCVA(data,cv,cvaModel,{email:'test@example.invalid',c3:'Proyecto de prueba; datos ficticios'});
 assert.equal(cvaDraft.a.email,'test@example.invalid');assert.equal(cvaDraft.contributions.c3.length,1);assert(cvaDraft.summary.includes('PBMC'));assert(cvaDraft.summary.includes('Prácticas de laboratorio'));
 console.log('CVA structure, private-field defaults, limits, and draft pagination checked.');
+
+// Documented catalogue additions must match multilingual vacancy terminology.
+for(const s of data.skills.filter(x=>x.review&&x.aliases?.length))for(const alias of s.aliases){assert(has(analyse(data,alias+' required.'),s.id),s.id+' alias '+alias);}
+assert(!has(analyse(data,'Pycnometry is not required.'),'density-pycnometry'));
+assert.equal(data.skills.find(s=>s.id==='density-pycnometry').locales.es.level,'Práctica académica');
+assert.equal(data.skills.find(s=>s.id==='research-centrifugation').locales.es.level,'Prácticas de laboratorio');
+console.log('Document audit terminology and evidence-level tests passed.');

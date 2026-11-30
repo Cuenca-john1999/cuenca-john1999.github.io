@@ -89,7 +89,7 @@ export function analyse(data,offer){
    return rows;
  };
  for(const s of data.skills){
-   const terms=[...(aliases[s.id]||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:real time pcr|echtzeit pcr|pcr en tiempo real|qpcr)\b/.test(row.text));
+   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:real time pcr|echtzeit pcr|pcr en tiempo real|qpcr)\b/.test(row.text));
    if(!rows.length)continue;
    const best=strongest(rows);if(best.priority==='not-required'){notRequired.push({id:s.id,label:Object.fromEntries(['es','en','de'].map(l=>[l,s.locales[l].name])),priority:best.priority,passage:best.passage});continue;}
    const found=[...new Set(rows.filter(x=>x.priority!=='not-required').map(x=>x.term))];
