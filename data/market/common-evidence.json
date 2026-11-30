@@ -446,7 +446,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Cultivo celular HaCaT",
           "context": "Cultivo y muestras · La Princesa",
-          "detail": "Cultivo adherente HaCaT, técnica estéril, preparación de medios, descongelación, pases y congelación durante las prácticas.",
+          "detail": "Cultivo adherente HaCaT, técnica estéril, preparación de medios, pases y congelación durante las prácticas.",
           "link": "workbench/#entry-laprincesa",
           "order": 11
         },
@@ -455,7 +455,7 @@
           "level": "Laborpraktikum",
           "name": "HaCaT-Zellkultur",
           "context": "Zellkultur und Proben · La Princesa",
-          "detail": "Adhärente HaCaT-Kultur, sterile Technik, Medienherstellung, Auftauen, Passagieren und Einfrieren im Praktikum.",
+          "detail": "Adhärente HaCaT-Kultur, sterile Technik, Medienherstellung, Passagieren und Einfrieren im Praktikum.",
           "link": "workbench/#entry-laprincesa",
           "order": 5
         },
@@ -464,7 +464,7 @@
           "level": "Laboratory placement",
           "name": "HaCaT cell culture",
           "context": "Cell culture and samples · La Princesa",
-          "detail": "Adherent HaCaT culture, sterile technique, media preparation, thawing, passaging and freezing during the placement.",
+          "detail": "Adherent HaCaT culture, sterile technique, media preparation, passaging and freezing during the placement.",
           "link": "workbench/#entry-laprincesa",
           "order": 11
         }
@@ -472,13 +472,12 @@
       "topic": "molecular",
       "review": {
         "basis": [
-          "Carta de La Princesa: cultivo de líneas adherentes; protocolo HaCaT; alcance práctico confirmado en la trayectoria"
+          "Carta de La Princesa: cultivo de líneas adherentes; contexto de prácticas previamente confirmado. El protocolo HaCaT contiene instrucciones de descongelación, sin acreditación separada de su ejecución."
         ],
         "scope": "Prácticas de laboratorio",
         "reviewed": "2026-11-30"
       },
       "aliases": [
-        "HaCaT thawing",
         "HaCaT cryopreservation",
         "criopreservacion HaCaT",
         "HaCaT Kryokonservierung"

@@ -114,7 +114,8 @@
     "This is not a complete audit of every Drive file. Original scanned qualification and placement documents without readable text still require visual inspection.",
     "Class handouts and protocol possession are not proof of performance; no new publication, grant, clinical authorisation, animal authorisation or autonomous responsibility is inferred.",
     "All new academic skills are training evidence, not professional experience. The recommendation-supported placement additions remain placement evidence.",
-    "Confidential procedures, third-party details, grades, practice-hour totals and private identifiers are excluded."
+    "Confidential procedures, third-party details, grades, practice-hour totals and private identifiers are excluded.",
+    "A protocol instruction is not independent proof of personal execution: HaCaT thawing is not listed as a separately verified practical skill."
   ],
   "workbenchCases": [
     {
@@ -130,6 +131,7 @@
     "termAliasesChecked": 105,
     "existingVacancyRegressions": 13,
     "classicCVRenderCases": 54,
-    "scope": "Direct checks using repository modules; browser and full CI status tracked separately."
+    "scope": "Direct checks using repository modules; browser and full CI status tracked separately.",
+    "retainedTermAliases": 104
   }
 }
