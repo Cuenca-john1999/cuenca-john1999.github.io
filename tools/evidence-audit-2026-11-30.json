@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-30",
+  "baselineSkills": 81,
+  "skillsAfter": 97,
+  "newSkills": [
+    {
+      "id": "titratable-acidity",
+      "evidence": [
+        "Química Aplicada: informes QA 17 (acidez de leche) y 19 (acidez de vinagre), con series experimentales"
+      ]
+    },
+    {
+      "id": "wet-gluten",
+      "evidence": [
+        "Química Aplicada: informe QA 08 (determinación del gluten de una harina), con datos de masa"
+      ]
+    },
+    {
+      "id": "chemical-kinetics",
+      "evidence": [
+        "Química Aplicada: informe QA 15 (cinética química), tablas de tiempos y temperaturas"
+      ]
+    },
+    {
+      "id": "sample-fusion",
+      "evidence": [
+        "Muestreo y Operaciones Unitarias: informe P18 (disgregación del sulfato de bario), procedimiento, masas y conclusiones"
+      ]
+    },
+    {
+      "id": "surface-tension",
+      "evidence": [
+        "Pruebas Fisicoquímicas: informe P13, recuentos de gotas y temperaturas"
+      ]
+    },
+    {
+      "id": "density-pycnometry",
+      "evidence": [
+        "Pruebas Fisicoquímicas: informe P13, masas de picnómetro vacío y con líquidos"
+      ]
+    },
+    {
+      "id": "random-sampling",
+      "evidence": [
+        "Muestreo y Operaciones Unitarias: informe P06 (determinación del tamaño de muestra)"
+      ]
+    },
+    {
+      "id": "cooling-mixtures",
+      "evidence": [
+        "Servicios Auxiliares: informe P06 (mezclas frigoríficas), resultados y gráficos"
+      ]
+    },
+    {
+      "id": "thermal-decomposition",
+      "evidence": [
+        "Química Aplicada: informe QA 11 (reacción de descomposición térmica), datos de masa y cálculos"
+      ]
+    },
+    {
+      "id": "histological-slide-microscopy",
+      "evidence": [
+        "Técnicas Generales de Laboratorio: informe P08 (observaciones al microscopio), tabla de preparaciones y conclusiones"
+      ]
+    },
+    {
+      "id": "academic-bacterial-staining",
+      "evidence": [
+        "Técnicas Generales de Laboratorio: informe P09 (tinción y observación de bacterias al microscopio)"
+      ]
+    },
+    {
+      "id": "academic-serial-dilution",
+      "evidence": [
+        "Técnicas Generales de Laboratorio: informe P03 (disoluciones y diluciones)"
+      ]
+    },
+    {
+      "id": "research-centrifugation",
+      "evidence": [
+        "Carta de recomendación de La Princesa (julio 2025): uso de centrífugas; protocolo de cultivo como contexto"
+      ]
+    },
+    {
+      "id": "research-lab-organisation",
+      "evidence": [
+        "Carta de recomendación de La Princesa (julio 2025): gestión de materiales y familiarización con protocolos y bases científicas"
+      ]
+    },
+    {
+      "id": "automation-robotics-training",
+      "evidence": [
+        "Diploma de Automatización y Robótica con temario de robótica colaborativa (enero 2020)"
+      ]
+    },
+    {
+      "id": "laboratory-safety-organisation",
+      "evidence": [
+        "Suplemento Europass de Operaciones de Laboratorio, módulo Seguridad y Organización; informes de Química Aplicada y Servicios Auxiliares"
+      ]
+    }
+  ],
+  "updatedSkills": [
+    "gravimetry",
+    "chnos",
+    "genotyping",
+    "hacat",
+    "traceability",
+    "ammonium",
+    "sample-management"
+  ],
+  "status": "partial-documentary-audit",
+  "limits": [
+    "This is not a complete audit of every Drive file. Original scanned qualification and placement documents without readable text still require visual inspection.",
+    "Class handouts and protocol possession are not proof of performance; no new publication, grant, clinical authorisation, animal authorisation or autonomous responsibility is inferred.",
+    "All new academic skills are training evidence, not professional experience. The recommendation-supported placement additions remain placement evidence.",
+    "Confidential procedures, third-party details, grades, practice-hour totals and private identifiers are excluded."
+  ]
+}

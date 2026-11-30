@@ -156,7 +156,7 @@
           "level": "Formación reglada",
           "name": "Gestión de muestras biológicas",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Formación en gestión de muestras.",
+          "detail": "Formación reglada en identificación, recepción, documentación, conservación y gestión de muestras biológicas en la fase preanalítica.",
           "link": "#education",
           "order": 4
         },
@@ -165,7 +165,7 @@
           "level": "Berufsausbildung",
           "name": "Biologisches Probenmanagement",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Ausbildung in Probenverwaltung.",
+          "detail": "Berufsausbildung zur Identifizierung, Annahme, Dokumentation, Konservierung und Verwaltung biologischer Proben in der Präanalytik.",
           "link": "#education",
           "order": 41
         },
@@ -174,12 +174,24 @@
           "level": "Vocational qualification",
           "name": "Biological sample management",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Vocational training in biological sample handling.",
+          "detail": "Vocational training in identification, receipt, documentation, preservation and management of biological samples in the pre-analytical phase.",
           "link": "#education",
           "order": 4
         }
       },
-      "topic": "clinical"
+      "topic": "clinical",
+      "review": {
+        "basis": [
+          "Suplemento Europass de Laboratorio Clínico y Biomédico: Gestión de Muestras Biológicas"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30"
+      },
+      "aliases": [
+        "preanalitica",
+        "pre analytical",
+        "praanalytik"
+      ]
     },
     {
       "id": "cytogenetics",
@@ -350,7 +362,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Genotipado de ratones transgénicos",
           "context": "Biología molecular · La Princesa",
-          "detail": "Participación en flujos de genotipado.",
+          "detail": "Participación en genotipado de ratones transgénicos mediante purificación de ADN y flujos de análisis molecular.",
           "link": "workbench/#entry-laprincesa",
           "order": 9
         },
@@ -359,7 +371,7 @@
           "level": "Laborpraktikum",
           "name": "Genotypisierung transgener Mäuse",
           "context": "Molekularbiologie · La Princesa",
-          "detail": "Mitarbeit in Genotypisierungsabläufen.",
+          "detail": "Mitarbeit bei der Genotypisierung transgener Mäuse mit DNA-Aufreinigung und molekularbiologischen Arbeitsabläufen.",
           "link": "workbench/#entry-laprincesa",
           "order": 3
         },
@@ -368,12 +380,24 @@
           "level": "Laboratory placement",
           "name": "Transgenic mouse genotyping",
           "context": "Molecular biology · La Princesa",
-          "detail": "Participation in genotyping workflows.",
+          "detail": "Participation in transgenic-mouse genotyping involving DNA purification and molecular-analysis workflows.",
           "link": "workbench/#entry-laprincesa",
           "order": 9
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa (julio 2025)"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      },
+      "aliases": [
+        "DNA purification",
+        "purificacion de ADN",
+        "DNA Aufreinigung"
+      ]
     },
     {
       "id": "western-blot",
@@ -422,7 +446,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Cultivo celular HaCaT",
           "context": "Cultivo y muestras · La Princesa",
-          "detail": "Cultivo adherente, técnica estéril, medios, pases y congelación.",
+          "detail": "Cultivo adherente HaCaT, técnica estéril, preparación de medios, descongelación, pases y congelación durante las prácticas.",
           "link": "workbench/#entry-laprincesa",
           "order": 11
         },
@@ -431,7 +455,7 @@
           "level": "Laborpraktikum",
           "name": "HaCaT-Zellkultur",
           "context": "Zellkultur und Proben · La Princesa",
-          "detail": "Adhärente Kultur, sterile Technik, Medien, Passagieren und Einfrieren.",
+          "detail": "Adhärente HaCaT-Kultur, sterile Technik, Medienherstellung, Auftauen, Passagieren und Einfrieren im Praktikum.",
           "link": "workbench/#entry-laprincesa",
           "order": 5
         },
@@ -440,12 +464,25 @@
           "level": "Laboratory placement",
           "name": "HaCaT cell culture",
           "context": "Cell culture and samples · La Princesa",
-          "detail": "Adherent culture, sterile technique, media, passaging and freezing.",
+          "detail": "Adherent HaCaT culture, sterile technique, media preparation, thawing, passaging and freezing during the placement.",
           "link": "workbench/#entry-laprincesa",
           "order": 11
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de La Princesa: cultivo de líneas adherentes; protocolo HaCaT; alcance práctico confirmado en la trayectoria"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      },
+      "aliases": [
+        "HaCaT thawing",
+        "HaCaT cryopreservation",
+        "criopreservacion HaCaT",
+        "HaCaT Kryokonservierung"
+      ]
     },
     {
       "id": "cytokine-culture",
@@ -940,7 +977,7 @@
           "level": "Prácticas de laboratorio",
           "name": "CHNOS",
           "context": "Química analítica · Celignis",
-          "detail": "Análisis elemental de biomasa con el equipo Elementar Vario MACRO Cube.",
+          "detail": "Análisis elemental de biomasa con Elementar Vario MACRO Cube: determinación de CHNS y cálculo de oxígeno por diferencia a partir de CHNS y cenizas.",
           "link": "workbench/#entry-celignis",
           "order": 25
         },
@@ -949,7 +986,7 @@
           "level": "Laborpraktikum",
           "name": "CHNOS",
           "context": "Analytische Chemie · Celignis",
-          "detail": "Elementaranalyse von Biomasse mit dem Elementar Vario MACRO Cube.",
+          "detail": "Elementaranalyse von Biomasse mit Elementar Vario MACRO Cube: CHNS-Bestimmung und Sauerstoffberechnung aus der Differenz zu CHNS und Asche.",
           "link": "workbench/#entry-celignis",
           "order": 19
         },
@@ -958,12 +995,22 @@
           "level": "Laboratory placement",
           "name": "CHNOS",
           "context": "Analytical chemistry · Celignis",
-          "detail": "Biomass elemental analysis with the Elementar Vario MACRO Cube.",
+          "detail": "Biomass elemental analysis with Elementar Vario MACRO Cube: CHNS determination and oxygen by difference using CHNS and ash.",
           "link": "workbench/#entry-celignis",
           "order": 25
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Celignis: documento de análisis elemental y traducción de carta de recomendación"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      },
+      "aliases": [
+        "CHNS"
+      ]
     },
     {
       "id": "ash-melting",
@@ -1156,7 +1203,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Amonio",
           "context": "Química analítica · Celignis",
-          "detail": "Determinación incluida en el alcance analítico.",
+          "detail": "Determinación de amonio/amoniaco incluida en el alcance analítico; hojas de datos con diluciones y resultados expresados como NH3-N, NH3 y NH4+.",
           "link": "workbench/#entry-celignis",
           "order": 31
         },
@@ -1165,7 +1212,7 @@
           "level": "Laborpraktikum",
           "name": "Ammonium",
           "context": "Analytische Chemie · Celignis",
-          "detail": "Bestimmung im analytischen Praktikumsumfang.",
+          "detail": "Ammonium-/Ammoniakbestimmung im analytischen Tätigkeitsbereich; Datenblätter mit Verdünnungen und Angaben als NH3-N, NH3 und NH4+.",
           "link": "workbench/#entry-celignis",
           "order": 25
         },
@@ -1174,12 +1221,19 @@
           "level": "Laboratory placement",
           "name": "Ammonium",
           "context": "Analytical chemistry · Celignis",
-          "detail": "Determination within placement scope.",
+          "detail": "Ammonium/ammonia determination within the analytical scope; data sheets with dilutions and results expressed as NH3-N, NH3 and NH4+.",
           "link": "workbench/#entry-celignis",
           "order": 31
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Celignis: notas de prácticas y plantilla AMMONIA Data Sheet"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      }
     },
     {
       "id": "nir",
@@ -1386,7 +1440,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Trazabilidad y Thermal Excel",
           "context": "Calidad y documentación · Celignis",
-          "detail": "Registros, lotes, etiquetas y actualización de bases de datos.",
+          "detail": "Registros, lotes, etiquetas y actualización de bases de datos; documentación de comprobación y recuperación de fórmulas en Thermal Excel.",
           "link": "workbench/#entry-celignis",
           "order": 37
         },
@@ -1395,7 +1449,7 @@
           "level": "Laborpraktikum",
           "name": "Rückverfolgbarkeit und Thermal Excel",
           "context": "Qualität und Dokumentation · Celignis",
-          "detail": "Aufzeichnungen, Chargen, Etiketten und Datenbankaktualisierung.",
+          "detail": "Aufzeichnungen, Chargen, Etiketten und Datenbankpflege; Dokumentation der Prüfung und Wiederherstellung von Formeln in Thermal Excel.",
           "link": "workbench/#entry-celignis",
           "order": 31
         },
@@ -1404,12 +1458,19 @@
           "level": "Laboratory placement",
           "name": "Traceability and Thermal Excel",
           "context": "Quality and documentation · Celignis",
-          "detail": "Records, batches, labels and database updates.",
+          "detail": "Records, batches, labels and database updates; documentation of checks and formula recovery in Thermal Excel.",
           "link": "workbench/#entry-celignis",
           "order": 37
         }
       },
-      "topic": "quality"
+      "topic": "quality",
+      "review": {
+        "basis": [
+          "Celignis: hojas de datos térmicos y guía de resolución de incidencias Thermal Excel"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      }
     },
     {
       "id": "instrumentation",
@@ -2184,7 +2245,7 @@
           "level": "Práctica académica",
           "name": "Gravimetría",
           "context": "Química analítica · IES Virgen de la Paloma",
-          "detail": "Prácticas de gravimetría por evaporación y análisis mediante diferencias de masa, con registro de datos y cálculos.",
+          "detail": "Prácticas de gravimetría por evaporación y precipitación de níquel con dimetilglioxima, con registro de masas y cálculos; resultados sujetos a revisión.",
           "link": "#education",
           "order": 58
         },
@@ -2193,7 +2254,7 @@
           "level": "Academic practical training",
           "name": "Gravimetric analysis",
           "context": "Analytical chemistry · IES Virgen de la Paloma",
-          "detail": "Evaporation gravimetry practicals using mass differences, data recording and calculations.",
+          "detail": "Evaporation gravimetry and nickel precipitation with dimethylglyoxime in training, with mass records and calculations; results require review.",
           "link": "#education",
           "order": 58
         },
@@ -2202,12 +2263,27 @@
           "level": "Ausbildungspraktische Übung",
           "name": "Gravimetrie",
           "context": "Analytische Chemie · IES Virgen de la Paloma",
-          "detail": "Praktische Verdampfungsgravimetrie mit Massendifferenzen, Datenerfassung und Berechnungen.",
+          "detail": "Praktische Verdampfungsgravimetrie und Nickelfällung mit Dimethylglyoxim, mit Massendokumentation und Berechnungen; Ergebnisse sind prüfbedürftig.",
           "link": "#education",
           "order": 58
         }
       },
-      "topic": "instrumental"
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Operaciones de Análisis Químico: informe individual P07 (gravimetrías); contiene cálculos inconsistentes"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      },
+      "aliases": [
+        "precipitation gravimetry",
+        "gravimetria de precipitacion",
+        "fallungsgravimetrie",
+        "dimethylglyoxime",
+        "dimetilglioxima",
+        "dimethylglyoxim"
+      ]
     },
     {
       "id": "redox-complexometric-titration",
@@ -3056,6 +3132,1038 @@
           "order": 80
         }
       }
+    },
+    {
+      "id": "titratable-acidity",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Acidez titulable de alimentos",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Valoración ácido-base de leche y vinagres comerciales, estandarización de NaOH con patrón primario y cálculos de acidez en prácticas.",
+          "link": "#education",
+          "order": 81
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Titratable acidity of foods",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Acid-base titration of milk and commercial vinegars, NaOH standardisation with a primary standard and acidity calculations in training.",
+          "link": "#education",
+          "order": 81
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Titrierbare Säure in Lebensmitteln",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Säure-Base-Titration von Milch und handelsüblichen Essigen, NaOH-Einstellung mit Primärstandard und Säureberechnungen in Übungen.",
+          "link": "#education",
+          "order": 81
+        }
+      },
+      "expanded": {
+        "es": [
+          "Bureta, material volumétrico, fenolftaleína y patrón de ácido oxálico.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Burette, volumetric glassware, phenolphthalein and oxalic-acid standard.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Bürette, Volumenmessgeräte, Phenolphthalein und Oxalsäurestandard.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "acidez de leche",
+        "acidez del vinagre",
+        "titratable acidity",
+        "acidity titration",
+        "milk acidity",
+        "vinegar acidity",
+        "titrierbare saure",
+        "sauregrad von milch"
+      ],
+      "review": {
+        "basis": [
+          "Química Aplicada: informes QA 17 (acidez de leche) y 19 (acidez de vinagre), con series experimentales"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "wet-gluten",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Determinación de gluten húmedo",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Determinación gravimétrica de gluten húmedo en harina de trigo y ensayo cualitativo de almidón con yodo, con registros de la práctica.",
+          "link": "#education",
+          "order": 82
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Wet gluten determination",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Gravimetric wet gluten determination in wheat flour and qualitative iodine starch test, with practical records.",
+          "link": "#education",
+          "order": 82
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Feuchtkleberbestimmung",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Gravimetrische Feuchtkleberbestimmung in Weizenmehl und qualitativer Iod-Stärkenachweis mit Versuchsdokumentation.",
+          "link": "#education",
+          "order": 82
+        }
+      },
+      "expanded": {
+        "es": [
+          "Harina, pesaje, disolución salina y ensayo con yodo.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Flour, weighing, saline solution and iodine test.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Mehl, Wägung, Salzlösung und Iodprobe.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "gluten determination",
+        "gluten testing",
+        "determinacion de gluten",
+        "feuchtkleber",
+        "glutenanalyse"
+      ],
+      "review": {
+        "basis": [
+          "Química Aplicada: informe QA 08 (determinación del gluten de una harina), con datos de masa"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "chemical-kinetics",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Cinética química experimental",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Ensayos de tiempo de reacción frente a concentración y temperatura; registro, representación y comparación de datos experimentales.",
+          "link": "#education",
+          "order": 83
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Experimental chemical kinetics",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Reaction-time experiments at different concentrations and temperatures; recording, plotting and comparing experimental data.",
+          "link": "#education",
+          "order": 83
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Experimentelle Reaktionskinetik",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Reaktionszeitversuche bei verschiedenen Konzentrationen und Temperaturen; Erfassung, Darstellung und Vergleich von Versuchsdaten.",
+          "link": "#education",
+          "order": 83
+        }
+      },
+      "expanded": {
+        "es": [
+          "Disoluciones, cronometraje y registro de temperatura.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Solutions, timing and temperature recording.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Lösungen, Zeitmessung und Temperaturerfassung.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "cinetica quimica",
+        "chemical kinetics",
+        "reaktionskinetik"
+      ],
+      "review": {
+        "basis": [
+          "Química Aplicada: informe QA 15 (cinética química), tablas de tiempos y temperaturas"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "sample-fusion",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Disgregación de muestras por fusión",
+          "context": "Operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Práctica de disgregación de sulfato de bario por fusión alcalina en mufla, tratamiento posterior de la muestra y registro de masas.",
+          "link": "#education",
+          "order": 84
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Sample decomposition by fusion",
+          "context": "Laboratory unit operations · IES Virgen de la Paloma",
+          "detail": "Training in alkaline fusion of barium sulfate in a muffle furnace, subsequent sample treatment and mass recording.",
+          "link": "#education",
+          "order": 84
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Probenaufschluss durch Schmelzen",
+          "context": "Grundoperationen im Labor · IES Virgen de la Paloma",
+          "detail": "Übung zum alkalischen Schmelzaufschluss von Bariumsulfat im Muffelofen mit weiterer Probenbehandlung und Massenerfassung.",
+          "link": "#education",
+          "order": 84
+        }
+      },
+      "expanded": {
+        "es": [
+          "Crisol, horno de mufla, balanza y separación de sólidos.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Crucible, muffle furnace, balance and solid separation.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Tiegel, Muffelofen, Waage und Feststofftrennung.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "disgregacion de muestras",
+        "disgregacion por fusion",
+        "alkaline fusion",
+        "sample fusion",
+        "schmelzaufschluss"
+      ],
+      "review": {
+        "basis": [
+          "Muestreo y Operaciones Unitarias: informe P18 (disgregación del sulfato de bario), procedimiento, masas y conclusiones"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "surface-tension",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Tensión superficial por estalagmometría",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Medición comparativa por recuento de gotas, con registro de temperatura y comparación de disoluciones en práctica fisicoquímica.",
+          "link": "#education",
+          "order": 85
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Surface tension by stalagmometry",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Comparative drop-count measurement with temperature records and comparison of solutions in a physicochemical practical.",
+          "link": "#education",
+          "order": 85
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Oberflächenspannung mittels Stalagmometrie",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Vergleichende Tropfenzahlmessung mit Temperaturerfassung und Vergleich von Lösungen in einer physikalisch-chemischen Übung.",
+          "link": "#education",
+          "order": 85
+        }
+      },
+      "expanded": {
+        "es": [
+          "Estalagmómetro, soporte y registro de gotas.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Stalagmometer, stand and drop-count records.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Stalagmometer, Stativ und Tropfenzahlerfassung.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "tension superficial",
+        "surface tension",
+        "stalagmometry",
+        "estalagmometria",
+        "oberflachenspannung",
+        "stalagmometrie"
+      ],
+      "review": {
+        "basis": [
+          "Pruebas Fisicoquímicas: informe P13, recuentos de gotas y temperaturas"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "density-pycnometry",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Densidad por picnometría",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Pesadas con picnómetro y comparación de masas de líquidos a temperatura registrada como parte de una práctica fisicoquímica.",
+          "link": "#education",
+          "order": 86
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Density by pycnometry",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Pycnometer weighings and comparison of liquid masses at recorded temperature in a physicochemical practical.",
+          "link": "#education",
+          "order": 86
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Dichtebestimmung mittels Pyknometrie",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Pyknometerwägungen und Vergleich von Flüssigkeitsmassen bei dokumentierter Temperatur in einer physikalisch-chemischen Übung.",
+          "link": "#education",
+          "order": 86
+        }
+      },
+      "expanded": {
+        "es": [
+          "Picnómetro, balanza y registro de temperatura.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Pycnometer, balance and temperature records.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Pyknometer, Waage und Temperaturerfassung.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "pycnometer",
+        "picnometro",
+        "pycnometry",
+        "picnometria",
+        "pyknometer",
+        "pyknometrie"
+      ],
+      "review": {
+        "basis": [
+          "Pruebas Fisicoquímicas: informe P13, masas de picnómetro vacío y con líquidos"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "random-sampling",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Muestreo aleatorio y tamaño de muestra",
+          "context": "Operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Muestreo aleatorio simple con tamaños de muestra diferentes y cálculo de proporciones y errores en una población modelo.",
+          "link": "#education",
+          "order": 87
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Random sampling and sample size",
+          "context": "Laboratory unit operations · IES Virgen de la Paloma",
+          "detail": "Simple random sampling at different sample sizes with proportion and error calculations in a model population.",
+          "link": "#education",
+          "order": 87
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Zufallsstichproben und Stichprobengröße",
+          "context": "Grundoperationen im Labor · IES Virgen de la Paloma",
+          "detail": "Einfache Zufallsstichproben verschiedener Größe mit Anteils- und Fehlerberechnungen an einer Modellpopulation.",
+          "link": "#education",
+          "order": 87
+        }
+      },
+      "expanded": {
+        "es": [
+          "Población modelo, selección al azar, recuentos y tablas de error.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Model population, random selection, counts and error tables.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Modellpopulation, Zufallsauswahl, Zählungen und Fehlertabellen.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "sample size",
+        "random sampling",
+        "muestreo aleatorio",
+        "tamano de muestra",
+        "zufallsstichprobe",
+        "stichprobengrosse"
+      ],
+      "review": {
+        "basis": [
+          "Muestreo y Operaciones Unitarias: informe P06 (determinación del tamaño de muestra)"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "cooling-mixtures",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Mezclas frigoríficas y control térmico",
+          "context": "Operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Preparación de mezclas frigoríficas, registro de temperaturas, representación de datos y cálculos térmicos en una práctica de servicios auxiliares.",
+          "link": "#education",
+          "order": 88
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Cooling mixtures and temperature monitoring",
+          "context": "Laboratory unit operations · IES Virgen de la Paloma",
+          "detail": "Preparation of cooling mixtures, temperature records, plots and thermal calculations in laboratory auxiliary-services training.",
+          "link": "#education",
+          "order": 88
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Kältemischungen und Temperaturüberwachung",
+          "context": "Grundoperationen im Labor · IES Virgen de la Paloma",
+          "detail": "Herstellung von Kältemischungen, Temperaturerfassung, Datendarstellung und Wärmeberechnungen in einer Laborübung.",
+          "link": "#education",
+          "order": 88
+        }
+      },
+      "expanded": {
+        "es": [
+          "Mezclas refrigerantes, termómetro y registro de temperaturas.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Cooling mixtures, thermometer and temperature records.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Kältemischungen, Thermometer und Temperaturdokumentation.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "mezclas frigorificas",
+        "cooling mixtures",
+        "kaltemischungen"
+      ],
+      "review": {
+        "basis": [
+          "Servicios Auxiliares: informe P06 (mezclas frigoríficas), resultados y gráficos"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "thermal-decomposition",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Descomposición térmica y estequiometría",
+          "context": "Operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Práctica de descomposición térmica de bicarbonato, pesaje de reactivo y producto, y cálculo de relaciones molares.",
+          "link": "#education",
+          "order": 89
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Thermal decomposition and stoichiometry",
+          "context": "Laboratory unit operations · IES Virgen de la Paloma",
+          "detail": "Training in bicarbonate thermal decomposition, reactant and product weighing, and molar-ratio calculations.",
+          "link": "#education",
+          "order": 89
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Thermische Zersetzung und Stöchiometrie",
+          "context": "Grundoperationen im Labor · IES Virgen de la Paloma",
+          "detail": "Übung zur thermischen Zersetzung von Hydrogencarbonat, Wägung von Edukt und Produkt sowie Berechnung von Stoffmengenverhältnissen.",
+          "link": "#education",
+          "order": 89
+        }
+      },
+      "expanded": {
+        "es": [
+          "Balanza, tubos de ensayo y calentamiento de la muestra.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Balance, test tubes and sample heating.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Waage, Reagenzgläser und Probenerwärmung.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "thermal decomposition",
+        "descomposicion termica",
+        "thermische zersetzung"
+      ],
+      "review": {
+        "basis": [
+          "Química Aplicada: informe QA 11 (reacción de descomposición térmica), datos de masa y cálculos"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "histological-slide-microscopy",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Práctica académica",
+          "name": "Observación de preparaciones histológicas",
+          "context": "Técnicas generales de laboratorio · CEAC FP Oficial",
+          "detail": "Observación académica de preparaciones histológicas humanas patológicas y no patológicas mediante microscopía óptica, con registro de observaciones.",
+          "link": "#education",
+          "order": 90
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Academic practical training",
+          "name": "Histological slide observation",
+          "context": "General laboratory techniques · CEAC FP Oficial",
+          "detail": "Academic bright-field observation of prepared human pathological and non-pathological histology slides, with observation records.",
+          "link": "#education",
+          "order": 90
+        },
+        "de": {
+          "area": "klinisch",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Mikroskopie histologischer Präparate",
+          "context": "Allgemeine Labortechniken · CEAC FP Oficial",
+          "detail": "Ausbildungspraktische lichtmikroskopische Beobachtung humaner pathologischer und nichtpathologischer histologischer Präparate mit Dokumentation.",
+          "link": "#education",
+          "order": 90
+        }
+      },
+      "expanded": {
+        "es": [
+          "Portaobjetos preparados y microscopía óptica; el informe incluye microscopio con cámara digital.",
+          "Observación de preparaciones docentes; no acredita corte histológico, procesamiento de biopsias ni diagnóstico clínico."
+        ],
+        "en": [
+          "Prepared slides and optical microscopy; the report includes a microscope with digital camera.",
+          "Observation of teaching slides; not histological sectioning, biopsy processing or clinical diagnosis."
+        ],
+        "de": [
+          "Fertigpräparate und Lichtmikroskopie; der Bericht umfasst ein Mikroskop mit Digitalkamera.",
+          "Beobachtung von Lehrpräparaten; kein Nachweis für histologisches Schneiden, Biopsieaufarbeitung oder klinische Diagnostik."
+        ]
+      },
+      "aliases": [
+        "histological slides",
+        "histological slide microscopy",
+        "preparaciones histologicas",
+        "histologische praparate",
+        "histological slide observation"
+      ],
+      "review": {
+        "basis": [
+          "Técnicas Generales de Laboratorio: informe P08 (observaciones al microscopio), tabla de preparaciones y conclusiones"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "academic-bacterial-staining",
+      "area": "clinical",
+      "topic": "micro",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Práctica académica",
+          "name": "Tinción simple y morfología bacteriana",
+          "context": "Microbiología · CEAC FP Oficial",
+          "detail": "Tinción simple con azul de metileno de una muestra de yogur y observación óptica de morfologías bacterianas en prácticas.",
+          "link": "#education",
+          "order": 91
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Academic practical training",
+          "name": "Simple staining and bacterial morphology",
+          "context": "Microbiology · CEAC FP Oficial",
+          "detail": "Simple methylene-blue staining of a yoghurt sample and optical observation of bacterial morphology in training.",
+          "link": "#education",
+          "order": 91
+        },
+        "de": {
+          "area": "klinisch",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Einfachfärbung und Bakterienmorphologie",
+          "context": "Mikrobiologie · CEAC FP Oficial",
+          "detail": "Einfache Methylenblaufärbung einer Joghurtprobe und lichtmikroskopische Beobachtung von Bakterienformen in einer Übung.",
+          "link": "#education",
+          "order": 91
+        }
+      },
+      "expanded": {
+        "es": [
+          "Preparación de frotis, fijación, tinción simple y microscopía con inmersión.",
+          "Práctica docente de observación morfológica; no confirma identificación de especies ni diagnóstico."
+        ],
+        "en": [
+          "Smear preparation, fixation, simple staining and immersion microscopy.",
+          "Teaching exercise in morphology; does not establish species identification or diagnosis."
+        ],
+        "de": [
+          "Ausstrich, Fixierung, Einfachfärbung und Immersionsmikroskopie.",
+          "Morphologische Lehrübung; kein Nachweis einer Speziesidentifizierung oder Diagnose."
+        ]
+      },
+      "aliases": [
+        "methylene blue staining",
+        "tincion azul de metileno",
+        "methylenblaufarbung",
+        "simple staining",
+        "tincion simple",
+        "einfachfarbung"
+      ],
+      "review": {
+        "basis": [
+          "Técnicas Generales de Laboratorio: informe P09 (tinción y observación de bacterias al microscopio)"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "academic-serial-dilution",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Disoluciones y diluciones seriadas",
+          "context": "Química analítica · CEAC FP Oficial",
+          "detail": "Preparación académica de disoluciones de sólidos y líquidos y diluciones seriadas, con cálculos de concentración y factor de dilución.",
+          "link": "#education",
+          "order": 92
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Solutions and serial dilutions",
+          "context": "Analytical chemistry · CEAC FP Oficial",
+          "detail": "Academic preparation of solutions from solids and liquids and serial dilutions, with concentration and dilution-factor calculations.",
+          "link": "#education",
+          "order": 92
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Lösungen und serielle Verdünnungen",
+          "context": "Analytische Chemie · CEAC FP Oficial",
+          "detail": "Ausbildungspraktische Herstellung von Lösungen aus Feststoffen und Flüssigkeiten sowie Verdünnungsreihen mit Konzentrations- und Verdünnungsberechnungen.",
+          "link": "#education",
+          "order": 92
+        }
+      },
+      "expanded": {
+        "es": [
+          "Balanzas, material volumétrico y cálculos de concentración.",
+          "Informe académico con datos experimentales; no acredita experiencia profesional ni validación de métodos."
+        ],
+        "en": [
+          "Balances, volumetric glassware and concentration calculations.",
+          "Academic report with experimental records; not professional experience or method validation."
+        ],
+        "de": [
+          "Waagen, Volumenmessgeräte und Konzentrationsberechnungen.",
+          "Ausbildungsbericht mit Versuchsdaten; kein Nachweis beruflicher Erfahrung oder Methodenvalidierung."
+        ]
+      },
+      "aliases": [
+        "serial dilution",
+        "serial dilutions",
+        "diluciones seriadas",
+        "verdunnungsreihe",
+        "verdunnungsreihen"
+      ],
+      "review": {
+        "basis": [
+          "Técnicas Generales de Laboratorio: informe P03 (disoluciones y diluciones)"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "research-centrifugation",
+      "area": "research",
+      "topic": "molecular",
+      "source": "La Princesa",
+      "link": "workbench/#entry-laprincesa",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Prácticas de laboratorio",
+          "name": "Centrifugación de muestras biológicas",
+          "context": "Cultivo y muestras · La Princesa",
+          "detail": "Uso de centrífugas en los flujos de preparación y procesamiento de muestras biológicas durante las prácticas de inmunología.",
+          "link": "workbench/#entry-laprincesa",
+          "order": 93
+        },
+        "en": {
+          "area": "research",
+          "level": "Laboratory placement",
+          "name": "Centrifugation of biological samples",
+          "context": "Cell culture and samples · La Princesa",
+          "detail": "Use of centrifuges in biological sample preparation and processing workflows during the immunology placement.",
+          "link": "workbench/#entry-laprincesa",
+          "order": 93
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Laborpraktikum",
+          "name": "Zentrifugation biologischer Proben",
+          "context": "Zellkultur und Proben · La Princesa",
+          "detail": "Einsatz von Zentrifugen bei der Vorbereitung und Aufarbeitung biologischer Proben im Immunologiepraktikum.",
+          "link": "workbench/#entry-laprincesa",
+          "order": 93
+        }
+      },
+      "expanded": {
+        "es": [
+          "Centrifugación en flujos de procesamiento de muestras y cultivo.",
+          "La referencia acredita participación durante las prácticas, no autonomía ni habilitación clínica."
+        ],
+        "en": [
+          "Centrifugation in sample-processing and culture workflows.",
+          "Reference supports participation during the placement, not independent practice or clinical authorisation."
+        ],
+        "de": [
+          "Zentrifugation bei Probenaufarbeitung und Zellkultur.",
+          "Die Referenz belegt Mitarbeit im Praktikum, keine selbstständige Tätigkeit oder klinische Zulassung."
+        ]
+      },
+      "aliases": [
+        "centrifugation",
+        "centrifuge",
+        "centrifugacion",
+        "centrifuga",
+        "zentrifugation",
+        "zentrifuge"
+      ],
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa (julio 2025): uso de centrífugas; protocolo de cultivo como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "research-lab-organisation",
+      "area": "research",
+      "topic": "quality",
+      "source": "La Princesa",
+      "link": "workbench/#entry-laprincesa",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Prácticas de laboratorio",
+          "name": "Gestión de material e inventario de investigación",
+          "context": "Calidad y organización · La Princesa",
+          "detail": "Participación en gestión de material, esterilización, pedidos, almacenamiento de muestras e inventarios durante las prácticas.",
+          "link": "workbench/#entry-laprincesa",
+          "order": 94
+        },
+        "en": {
+          "area": "research",
+          "level": "Laboratory placement",
+          "name": "Research laboratory materials and inventory",
+          "context": "Quality and organisation · La Princesa",
+          "detail": "Participation in laboratory material management, sterilisation, orders, sample storage and inventory during the placement.",
+          "link": "workbench/#entry-laprincesa",
+          "order": 94
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Laborpraktikum",
+          "name": "Material- und Bestandsverwaltung im Forschungslabor",
+          "context": "Qualität und Organisation · La Princesa",
+          "detail": "Mitarbeit bei Materialverwaltung, Sterilisation, Bestellungen, Probenlagerung und Inventar im Praktikum.",
+          "link": "workbench/#entry-laprincesa",
+          "order": 94
+        }
+      },
+      "expanded": {
+        "es": [
+          "Organización de materiales, pedidos, almacenamiento y registros de inventario.",
+          "La referencia acredita participación durante las prácticas, no autonomía ni habilitación clínica."
+        ],
+        "en": [
+          "Materials organisation, orders, storage and inventory records.",
+          "Reference supports participation during the placement, not independent practice or clinical authorisation."
+        ],
+        "de": [
+          "Materialorganisation, Bestellungen, Lagerung und Bestandsdokumentation.",
+          "Die Referenz belegt Mitarbeit im Praktikum, keine selbstständige Tätigkeit oder klinische Zulassung."
+        ]
+      },
+      "aliases": [
+        "research laboratory inventory",
+        "laboratory materials management",
+        "gestion de material de laboratorio",
+        "bestandsverwaltung im labor",
+        "probenlagerung"
+      ],
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa (julio 2025): gestión de materiales y familiarización con protocolos y bases científicas"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "automation-robotics-training",
+      "area": "analytical",
+      "topic": "training",
+      "source": "Instituto Tecnológico MasterD",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación complementaria",
+          "name": "Fundamentos de automatización y robótica",
+          "context": "Formación complementaria · Instituto Tecnológico MasterD",
+          "detail": "Formación complementaria certificada en autómatas programables, comunicaciones industriales, SCADA y robótica colaborativa, incluido PolyScope.",
+          "link": "#education",
+          "order": 95
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Additional training course",
+          "name": "Automation and robotics fundamentals",
+          "context": "Additional training · Instituto Tecnológico MasterD",
+          "detail": "Certified additional training in programmable controllers, industrial communications, SCADA and collaborative robotics, including PolyScope.",
+          "link": "#education",
+          "order": 95
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Weiterbildungskurs",
+          "name": "Grundlagen der Automatisierung und Robotik",
+          "context": "Zusatzqualifikationen · Instituto Tecnológico MasterD",
+          "detail": "Zertifizierte Weiterbildung zu speicherprogrammierbaren Steuerungen, industrieller Kommunikation, SCADA und kollaborativer Robotik einschließlich PolyScope.",
+          "link": "#education",
+          "order": 95
+        }
+      },
+      "expanded": {
+        "es": [
+          "Contenidos del diploma: S7-1200/S7-1500, redes industriales, SCADA, sensores y robótica colaborativa.",
+          "Curso complementario; no acredita experiencia profesional en automatización industrial, programación de PLC o validación de sistemas automatizados."
+        ],
+        "en": [
+          "Diploma syllabus: S7-1200/S7-1500, industrial networks, SCADA, sensors and collaborative robotics.",
+          "Additional training course; not evidence of professional industrial automation, PLC programming or automated-system validation."
+        ],
+        "de": [
+          "Diplominhalte: S7-1200/S7-1500, industrielle Netzwerke, SCADA, Sensoren und kollaborative Robotik.",
+          "Weiterbildung; kein Nachweis beruflicher Industrieautomatisierung, SPS-Programmierung oder Validierung automatisierter Systeme."
+        ]
+      },
+      "aliases": [
+        "PLC",
+        "SCADA",
+        "automatas programables",
+        "automatizacion industrial",
+        "industrial automation",
+        "kollaborative robotik",
+        "SPS",
+        "programmable logic controller",
+        "robotica colaborativa",
+        "PolyScope"
+      ],
+      "review": {
+        "basis": [
+          "Diploma de Automatización y Robótica con temario de robótica colaborativa (enero 2020)"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "laboratory-safety-organisation",
+      "area": "analytical",
+      "topic": "quality",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Seguridad química y gestión de residuos",
+          "context": "Calidad y organización · IES Virgen de la Paloma",
+          "detail": "Formación reglada en seguridad y organización del laboratorio, clasificación de peligros, documentación de reactivos y gestión de residuos.",
+          "link": "#education",
+          "order": 96
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Chemical safety and laboratory waste management",
+          "context": "Quality and organisation · IES Virgen de la Paloma",
+          "detail": "Vocational training in laboratory safety and organisation, hazard classification, reagent documentation and waste management.",
+          "link": "#education",
+          "order": 96
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Chemikaliensicherheit und Laborabfallmanagement",
+          "context": "Qualität und Organisation · IES Virgen de la Paloma",
+          "detail": "Berufsausbildung zu Laborsicherheit und -organisation, Gefahrstoffkennzeichnung, Reagenziendokumentation und Abfallmanagement.",
+          "link": "#education",
+          "order": 96
+        }
+      },
+      "expanded": {
+        "es": [
+          "Documentación de riesgos, frases H/P y segregación de residuos en informes docentes.",
+          "Formación reglada y aplicación académica; no acredita una habilitación específica como responsable de seguridad."
+        ],
+        "en": [
+          "Hazard documentation, H/P statements and waste segregation in teaching reports.",
+          "Vocational training and academic application; not a specific safety-officer qualification."
+        ],
+        "de": [
+          "Gefahrstoffdokumentation, H-/P-Sätze und Abfalltrennung in Ausbildungsberichten.",
+          "Berufsausbildung und Anwendung in Lehrübungen; kein Nachweis einer besonderen Beauftragung als Sicherheitsfachkraft."
+        ]
+      },
+      "aliases": [
+        "chemical safety",
+        "laboratory waste management",
+        "seguridad quimica",
+        "gestion de residuos",
+        "gefahrstoffkennzeichnung",
+        "laborabfallmanagement"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass de Operaciones de Laboratorio, módulo Seguridad y Organización; informes de Química Aplicada y Servicios Auxiliares"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30"
+      }
     }
   ],
   "topics": {
@@ -3120,7 +4228,10 @@
         "immunodiagnostics",
         "urinalysis",
         "capillary-blood-smear",
-        "buccal-cytology"
+        "buccal-cytology",
+        "histological-slide-microscopy",
+        "academic-bacterial-staining",
+        "academic-serial-dilution"
       ]
     },
     "research": {
@@ -3143,7 +4254,9 @@
         "elisa",
         "ihc",
         "if",
-        "animal-functions"
+        "animal-functions",
+        "research-centrifugation",
+        "research-lab-organisation"
       ]
     },
     "pharma": {
@@ -3180,7 +4293,10 @@
         "carbohydrate-testing",
         "refractometry",
         "ir-spectroscopy",
-        "bradford-protein"
+        "bradford-protein",
+        "titratable-acidity",
+        "wet-gluten",
+        "academic-bacterial-staining"
       ]
     },
     "analytical": {
@@ -3201,7 +4317,17 @@
         "solutions",
         "gravimetry",
         "ph-measurement",
-        "analytical-weighing"
+        "analytical-weighing",
+        "titratable-acidity",
+        "chemical-kinetics",
+        "sample-fusion",
+        "surface-tension",
+        "density-pycnometry",
+        "random-sampling",
+        "cooling-mixtures",
+        "thermal-decomposition",
+        "academic-serial-dilution",
+        "laboratory-safety-organisation"
       ]
     },
     "environment": {
@@ -3224,7 +4350,9 @@
         "bmp",
         "fos-tac",
         "cod",
-        "ammonium"
+        "ammonium",
+        "sample-fusion",
+        "random-sampling"
       ]
     },
     "quality": {
@@ -3246,7 +4374,13 @@
         "volumetric-measurement",
         "analytical-weighing",
         "academic-sops",
-        "emergency-equipment"
+        "emergency-equipment",
+        "density-pycnometry",
+        "random-sampling",
+        "academic-serial-dilution",
+        "research-lab-organisation",
+        "automation-robotics-training",
+        "laboratory-safety-organisation"
       ]
     }
   },
