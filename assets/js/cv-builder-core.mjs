@@ -1,4 +1,4 @@
-import {buildDossiers} from './cv-pdf-engine.mjs?v=45aad0b64378';
+import {buildDossiers} from './cv-pdf-engine.mjs?v=49fc7bd339bd';
 import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=a9cb3dd9bc74';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.
@@ -150,9 +150,9 @@ de:{intro:"Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen.",f
 // Use localized, catalogue-backed names only; describe practice and theory separately.
 function tailoredProfile(lang,skills,intro){
  const copy=({
- es:{placement:'Prácticas en',academic:'Práctica académica en',supervised:'Curso con prácticas supervisadas en',theory:'Formación reglada en',complement:'Formación complementaria en'},
- en:{placement:'Laboratory placements in',academic:'Academic practical training in',supervised:'Supervised course practice in',theory:'Vocational training in',complement:'Additional training in'},
- de:{placement:'Laborpraktika in',academic:'Praktische Ausbildung in',supervised:'Betreute Kurspraktika in',theory:'Berufsausbildung in',complement:'Zusatzqualifikation in'}
+ es:{placement:'Prácticas en',academic:'Práctica académica en',supervised:'Formación práctica complementaria en',theory:'Formación reglada en',complement:'Formación complementaria en'},
+ en:{placement:'Laboratory placements in',academic:'Academic practical training in',supervised:'Additional practical training in',theory:'Vocational training in',complement:'Additional training in'},
+ de:{placement:'Laborpraktika in',academic:'Praktische Ausbildung in',supervised:'Ergänzende praktische Ausbildung in',theory:'Berufsausbildung in',complement:'Zusatzqualifikation in'}
  })[lang];
  const kinds={'Prácticas de laboratorio':'placement','Práctica académica':'academic','Curso con prácticas supervisadas':'supervised','Formación reglada':'theory','Formación complementaria':'complement'};
  const groups=new Map();
@@ -167,6 +167,7 @@ function tailoredProfile(lang,skills,intro){
  }
  return profile;
 }
+const cvLevel=(s,lang)=>s.locales.es.level==='Curso con prácticas supervisadas'?({es:'Formación práctica complementaria',en:'Additional practical training',de:'Ergänzende praktische Ausbildung'})[lang]:s.locales[lang].level;
 export function compose(data,cv,lang,route,ids,contact=''){
  if(!['es','en','de'].includes(lang))throw Error('Invalid language');
  ids=selectIds(data,ids);
@@ -176,11 +177,11 @@ export function compose(data,cv,lang,route,ids,contact=''){
  const placed=['La Princesa','Celignis'].map(src=>skills.filter(s=>s.source===src));
  const academic=skills.filter(s=>!['La Princesa','Celignis'].includes(s.source));
  // Compact source-labelled claims avoid turning curriculum topics into hands-on experience.
- const group=(items,compact=false,placement=false)=>{const groups=new Map();for(const s of items){const v=s.locales[lang],key=v.level+' | '+s.source;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(v);}
+ const group=(items,compact=false,placement=false)=>{const groups=new Map();for(const s of items){const v=s.locales[lang],key=cvLevel(s,lang)+' | '+s.source;if(!groups.has(key))groups.set(key,[]);groups.get(key).push({...v,detail:weakerScope(s)?'':v.detail});}
  return [...groups].flatMap(([k,v],index)=>{
    // Give the first selected method in each source/level a full, audited description.
    const first=v[0],d=first.detail;
-   if(!compact&&index===0&&d&&d.length<=360)return [(placement?'':k+': ')+first.name+': '+d,...(v.length>1?[v.slice(1).map(x=>x.name).join('; ')+'.']:[])];
+   if(!compact&&index===0&&d&&d.length<=360&&!/no acredit|no implica|no equivale|no constituye|no autoriza|sin atribuir|sin acreditar|supervisad|no verificado|pendiente|not accredited|not authori[sz]|does not|not imply|not equivalent|not confirmed|not verified|without claiming|supervised|pending|keine |nicht |ohne |beaufsichtigt|betreut|ausstehend/i.test(d))return [(placement?'':k+': ')+first.name+': '+d,...(v.length>1?[v.slice(1).map(x=>x.name).join('; ')+'.']:[])];
    return [(placement?'':k+': ')+v.map(x=>x.name).join('; ')+'.'];
  });};
  const placement=placed.map((arr,i)=>arr.length?group(arr,false,true):[m.fallback[i]]);
@@ -217,9 +218,9 @@ const editorial={
    "Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen in Gesundheit und Chemie. Laborpraktikum in Immunologie und Molekularbiologie bei La Princesa sowie Erasmus+-Praktikum in der Biomasseanalytik bei Celignis. Ausbildung in klinischer Diagnostik, Mikrobiologie und instrumenteller Analytik als Grundlage für Probenvorbereitung, experimentelle Arbeit und analytische Qualität."
   ],
   "clinical": [
-   "Técnico Superior en Laboratorio Clínico y Biomédico, con formación en hematología, bioquímica clínica, microbiología e inmunodiagnóstico. Prácticas académicas de frotis sanguíneo, análisis de orina y observación microscópica. En La Princesa participé en el procesamiento de muestras humanas y técnicas inmunológicas y moleculares en un entorno de investigación, no de validación diagnóstica.",
-   "Laboratory technician with a Spanish higher vocational qualification in clinical and biomedical laboratory work. Training in haematology, clinical chemistry, microbiology and immunodiagnostics, with academic blood-smear, urinalysis and microscopy exercises. My placement at La Princesa involved human sample processing and immunological and molecular methods in research, rather than diagnostic validation.",
-   "Laborfachkraft mit spanischem höherem Berufsabschluss im klinischen und biomedizinischen Laborbereich. Ausbildung in Hämatologie, klinischer Chemie, Mikrobiologie und Immundiagnostik mit praktischen Übungen zu Blutausstrich, Urinanalytik und Mikroskopie. Praktikum bei La Princesa mit humanen Proben und immunologischen und molekularen Methoden im Forschungskontext, ohne diagnostische Befundvalidierung."
+   "Técnico Superior en Laboratorio Clínico y Biomédico, con formación en hematología, bioquímica clínica, microbiología e inmunodiagnóstico. Prácticas académicas de frotis sanguíneo, análisis de orina y observación microscópica. En La Princesa participé en el procesamiento de muestras humanas y técnicas inmunológicas y moleculares en un entorno de investigación biomédica.",
+   "Laboratory technician with a Spanish higher vocational qualification in clinical and biomedical laboratory work. Training in haematology, clinical chemistry, microbiology and immunodiagnostics, with academic blood-smear, urinalysis and microscopy exercises. My placement at La Princesa involved human sample processing and immunological and molecular methods in biomedical research.",
+   "Laborfachkraft mit spanischem höherem Berufsabschluss im klinischen und biomedizinischen Laborbereich. Ausbildung in Hämatologie, klinischer Chemie, Mikrobiologie und Immundiagnostik mit praktischen Übungen zu Blutausstrich, Urinanalytik und Mikroskopie. Praktikum bei La Princesa mit humanen Proben und immunologischen und molekularen Methoden im biomedizinischen Forschungskontext."
   ],
   "research": [
    "Técnico de laboratorio orientado al apoyo experimental en investigación biomédica. Durante las prácticas FCT en La Princesa trabajé con cultivo adherente HaCaT, preparación de PBMC, aislamiento CD4/CD14, extracción de ARN, PCR y ensayos inmunológicos. Complemento esta experiencia con formación en experimentación animal, documentación científica y procedimientos de laboratorio.",
@@ -227,9 +228,9 @@ const editorial={
    "Laborfachkraft mit Schwerpunkt auf experimenteller Unterstützung in der biomedizinischen Forschung. Praktikum bei La Princesa mit adhärenter HaCaT-Zellkultur, PBMC-Aufbereitung, CD4/CD14-Isolierung, RNA-Extraktion, PCR und immunologischen Assays. Ergänzende Ausbildung in Versuchstierkunde und Labordokumentation."
   ],
   "pharma": [
-   "Técnico de laboratorio orientado al control microbiológico y de calidad. Formación práctica académica en diluciones, recuento de UFC, filtración de membrana, tinciones y elaboración de PNT. En Celignis trabajé con procedimientos normalizados y autocontrol estadístico interno en análisis de biomasa. Base transferible a entornos farmacéuticos, sin atribuir experiencia GMP.",
-   "Laboratory technician focused on microbiological and quality control. Academic practical training in dilutions, CFU enumeration, membrane filtration, staining and SOP preparation. My Celignis placement involved standard procedures and internal statistical checks in biomass analysis, providing transferable experience without claiming GMP practice.",
-   "Laborfachkraft mit Schwerpunkt mikrobiologische Kontrolle und Qualität. Praktische Ausbildungsübungen zu Verdünnungen, Keimzählung, Membranfiltration, Färbungen und SOP-Erstellung. Praktikum bei Celignis mit standardisierten Verfahren und internen statistischen Kontrollen in der Biomasseanalytik; übertragbare Grundlagen ohne behauptete GMP-Praxis."
+   "Técnico de laboratorio orientado al control microbiológico y de calidad. Formación práctica académica en diluciones, recuento de UFC, filtración de membrana, tinciones y elaboración de PNT. En Celignis trabajé con procedimientos normalizados y autocontrol estadístico interno en análisis de biomasa. Base transferible a entornos farmacéuticos.",
+   "Laboratory technician focused on microbiological and quality control. Academic practical training in dilutions, CFU enumeration, membrane filtration, staining and SOP preparation. My Celignis placement involved standard procedures and internal statistical checks in biomass analysis, providing transferable experience for pharmaceutical laboratories.",
+   "Laborfachkraft mit Schwerpunkt mikrobiologische Kontrolle und Qualität. Praktische Ausbildungsübungen zu Verdünnungen, Keimzählung, Membranfiltration, Färbungen und SOP-Erstellung. Praktikum bei Celignis mit standardisierten Verfahren und internen statistischen Kontrollen in der Biomasseanalytik; übertragbare Grundlagen für pharmazeutische Labore."
   ],
   "food": [
    "Técnico de laboratorio orientado al análisis de alimentos y al control microbiológico. Formación práctica en diluciones, recuentos, extracción de lípidos, determinaciones fisicoquímicas y análisis espectral; trabajos microbiológicos de alimentos en grupo. Las prácticas analíticas en Celignis aportan experiencia complementaria en procedimientos, registros y controles internos.",
@@ -247,9 +248,9 @@ const editorial={
    "Laborfachkraft mit Erasmus+-Praktikum in der Biomasse- und Abfallanalytik bei Celignis. Arbeit mit Feuchte, Asche, flüchtigen Bestandteilen, Elementaranalytik und biogasbezogenen Untersuchungen. Ergänzende Ausbildung in Bodenprobenahme, Wasseranalytik und Membranfiltration als Grundlage für die Charakterisierung von Umweltproben."
   ],
   "quality": [
-   "Técnico de laboratorio con experiencia de prácticas en procedimientos normalizados, controles estadísticos internos y documentación analítica en Celignis. Formación práctica académica en metrología, pesaje, volumetría, calibración docente y elaboración de PNT. Orientado a la consistencia de las mediciones, la organización documental y el cuidado de equipos, sin atribuir validación de métodos.",
-   "Laboratory technician with placement experience in standard procedures, internal statistical checks and analytical documentation at Celignis. Academic practical training in metrology, weighing, volumetry, educational calibration and SOP preparation. Focused on consistent measurements, documentation and equipment care, without claiming method validation.",
-   "Laborfachkraft mit Praktikumserfahrung in standardisierten Verfahren, internen statistischen Kontrollen und analytischer Dokumentation bei Celignis. Praktische Ausbildung in Messtechnik, Wägen, Volumetrie, Ausbildungskalibrierung und SOP-Erstellung. Schwerpunkt auf konsistenten Messungen, Dokumentation und Gerätepflege, ohne Methodenvalidierung zu beanspruchen."
+   "Técnico de laboratorio con experiencia de prácticas en procedimientos normalizados, controles estadísticos internos y documentación analítica en Celignis. Formación práctica académica en metrología, pesaje, volumetría, calibración docente y elaboración de PNT. Orientado a la consistencia de las mediciones, la organización documental y el cuidado de equipos.",
+   "Laboratory technician with placement experience in standard procedures, internal statistical checks and analytical documentation at Celignis. Academic practical training in metrology, weighing, volumetry, educational calibration and SOP preparation. Focused on consistent measurements, documentation and equipment care.",
+   "Laborfachkraft mit Praktikumserfahrung in standardisierten Verfahren, internen statistischen Kontrollen und analytischer Dokumentation bei Celignis. Praktische Ausbildung in Messtechnik, Wägen, Volumetrie, Ausbildungskalibrierung und SOP-Erstellung. Schwerpunkt auf konsistenten Messungen, Dokumentation und Gerätepflege."
   ],
   "school": [
    "Técnico de laboratorio con dos titulaciones oficiales españolas de FP y experiencia como instructor de robótica educativa STEM. Formación práctica en preparación de disoluciones, manejo de material, mediciones y procedimientos de laboratorio. Las prácticas en La Princesa y Celignis complementan la experiencia docente con organización de material, documentación y cuidado de equipos.",
@@ -269,9 +270,9 @@ const editorial={
    "RNA-Extraktion, PCR und Elektrophorese; Mitarbeit bei der Genotypisierung transgener Mäuse. Praktische ELISA-Arbeiten sowie Gelvorbereitung, Transfer und Blockierung für Western Blot."
   ],
   "samples": [
-   "Procesamiento de suero, sangre periférica y Buffy Coat; centrifugación de muestras biológicas y procesamiento de órganos linfoides murinos con obtención supervisada.",
-   "Processing serum, peripheral blood and buffy coat; centrifugation of biological samples and processing of murine lymphoid organs with supervised collection.",
-   "Verarbeitung von Serum, peripherem Blut und Buffy Coat; Zentrifugation biologischer Proben und Verarbeitung muriner lymphatischer Organe bei betreuter Entnahme."
+   "Procesamiento de suero, sangre periférica y Buffy Coat; centrifugación de muestras biológicas y procesamiento de órganos linfoides murinos.",
+   "Processing serum, peripheral blood and buffy coat; centrifugation of biological samples and processing of murine lymphoid organs.",
+   "Verarbeitung von Serum, peripherem Blut und Buffy Coat; Zentrifugation biologischer Proben und Verarbeitung muriner lymphatischer Organe."
   ],
   "organisation": [
    "Participación en inmunohistoquímica e inmunofluorescencia; apoyo a la organización de material, esterilización, pedidos, almacenamiento de muestras e inventarios.",

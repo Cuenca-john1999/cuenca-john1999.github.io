@@ -1,11 +1,11 @@
-import {analyse,compose,composePreset,presetCVIds,presetInventoryIds,composeExtended,recommendCVSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=12b3cb716ec2';
+import {analyse,compose,composePreset,presetCVIds,presetInventoryIds,composeExtended,recommendCVSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=4d5d2f38a370';
 import {reviewCV,checkCVPDF} from './cv-quality.mjs?v=ccfb5582099e';
-import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=9c9498098db2';
+import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=f94dc52c43c3';
 import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=c4461d8afb8f';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=a8d99130326c';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
-const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=evidence-audit-20261130b',root));if(!r.ok)throw Error('Load');return r.json();};
+const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=portfolio-cleanup-20261130',root));if(!r.ok)throw Error('Load');return r.json();};
 let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')||document.documentElement.lang;if(!['es','en','de'].includes(lang))lang='en';
 const standalone=mount?.dataset.cvStandalone==='true';
 const requestedFormat=new URLSearchParams(location.search).get('format');

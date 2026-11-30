@@ -82,12 +82,13 @@ export function buildDossiers(read, custom=null){
    const title=({es:"Anexo de competencias",en:"Skills appendix",de:"Kompetenzanhang"})[lang];
    const subtitle=({es:"Competencias y conocimientos seleccionados, con nivel y procedencia.",en:"Selected skills and knowledge, with evidence level and source.",de:"Ausgewählte Kompetenzen und Kenntnisse mit Nachweisniveau und Quelle."})[lang];
    const entries=ids.map(id=>{const s=data.skills.find(s=>s.id===id);if(!s)throw Error("Unknown extended CV skill "+id);return s;}).sort((a,b)=>a.locales[lang].order-b.locales[lang].order);
-   const rows=entries.map((s,i)=>{const v=s.locales[lang],n=wrap((i+1)+". "+v.name,10.4,M-14,true),m=wrap(v.level+" | "+s.source+" | "+data.topics[s.topic][lang],9.1,M-14);return {n,m,h:n.length*13+m.length*12+9};});
+   const rows=entries.map((s,i)=>{const v=s.locales[lang],n=wrap((i+1)+". "+v.name,10.4,M-14,true),m=wrap(cvLevel(s)+" | "+s.source+" | "+data.topics[s.topic][lang],9.1,M-14);return {n,m,h:n.length*13+m.length*12+9};});
    function start(page,total){const c=canvas();let y=header(c,lang,title,t.market+"  /  CV",page,total);y=c.para(subtitle,L,y,10,M,13,false,C.muted)-10;return {c,y};}
    const batches=[];let offset=0;
    while(offset<rows.length){let {y}=start(1,1),from=offset;while(offset<rows.length&&y-rows[offset].h>=60){y-=rows[offset].h;offset++;}if(offset===from)throw Error("Extended CV row too tall");batches.push(rows.slice(from,offset));}
    return batches.map((batch,i)=>{let {c,y}=start(i+3,batches.length+2);for(const [j,row] of batch.entries()){if(j%2===0)c.rect(L,y-row.h+3,M,row.h,C.pale);let yy=y-8;for(const line of row.n){c.text(line,L+7,yy,10.4,true);yy-=13;}for(const line of row.m){c.text(line,L+7,yy,9.1,false,C.muted);yy-=12;}y-=row.h;}return c.raw();});
  }
+ const cvLevel=s=>s.locales.es.level==="Curso con prácticas supervisadas"?({es:"Formación práctica complementaria",en:"Additional practical training",de:"Ergänzende praktische Ausbildung"})[lang]:s.locales[lang].level;
  const appendix=custom?.extendedIds?extendedAppendix(custom.extendedIds):[];
  const cvLocale=cv[lang],layout=cvLocale.layout;
  for(const [role,ids] of (custom?[[custom.role,custom.ids]]:Object.entries(cv.selections))){
@@ -151,7 +152,7 @@ export function buildDossiers(read, custom=null){
    y-=5;y=heading(second,layout.skills,y);
    const selected=(custom?.inventoryIds||ids).map(id=>{const s=data.skills.find(s=>s.id===id);if(!s)throw Error("Unknown skill "+id);return s;});
    const grouped=new Map();
-   for(const s of selected){const item=s.locales[lang],key=item.level;if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item.name);}
+   for(const s of selected){const item=s.locales[lang],key=cvLevel(s);if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item.name);}
    for(const [label,items] of grouped){y=p(second,label,y,L+4,9.2,true);y=p(second,items.join(" · "),y,L+4,9)-4}
    if(custom?.inventoryIds){y-=3;y=heading(second,({es:"IDIOMAS Y HERRAMIENTAS DIGITALES",en:"LANGUAGES AND DIGITAL TOOLS",de:"SPRACHEN UND DIGITALE KENNTNISSE"})[lang],y);}
    y=p(second,cvLocale.languages,y,L+4,9)-4;

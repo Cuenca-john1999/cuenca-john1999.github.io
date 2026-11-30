@@ -39,7 +39,7 @@
     ],
     "project": "Proyecto final en coautoría: Bacteriofagoterapia | Redescubriendo una terapia innovadora (revisión bibliográfica).",
     "cert": [
-      "Experimentación Animal, funciones A+B+C (Dynamimed; curso 2023, diploma 2024). Curso con prácticas supervisadas; no acredita por sí solo capacitación individual.",
+      "Formación en experimentación animal, funciones A+B+C (Dynamimed; curso 2023, diploma 2024).",
       "Gestión de Centros Sanitarios (2025); Prevención de Riesgos Laborales, nivel básico (2023).",
       "Formación en Automatización y Robótica (Instituto Tecnológico MasterD, 2018-2020)."
     ],
@@ -49,7 +49,7 @@
       "general": "Perfil transversal de laboratorio clínico, biomédico y analítico.",
       "clinical": "Formación sanitaria y prácticas académicas de diagnóstico; prácticas de investigación como experiencia complementaria.",
       "research": "Apoyo técnico a investigación biomédica, con experiencia formativa en inmunología y biología molecular.",
-      "pharma": "Formación práctica relacionada con monitorización microbiológica, recuentos, medios y trabajo de calidad. No se atribuye experiencia GMP ni ensayos farmacopéicos.",
+      "pharma": "Formación práctica relacionada con monitorización microbiológica, recuentos, medios y trabajo de calidad.",
       "analytical": "Prácticas analíticas en biomasa, con formación académica complementaria en química instrumental, metrología y operaciones de laboratorio."
     },
     "cvMenu": "CV para cada perfil",
@@ -80,7 +80,7 @@
       ],
       "certBodies": [
         "Curso de especialidad en Gestión de Centros Sanitarios",
-        "Experimentación Animal: funciones A+B+C (Orden ECC/566/2015); curso con prácticas supervisadas, no capacitación individual.",
+        "Formación en experimentación animal: funciones A+B+C (Orden ECC/566/2015).",
         "Formación de nivel básico en Prevención de Riesgos Laborales",
         "Formación en Automatización y Robótica"
       ],
@@ -140,7 +140,7 @@
           [
             "Procesamiento de muestras humanas y animales en un laboratorio de investigación inmunológica; preparación de PBMC y aislamiento CD4/CD14.",
             "Trabajo práctico con ELISA, extracción de ARN, PCR, electroforesis y preparación de Western blot; participación en tinciones inmunohistoquímicas e inmunofluorescentes.",
-            "Preparación de medios, cultivo celular adherente, documentación de protocolos y organización de material. Contexto de investigación, no validación diagnóstica."
+            "Preparación de medios, cultivo celular adherente, documentación de protocolos y organización de material. Contexto de investigación biomédica."
           ],
           [
             "Preparación de muestras, análisis fisicoquímico, documentación conforme a PNT, controles internos de calidad y trazabilidad en un laboratorio de biomasa."
@@ -171,7 +171,7 @@
       },
       "pharma": {
         "subtitle": "Técnico de laboratorio | Microbiología y control de calidad",
-        "profile": "Técnico de laboratorio con formación práctica en control microbiológico de aire, superficies y manipuladores, preparación de medios, autoclave, filtración por membrana, aislamiento y recuento de UFC. Experiencia de prácticas en documentación conforme a PNT, trazabilidad y controles internos en Celignis. Orientado a puestos de microbiología y control de calidad; formación transferible, sin experiencia GMP acreditada.",
+        "profile": "Técnico de laboratorio con formación práctica en control microbiológico de aire, superficies y manipuladores, preparación de medios, autoclave, filtración por membrana, aislamiento y recuento de UFC. Experiencia de prácticas en documentación conforme a PNT, trazabilidad y controles internos en Celignis. Orientado a puestos de microbiología y control de calidad, con formación transferible.",
         "priority": "academic",
         "academic": [
           "Control microbiológico ambiental: placas de sedimentación para aire, placas RODAC para superficies e hisopos para manipuladores; incubación y cálculo de UFC.",
@@ -255,7 +255,7 @@
     ],
     "project": "Co-authored final project: Bacteriofagoterapia | Redescubriendo una terapia innovadora (literature review).",
     "cert": [
-      "Animal experimentation functions A+B+C (Dynamimed; course 2023, diploma 2024). Supervised practical course; not individual authorisation.",
+      "Animal experimentation training, functions A+B+C (Dynamimed; course 2023, diploma 2024).",
       "Healthcare Centre Management (2025); basic occupational risk prevention training (2023).",
       "Automation and Robotics training (Instituto Tecnológico MasterD, 2018-2020)."
     ],
@@ -265,7 +265,7 @@
       "general": "Cross-disciplinary clinical, biomedical and analytical laboratory profile.",
       "clinical": "Formal clinical laboratory training and academic diagnostic exercises; research placement as complementary experience. National authorisation requirements apply.",
       "research": "Technical support for biomedical research, with placement experience in immunology and molecular biology.",
-      "pharma": "Relevant academic practical training in environmental monitoring, enumeration and media preparation; placement experience in quality routines. No claimed GMP or pharmacopoeial testing experience.",
+      "pharma": "Relevant academic practical training in environmental monitoring, enumeration and media preparation; placement experience in quality routines.",
       "analytical": "Biomass analysis placement, complemented by vocational analytical chemistry, instrumental analysis and metrology training."
     },
     "cvMenu": "CVs by professional focus",
@@ -296,7 +296,7 @@
       ],
       "certBodies": [
         "Healthcare Centre Management specialisation course",
-        "Animal experimentation, functions A+B+C (Order ECC/566/2015); supervised practical course, not individual authorisation.",
+        "Animal experimentation training: functions A+B+C (Order ECC/566/2015).",
         "Basic-level occupational risk prevention training",
         "Automation and Robotics training"
       ],
@@ -363,7 +363,7 @@
           [
             "Human and animal sample processing in an immunology research laboratory; PBMC preparation and CD4/CD14 isolation.",
             "Hands-on ELISA, RNA extraction, PCR, electrophoresis and Western blot preparation; participation in immunohistochemical and immunofluorescent staining.",
-            "Media preparation, adherent cell culture, protocol documentation and material organisation. Research setting, not diagnostic validation."
+            "Media preparation, adherent cell culture, protocol documentation and material organisation. Biomedical research setting."
           ],
           [
             "Sample preparation, physicochemical analysis, SOP-based documentation, internal quality controls and traceability in a biomass laboratory."
@@ -394,7 +394,7 @@
       },
       "pharma": {
         "subtitle": "Laboratory Technician | Microbiology & Quality Control",
-        "profile": "Laboratory technician with academic practical training in air, surface and personnel monitoring, media preparation, autoclaving, membrane filtration, isolation and CFU enumeration. Placement experience in SOP-based documentation, traceability and internal quality checks at Celignis. Seeking microbiology and quality-control roles; transferable training, not accredited GMP experience.",
+        "profile": "Laboratory technician with academic practical training in air, surface and personnel monitoring, media preparation, autoclaving, membrane filtration, isolation and CFU enumeration. Placement experience in SOP-based documentation, traceability and internal quality checks at Celignis. Seeking microbiology and quality-control roles, with transferable training.",
         "priority": "academic",
         "academic": [
           "Environmental microbiological monitoring: settle plates for air, RODAC plates for surfaces and personnel swabs; incubation and CFU calculation.",
@@ -478,7 +478,7 @@
     ],
     "project": "Abschlussprojekt in Koautorenschaft: Bacteriofagoterapia | Redescubriendo una terapia innovadora (Literaturarbeit).",
     "cert": [
-      "Tierexperimentelle Funktionen A+B+C (Dynamimed; Kurs 2023, Diplom 2024). Praktischer Kurs unter Aufsicht; keine individuelle Sachkundeanerkennung.",
+      "Ausbildung in Versuchstierkunde, Funktionen A+B+C (Dynamimed; Kurs 2023, Diplom 2024).",
       "Management von Gesundheitseinrichtungen (2025); Grundausbildung Arbeitsschutz (2023).",
       "Ausbildung in Automatisierung und Robotik (Instituto Tecnológico MasterD, 2018-2020)."
     ],
@@ -488,7 +488,7 @@
       "general": "Fachübergreifendes Profil für klinische, biomedizinische und analytische Labore.",
       "clinical": "Spanische Ausbildung und praktische Ausbildungsübungen im klinischen Labor. Deutsche MTL-Anerkennung nicht nachgewiesen; die rechtlichen Voraussetzungen sind maßgeblich.",
       "research": "Technische Unterstützung biomedizinischer Forschung mit Praktikumserfahrung in Immunologie und Molekularbiologie.",
-      "pharma": "Verwandte praktische Ausbildung in Umgebungskontrolle, Keimzählung und Nährmedien; Qualitätsroutinen im Praktikum. Keine behauptete GMP- oder Arzneibuchprüfungserfahrung.",
+      "pharma": "Verwandte praktische Ausbildung in Umgebungskontrolle, Keimzählung und Nährmedien; Qualitätsroutinen im Praktikum.",
       "analytical": "Praktikum in Biomasseanalytik, ergänzt durch die chemische Berufsausbildung, instrumentelle Analytik und Messtechnik."
     },
     "cvMenu": "Lebensläufe nach Fachprofil",
@@ -519,7 +519,7 @@
       ],
       "certBodies": [
         "Spezialisierungskurs Management von Gesundheitseinrichtungen",
-        "Tierexperimentelle Funktionen A+B+C (Orden ECC/566/2015); praktischer Kurs unter Aufsicht, keine individuelle Sachkundeanerkennung.",
+        "Ausbildung in Versuchstierkunde: Funktionen A+B+C (Orden ECC/566/2015).",
         "Grundausbildung Arbeitsschutz",
         "Ausbildung in Automatisierung und Robotik"
       ],
@@ -586,7 +586,7 @@
           [
             "Aufarbeitung humaner und tierischer Proben im immunologischen Forschungslabor; PBMC-Aufarbeitung und CD4/CD14-Isolierung.",
             "Praktische Arbeit mit ELISA, RNA-Extraktion, PCR, Elektrophorese und Western-Blot-Vorbereitung; Mitarbeit bei immunhistochemischen und immunfluoreszenten Färbungen.",
-            "Medienvorbereitung, adhärente Zellkultur, Protokolldokumentation und Materialorganisation. Forschungskontext, keine diagnostische Validierung."
+            "Medienvorbereitung, adhärente Zellkultur, Protokolldokumentation und Materialorganisation. Biomedizinischer Forschungskontext."
           ],
           [
             "Probenvorbereitung, physikochemische Analytik, SOP-Dokumentation, interne Qualitätskontrollen und Rückverfolgbarkeit im Biomasselabor."
@@ -617,7 +617,7 @@
       },
       "pharma": {
         "subtitle": "Laborfachkraft | Mikrobiologie und Qualitätskontrolle",
-        "profile": "Laborfachkraft mit praktischer Ausbildung in mikrobiologischen Luft-, Oberflächen- und Personalkontrollen, Nährmedienherstellung, Autoklavieren, Membranfiltration, Isolierung und KBE-Zählung. Praktikumserfahrung mit SOP-Dokumentation, Rückverfolgbarkeit und internen Qualitätskontrollen bei Celignis. Ziel: Mikrobiologie und Qualitätskontrolle; keine nachgewiesene GMP-Erfahrung.",
+        "profile": "Laborfachkraft mit praktischer Ausbildung in mikrobiologischen Luft-, Oberflächen- und Personalkontrollen, Nährmedienherstellung, Autoklavieren, Membranfiltration, Isolierung und KBE-Zählung. Praktikumserfahrung mit SOP-Dokumentation, Rückverfolgbarkeit und internen Qualitätskontrollen bei Celignis. Ziel: Mikrobiologie und Qualitätskontrolle, mit übertragbaren Ausbildungskenntnissen.",
         "priority": "academic",
         "academic": [
           "Mikrobiologische Umgebungskontrolle: Sedimentationsplatten für Luft, RODAC-Abklatschplatten für Oberflächen und Personaltupfer; Inkubation und KBE-Berechnung.",
