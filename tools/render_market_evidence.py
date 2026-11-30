@@ -73,11 +73,6 @@ def hub(lang):
     cv_cards = "\n".join(cv_cards)
     builder = json.loads((ROOT / "data/market/cv-builder-ui.json").read_text(encoding="utf-8"))[lang]
     builder_url = ("" if lang == "en" else "../") + "cv-builder/?lang=" + lang
-    controls = []
-    for j,(title,link) in enumerate(zip(t["files"],files)):
-        checked = " checked" if j == 0 else ""
-        controls.append(f'                        <label><input type="checkbox" value="{link}"{checked}> <a class="document-link" href="{link}" download>{e(title)}</a></label>')
-    controls_html = "\n".join(controls)
     return f'''            <section class="sequence-section market-section" id="recruitment-hub" data-sequence-section aria-labelledby="recruitment-title">
                 <div class="section-kicker">{e(t["title"])}</div>
                 <h2 id="recruitment-title">{e(t["title"])}</h2><p class="market-intro">{e(t["intro"])}</p>
@@ -93,13 +88,6 @@ def hub(lang):
                 <div class="market-panel"><h3>{e(cv["cvMenu"])}</h3><p>{e(cv["cvMenuIntro"])}</p><div class="market-grid">
 {cv_cards}
                 </div></div>
-                <div class="market-panel" data-application-package data-loading="{a(t["loading"])}" data-error="{a(t["error"])}" data-none="{a(t["none"])}">
-                    <h3>{e(t["package"])}</h3>
-                    <fieldset class="package-options"><legend>{e(t["select"])}</legend>
-{controls_html}
-                    </fieldset>
-                    <button type="button" class="contact-submit" data-package-download hidden>{e(t["download"])}</button><p class="market-note" data-package-status aria-live="polite"></p>
-                </div>
             </section>
 '''
 

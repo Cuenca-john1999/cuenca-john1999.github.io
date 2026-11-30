@@ -8,7 +8,7 @@ def e(s):return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").r
 def section(h,id):return re.search(r'<section\b[^>]*\bid="'+id+r'"[^>]*>[\s\S]*?</section>',h).group(0)
 def render(h,l,k):
     m=json.loads((ROOT/"data/market/explorer-ui.json").read_text(encoding="utf-8"))[l];i=IDS[l];root="../" if l=="en" else "../../";market="" if l=="en" else l+"/";title=m[0 if k=="technical" else 1];intro=m[4 if k=="technical" else 5];hub=section(h,"recruitment-hub")
-    first=hub.index('                <div class="market-panel">');pkg=hub.index('                <div class="market-panel" data-application-package');cv=hub.rindex('                <div class="market-panel">',0,pkg)
+    first=hub.index('                <div class="market-panel">');cv=hub.rindex('                <div class="market-panel">',0,hub.index('data-public-cv='))
     body="\n".join([hub[first:cv],*[section(h,x) for x in i[:3]]]) if k=="technical" else "\n".join([hub[cv:hub.rindex("</section>")],section(h,i[3]),section(h,"references")])
     # Restore the market-section scope required by the shared cards and grids.
     prefix,rest=body.split('\n<section class="sequence-section ',1)

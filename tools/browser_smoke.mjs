@@ -73,16 +73,15 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await page.goto(base+path+'documents/',{waitUntil:'domcontentloaded'});
                 assert.deepEqual(await page.locator('.site-header .site-nav a').allTextContents(),navText);
                 assert.equal(await page.locator('#explorer-theme').count(),0);
-                assert.equal(await page.locator('[data-application-package] input[type=checkbox]').count(),7);
-                assert.equal(await page.locator('main a[href*="/cv-"][download]').count(),4);
-                if(viewport.width===1440) {
-                    const downloaded=page.waitForEvent('download',{timeout:30000});
-                    await page.locator('[data-package-download]').click();
-                    const download=await downloaded;
-                    const file=`test-output/${engine}-${lang}.zip`;
-                    await download.saveAs(file);
-                    assert.equal((await readFile(file)).subarray(0,2).toString(),'PK');
-                    execFileSync('python3',['-c','import sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert len(z.namelist())==1; assert z.read(z.namelist()[0]).startswith(b"%PDF-")',file]);
+                assert.equal(await page.locator('[data-application-package]').count(),0);
+                assert.equal(await page.locator('[data-public-cv]').count(),9);
+                assert.equal(await page.locator('[data-cv-preview]').count(),9);
+                assert.equal(await page.locator('[data-cv-download]').count(),9);
+                if(viewport.width===1440){
+                    const download=page.waitForEvent('download',{timeout:30000});
+                    await page.locator('[data-cv-download]').first().click();
+                    const file=await download;assert.match(file.suggestedFilename(),/^Jhon-M-Cuenca_CV_/);
+                    assert.equal((await readFile(await file.path())).subarray(0,5).toString(),'%PDF-');
                 }
                 const catalogueId=({en:'technical-catalogue',es:'catalogo-tecnico',de:'fachkatalog'})[lang];
                 await page.goto(base+path+'?focus=pharma#'+catalogueId,{waitUntil:'domcontentloaded'});
