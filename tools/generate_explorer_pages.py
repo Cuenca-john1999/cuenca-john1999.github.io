@@ -21,13 +21,19 @@ def render(h,l,k):
         return match.group()
     body=re.sub(r'(href|src|value)="([^"]+)"',rewrite,body).replace(" data-sequence-section","").replace('class="sequence-section ','class="sequence-section is-sequence-revealed ')
     styles="\n".join(f'<link rel="stylesheet" href="../{x}">' for x in re.findall(r'<link rel="stylesheet" href="([^"]+)">',h) if "cv-builder.css" not in x)
-    themes=re.search(r'<script src="([^"]*assets/js/theme\.js[^"]+)"></script>',h).group(1);cur=' aria-current="page"'
-    nav=f'<a href="../">{e(m[3])}</a><a href="../#cv-builder">{e({"en":"Candidate fit","es":"Evaluar encaje","de":"Profilabgleich"}[l])}</a><a href="../technical/"{cur if k=="technical" else ""}>{e(m[0])}</a><a href="../documents/"{cur if k=="documents" else ""}>{e(m[1])}</a><a href="../workbench/">{e(m[2])}</a>'
-    # Keep the actual market selector and switch to the equivalent destination.
-    langs=re.search(r'<details class="language-switcher market-selector"[^>]*>[\s\S]*?</details>',h).group(0)
-    langs=re.sub(r'href="([^"]+)"',lambda a:'href="../'+a.group(1).removeprefix("./")+k+'/"',langs)
+    themes=re.search(r'<script src="([^"]*assets/js/theme\.js[^"]+)"></script>',h).group(1)
+    # Copy the canonical profile header and apply the same compact navigation as home-layout.mjs.
+    header=re.search(r'<header class="site-header"[^>]*>[\s\S]*?</header>',h).group(0)
+    nav=re.search(r'<nav class="site-nav"[^>]*>[\s\S]*?</nav>',header).group(0)
+    labels=dict(re.findall(r'<a href="(#[^"]+)"[^>]*>([^<]+)</a>',nav))
+    skills={"en":"Skills","es":"Competencias","de":"Kompetenzen"}[l]
+    links=[("../#profile",labels["#profile"],""),("../#experience",labels["#experience"],""),("../technical/",skills,"technical"),("../documents/",m[1],"documents"),("../workbench/","Workbench",""),("../#contact",labels["#contact"],"")]
+    nav_new=nav.split(">",1)[0]+">"+''.join(f'<a href="{url}"'+(' aria-current="page"' if destination==k else '')+'>'+e(label)+'</a>' for url,label,destination in links)+"</nav>"
+    header=header.replace(nav,nav_new).replace('href="workbench/"','href="../workbench/"',1)
+    langs=re.search(r'<details class="language-switcher market-selector"[^>]*>[\s\S]*?</details>',header).group(0)
+    header=header.replace(langs,re.sub(r'href="([^"]+)"',lambda a:'href="../'+a.group(1).removeprefix("./")+k+'/"',langs))
     alts="\n".join(f'<link rel="alternate" hreflang="{x}" href="{BASE+("" if x=="en" else x+"/")+k+"/"}">' for x in ("en","es","de"))
-    locale={"en":{"skip":"Skip to content","theme":"Switch theme","privacy":"Privacy","qual":"Qualifications and Europass","references":"References"},"es":{"skip":"Saltar al contenido","theme":"Cambiar tema","privacy":"Privacidad","qual":"Titulaciones y Europass","references":"Referencias"},"de":{"skip":"Zum Inhalt springen","theme":"Design wechseln","privacy":"Datenschutz","qual":"Abschlüsse und Europass","references":"Referenzen"}}
+    locale={"en":{"skip":"Skip to content","privacy":"Privacy","qual":"Qualifications and Europass","references":"References"},"es":{"skip":"Saltar al contenido","privacy":"Privacidad","qual":"Titulaciones y Europass","references":"Referencias"},"de":{"skip":"Zum Inhalt springen","privacy":"Datenschutz","qual":"Abschlüsse und Europass","references":"Referenzen"}}
     z=locale[l]
     quick="".join('<a href="#'+id+'">'+re.search(r'<h2[^>]*>([\s\S]*?)</h2>',section(h,id)).group(1)+'</a> ' for id in i[:3]) if k=="technical" else f'<a href="../#education">{e(z["qual"])}</a><a href="#{i[3]}">{e(m[1])}</a><a href="#references">{e(z["references"])}</a>'
     asset="market-catalogue.js" if k=="technical" else "application-package.js";digest=hashlib.sha256((ROOT/"assets/js"/asset).read_bytes()).hexdigest()[:12]
@@ -40,11 +46,11 @@ def render(h,l,k):
 {alts}
 {styles}
 </head><body class="explorer-page"><a class="skip-link" href="#main-content">{e(z["skip"])}</a><div class="explorer-shell">
-<header class="explorer-header"><a class="explorer-brand" href="../"><strong>Jhon M. Cuenca</strong></a><nav class="site-nav explorer-primary" aria-label="{e(m[3])}">{nav}</nav><div class="explorer-controls">{langs}<button type="button" id="explorer-theme" class="explorer-theme-button" aria-label="{e(z["theme"])}" title="{e(z["theme"])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4m0-12.8L17 7M7 17l-1.4 1.4"/><circle cx="12" cy="12" r="4"/></svg></button></div></header>
+{header}
 <main id="main-content"><div class="explorer-hero"><h1>{e(title)}</h1><p>{e(intro)}</p><nav class="explorer-nav explorer-shortcuts" aria-label="{e(title)}">{quick}</nav></div>
 {body}
 </main><footer class="site-footer"><a href="../">{e(m[13])}</a> · <a href="{root}privacy.html?lang={l}">{e(z["privacy"])}</a> · Jhon M. Cuenca</footer></div>
-<script src="../{themes}"></script><script>Theme.init();document.getElementById("explorer-theme").addEventListener("click",()=>Theme.toggle());</script>
+<script src="../{themes}"></script><script>Theme.init();</script>
 {script}
 </body></html>
 '''

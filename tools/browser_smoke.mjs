@@ -31,6 +31,8 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await page.screenshot({path:`test-output/${engine}-${viewport.width}-${lang}-selector.png`});
                 await selector.locator('summary').click();
                 await page.locator('.home-compact').waitFor({state:'attached'});
+                const navText=await page.locator('.site-header .site-nav a').allTextContents();
+                const navStyle=await page.locator('.site-header .site-nav').evaluate(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.letterSpacing,s.textTransform,s.backgroundColor,s.borderRadius,s.padding];});
                 assert.equal(await page.locator('details[data-home-disclosure][open]').count(),0);
                 assert.equal(await page.locator('[data-market-skill]:visible').count(),0);
                 await page.screenshot({path:`test-output/${engine}-${viewport.width}-${lang}-compact-home.png`,fullPage:true});
@@ -41,7 +43,12 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await page.waitForURL('**/technical/');
                 assert.equal(await page.locator('[data-market-skill]:visible').count(),expectedSkills);
                 assert.equal(await page.locator('html').getAttribute('lang'),lang);
-                const theme=await page.locator('html').getAttribute('data-theme');await page.locator('#explorer-theme').click();assert.notEqual(await page.locator('html').getAttribute('data-theme'),theme);await page.locator('#explorer-theme').click();
+                assert.equal(await page.locator('#explorer-theme').count(),0);
+                assert.deepEqual(await page.locator('.site-header .site-nav a').allTextContents(),navText);
+                assert.deepEqual(await page.locator('.site-header .site-nav').evaluate(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.letterSpacing,s.textTransform,s.backgroundColor,s.borderRadius,s.padding];}),navStyle);
+                assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+                const headerBounds=await page.locator('.site-header').boundingBox(),heroBounds=await page.locator('.explorer-hero h1').boundingBox();
+                assert(headerBounds&&heroBounds&&heroBounds.y>=headerBounds.y+headerBounds.height-1,'Header must not overlap title');
                 await page.screenshot({path:'test-output/'+engine+'-'+viewport.width+'-'+lang+'-technical.png',fullPage:true});
                 const search=page.locator('[data-market-search]');
                 await search.waitFor({state:'visible'});
@@ -60,6 +67,8 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await page.locator('[data-market-reset]').click();
                 assert.equal(await page.locator('[data-market-skill]:not([hidden])').count(),expectedSkills);
                 await page.goto(base+path+'documents/',{waitUntil:'domcontentloaded'});
+                assert.deepEqual(await page.locator('.site-header .site-nav a').allTextContents(),navText);
+                assert.equal(await page.locator('#explorer-theme').count(),0);
                 assert.equal(await page.locator('[data-application-package] input[type=checkbox]').count(),7);
                 assert.equal(await page.locator('main a[href*="/cv-"][download]').count(),4);
                 if(viewport.width===1440) {

@@ -36,8 +36,7 @@
 /* Shared visual system for the technical and document destinations. */
 .explorer-page{background:var(--color-bg);color:var(--color-text);min-height:100vh}
 .explorer-shell{width:min(1120px,calc(100% - 2rem));margin:auto}
-.explorer-header{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:1.2rem 0;border-bottom:1px solid var(--color-border)}
-.explorer-header a{color:var(--color-text);text-decoration:none}.explorer-nav{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.85rem}.explorer-nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}
+.explorer-nav{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.85rem}
 .explorer-hero{padding:clamp(2rem,5vw,4rem) 0 1rem}.explorer-hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;letter-spacing:-.035em;margin:0 0 .75rem}.explorer-hero p{max-width:65ch;color:var(--color-text-muted)}
 .explorer-page .sequence-section{max-width:none;width:100%;margin:0;padding:1.5rem 0 2.5rem;min-height:0;opacity:1;transform:none;scroll-margin-top:1rem}.explorer-page .sequence-section h2{font-size:clamp(1.4rem,3vw,2.25rem);line-height:1.2}.explorer-page .sequence-section :is(h2,p,.market-grid,.market-card,[data-reveal]){opacity:1;transform:none}.explorer-page .market-panel{margin:1rem 0}.explorer-page .market-card{min-width:0;overflow-wrap:anywhere}.explorer-page .market-filters{position:static}.explorer-page .site-footer{padding:2rem 0;border-top:1px solid var(--color-border)}
 .explorer-link{display:block;margin:.75rem 0;padding:1rem 1.2rem;color:var(--color-text);border:1px solid var(--color-border);background:var(--color-surface);border-radius:.75rem;text-decoration:none}.explorer-link strong{display:block;font-size:1rem}.explorer-link small{display:block;color:var(--color-text-muted);margin-top:.25rem;font-size:.82rem}.explorer-link:hover{border-color:var(--color-accent)}
@@ -51,23 +50,9 @@
 
 /* Preserve readable reference-card labels in both themes. */
 .explorer-page .focus-index,.home-compact .focus-index{color:var(--color-text-muted)}
-:root[data-theme="light"] :is(.explorer-page,.home-compact){--color-accent:#285BB4;--color-accent-secondary:#5B36C8}
 
 /* Explorer pages: share portfolio market components; keep destination navigation visible at every width. */
 .explorer-shell{width:min(var(--layout-container-width,76rem),calc(100% - 2 * clamp(.85rem,3vw,1.5rem)))}
-.explorer-header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.65rem 1rem;padding:1rem 0;align-items:center}
-.explorer-brand{font-size:.95rem;white-space:nowrap;letter-spacing:-.015em}
-.explorer-header .explorer-primary{grid-area:auto;grid-column:auto;order:0;width:auto;min-width:0;justify-content:center;gap:.25rem;flex-wrap:wrap;padding:.3rem;border:1px solid var(--color-border);background:var(--color-surface);letter-spacing:0;text-transform:none;font-size:.82rem;line-height:1.35}
-.explorer-header .explorer-primary a{display:inline-flex!important;align-items:center;justify-content:center;min-height:2.4rem;padding:.45rem .65rem;border-radius:999px;color:var(--color-text-muted);white-space:normal;text-align:center}
-.explorer-header .explorer-primary a:hover,.explorer-header .explorer-primary a[aria-current=page]{color:var(--color-text);background:var(--color-bg)}
-.explorer-header .explorer-primary a[aria-current=page]{box-shadow:inset 0 0 0 1px var(--color-border);font-weight:650}
-.explorer-controls{display:flex;align-items:center;gap:.45rem;justify-content:flex-end;min-width:0}
-.explorer-controls .market-selector{grid-area:auto;justify-self:auto;padding:0;background:var(--color-surface);border-color:var(--color-border);font-size:.82rem;line-height:1.3}
-.explorer-controls .market-selector summary{min-height:2.75rem}
-.explorer-controls .market-menu{z-index:30}
-.explorer-theme-button{display:inline-grid;place-items:center;flex:none;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);cursor:pointer}
-.explorer-theme-button svg{width:1.1rem;height:1.1rem}
-.explorer-theme-button:hover{border-color:var(--color-accent)}
 .explorer-hero{display:grid;gap:.7rem;padding:clamp(1.8rem,4vw,3.25rem) 0 1.5rem}
 .explorer-hero h1{margin:0;font-size:clamp(2rem,4.4vw,3.25rem)}
 .explorer-hero p{margin:0;line-height:1.6}
@@ -88,5 +73,10 @@
 .explorer-page .explorer-hub .package-options .document-link{border:0;padding:.35rem 0;border-radius:0;text-transform:none;letter-spacing:0;text-align:left}
 .explorer-page .sequence-section{border-top:1px solid var(--color-border);padding-block:clamp(1.4rem,3vw,2.5rem)}
 .explorer-page .market-section>h2+.market-intro{margin-block:.6rem 1.1rem}
-@media(max-width:1100px){.explorer-header{grid-template-columns:minmax(0,1fr) auto}.explorer-header .explorer-primary{grid-column:1/-1;grid-row:2;width:100%;justify-content:flex-start}.explorer-controls{grid-column:2;grid-row:1}}
-@media(max-width:640px){.explorer-header{gap:.65rem .5rem}.explorer-header .explorer-primary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:var(--radius-lg);gap:.2rem}.explorer-header .explorer-primary a{justify-content:flex-start;text-align:left;font-size:.78rem;padding:.4rem .55rem;border-radius:var(--radius-sm)}.explorer-header .explorer-primary a:last-child{grid-column:1/-1}.explorer-brand{font-size:.85rem}.explorer-controls .market-selector{font-size:.75rem}.explorer-controls .market-selector summary{padding:.4rem .5rem}.explorer-theme-button{width:2.5rem;height:2.5rem}.explorer-page .explorer-hub .package-options{grid-template-columns:1fr}.explorer-shortcuts a{font-size:.78rem}}
+@media(max-width:640px){.explorer-page .explorer-hub .package-options{grid-template-columns:1fr}.explorer-shortcuts a{font-size:.78rem}}
+
+/* Use the exact fixed site header from the home page; reserve space for it. */
+.explorer-page .explorer-shell{padding-top:6rem}
+.explorer-page .sequence-section{scroll-margin-top:7rem}
+@media(max-width:1170px){.explorer-page .explorer-shell{padding-top:9rem}.explorer-page .sequence-section{scroll-margin-top:10rem}}
+@media(max-width:760px){.explorer-page .explorer-shell{padding-top:10rem}.explorer-page .sequence-section{scroll-margin-top:11rem}}
