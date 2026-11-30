@@ -362,12 +362,74 @@
       "Master.D automation and robotics diploma and syllabus",
       "basic occupational risk prevention certificate"
     ],
-    "inventory": "Drive traversal identified hundreds of records; not a complete per-file content verification. ZIP archive extraction was blocked by the local runtime and archive size limits.",
+    "inventory": "433 Drive records and 129 folders located in one traversal; another traversal located 432 records with incomplete folder expansion. Counts are not an exhaustive deduplicated inventory. ZIP extraction unavailable because the local runtime failed and archive-size limits prevented direct reading.",
     "remaining": [
       "Course handouts and duplicate formats not individually read; not treated as personal experimental work.",
       "UNED placement slide deck authorship unverified; excluded.",
       "No individual animal-experimentation authorisation or foreign professional recognition inferred.",
-      "Primary mouse-cell study context is stated in the FCT original; primary rat-cell scope is not independently substantiated by that original."
-    ]
+      "Primary mouse-cell study context is stated in the FCT original; primary rat-cell scope is not independently substantiated by that original.",
+      "Specific prior records for environmental microbiological sampling, culture media preparation and soil microbiology could not be reopened; current entries retained with explicit pending provenance.",
+      "Food microbiology and API identification are group-context evidence; individual authorship and per-method participation are not independently established.",
+      "Refractometer and micropipette maintenance documentation establishes context, not independent personal performance."
+    ],
+    "provenance": {
+      "entries": 125,
+      "withReview": 125,
+      "reopenedAcademicOrCurricularSources": [
+        "clinical-microbiology",
+        "conductimetry",
+        "turbidity",
+        "solutions",
+        "antibiogram",
+        "microscopy",
+        "membrane-filtration",
+        "microbial-enumeration",
+        "microbial-staining",
+        "food-microbiology",
+        "microbial-isolation-identification",
+        "microscope-care",
+        "urinalysis",
+        "capillary-blood-smear",
+        "uv-vis-spectrophotometry",
+        "lipid-extraction",
+        "soil-sampling",
+        "sample-reduction",
+        "simple-distillation",
+        "materials-testing",
+        "lab-water-quality",
+        "ir-spectroscopy",
+        "thermometer-calibration",
+        "pipette-maintenance",
+        "ph-measurement",
+        "volumetric-measurement",
+        "analytical-weighing",
+        "academic-sops",
+        "emergency-equipment",
+        "crystallisation",
+        "carbohydrate-testing",
+        "refractometry",
+        "electrochemical-corrosion",
+        "gas-volume",
+        "buccal-cytology",
+        "bioelement-identification"
+      ],
+      "pendingSourceReopen": [
+        "microbial-environmental-sampling",
+        "culture-media-preparation",
+        "soil-microbiology"
+      ],
+      "scopeCaveats": [
+        "Food microbiology: a second PDF is attributed to another student and is excluded as individual evidence; working document contains group results but individual authorship not independently verified.",
+        "Microbial identification: API20E and resowing are documented at group level.",
+        "IR: spectrum data do not establish instrument operator.",
+        "Refractometry and micropipette maintenance: protocol context is not an individual performance record."
+      ]
+    },
+    "validation": {
+      "aliasChecks": 307,
+      "baselineRegressionCases": 13,
+      "standardPdfRenders": 63,
+      "notes": "Direct module evaluations passed; GitHub workflow verifies generated pages, CV builder and privacy separately. Specialized PCR and chromatography theory must not override practical gaps."
+    }
   }
 }
