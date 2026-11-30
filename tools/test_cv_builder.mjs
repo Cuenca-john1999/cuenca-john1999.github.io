@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {analyse,compose,generate,composeExtended,generateExtended,recommendCVSkills,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
+import {reviewCV,checkCVPDF,extractCVText,compareCVSelection,draftApplicationLetter,academicProjects,projectSummary} from '../assets/js/cv-quality.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/market/'+p,import.meta.url),'utf8'));
 const data=read('common-evidence.json'),cv=read('cv.json');
 const has=(r,id)=>r.matches.some(x=>x.id===id);
@@ -122,3 +123,21 @@ assert(analyse(data,'HPLC required.').gaps.some(x=>x.id==='hplc'));
 assert.equal(data.skills.find(x=>x.id==='chromatography-theory').locales.es.level,'Formación reglada');
 assert.equal(data.skills.find(x=>x.id==='pcr-variants-theory').locales.es.level,'Formación reglada');
 console.log('Curriculum-versus-practical PCR and chromatography checks passed.');
+
+ // Audit, comparison, letter and Workbench integration.
+ assert.deepEqual(compareCVSelection(['a','b'],['b','c']),{added:['c'],removed:['a'],retained:['b']});
+ const auditOffer=analyse(data,'PCR required. qPCR required. HPLC required. ELISA required.');
+ const audit=reviewCV(data,['pcr','pcr-variants-theory'],auditOffer,['pcr','hacat']);
+ assert(audit.omitted.includes('elisa'));assert(audit.trainingOnly.includes('pcr-variants-theory'));assert(audit.gaps.some(h=>h.id==='hplc'));
+ assert.deepEqual(audit.comparison.removed,['hacat']);
+ for(const lang of ['es','en','de']){
+  const m=compose(data,cv,lang,'research',['pcr','elisa','pcr-variants-theory']),pdf=generate(data,cv,m);
+  const check=checkCVPDF(data,m.ids,lang,pdf,'classic');assert(check.valid);assert.equal(check.pages,2);assert(extractCVText(pdf).includes('PCR'));
+  assert(!checkCVPDF(data,['fake-id'],lang,pdf,'classic').valid);
+  const all=composeExtended(data,cv,lang,'research',data.skills.map(s=>s.id));
+  assert(checkCVPDF(data,all.extendedIds,lang,generateExtended(data,cv,all),'extended').valid);
+  const letter=draftApplicationLetter(data,m,'Example laboratory','Laboratory technician');assert(letter.includes('Example laboratory'));assert(letter.includes('PCR'));
+  assert.throws(()=>draftApplicationLetter(data,m,'','Laboratory technician'));
+ }
+ const projects=academicProjects(read('scientific-library.json'));assert.equal(projects.length,4);assert(!projects.some(p=>p.id==='academic-microbiology'));for(const project of projects)assert(projectSummary(project).includes('Alcance:'));
+ console.log('CV quality review, text extraction, selection comparison, letter drafts and academic project scope checked.');

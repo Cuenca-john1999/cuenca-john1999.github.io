@@ -91,11 +91,11 @@ export function buildDossiers(read, custom=null){
  const appendix=custom?.extendedIds?extendedAppendix(custom.extendedIds):[];
  const cvLocale=cv[lang],layout=cvLocale.layout;
  for(const [role,ids] of (custom?[[custom.role,custom.ids]]:Object.entries(cv.selections))){
-   const v=custom?custom.variant:cvLocale.variants[role];
    let lastError;
-   for(const compact of custom?[false,true]:[true]){try{
+   for(const mode of custom?[0,1,2]:[1]){try{
+   const compact=mode>0, v=custom?(mode===2&&custom.compactVariant?custom.compactVariant:custom.variant):cvLocale.variants[role];
    const first=canvas(),second=canvas(),black="0 0 0",grey="0.32 0.32 0.32",polished=!!custom&&!compact;
-   const bodySize=polished?9.6:9.1,leading=polished?13.1:12;
+   const bodySize=polished?9.6:9.1,leading=polished?13.1:mode===2?11.2:12;
    const center=(c,s,y,z,b=false,color=black)=>c.text(s,(595-width(s,z,b))/2,y,z,b,color);
    const right=(c,s,y,z=8.8)=>c.text(s,R-width(s,z),y,z,false,custom?grey:black);
    const p=(c,s,y,x=L+4,z=bodySize,b=false)=>c.para(s,x,y,z,R-x,leading,b,black);

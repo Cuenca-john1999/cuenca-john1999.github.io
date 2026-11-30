@@ -1,4 +1,4 @@
-import {buildDossiers} from './cv-pdf-engine.mjs?v=377f32748d9e';
+import {buildDossiers} from './cv-pdf-engine.mjs?v=69a4d11ecc29';
 import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=a9cb3dd9bc74';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
@@ -156,12 +156,13 @@ function tailoredProfile(lang,skills,intro){
  const kinds={'Prácticas de laboratorio':'placement','Práctica académica':'academic','Curso con prácticas supervisadas':'supervised','Formación reglada':'theory','Formación complementaria':'complement'};
  const groups=new Map();
  for(const s of skills){if(weakerScope(s))continue;const kind=kinds[evidenceLevel(s)];if(!kind)continue;if(!groups.has(kind))groups.set(kind,[]);groups.get(kind).push(s.locales[lang].name);}
+ const joinNames=names=>names.length<2?names.join(''):names.slice(0,-1).join(', ')+({es:' y ',en:' and ',de:' und '})[lang]+names.at(-1);
  let profile=intro;
  // Prioritize the first ranked evidence group, then a different level if space permits.
  for(const [kind,names] of [...groups].slice(0,2)){
   const unique=[...new Set(names)];let chosen=[];
-  for(const name of unique.slice(0,3)){const next=[...chosen,name],candidate=profile+' '+copy[kind]+' '+next.join('; ')+'.';if(candidate.length>235)break;chosen=next;}
-  if(chosen.length)profile+=' '+copy[kind]+' '+chosen.join('; ')+'.';
+  for(const name of unique.slice(0,3)){const next=[...chosen,name],candidate=profile+' '+copy[kind]+' '+joinNames(next)+'.';if(candidate.length>235)break;chosen=next;}
+  if(chosen.length)profile+=' '+copy[kind]+' '+joinNames(chosen)+'.';
  }
  return profile;
 }
@@ -174,11 +175,11 @@ export function compose(data,cv,lang,route,ids,contact=''){
  const placed=['La Princesa','Celignis'].map(src=>skills.filter(s=>s.source===src));
  const academic=skills.filter(s=>!['La Princesa','Celignis'].includes(s.source));
  // Compact source-labelled claims avoid turning curriculum topics into hands-on experience.
- const group=items=>{const groups=new Map();for(const s of items){const v=s.locales[lang],key=v.level+' | '+s.source;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(v);}
+ const group=(items,compact=false)=>{const groups=new Map();for(const s of items){const v=s.locales[lang],key=v.level+' | '+s.source;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(v);}
  return [...groups].flatMap(([k,v],index)=>{
    // Give the first selected method in each source/level a full, audited description.
    const first=v[0],d=first.detail;
-   if(index===0&&d&&d.length<=360)return [k+': '+first.name+'. '+d,...(v.length>1?[k+': '+v.slice(1).map(x=>x.name).join('; ')+'.']:[])];
+   if(!compact&&index===0&&d&&d.length<=360)return [k+': '+first.name+'. '+d,...(v.length>1?[k+': '+v.slice(1).map(x=>x.name).join('; ')+'.']:[])];
    return [k+': '+v.map(x=>x.name).join('; ')+'.'];
  });};
  const placement=placed.map((arr,i)=>arr.length?group(arr):[m.fallback[i]]);
@@ -189,7 +190,9 @@ export function compose(data,cv,lang,route,ids,contact=''){
  let profile=tailoredProfile(lang,skills,m.intro);
  if(contact.length>150||/[\r\n]/.test(contact)||Array.from(contact).some(c=>c.charCodeAt(0)>255||c.charCodeAt(0)<32))throw Error('Invalid contact');
  if(route==='school')profile=({es:'Técnico de laboratorio con dos titulaciones oficiales españolas de FP y experiencia como instructor de robótica educativa STEM. Formación práctica de laboratorio, complementada con prácticas de organización de material y documentación. Formación básica en prevención de riesgos laborales.',en:'Laboratory technician with two official Spanish vocational qualifications and experience as an educational robotics instructor. Academic laboratory practical training, complemented by placement experience in laboratory organisation and documentation. Basic occupational risk prevention training.',de:'Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen und Erfahrung als Dozent für Bildungsrobotik. Praktische Laborausbildung, ergänzt durch Praktikumserfahrung in Labororganisation und Dokumentation. Grundausbildung Arbeitsschutz.'})[lang];
- return {lang,role,route,ids,contact,variant:{subtitle:route==='school'?({es:'Técnico de laboratorio | Apoyo a la enseñanza de ciencias',en:'Laboratory Technician | Science Education Support',de:'Laborfachkraft | Naturwissenschaftlicher Unterricht'})[lang]:m.labels[route]||base.subtitle,profile,placements:placement,academic:group(academic),priority,order,school:route==='school'}};
+ const variant={subtitle:route==='school'?({es:'Técnico de laboratorio | Apoyo a la enseñanza de ciencias',en:'Laboratory Technician | Science Education Support',de:'Laborfachkraft | Naturwissenschaftlicher Unterricht'})[lang]:m.labels[route]||base.subtitle,profile,placements:placement,academic:group(academic),priority,order,school:route==='school'};
+ const compactPlacements=placed.map((arr,i)=>arr.length?group(arr,true):[m.fallback[i]]);if(route==='school')compactPlacements[0].push(facts.inventory[lang]);
+ return {lang,role,route,ids,contact,variant,compactVariant:{...variant,placements:compactPlacements,academic:group(academic,true)}};
 }
 export function composeExtended(data,cv,lang,route,ids,contact=''){
  const unique=[...new Set(ids)],allowed=new Set(data.skills.map(s=>s.id));

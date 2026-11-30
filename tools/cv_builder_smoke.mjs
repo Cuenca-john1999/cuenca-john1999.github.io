@@ -37,6 +37,8 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
    await page.locator('#cv-offer').fill('PCR');assert.equal(await page.locator('#cv-use-suggestions').count(),0);
    await page.locator('#cv-analyse').click();await page.locator('#cv-clear-offers').click();assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.equal(await page.locator('#cv-second-offer').inputValue(),'');assert.equal(await page.locator('#cv-use-suggestions').count(),0);
   }
+  assert.equal(await page.locator('#cv-quality-pdf-status').getAttribute('data-valid'),'true');
+  await page.locator('#cv-letter-tools>summary').click();await page.locator('#cv-letter-company').fill('Example laboratory');await page.locator('#cv-letter-position').fill('Laboratory technician');await page.locator('#cv-letter-create').click();assert.match(await page.locator('#cv-letter-text').inputValue(),/Example laboratory/);await page.locator('#cv-letter-tools>summary').click();
   const before=await page.locator('#cv-builder [data-skill-id]:checked').evaluateAll(nodes=>nodes.map(n=>n.dataset.skillId));
   await page.locator('#cv-format-select').selectOption('abbreviated');
   assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);
@@ -44,6 +46,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   assert.deepEqual(await page.locator('#cv-builder [data-skill-id]:checked').evaluateAll(nodes=>nodes.map(n=>n.dataset.skillId)),before);
   await page.locator('#cv-cva-controls>summary').click();
   await page.locator('#cv-cva-summary-preview>summary').click();assert.match(await page.locator('#cv-cva-summary-count').innerText(),/5000/);assert((await page.locator('#cv-cva-summary-text').textContent()).length>50);await page.locator('#cv-cva-use-summary').click();assert((await page.locator('#cv-cva-summary').inputValue()).length>50);
+  await page.locator('#cv-cva-projects>summary').click();await page.locator('#cv-load-projects').click();await page.locator('#cv-project-laboratory-layout').click();assert.match(await page.locator('#cv-cva-summary').inputValue(),/Diseño de laboratorio molecular/);
   await page.locator('#cv-cva-email').fill('synthetic@example.invalid');await page.locator('#cv-cva-email').blur();
   const draftDownload=page.waitForEvent('download');await page.locator('#cv-download-pdf').click();const draftFile=await draftDownload;
   assert.match(draftFile.suggestedFilename(),/CVA-draft\.pdf$/);const draftText=(await readFile(await draftFile.path())).toString('ascii');assert.match(draftText,/BORRADOR DE REVISI/);assert.match(draftText,/\/Count [1-4]\b/);assert(draftText.includes('synthetic@example.invalid'));

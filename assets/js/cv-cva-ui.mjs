@@ -49,5 +49,11 @@ export function createCVAControls(lang,onChange,getContext,save){
   catch(e){error=l.error+String(e.message||e);}
   finally{busy=false;refresh(!panel.hidden);if(error)status.textContent=error;}
  });
- return {panel,values,refresh};
+ function appendProject(text){
+  const {data,cv,model}=getContext(),current=buildCVA(data,cv,model,values()).summary;
+  if(current.includes(text))return false;
+  const next=current+'\n\n'+text;if(next.length>CVA_MAX_SUMMARY)throw Error('Parte B: máximo 5.000 caracteres, espacios incluidos.');
+  fields.get('summary').value=next;onChange();return true;
+ }
+ return {panel,values,refresh,appendProject};
 }
