@@ -43,3 +43,12 @@ for(const c of regression){
  assert.equal(result.route,c.route,c.id);
 }
 console.log('13 vacancy regressions passed.');
+
+// Format dispatch preserves the exact existing PDF and blocks unfinished templates.
+const {availableCVFormats,getCVFormat,renderCVFormat,cvFormatFilename,formatDescription,formatQRNote}=await import('../assets/js/cv-formats.mjs');
+const formatCopy=read('cv-builder-ui.json');
+assert.deepEqual(availableCVFormats().map(f=>f.id),['classic']);
+assert.throws(()=>getCVFormat('abbreviated'),/unavailable/);
+assert.throws(()=>getCVFormat('toString'),/unavailable/);
+for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),'JMC-CV-'+lang+'-research.pdf');assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);assert.throws(()=>renderCVFormat(data,cv,m,'abbreviated'),/unavailable/);}
+console.log('CV format dispatch: standard PDF compatibility and unavailable-format guard passed.');
