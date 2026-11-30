@@ -109,13 +109,13 @@
     "ammonium",
     "sample-management"
   ],
-  "status": "partial-documentary-audit",
+  "status": "extended-documentary-audit-incomplete-file-by-file",
   "limits": [
-    "This is not a complete audit of every Drive file. Original scanned qualification and placement documents without readable text still require visual inspection.",
     "Class handouts and protocol possession are not proof of performance; no new publication, grant, clinical authorisation, animal authorisation or autonomous responsibility is inferred.",
     "All new academic skills are training evidence, not professional experience. The recommendation-supported placement additions remain placement evidence.",
     "Confidential procedures, third-party details, grades, practice-hour totals and private identifiers are excluded.",
-    "A protocol instruction is not independent proof of personal execution: HaCaT thawing is not listed as a separately verified practical skill."
+    "A protocol instruction is not independent proof of personal execution: HaCaT thawing is not listed as a separately verified practical skill.",
+    "The two largest uploaded ZIP archives could not be extracted in this session. Drive and alternate PDF rendering provided original-document verification, but no claim of complete file-by-file coverage is made."
   ],
   "workbenchCases": [
     {
@@ -133,5 +133,241 @@
     "classicCVRenderCases": 54,
     "scope": "Direct checks using repository modules; browser and full CI status tracked separately.",
     "retainedTermAliases": 104
+  },
+  "followup": {
+    "date": "2026-11-30",
+    "baseline": 97,
+    "skillsAfter": 125,
+    "additions": [
+      {
+        "id": "haematology-instrument-theory",
+        "evidence": [
+          "Certificación académica FPGS; Europass, Técnicas de Análisis Hematológico; resúmenes de Hematología temas 1-4"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "haemostasis-coagulation-theory",
+        "evidence": [
+          "Certificación académica FPGS; suplemento Europass, análisis hematológico; FPG tema 6"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "transfusion-theory",
+        "evidence": [
+          "Suplemento Europass FPGS, análisis hematológico; Inmunología temas 1-2, pruebas de Coombs"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-body-fluids-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Bioquímica temas 5-6"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "special-clinical-chemistry-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Bioquímica temas 7-8"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "autoimmunity-allergy-theory",
+        "evidence": [
+          "Certificación FPGS; Europass, Técnicas de Inmunodiagnóstico; Inmunología tema 3; FPG tema 3"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "hla-typing-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Inmunología tema 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-mycology-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Microbiología temas 5-7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-parasitology-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Microbiología temas 8-9"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-virology-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Microbiología temas 8-9; proyecto final de bacteriofagoterapia"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "nucleic-acid-hybridisation-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; BMC resumen tema 6"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "cloning-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; BMC resumen tema 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "sequencing-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; BMC resumen tema 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "pcr-variants-theory",
+        "evidence": [
+          "BMC resumen tema 5; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "chromatography-theory",
+        "evidence": [
+          "TGL resumen tema 4; Bioquímica temas 1-2"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "advanced-microscopy-theory",
+        "evidence": [
+          "TGL resumen tema 6; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "quality-statistics-theory",
+        "evidence": [
+          "TGL resumen tema 7; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "quality-systems-lims-theory",
+        "evidence": [
+          "TGL resumen tema 5; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "biobank-transport-theory",
+        "evidence": [
+          "GMB resúmenes temas 5 y 6; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "general-pathophysiology",
+        "evidence": [
+          "Certificación académica FPGS; suplemento Europass; FPG resúmenes temas 1, 3, 5, 6 y 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "lab-storage-theory",
+        "evidence": [
+          "Certificación académica FPGM; Europass; ADL resumen UT4-5; práctica 05 reactivos químicos"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "lab-auxiliary-services-theory",
+        "evidence": [
+          "Certificación académica FPGM; Europass; SAL resumen UT4-5"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "electromechanical-theory",
+        "evidence": [
+          "Certificación académica FPGM; suplemento Europass FPGM, Principios de Mantenimiento Electromecánico"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "materials-characterisation-theory",
+        "evidence": [
+          "Certificación académica FPGM; Europass; resumen global Ensayo de Materiales; cuestiones prácticas 1-2"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "granulometry",
+        "evidence": [
+          "Muestreo y Operaciones Unitarias: gráficos de análisis granulométrico, datos de práctica 19"
+        ],
+        "level": "Práctica académica"
+      },
+      {
+        "id": "packaging-materials-analysis",
+        "evidence": [
+          "Almacenamiento y Distribución en el Laboratorio: práctica Tetrabrik, datos experimentales y conclusiones"
+        ],
+        "level": "Práctica académica"
+      },
+      {
+        "id": "occupational-risk-training",
+        "evidence": [
+          "Certificado original de PRL básico, revisado visualmente"
+        ],
+        "level": "Formación complementaria"
+      },
+      {
+        "id": "healthcare-management-training",
+        "evidence": [
+          "Diploma Curso de especialidad en Gestión de centros sanitarios CEAC, texto del original"
+        ],
+        "level": "Formación complementaria"
+      }
+    ],
+    "expandedExisting": [
+      "haematology",
+      "biochemistry",
+      "immunodiagnostics",
+      "cytogenetics",
+      "sample-management",
+      "titration",
+      "redox-complexometric-titration",
+      "bradford-protein",
+      "instrumentation",
+      "internal-qc",
+      "animal-procedures",
+      "automation-robotics-training",
+      "histological-slide-microscopy",
+      "academic-bacterial-staining"
+    ],
+    "originalsVisuallyReviewed": [
+      "FPGS title and academic certification (CEAC)",
+      "FPGM title and academic certification (IES Virgen de la Paloma)",
+      "FCT La Princesa",
+      "Erasmus+ attendance Celignis",
+      "Celignis reference dated 27 April 2025",
+      "Dynamimed A+B+C diploma and syllabus",
+      "Master.D automation and robotics diploma and syllabus",
+      "basic occupational risk prevention certificate"
+    ],
+    "inventory": "Drive traversal identified hundreds of records; not a complete per-file content verification. ZIP archive extraction was blocked by the local runtime and archive size limits.",
+    "remaining": [
+      "Course handouts and duplicate formats not individually read; not treated as personal experimental work.",
+      "UNED placement slide deck authorship unverified; excluded.",
+      "No individual animal-experimentation authorisation or foreign professional recognition inferred.",
+      "Primary mouse-cell study context is stated in the FCT original; primary rat-cell scope is not independently substantiated by that original."
+    ]
   }
 }

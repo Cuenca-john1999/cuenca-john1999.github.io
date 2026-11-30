@@ -12,7 +12,7 @@
           "level": "Formación reglada",
           "name": "Hematología",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Formación en índices eritrocitarios, morfología celular, hemoglobina, alteraciones de la serie roja y fundamentos de hematología diagnóstica.",
+          "detail": "Formación en sangre y hematopoyesis, índices eritrocitarios, morfología celular, hemoglobina, anemias y fundamentos del estudio de las series roja, blanca y plaquetaria.",
           "link": "#education",
           "order": 0
         },
@@ -21,7 +21,7 @@
           "level": "Berufsausbildung",
           "name": "Hämatologie",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Ausbildung in Erythrozytenindizes, Zellmorphologie, Hämoglobin, Veränderungen der roten Reihe und diagnostischer Hämatologie.",
+          "detail": "Ausbildung zu Blut und Hämatopoese, Erythrozytenindizes, Zellmorphologie, Hämoglobin, Anämien und Grundlagen der Beurteilung der roten und weißen Reihe sowie Thrombozyten.",
           "link": "#education",
           "order": 37
         },
@@ -30,12 +30,20 @@
           "level": "Vocational qualification",
           "name": "Haematology",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Training in red-cell indices, cell morphology, haemoglobin, erythrocyte disorders and diagnostic haematology.",
+          "detail": "Training in blood and haematopoiesis, red-cell indices, cell morphology, haemoglobin, anaemias and principles of red-cell, white-cell and platelet assessment.",
           "link": "#education",
           "order": 0
         }
       },
-      "topic": "clinical"
+      "topic": "clinical",
+      "review": {
+        "basis": [
+          "Certificación FPGS; Europass; Hematología temas 1-6"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
     },
     {
       "id": "biochemistry",
@@ -48,7 +56,7 @@
           "level": "Formación reglada",
           "name": "Análisis bioquímico",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Formación en parámetros bioquímicos, equilibrio hidroelectrolítico y ácido-base, electrolitos y métodos de determinación enzimática.",
+          "detail": "Formación en metabolismo de glúcidos, lípidos y proteínas, urea, creatinina, bilirrubina, ácido úrico, actividad enzimática, electrolitos, equilibrio ácido-base y fundamentos de gasometría.",
           "link": "#education",
           "order": 1
         },
@@ -57,7 +65,7 @@
           "level": "Berufsausbildung",
           "name": "Biochemische Analytik",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Ausbildung in biochemischen Parametern, Wasser- und Elektrolythaushalt, Säure-Basen-Haushalt und enzymatischen Bestimmungsmethoden.",
+          "detail": "Ausbildung zu Kohlenhydrat-, Lipid- und Proteinstoffwechsel, Harnstoff, Kreatinin, Bilirubin, Harnsäure, Enzymaktivität, Elektrolyten, Säure-Basen-Haushalt und Blutgasgrundlagen.",
           "link": "#education",
           "order": 38
         },
@@ -66,12 +74,25 @@
           "level": "Vocational qualification",
           "name": "Biochemical analysis",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Training in biochemical parameters, fluid and electrolyte balance, acid-base balance, electrolytes and enzymatic measurement methods.",
+          "detail": "Training in carbohydrate, lipid and protein metabolism, urea, creatinine, bilirubin, uric acid, enzyme activity, electrolytes, acid-base balance and blood-gas principles.",
           "link": "#education",
           "order": 1
         }
       },
-      "topic": "clinical"
+      "topic": "clinical",
+      "review": {
+        "basis": [
+          "Certificación FPGS; Europass; Bioquímica temas 1-4 y 7-8"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "blood gas",
+        "gasometria",
+        "blutgasanalytik"
+      ]
     },
     {
       "id": "clinical-microbiology",
@@ -120,7 +141,7 @@
           "level": "Formación reglada",
           "name": "Inmunodiagnóstico",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Formación en inmunoensayos, inmunodifusión, principios de citometría de flujo, FACS e inmunofenotipado.",
+          "detail": "Formación en aglutinación, precipitación, inmunodifusión, inmunofijación, inmunoensayos, serología, principios de citometría de flujo, FACS e inmunofenotipado.",
           "link": "#education",
           "order": 3
         },
@@ -129,7 +150,7 @@
           "level": "Berufsausbildung",
           "name": "Immunodiagnostik",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Ausbildung in Immunassays, Immundiffusion, Grundlagen der Durchflusszytometrie, FACS und Immunphänotypisierung.",
+          "detail": "Ausbildung zu Agglutination, Präzipitation, Immundiffusion, Immunfixation, Immunassays, Serologie, Durchflusszytometriegrundlagen, FACS und Immunphänotypisierung.",
           "link": "#education",
           "order": 40
         },
@@ -138,12 +159,28 @@
           "level": "Vocational qualification",
           "name": "Immunodiagnostics",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Training in immunoassays, immunodiffusion, principles of flow cytometry, FACS and immunophenotyping.",
+          "detail": "Training in agglutination, precipitation, immunodiffusion, immunofixation, immunoassays, serology, flow-cytometry principles, FACS and immunophenotyping.",
           "link": "#education",
           "order": 3
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Certificación FPGS; Europass; Inmunología temas 1-2 y 5-6"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "immunofixation",
+        "inmunofijacion",
+        "immunfixation",
+        "serology",
+        "serologia",
+        "serologie"
+      ]
     },
     {
       "id": "sample-management",
@@ -156,7 +193,7 @@
           "level": "Formación reglada",
           "name": "Gestión de muestras biológicas",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Formación reglada en identificación, recepción, documentación, conservación y gestión de muestras biológicas en la fase preanalítica.",
+          "detail": "Formación reglada en identificación, recepción, documentación, conservación y gestión preanalítica de muestras biológicas, incluidos tipos de muestra y anticoagulantes.",
           "link": "#education",
           "order": 4
         },
@@ -165,7 +202,7 @@
           "level": "Berufsausbildung",
           "name": "Biologisches Probenmanagement",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Berufsausbildung zur Identifizierung, Annahme, Dokumentation, Konservierung und Verwaltung biologischer Proben in der Präanalytik.",
+          "detail": "Berufsausbildung zu Identifizierung, Annahme, Dokumentation, Konservierung und präanalytischem Management biologischer Proben einschließlich Probenarten und Antikoagulanzien.",
           "link": "#education",
           "order": 41
         },
@@ -174,7 +211,7 @@
           "level": "Vocational qualification",
           "name": "Biological sample management",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Vocational training in identification, receipt, documentation, preservation and management of biological samples in the pre-analytical phase.",
+          "detail": "Vocational training in identification, receipt, documentation, preservation and pre-analytical management of biological samples, including sample types and anticoagulants.",
           "link": "#education",
           "order": 4
         }
@@ -182,10 +219,11 @@
       "topic": "clinical",
       "review": {
         "basis": [
-          "Suplemento Europass de Laboratorio Clínico y Biomédico: Gestión de Muestras Biológicas"
+          "Certificación FPGS; Europass; GMB temas 1-6"
         ],
         "scope": "Formación reglada",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
       },
       "aliases": [
         "preanalitica",
@@ -204,7 +242,7 @@
           "level": "Formación reglada",
           "name": "Biología molecular y citogenética",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Módulo de formación profesional.",
+          "detail": "Formación en organización del genoma, cariotipo, bandeo cromosómico, anomalías numéricas y estructurales, ciclo celular y fundamentos del cultivo para estudios citogenéticos.",
           "link": "#education",
           "order": 5
         },
@@ -213,7 +251,7 @@
           "level": "Berufsausbildung",
           "name": "Molekularbiologie und Zytogenetik",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Modul der Berufsausbildung.",
+          "detail": "Ausbildung zu Genomorganisation, Karyotyp, Chromosomenbänderung, numerischen und strukturellen Anomalien, Zellzyklus und Kulturgrundlagen für die Zytogenetik.",
           "link": "#education",
           "order": 42
         },
@@ -222,12 +260,28 @@
           "level": "Vocational qualification",
           "name": "Molecular biology and cytogenetics",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Vocational training module.",
+          "detail": "Training in genome organisation, karyotypes, chromosome banding, numerical and structural abnormalities, the cell cycle and culture principles for cytogenetics.",
           "link": "#education",
           "order": 5
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Certificación FPGS; Europass; BMC temas 1, 2 y 4"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "karyotyping",
+        "cariotipo",
+        "karyotypisierung",
+        "chromosome banding",
+        "bandeo cromosomico",
+        "chromosomenbanderung"
+      ]
     },
     {
       "id": "rna-extraction",
@@ -263,7 +317,15 @@
           "order": 6
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
+      }
     },
     {
       "id": "pcr",
@@ -299,7 +361,15 @@
           "order": 7
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
+      }
     },
     {
       "id": "electrophoresis",
@@ -349,6 +419,14 @@
           "Agarosegel, Kammer, Netzgerät, Größenmarker und Geldokumentation.",
           "Der Gruppenbericht unterscheidet sichtbare Amplikonbanden und fehlende genomische DNA-Banden."
         ]
+      },
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
       }
     },
     {
@@ -388,10 +466,12 @@
       "topic": "molecular",
       "review": {
         "basis": [
-          "Carta de recomendación de La Princesa (julio 2025)"
+          "Carta de recomendación de La Princesa (julio 2025)",
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
       },
       "aliases": [
         "DNA purification",
@@ -433,7 +513,15 @@
           "order": 10
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-context-plus-confirmed-scope"
+      }
     },
     {
       "id": "hacat",
@@ -472,10 +560,12 @@
       "topic": "molecular",
       "review": {
         "basis": [
-          "Carta de La Princesa: cultivo de líneas adherentes; contexto de prácticas previamente confirmado. El protocolo HaCaT contiene instrucciones de descongelación, sin acreditación separada de su ejecución."
+          "Carta de La Princesa: cultivo de líneas adherentes; contexto de prácticas previamente confirmado. El protocolo HaCaT contiene instrucciones de descongelación, sin acreditación separada de su ejecución.",
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "placement-context-plus-confirmed-scope"
       },
       "aliases": [
         "HaCaT cryopreservation",
@@ -517,7 +607,15 @@
           "order": 12
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-context-plus-confirmed-scope"
+      }
     },
     {
       "id": "human-samples",
@@ -553,7 +651,15 @@
           "order": 13
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
+      }
     },
     {
       "id": "cd4-cd14",
@@ -603,6 +709,14 @@
           "PBMC-Aufarbeitung und Isolierung von CD4/CD14-Populationen.",
           "Forschungspraktikum; keine eigenständige klinische Diagnostik."
         ]
+      },
+      "review": {
+        "basis": [
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-context-plus-confirmed-scope"
       }
     },
     {
@@ -639,7 +753,15 @@
           "order": 15
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-context-plus-confirmed-scope"
+      }
     },
     {
       "id": "elisa",
@@ -675,7 +797,15 @@
           "order": 16
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-context-plus-confirmed-scope"
+      }
     },
     {
       "id": "ihc",
@@ -711,7 +841,15 @@
           "order": 17
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
+      }
     },
     {
       "id": "if",
@@ -747,7 +885,15 @@
           "order": 18
         }
       },
-      "topic": "molecular"
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
+      }
     },
     {
       "id": "animal-functions",
@@ -783,7 +929,15 @@
           "order": 19
         }
       },
-      "topic": "training"
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Diploma original Dynamimed y programa académico, revisados visualmente; no consta resolución individual de habilitación"
+        ],
+        "scope": "Curso con prácticas supervisadas",
+        "reviewed": "2026-11-30",
+        "verification": "course-certificate"
+      }
     },
     {
       "id": "animal-procedures",
@@ -796,7 +950,7 @@
           "level": "Curso con prácticas supervisadas",
           "name": "Manejo, anestesia y procedimientos",
           "context": "Experimentación animal · Dynamimed",
-          "detail": "Programa de experimentación animal que incluye manejo, bienestar, principios de anestesia y procedimientos; curso con componente práctico presencial.",
+          "detail": "Curso con prácticas presenciales cuyo programa incluye bienestar y 3R, reconocimiento de dolor y sufrimiento, cuidado, manejo, eutanasia, procedimientos mínimamente invasivos, anestesia y principios de cirugía.",
           "link": "#education",
           "order": 20
         },
@@ -805,7 +959,7 @@
           "level": "Kurs mit beaufsichtigter Praxis",
           "name": "Tierhandling, Anästhesie und Verfahren",
           "context": "Versuchstierkunde · Dynamimed",
-          "detail": "Versuchstierkundlicher Kurs mit Tierhandling, Tierwohl, Anästhesiegrundlagen und Verfahren sowie einem Präsenzpraxisteil.",
+          "detail": "Kurs mit Präsenzpraxis zu Tierwohl und 3R, Erkennen von Schmerz und Leiden, Pflege, Handling, Euthanasie, minimalinvasiven Verfahren, Anästhesie und chirurgischen Grundlagen.",
           "link": "#education",
           "order": 14
         },
@@ -814,12 +968,20 @@
           "level": "Course with supervised practice",
           "name": "Animal handling, anaesthesia and procedures",
           "context": "Animal experimentation · Dynamimed",
-          "detail": "Animal experimentation course covering handling, welfare, anaesthesia principles and procedures, with an in-person practical component.",
+          "detail": "Course with in-person practical training covering welfare and the 3Rs, recognition of pain and distress, care, handling, euthanasia, minimally invasive procedures, anaesthesia and surgical principles.",
           "link": "#education",
           "order": 20
         }
       },
-      "topic": "training"
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Diploma original Dynamimed y programa académico, revisados visualmente"
+        ],
+        "scope": "Curso con prácticas supervisadas",
+        "reviewed": "2026-11-30",
+        "verification": "course-certificate"
+      }
     },
     {
       "id": "moisture-ash",
@@ -855,7 +1017,15 @@
           "order": 21
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "volatile-matter",
@@ -891,7 +1061,15 @@
           "order": 22
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "fixed-carbon",
@@ -927,7 +1105,15 @@
           "order": 23
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "tga",
@@ -963,7 +1149,15 @@
           "order": 24
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "chnos",
@@ -1002,10 +1196,12 @@
       "topic": "biomass",
       "review": {
         "basis": [
-          "Celignis: documento de análisis elemental y traducción de carta de recomendación"
+          "Celignis: documento de análisis elemental y traducción de carta de recomendación",
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
       },
       "aliases": [
         "CHNS"
@@ -1045,7 +1241,15 @@
           "order": 26
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "bmp",
@@ -1081,7 +1285,15 @@
           "order": 27
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "fos-tac",
@@ -1117,7 +1329,15 @@
           "order": 28
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
+      }
     },
     {
       "id": "icp",
@@ -1153,7 +1373,15 @@
           "order": 29
         }
       },
-      "topic": "instrumental"
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
+      }
     },
     {
       "id": "cod",
@@ -1189,7 +1417,15 @@
           "order": 30
         }
       },
-      "topic": "biomass"
+      "topic": "biomass",
+      "review": {
+        "basis": [
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
+      }
     },
     {
       "id": "ammonium",
@@ -1228,10 +1464,12 @@
       "topic": "biomass",
       "review": {
         "basis": [
-          "Celignis: notas de prácticas y plantilla AMMONIA Data Sheet"
+          "Celignis: notas de prácticas y plantilla AMMONIA Data Sheet",
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
       }
     },
     {
@@ -1268,7 +1506,15 @@
           "order": 32
         }
       },
-      "topic": "instrumental"
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
+      }
     },
     {
       "id": "vacuum-filtration",
@@ -1304,7 +1550,15 @@
           "order": 33
         }
       },
-      "topic": "materials"
+      "topic": "materials",
+      "review": {
+        "basis": [
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
+      }
     },
     {
       "id": "glp-sop",
@@ -1354,6 +1608,14 @@
           "Betriebsdokumentation, SOPs, Probenprotokolle und interne Kontrollen.",
           "Praktikum bei Celignis, abzugrenzen von pharmazeutischer GMP."
         ]
+      },
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
       }
     },
     {
@@ -1367,7 +1629,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Control estadístico interno",
           "context": "Calidad y documentación · Celignis",
-          "detail": "Autocontrol mediante controles internos.",
+          "detail": "Autocontrol estadístico interno del trabajo analítico y seguimiento de los procedimientos de Celignis; no implica validación de métodos ni liberación de resultados.",
           "link": "workbench/#entry-celignis",
           "order": 35
         },
@@ -1376,7 +1638,7 @@
           "level": "Laborpraktikum",
           "name": "Interne statistische Qualitätskontrolle",
           "context": "Qualität und Dokumentation · Celignis",
-          "detail": "Selbstkontrolle mit internen Qualitätskontrollen.",
+          "detail": "Interne statistische Selbstkontrolle analytischer Arbeit und Einhaltung der Celignis-Verfahren; keine Aussage zu Methodenvalidierung oder Ergebnisfreigabe.",
           "link": "workbench/#entry-celignis",
           "order": 29
         },
@@ -1385,12 +1647,21 @@
           "level": "Laboratory placement",
           "name": "Internal statistical quality control",
           "context": "Quality and documentation · Celignis",
-          "detail": "Internal QC self-checks.",
+          "detail": "Internal statistical self-checks of analytical work and adherence to Celignis procedures; no claim of method validation or result release.",
           "link": "workbench/#entry-celignis",
           "order": 35
         }
       },
-      "topic": "quality"
+      "topic": "quality",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025, revisada visualmente",
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "technical-documentation",
@@ -1426,7 +1697,15 @@
           "order": 36
         }
       },
-      "topic": "quality"
+      "topic": "quality",
+      "review": {
+        "basis": [
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
+      }
     },
     {
       "id": "traceability",
@@ -1465,10 +1744,12 @@
       "topic": "quality",
       "review": {
         "basis": [
-          "Celignis: hojas de datos térmicos y guía de resolución de incidencias Thermal Excel"
+          "Celignis: hojas de datos térmicos y guía de resolución de incidencias Thermal Excel",
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "placement-notes-or-protocol-context"
       }
     },
     {
@@ -1482,7 +1763,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Instrumentación y mantenimiento",
           "context": "Calidad y documentación · Celignis",
-          "detail": "Apoyo a calibración, operación, monitorización y resolución de incidencias.",
+          "detail": "Operación de equipos analíticos, calibración, monitorización, mantenimiento y resolución de incidencias durante prácticas, según la carta original de Celignis.",
           "link": "workbench/#entry-celignis",
           "order": 38
         },
@@ -1491,7 +1772,7 @@
           "level": "Laborpraktikum",
           "name": "Gerätebetrieb und Wartung",
           "context": "Qualität und Dokumentation · Celignis",
-          "detail": "Unterstützung bei Kalibrierung, Betrieb, Überwachung und Fehlersuche.",
+          "detail": "Bedienung analytischer Geräte, Kalibrierung, Überwachung, Wartung und Fehlerbehebung im Praktikum laut Originalreferenz von Celignis.",
           "link": "workbench/#entry-celignis",
           "order": 32
         },
@@ -1500,12 +1781,21 @@
           "level": "Laboratory placement",
           "name": "Instrumentation and maintenance",
           "context": "Quality and documentation · Celignis",
-          "detail": "Support for calibration, operation, monitoring and troubleshooting.",
+          "detail": "Analytical equipment operation, calibration, monitoring, maintenance and troubleshooting during the placement, supported by the original Celignis reference.",
           "link": "workbench/#entry-celignis",
           "order": 38
         }
       },
-      "topic": "metrology"
+      "topic": "metrology",
+      "review": {
+        "basis": [
+          "Carta original Celignis, 27 abril 2025, revisada visualmente",
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+        ],
+        "scope": "Prácticas de laboratorio",
+        "reviewed": "2026-11-30",
+        "verification": "original-reference"
+      }
     },
     {
       "id": "titration",
@@ -1518,7 +1808,7 @@
           "level": "Práctica académica",
           "name": "Valoraciones HCl/NaOH",
           "context": "Química analítica · IES Virgen de la Paloma",
-          "detail": "Práctica formativa de química analítica.",
+          "detail": "Prácticas de valoración y estandarización de HCl y NaOH, patrón primario, determinación del peso equivalente de un ácido problema y análisis de una mezcla alcalina.",
           "link": "#education",
           "order": 39
         },
@@ -1527,7 +1817,7 @@
           "level": "Ausbildungspraktische Übung",
           "name": "HCl-/NaOH-Titration",
           "context": "Analytische Chemie · IES Virgen de la Paloma",
-          "detail": "Ausbildungspraktische analytische Chemie.",
+          "detail": "Übungen zur HCl-/NaOH-Titration und Einstellung, Primärstandards, Äquivalentmasse einer unbekannten Säure und Analyse eines alkalischen Gemischs.",
           "link": "#education",
           "order": 33
         },
@@ -1536,12 +1826,26 @@
           "level": "Academic practical training",
           "name": "HCl/NaOH titrations",
           "context": "Analytical chemistry · IES Virgen de la Paloma",
-          "detail": "Practical vocational chemistry exercise.",
+          "detail": "Training in HCl/NaOH titration and standardisation, primary standards, unknown-acid equivalent mass and alkaline-mixture analysis.",
           "link": "#education",
           "order": 39
         }
       },
-      "topic": "instrumental"
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Operaciones de Análisis Químico: informes P01, P02 y P03"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30",
+        "verification": "academic-record"
+      },
+      "aliases": [
+        "acid base titration",
+        "saure base titration",
+        "standardisation of solutions",
+        "estandarizacion de disoluciones"
+      ]
     },
     {
       "id": "conductimetry",
@@ -2208,7 +2512,7 @@
           "level": "Práctica académica",
           "name": "Cuantificación de proteínas por Bradford",
           "context": "Química analítica · IES Virgen de la Paloma",
-          "detail": "Prácticas de cuantificación de proteínas con colorante Coomassie, curva de calibración y revisión de la calidad del ajuste.",
+          "detail": "Prácticas de extracción de la fracción proteica de leche mediante separación y cuantificación por Bradford, con curvas de calibración y revisión de limitaciones.",
           "link": "#education",
           "order": 57
         },
@@ -2217,7 +2521,7 @@
           "level": "Academic practical training",
           "name": "Bradford protein assay",
           "context": "Analytical chemistry · IES Virgen de la Paloma",
-          "detail": "Protein quantification practicals using Coomassie dye, a calibration curve and assessment of fit quality.",
+          "detail": "Practicals in milk protein-fraction extraction by separation and Bradford quantification, with calibration curves and review of limitations.",
           "link": "#education",
           "order": 57
         },
@@ -2226,12 +2530,25 @@
           "level": "Ausbildungspraktische Übung",
           "name": "Proteinbestimmung nach Bradford",
           "context": "Analytische Chemie · IES Virgen de la Paloma",
-          "detail": "Praktische Proteinbestimmung mit Coomassie-Farbstoff, Kalibrierkurve und Bewertung der Anpassungsgüte.",
+          "detail": "Übungen zur Extraktion der Proteinfraktion aus Milch durch Trennung und Bradford-Quantifizierung mit Kalibrierkurven und Prüfung der Grenzen.",
           "link": "#education",
           "order": 57
         }
       },
-      "topic": "instrumental"
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "TBMB P13: extracción y cuantificación de proteínas del suero de leche; informe de proteínas de análisis químico"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30",
+        "verification": "academic-record"
+      },
+      "aliases": [
+        "protein extraction",
+        "extraccion de proteinas",
+        "proteinextraktion"
+      ]
     },
     {
       "id": "gravimetry",
@@ -2295,7 +2612,7 @@
           "level": "Práctica académica",
           "name": "Valoraciones redox y complexométricas",
           "context": "Química analítica · IES Virgen de la Paloma",
-          "detail": "Preparación y valoración de permanganato y determinación de dureza del agua mediante EDTA, con cálculos de concentración.",
+          "detail": "Preparación y valoración de permanganato, determinación de peróxido de hidrógeno comercial y dureza del agua mediante EDTA, con registros y cálculos académicos.",
           "link": "#education",
           "order": 59
         },
@@ -2304,7 +2621,7 @@
           "level": "Academic practical training",
           "name": "Redox and complexometric titrations",
           "context": "Analytical chemistry · IES Virgen de la Paloma",
-          "detail": "Permanganate preparation and standardisation, and EDTA-based water hardness determination with concentration calculations.",
+          "detail": "Permanganate preparation and standardisation, determination of commercial hydrogen peroxide and water hardness using EDTA, with academic records and calculations.",
           "link": "#education",
           "order": 59
         },
@@ -2313,12 +2630,25 @@
           "level": "Ausbildungspraktische Übung",
           "name": "Redox- und komplexometrische Titrationen",
           "context": "Analytische Chemie · IES Virgen de la Paloma",
-          "detail": "Herstellung und Einstellung von Permanganatlösung sowie EDTA-basierte Wasserhärtebestimmung mit Konzentrationsberechnungen.",
+          "detail": "Herstellung und Einstellung von Permanganat, Bestimmung von handelsüblichem Wasserstoffperoxid und Wasserhärte mittels EDTA mit Ausbildungsaufzeichnungen und Berechnungen.",
           "link": "#education",
           "order": 59
         }
       },
-      "topic": "instrumental"
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Operaciones de Análisis Químico: informes P04, P05 y P06"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30",
+        "verification": "academic-record"
+      },
+      "aliases": [
+        "hydrogen peroxide determination",
+        "peroxido de hidrogeno",
+        "wasserstoffperoxidbestimmung"
+      ]
     },
     {
       "id": "lipid-extraction",
@@ -3734,7 +4064,7 @@
           "order": 90
         },
         "de": {
-          "area": "klinisch",
+          "area": "klinik",
           "level": "Ausbildungspraktische Übung",
           "name": "Mikroskopie histologischer Präparate",
           "context": "Allgemeine Labortechniken · CEAC FP Oficial",
@@ -3798,7 +4128,7 @@
           "order": 91
         },
         "de": {
-          "area": "klinisch",
+          "area": "klinik",
           "level": "Ausbildungspraktische Übung",
           "name": "Einfachfärbung und Bakterienmorphologie",
           "context": "Mikrobiologie · CEAC FP Oficial",
@@ -3960,10 +4290,12 @@
       ],
       "review": {
         "basis": [
-          "Carta de recomendación de La Princesa (julio 2025): uso de centrífugas; protocolo de cultivo como contexto"
+          "Carta de recomendación de La Princesa (julio 2025): uso de centrífugas; protocolo de cultivo como contexto",
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
       }
     },
     {
@@ -4024,10 +4356,12 @@
       ],
       "review": {
         "basis": [
-          "Carta de recomendación de La Princesa (julio 2025): gestión de materiales y familiarización con protocolos y bases científicas"
+          "Carta de recomendación de La Princesa (julio 2025): gestión de materiales y familiarización con protocolos y bases científicas",
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "reference-supported-participation"
       }
     },
     {
@@ -4042,7 +4376,7 @@
           "level": "Formación complementaria",
           "name": "Fundamentos de automatización y robótica",
           "context": "Formación complementaria · Instituto Tecnológico MasterD",
-          "detail": "Formación complementaria certificada en autómatas programables, comunicaciones industriales, SCADA y robótica colaborativa, incluido PolyScope.",
+          "detail": "Enseñanza no reglada certificada en autómatas programables, comunicaciones industriales, SCADA y robótica colaborativa, incluido PolyScope; diploma de Master.D con mención Universal Robots.",
           "link": "#education",
           "order": 95
         },
@@ -4051,7 +4385,7 @@
           "level": "Additional training course",
           "name": "Automation and robotics fundamentals",
           "context": "Additional training · Instituto Tecnológico MasterD",
-          "detail": "Certified additional training in programmable controllers, industrial communications, SCADA and collaborative robotics, including PolyScope.",
+          "detail": "Certified non-formal training in programmable controllers, industrial communications, SCADA and collaborative robotics, including PolyScope; Master.D diploma with Universal Robots endorsement.",
           "link": "#education",
           "order": 95
         },
@@ -4060,7 +4394,7 @@
           "level": "Weiterbildungskurs",
           "name": "Grundlagen der Automatisierung und Robotik",
           "context": "Zusatzqualifikationen · Instituto Tecnológico MasterD",
-          "detail": "Zertifizierte Weiterbildung zu speicherprogrammierbaren Steuerungen, industrieller Kommunikation, SCADA und kollaborativer Robotik einschließlich PolyScope.",
+          "detail": "Bescheinigte nicht formale Weiterbildung zu speicherprogrammierbaren Steuerungen, industrieller Kommunikation, SCADA und kollaborativer Robotik einschließlich PolyScope; Master.D-Diplom mit Universal Robots-Vermerk.",
           "link": "#education",
           "order": 95
         }
@@ -4093,10 +4427,11 @@
       ],
       "review": {
         "basis": [
-          "Diploma de Automatización y Robótica con temario de robótica colaborativa (enero 2020)"
+          "Diploma original Master.D y temario, revisados visualmente; el propio diploma indica enseñanza no reglada sin validez oficial"
         ],
         "scope": "Formación complementaria",
-        "reviewed": "2026-11-30"
+        "reviewed": "2026-11-30",
+        "verification": "course-certificate"
       }
     },
     {
@@ -4162,6 +4497,1855 @@
         ],
         "scope": "Formación reglada",
         "reviewed": "2026-11-30"
+      }
+    },
+    {
+      "id": "haematology-instrument-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Recuentos y analizadores hematológicos (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en recuento de eritrocitos, leucocitos y plaquetas, cámaras de recuento, fundamentos de autoanalizadores y revisión morfológica de extensiones.",
+          "link": "#education",
+          "order": 97
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Blood counts and haematology analysers (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in red-cell, white-cell and platelet counts, counting chambers, analyser principles and morphological smear review.",
+          "link": "#education",
+          "order": 97
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Blutbild und Hämatologieautomaten (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Erythrozyten-, Leukozyten- und Thrombozytenzählung, Zählkammern, Automatenprinzipien und morphologischer Ausstrichbeurteilung.",
+          "link": "#education",
+          "order": 97
+        }
+      },
+      "expanded": {
+        "es": [
+          "Hematología, temas 1-4: hematopoyesis, recuento celular, impedancia eléctrica y dispersión de luz.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Haematology units 1-4: haematopoiesis, cell counting, electrical impedance and light scattering.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Hämatologie, Themen 1-4: Hämatopoese, Zellzählung, elektrische Impedanz und Lichtstreuung.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "haematology analyser",
+        "hematology analyzer",
+        "analizador hematologico",
+        "hamatologieautomat",
+        "hemocytometer",
+        "hemocitometro",
+        "zahlkammer"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGS; Europass, Técnicas de Análisis Hematológico; resúmenes de Hematología temas 1-4"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "haemostasis-coagulation-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Hemostasia y coagulación (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación reglada en hemostasia, coagulación y fundamentos de sus pruebas de laboratorio.",
+          "link": "#education",
+          "order": 98
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Haemostasis and coagulation (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Vocational training in haemostasis, coagulation and principles of related laboratory tests.",
+          "link": "#education",
+          "order": 98
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Hämostase und Gerinnung (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Berufsausbildung zu Hämostase, Gerinnung und Grundlagen der zugehörigen Laboruntersuchungen.",
+          "link": "#education",
+          "order": 98
+        }
+      },
+      "expanded": {
+        "es": [
+          "Resultados de aprendizaje de análisis hematológico y fisiopatología cardiovascular.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Learning outcomes in haematological analysis and cardiovascular pathophysiology.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Lernergebnisse der hämatologischen Analytik und kardiovaskulären Pathophysiologie.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "hemostasia",
+        "haemostasis",
+        "hemostasis",
+        "coagulation",
+        "coagulacion",
+        "gerinnung"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGS; suplemento Europass, análisis hematológico; FPG tema 6"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "transfusion-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Inmunohematología y transfusión (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en compatibilidad sanguínea, obtención y conservación de componentes sanguíneos y fundamentos de las pruebas de Coombs.",
+          "link": "#education",
+          "order": 99
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Immunohaematology and transfusion (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in blood compatibility, preparation and storage of blood components and principles of Coombs tests.",
+          "link": "#education",
+          "order": 99
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Immunhämatologie und Transfusion (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Blutkompatibilität, Gewinnung und Lagerung von Blutkomponenten sowie Grundlagen der Coombs-Tests.",
+          "link": "#education",
+          "order": 99
+        }
+      },
+      "expanded": {
+        "es": [
+          "Contenidos de hematología e inmunodiagnóstico, no experiencia acreditada en banco de sangre.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Haematology and immunodiagnostics curriculum, not documented blood-bank experience.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Lehrinhalte der Hämatologie und Immundiagnostik, keine belegte Blutbankerfahrung.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "immunohematology",
+        "immunohaematology",
+        "inmunohematologia",
+        "immunhamatologie",
+        "blood bank",
+        "banco de sangre",
+        "blutbank",
+        "coombs"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS, análisis hematológico; Inmunología temas 1-2, pruebas de Coombs"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "clinical-body-fluids-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Bioquímica de heces y otros fluidos (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación sobre determinaciones en heces, líquido cefalorraquídeo, líquido sinovial, líquidos serosos y semen; fundamentos de estudios físicos, bioquímicos y microscópicos.",
+          "link": "#education",
+          "order": 100
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Clinical chemistry of stool and other fluids (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in stool, cerebrospinal fluid, synovial fluid, serous fluids and semen analysis; physical, biochemical and microscopic principles.",
+          "link": "#education",
+          "order": 100
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Klinische Chemie von Stuhl und Körperflüssigkeiten (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Stuhl, Liquor, Synovialflüssigkeit, serösen Flüssigkeiten und Sperma sowie physikalischen, biochemischen und mikroskopischen Grundlagen.",
+          "link": "#education",
+          "order": 100
+        }
+      },
+      "expanded": {
+        "es": [
+          "Análisis bioquímico, unidad 6: selección de métodos según la muestra.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Biochemical analysis unit 6: method selection by sample type.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Biochemische Analytik, Einheit 6: Methodenauswahl nach Probenart.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "cerebrospinal fluid",
+        "liquido cefalorraquideo",
+        "liquoranalytik",
+        "synovial fluid",
+        "liquido sinovial",
+        "semen analysis",
+        "stool analysis"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; Bioquímica temas 5-6"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "special-clinical-chemistry-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Endocrinología y estudios bioquímicos especiales (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en determinaciones hormonales, marcadores tumorales, monitorización de fármacos, toxicología analítica y fundamentos del cribado neonatal y prenatal.",
+          "link": "#education",
+          "order": 101
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Endocrinology and special clinical chemistry (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in hormone testing, tumour markers, therapeutic drug monitoring, analytical toxicology and principles of neonatal and prenatal screening.",
+          "link": "#education",
+          "order": 101
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Endokrinologie und spezielle klinische Chemie (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Hormonbestimmungen, Tumormarkern, therapeutischem Drug-Monitoring, analytischer Toxikologie und Grundlagen des neonatalen und pränatalen Screenings.",
+          "link": "#education",
+          "order": 101
+        }
+      },
+      "expanded": {
+        "es": [
+          "Análisis bioquímico, unidad 8: estudios especiales y selección de determinaciones.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Biochemical analysis unit 8: special studies and test selection.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Biochemische Analytik, Einheit 8: Spezialuntersuchungen und Auswahl der Bestimmungen.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "endocrinologia",
+        "endocrinology",
+        "endokrinologie",
+        "tumour markers",
+        "tumor markers",
+        "marcadores tumorales",
+        "tumormarker",
+        "therapeutic drug monitoring",
+        "monitorizacion de farmacos",
+        "neonatal screening"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; Bioquímica temas 7-8"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "autoimmunity-allergy-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Autoinmunidad e hipersensibilidad (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en autoanticuerpos, ANA, anti-ADN, factor reumatoide, inmunofluorescencia indirecta, inmunoensayos y fundamentos del estudio de hipersensibilidad.",
+          "link": "#education",
+          "order": 102
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Autoimmunity and hypersensitivity (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in autoantibodies, ANA, anti-DNA, rheumatoid factor, indirect immunofluorescence, immunoassays and hypersensitivity testing principles.",
+          "link": "#education",
+          "order": 102
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Autoimmunität und Überempfindlichkeit (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Autoantikörpern, ANA, Anti-DNA, Rheumafaktor, indirekter Immunfluoreszenz, Immunassays und Grundlagen der Überempfindlichkeitsdiagnostik.",
+          "link": "#education",
+          "order": 102
+        }
+      },
+      "expanded": {
+        "es": [
+          "Inmunodiagnóstico y fisiopatología inmunitaria; el diploma incluye estudios de hipersensibilidad.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Immunodiagnostics and immune pathophysiology; qualification curriculum includes hypersensitivity studies.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Immundiagnostik und Immunpathophysiologie; Ausbildungsprogramm umfasst Überempfindlichkeitsuntersuchungen.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "autoanticuerpos",
+        "autoantibodies",
+        "autoantikorper",
+        "rheumatoid factor",
+        "factor reumatoide",
+        "allergy diagnostics",
+        "allergiediagnostik",
+        "diagnostico de alergias"
+      ],
+      "review": {
+        "basis": [
+          "Certificación FPGS; Europass, Técnicas de Inmunodiagnóstico; Inmunología tema 3; FPG tema 3"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "hla-typing-theory",
+      "area": "research",
+      "topic": "molecular",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación reglada",
+          "name": "Histocompatibilidad y tipificación HLA (formación)",
+          "context": "Biología molecular, inmunología y células · CEAC FP Oficial",
+          "detail": "Formación en sistema HLA, compatibilidad para trasplantes, anticuerpos anti-HLA y fundamentos de tipificación molecular, PCR-SSO y Luminex.",
+          "link": "#education",
+          "order": 103
+        },
+        "en": {
+          "area": "research",
+          "level": "Vocational qualification",
+          "name": "Histocompatibility and HLA typing (training)",
+          "context": "Molecular biology, immunology and cells · CEAC FP Oficial",
+          "detail": "Training in the HLA system, transplant compatibility, anti-HLA antibodies and principles of molecular typing, PCR-SSO and Luminex.",
+          "link": "#education",
+          "order": 103
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Berufsausbildung",
+          "name": "Histokompatibilität und HLA-Typisierung (Ausbildung)",
+          "context": "Molekularbiologie, Immunologie und Zellen · CEAC FP Oficial",
+          "detail": "Ausbildung zum HLA-System, Transplantationskompatibilität, Anti-HLA-Antikörpern und Grundlagen molekularer Typisierung, PCR-SSO und Luminex.",
+          "link": "#education",
+          "order": 103
+        }
+      },
+      "expanded": {
+        "es": [
+          "Inmunología, unidad 7: técnicas de histocompatibilidad.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Immunology unit 7: histocompatibility techniques.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Immunologie, Einheit 7: Histokompatibilitätsverfahren.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "HLA typing",
+        "tipificacion HLA",
+        "HLA Typisierung",
+        "histocompatibility",
+        "histokompatibilitat",
+        "Luminex",
+        "PCR SSO"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; Inmunología tema 7"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "clinical-mycology-theory",
+      "area": "clinical",
+      "topic": "micro",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Micología clínica (formación)",
+          "context": "Microbiología · CEAC FP Oficial",
+          "detail": "Formación en hongos de interés clínico, identificación y fundamentos de los métodos micológicos.",
+          "link": "#education",
+          "order": 104
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Clinical mycology (training)",
+          "context": "Microbiology · CEAC FP Oficial",
+          "detail": "Training in clinically relevant fungi, identification and principles of mycological methods.",
+          "link": "#education",
+          "order": 104
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Klinische Mykologie (Ausbildung)",
+          "context": "Mikrobiologie · CEAC FP Oficial",
+          "detail": "Ausbildung zu klinisch relevanten Pilzen, Identifizierung und Grundlagen mykologischer Verfahren.",
+          "link": "#education",
+          "order": 104
+        }
+      },
+      "expanded": {
+        "es": [
+          "Microbiología clínica, unidad 7; se distingue de las prácticas académicas generales de microbiología.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Clinical microbiology unit 7; separate from general academic microbiology practicals.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Klinische Mikrobiologie, Einheit 7; getrennt von allgemeinen mikrobiologischen Ausbildungsübungen.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "micologia",
+        "mycology",
+        "mykologie",
+        "fungal identification",
+        "pilzidentifizierung"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; Microbiología temas 5-7"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "clinical-parasitology-theory",
+      "area": "clinical",
+      "topic": "micro",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Parasitología clínica (formación)",
+          "context": "Microbiología · CEAC FP Oficial",
+          "detail": "Formación en protozoos, helmintos, muestras fecales y sanguíneas, y principios de identificación microscópica, inmunológica y molecular.",
+          "link": "#education",
+          "order": 105
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Clinical parasitology (training)",
+          "context": "Microbiology · CEAC FP Oficial",
+          "detail": "Training in protozoa, helminths, stool and blood samples and principles of microscopic, immunological and molecular identification.",
+          "link": "#education",
+          "order": 105
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Klinische Parasitologie (Ausbildung)",
+          "context": "Mikrobiologie · CEAC FP Oficial",
+          "detail": "Ausbildung zu Protozoen, Helminthen, Stuhl- und Blutproben sowie Grundlagen mikroskopischer, immunologischer und molekularer Identifizierung.",
+          "link": "#education",
+          "order": 105
+        }
+      },
+      "expanded": {
+        "es": [
+          "Microbiología clínica, unidad 8: identificación de parásitos y limitaciones.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Clinical microbiology unit 8: parasite identification and limitations.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Klinische Mikrobiologie, Einheit 8: Parasitenidentifizierung und Grenzen.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "parasitologia",
+        "parasitology",
+        "parasitologie",
+        "parasite identification"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; Microbiología temas 8-9"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "clinical-virology-theory",
+      "area": "clinical",
+      "topic": "micro",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Virología clínica (formación)",
+          "context": "Microbiología · CEAC FP Oficial",
+          "detail": "Formación en estructura, clasificación y replicación viral, y fundamentos de identificación por métodos celulares, inmunológicos y moleculares.",
+          "link": "#education",
+          "order": 106
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Clinical virology (training)",
+          "context": "Microbiology · CEAC FP Oficial",
+          "detail": "Training in viral structure, classification and replication, and principles of identification by cellular, immunological and molecular methods.",
+          "link": "#education",
+          "order": 106
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Klinische Virologie (Ausbildung)",
+          "context": "Mikrobiologie · CEAC FP Oficial",
+          "detail": "Ausbildung zu Virusstruktur, Klassifikation und Replikation sowie Grundlagen zellulärer, immunologischer und molekularer Identifizierung.",
+          "link": "#education",
+          "order": 106
+        }
+      },
+      "expanded": {
+        "es": [
+          "Microbiología clínica, unidad 9; proyecto académico bibliográfico de bacteriofagoterapia como contexto adicional.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Clinical microbiology unit 9; academic phage-therapy literature review as additional context.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Klinische Mikrobiologie, Einheit 9; akademische Literaturarbeit zur Phagentherapie als weiterer Kontext.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "virologia",
+        "virology",
+        "virologie",
+        "virus identification"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; Microbiología temas 8-9; proyecto final de bacteriofagoterapia"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "nucleic-acid-hybridisation-theory",
+      "area": "research",
+      "topic": "molecular",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación reglada",
+          "name": "Hibridación de ácidos nucleicos (formación)",
+          "context": "Biología molecular, inmunología y células · CEAC FP Oficial",
+          "detail": "Formación en hibridación con sondas, Dot, Southern y Northern blot, microarrays, FISH y CISH; fundamentos de detección de alteraciones cromosómicas.",
+          "link": "#education",
+          "order": 107
+        },
+        "en": {
+          "area": "research",
+          "level": "Vocational qualification",
+          "name": "Nucleic acid hybridisation (training)",
+          "context": "Molecular biology, immunology and cells · CEAC FP Oficial",
+          "detail": "Training in probe hybridisation, dot, Southern and Northern blotting, microarrays, FISH and CISH; principles of chromosomal abnormality detection.",
+          "link": "#education",
+          "order": 107
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Berufsausbildung",
+          "name": "Nukleinsäurehybridisierung (Ausbildung)",
+          "context": "Molekularbiologie, Immunologie und Zellen · CEAC FP Oficial",
+          "detail": "Ausbildung zur Sondenhybridisierung, Dot-, Southern- und Northern-Blot, Microarrays, FISH und CISH sowie Grundlagen des Nachweises chromosomaler Veränderungen.",
+          "link": "#education",
+          "order": 107
+        }
+      },
+      "expanded": {
+        "es": [
+          "Biología Molecular y Citogenética, unidad 6: hibridación en soporte sólido, líquido e in situ.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Molecular biology and cytogenetics unit 6: solid-phase, liquid-phase and in situ hybridisation.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Molekularbiologie und Zytogenetik, Einheit 6: Hybridisierung in Festphase, Flüssigphase und in situ.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "FISH",
+        "CISH",
+        "southern blot",
+        "northern blot",
+        "dot blot",
+        "microarray",
+        "hybridisation",
+        "hibridacion",
+        "hybridisierung"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; BMC resumen tema 6"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "cloning-theory",
+      "area": "research",
+      "topic": "molecular",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación reglada",
+          "name": "Clonación molecular (formación)",
+          "context": "Biología molecular, inmunología y células · CEAC FP Oficial",
+          "detail": "Formación en ADN recombinante, vectores, células hospedadoras, construcción de vectores y selección de clones.",
+          "link": "#education",
+          "order": 108
+        },
+        "en": {
+          "area": "research",
+          "level": "Vocational qualification",
+          "name": "Molecular cloning (training)",
+          "context": "Molecular biology, immunology and cells · CEAC FP Oficial",
+          "detail": "Training in recombinant DNA, vectors, host cells, vector construction and clone selection.",
+          "link": "#education",
+          "order": 108
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Berufsausbildung",
+          "name": "Molekulare Klonierung (Ausbildung)",
+          "context": "Molekularbiologie, Immunologie und Zellen · CEAC FP Oficial",
+          "detail": "Ausbildung zu rekombinanter DNA, Vektoren, Wirtszellen, Vektorkonstruktion und Klonselektion.",
+          "link": "#education",
+          "order": 108
+        }
+      },
+      "expanded": {
+        "es": [
+          "Biología Molecular y Citogenética, unidad 7A: etapas y aplicaciones de la clonación.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Molecular biology and cytogenetics unit 7A: cloning stages and applications.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Molekularbiologie und Zytogenetik, Einheit 7A: Schritte und Anwendungen der Klonierung.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "molecular cloning",
+        "clonacion molecular",
+        "molekulare klonierung",
+        "recombinant DNA"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; BMC resumen tema 7"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "sequencing-theory",
+      "area": "research",
+      "topic": "molecular",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación reglada",
+          "name": "Secuenciación de ácidos nucleicos (formación)",
+          "context": "Biología molecular, inmunología y células · CEAC FP Oficial",
+          "detail": "Formación en fundamentos de secuenciación, método de Sanger y estrategias de secuenciación a gran escala.",
+          "link": "#education",
+          "order": 109
+        },
+        "en": {
+          "area": "research",
+          "level": "Vocational qualification",
+          "name": "Nucleic acid sequencing (training)",
+          "context": "Molecular biology, immunology and cells · CEAC FP Oficial",
+          "detail": "Training in sequencing principles, Sanger sequencing and large-scale sequencing strategies.",
+          "link": "#education",
+          "order": 109
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Berufsausbildung",
+          "name": "Nukleinsäuresequenzierung (Ausbildung)",
+          "context": "Molekularbiologie, Immunologie und Zellen · CEAC FP Oficial",
+          "detail": "Ausbildung zu Sequenzierungsgrundlagen, Sanger-Sequenzierung und großskaligen Sequenzierungsstrategien.",
+          "link": "#education",
+          "order": 109
+        }
+      },
+      "expanded": {
+        "es": [
+          "Biología Molecular y Citogenética, unidad 7B; sin atribuir operación de plataformas de secuenciación.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Molecular biology and cytogenetics unit 7B; no claim of sequencing-platform operation.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Molekularbiologie und Zytogenetik, Einheit 7B; keine Aussage über Bedienung von Sequenzierplattformen.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "DNA sequencing",
+        "Sanger sequencing",
+        "secuenciacion de ADN",
+        "DNA Sequenzierung",
+        "Sanger Sequenzierung"
+      ],
+      "review": {
+        "basis": [
+          "Suplemento Europass FPGS; BMC resumen tema 7"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "pcr-variants-theory",
+      "area": "research",
+      "topic": "molecular",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación reglada",
+          "name": "Variantes de PCR y qPCR (formación)",
+          "context": "Biología molecular, inmunología y células · CEAC FP Oficial",
+          "detail": "Formación en fundamentos de PCR convencional, multiplex, anidada, RT-PCR y PCR cuantitativa en tiempo real; ciclo umbral y cinética de amplificación.",
+          "link": "#education",
+          "order": 110
+        },
+        "en": {
+          "area": "research",
+          "level": "Vocational qualification",
+          "name": "PCR variants and qPCR (training)",
+          "context": "Molecular biology, immunology and cells · CEAC FP Oficial",
+          "detail": "Training in conventional, multiplex and nested PCR, RT-PCR and real-time quantitative PCR principles; threshold cycle and amplification kinetics.",
+          "link": "#education",
+          "order": 110
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Berufsausbildung",
+          "name": "PCR-Varianten und qPCR (Ausbildung)",
+          "context": "Molekularbiologie, Immunologie und Zellen · CEAC FP Oficial",
+          "detail": "Ausbildung zu Grundlagen konventioneller, Multiplex- und Nested-PCR, RT-PCR und quantitativer Echtzeit-PCR; Schwellenzyklus und Amplifikationskinetik.",
+          "link": "#education",
+          "order": 110
+        }
+      },
+      "expanded": {
+        "es": [
+          "Biología Molecular y Citogenética, resumen tema 5. La PCR práctica se documenta por separado.",
+          "Conocimiento curricular; no acredita uso práctico de qPCR, RT-qPCR ni otras variantes instrumentales."
+        ],
+        "en": [
+          "Molecular biology and cytogenetics unit 5. Practical PCR is documented separately.",
+          "Curricular knowledge; not evidence of hands-on qPCR, RT-qPCR or other instrumental variants."
+        ],
+        "de": [
+          "Molekularbiologie und Zytogenetik, Thema 5. Praktische PCR wird separat dokumentiert.",
+          "Lehrplanwissen; kein Nachweis praktischer qPCR, RT-qPCR oder anderer instrumenteller Varianten."
+        ]
+      },
+      "aliases": [
+        "qPCR",
+        "RT-qPCR",
+        "real time PCR",
+        "quantitative PCR",
+        "PCR cuantitativa",
+        "Echtzeit PCR",
+        "multiplex PCR",
+        "nested PCR",
+        "PCR anidada"
+      ],
+      "review": {
+        "basis": [
+          "BMC resumen tema 5; suplemento Europass FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "chromatography-theory",
+      "area": "analytical",
+      "topic": "instrumental",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Cromatografía instrumental (formación)",
+          "context": "Química y análisis instrumental · CEAC FP Oficial",
+          "detail": "Formación en fundamentos de cromatografía plana, en columna, de gases y HPLC; selección conceptual de métodos de separación.",
+          "link": "#education",
+          "order": 111
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Instrumental chromatography (training)",
+          "context": "Chemistry and instrumental analysis · CEAC FP Oficial",
+          "detail": "Training in principles of planar, column, gas and HPLC chromatography; conceptual separation-method selection.",
+          "link": "#education",
+          "order": 111
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Instrumentelle Chromatografie (Ausbildung)",
+          "context": "Chemie und instrumentelle Analytik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Grundlagen der planaren, Säulen- und Gaschromatografie sowie HPLC; konzeptionelle Auswahl von Trennverfahren.",
+          "link": "#education",
+          "order": 111
+        }
+      },
+      "expanded": {
+        "es": [
+          "Técnicas Generales de Laboratorio, unidad 4; Bioquímica temas 1-2.",
+          "Formación teórica; no acredita manejo de HPLC, GC, LC-MS ni GC-MS."
+        ],
+        "en": [
+          "General laboratory techniques unit 4; biochemistry units 1-2.",
+          "Theoretical training; not evidence of HPLC, GC, LC-MS or GC-MS operation."
+        ],
+        "de": [
+          "Allgemeine Labortechniken, Einheit 4; Biochemie, Themen 1-2.",
+          "Theoretische Ausbildung; kein Nachweis der Bedienung von HPLC, GC, LC-MS oder GC-MS."
+        ]
+      },
+      "aliases": [
+        "HPLC",
+        "gas chromatography",
+        "cromatografia de gases",
+        "Gaschromatografie",
+        "cromatografia instrumental",
+        "instrumental chromatography"
+      ],
+      "review": {
+        "basis": [
+          "TGL resumen tema 4; Bioquímica temas 1-2"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "advanced-microscopy-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Modalidades de microscopía (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en fundamentos de campo oscuro, contraste de fases, DIC, fluorescencia, confocal y microscopía electrónica; digitalización de imágenes.",
+          "link": "#education",
+          "order": 112
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Microscopy modalities (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in principles of dark-field, phase contrast, DIC, fluorescence, confocal and electron microscopy; image digitisation.",
+          "link": "#education",
+          "order": 112
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Mikroskopieverfahren (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Dunkelfeld-, Phasenkontrast-, DIC-, Fluoreszenz-, Konfokal- und Elektronenmikroskopie sowie Bilddigitalisierung.",
+          "link": "#education",
+          "order": 112
+        }
+      },
+      "expanded": {
+        "es": [
+          "Técnicas Generales de Laboratorio, unidad 6; la microscopía óptica práctica figura separadamente.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "General laboratory techniques unit 6; practical optical microscopy is listed separately.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Allgemeine Labortechniken, Einheit 6; praktische Lichtmikroskopie ist getrennt aufgeführt.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "confocal microscopy",
+        "microscopia confocal",
+        "konfokalmikroskopie",
+        "electron microscopy",
+        "microscopia electronica",
+        "elektronenmikroskopie",
+        "phase contrast microscopy"
+      ],
+      "review": {
+        "basis": [
+          "TGL resumen tema 6; suplemento Europass FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "quality-statistics-theory",
+      "area": "analytical",
+      "topic": "quality",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Control estadístico de resultados (formación)",
+          "context": "Calidad, seguridad y organización · CEAC FP Oficial",
+          "detail": "Formación en error, precisión, exactitud, regresión, sensibilidad, especificidad, gráficos de Levey-Jennings y reglas de Westgard.",
+          "link": "#education",
+          "order": 113
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Statistical result quality control (training)",
+          "context": "Quality, safety and organisation · CEAC FP Oficial",
+          "detail": "Training in error, precision, accuracy, regression, sensitivity, specificity, Levey-Jennings charts and Westgard rules.",
+          "link": "#education",
+          "order": 113
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Statistische Ergebniskontrolle (Ausbildung)",
+          "context": "Qualität, Sicherheit und Organisation · CEAC FP Oficial",
+          "detail": "Ausbildung zu Fehlern, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Karten und Westgard-Regeln.",
+          "link": "#education",
+          "order": 113
+        }
+      },
+      "expanded": {
+        "es": [
+          "Técnicas Generales de Laboratorio, unidad 7: evaluación técnica de la fiabilidad de resultados.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "General laboratory techniques unit 7: technical assessment of result reliability.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Allgemeine Labortechniken, Einheit 7: technische Bewertung der Ergebniszuverlässigkeit.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "Westgard",
+        "Levey Jennings",
+        "Levey-Jennings",
+        "statistical result quality control",
+        "control estadistico de resultados"
+      ],
+      "review": {
+        "basis": [
+          "TGL resumen tema 7; suplemento Europass FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "quality-systems-lims-theory",
+      "area": "analytical",
+      "topic": "quality",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Sistemas de calidad y LIMS (formación)",
+          "context": "Calidad, seguridad y organización · CEAC FP Oficial",
+          "detail": "Formación en documentación de calidad, principios de auditoría, trazabilidad, sistemas de información de laboratorio y fundamentos de ISO 9001, 15189 y 17025.",
+          "link": "#education",
+          "order": 114
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Quality systems and LIMS (training)",
+          "context": "Quality, safety and organisation · CEAC FP Oficial",
+          "detail": "Training in quality documentation, audit principles, traceability, laboratory information systems and fundamentals of ISO 9001, 15189 and 17025.",
+          "link": "#education",
+          "order": 114
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Qualitätssysteme und LIMS (Ausbildung)",
+          "context": "Qualität, Sicherheit und Organisation · CEAC FP Oficial",
+          "detail": "Ausbildung zu Qualitätsdokumentation, Auditgrundlagen, Rückverfolgbarkeit, Laborinformationssystemen und Grundlagen von ISO 9001, 15189 und 17025.",
+          "link": "#education",
+          "order": 114
+        }
+      },
+      "expanded": {
+        "es": [
+          "Técnicas Generales de Laboratorio, unidad 5. No se atribuye certificación ISO personal ni uso de un LIMS específico.",
+          "Conocimientos formativos; no acreditan auditorías profesionales, administración de LIMS, validación clínica ni certificación ISO."
+        ],
+        "en": [
+          "General laboratory techniques unit 5. No personal ISO certification or use of a specific LIMS is claimed.",
+          "Curriculum knowledge; not evidence of professional audits, LIMS administration, clinical validation or ISO certification."
+        ],
+        "de": [
+          "Allgemeine Labortechniken, Einheit 5. Keine persönliche ISO-Zertifizierung oder Nutzung eines bestimmten LIMS wird behauptet.",
+          "Lehrplanwissen; kein Nachweis beruflicher Audits, LIMS-Administration, klinischer Validierung oder ISO-Zertifizierung."
+        ]
+      },
+      "aliases": [
+        "LIMS",
+        "ISO 15189",
+        "ISO 17025",
+        "ISO 9001",
+        "laboratory information system",
+        "laborinformationssystem",
+        "sistemas de informacion de laboratorio"
+      ],
+      "review": {
+        "basis": [
+          "TGL resumen tema 5; suplemento Europass FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "biobank-transport-theory",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Biobancos y transporte de muestras (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en conservación, criopreservación, almacenamiento, codificación, transporte de muestras, trazabilidad y fundamentos de biobancos y requisitos ético-legales.",
+          "link": "#education",
+          "order": 115
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Biobanks and sample transport (training)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in preservation, cryopreservation, storage, coding, sample transport, traceability and principles of biobanks and ethical/legal requirements.",
+          "link": "#education",
+          "order": 115
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Biobanken und Probentransport (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Konservierung, Kryokonservierung, Lagerung, Kodierung, Probentransport, Rückverfolgbarkeit und Grundlagen von Biobanken und ethisch-rechtlichen Anforderungen.",
+          "link": "#education",
+          "order": 115
+        }
+      },
+      "expanded": {
+        "es": [
+          "Gestión de Muestras Biológicas, temas 5-6: transporte y conservación.",
+          "Formación curricular; no acredita empleo en biobanco, certificación de transporte de mercancías peligrosas ni autorización para toma invasiva de muestras."
+        ],
+        "en": [
+          "Biological sample management units 5-6: transport and preservation.",
+          "Curricular training; not evidence of biobank employment, dangerous goods transport certification or authorisation for invasive collection."
+        ],
+        "de": [
+          "Biologisches Probenmanagement, Themen 5-6: Transport und Konservierung.",
+          "Lehrplanwissen; kein Nachweis einer Biobanktätigkeit, Gefahrguttransportzertifizierung oder Zulassung zur invasiven Probenentnahme."
+        ]
+      },
+      "aliases": [
+        "biobank",
+        "biobanking",
+        "biobanco",
+        "biobank",
+        "sample transport",
+        "transporte de muestras",
+        "probentransport"
+      ],
+      "review": {
+        "basis": [
+          "GMB resúmenes temas 5 y 6; suplemento Europass FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "general-pathophysiology",
+      "area": "clinical",
+      "topic": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Fisiopatología general",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Formación en estructura del organismo, mecanismos de enfermedad, trastornos inmunitarios, infecciones, neoplasias y alteraciones cardiovasculares, respiratorias, urinarias, digestivas y endocrinometabólicas.",
+          "link": "#education",
+          "order": 116
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "General pathophysiology",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Training in body organisation, disease mechanisms, immune disorders, infections, neoplasms and cardiovascular, respiratory, urinary, digestive and endocrine-metabolic disorders.",
+          "link": "#education",
+          "order": 116
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Allgemeine Pathophysiologie",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Körperaufbau, Krankheitsmechanismen, Immunstörungen, Infektionen, Neoplasien sowie kardiovaskulären, respiratorischen, urologischen, gastrointestinalen und endokrin-metabolischen Störungen.",
+          "link": "#education",
+          "order": 116
+        }
+      },
+      "expanded": {
+        "es": [
+          "Módulo oficial de Fisiopatología General; resúmenes de los sistemas y patologías estudiados.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Official general pathophysiology module; summaries of studied systems and diseases.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Offizielles Modul Allgemeine Pathophysiologie; Zusammenfassungen der behandelten Systeme und Erkrankungen.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "pathophysiology",
+        "fisiopatologia",
+        "pathophysiologie"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGS; suplemento Europass; FPG resúmenes temas 1, 3, 5, 6 y 7"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "lab-storage-theory",
+      "area": "analytical",
+      "topic": "quality",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Almacenamiento, etiquetado y distribución (formación)",
+          "context": "Calidad, seguridad y organización · IES Virgen de la Paloma",
+          "detail": "Formación en recepción, inventario, clasificación, compatibilidad química, almacenamiento, embalaje y etiquetado de productos y muestras.",
+          "link": "#education",
+          "order": 117
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Storage, labelling and distribution (training)",
+          "context": "Quality, safety and organisation · IES Virgen de la Paloma",
+          "detail": "Training in goods receipt, inventory, classification, chemical compatibility, storage, packaging and labelling of products and samples.",
+          "link": "#education",
+          "order": 117
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Lagerung, Kennzeichnung und Verteilung (Ausbildung)",
+          "context": "Qualität, Sicherheit und Organisation · IES Virgen de la Paloma",
+          "detail": "Ausbildung zu Wareneingang, Bestandsführung, Klassifizierung, chemischer Verträglichkeit, Lagerung, Verpackung und Kennzeichnung von Produkten und Proben.",
+          "link": "#education",
+          "order": 117
+        }
+      },
+      "expanded": {
+        "es": [
+          "Almacenamiento y Distribución en el Laboratorio, unidades 4-5; tablas académicas de reactivos.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Laboratory storage and distribution units 4-5; academic reagent tables.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Lagerung und Verteilung im Labor, Einheiten 4-5; Reagenztabellen aus der Ausbildung.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "chemical storage",
+        "almacenamiento quimico",
+        "gefahrstofflagerung",
+        "laboratory storage",
+        "almacenamiento de reactivos"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGM; Europass; ADL resumen UT4-5; práctica 05 reactivos químicos"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "lab-auxiliary-services-theory",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Instalaciones y servicios auxiliares (formación)",
+          "context": "Materiales y operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Formación en instalaciones de agua, suministro de gases, vacío, calefacción y refrigeración, sus componentes y parámetros de funcionamiento.",
+          "link": "#education",
+          "order": 118
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Laboratory utilities and auxiliary systems (training)",
+          "context": "Materials and unit operations · IES Virgen de la Paloma",
+          "detail": "Training in laboratory water, gas supply, vacuum, heating and cooling installations, components and operating parameters.",
+          "link": "#education",
+          "order": 118
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Laborversorgung und Hilfssysteme (Ausbildung)",
+          "context": "Werkstoffe und Grundoperationen · IES Virgen de la Paloma",
+          "detail": "Ausbildung zu Wasser-, Gas-, Vakuum-, Heiz- und Kühlanlagen im Labor, deren Komponenten und Betriebsparametern.",
+          "link": "#education",
+          "order": 118
+        }
+      },
+      "expanded": {
+        "es": [
+          "Servicios Auxiliares del Laboratorio; las prácticas concretas de agua, gas y enfriamiento están registradas por separado.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Laboratory auxiliary services; specific water, gas and cooling practicals are recorded separately.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Laborhilfsdienste; konkrete Wasser-, Gas- und Kühlübungen sind getrennt dokumentiert.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "laboratory utilities",
+        "laboratory gas supply",
+        "servicios auxiliares de laboratorio",
+        "instalaciones de vacio",
+        "laborversorgung"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGM; Europass; SAL resumen UT4-5"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "electromechanical-theory",
+      "area": "analytical",
+      "topic": "metrology",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Mantenimiento electromecánico (formación)",
+          "context": "Metrología y mantenimiento · IES Virgen de la Paloma",
+          "detail": "Formación reglada en elementos mecánicos, neumática, hidráulica, instalaciones y máquinas eléctricas y mantenimiento de primer nivel.",
+          "link": "#education",
+          "order": 119
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Electromechanical maintenance (training)",
+          "context": "Metrology and maintenance · IES Virgen de la Paloma",
+          "detail": "Vocational training in mechanical components, pneumatics, hydraulics, electrical installations and machinery, and first-line maintenance.",
+          "link": "#education",
+          "order": 119
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Elektromechanische Instandhaltung (Ausbildung)",
+          "context": "Messtechnik und Wartung · IES Virgen de la Paloma",
+          "detail": "Berufsausbildung zu mechanischen Elementen, Pneumatik, Hydraulik, elektrischen Anlagen und Maschinen sowie Instandhaltung erster Stufe.",
+          "link": "#education",
+          "order": 119
+        }
+      },
+      "expanded": {
+        "es": [
+          "Módulo oficial Principios de Mantenimiento Electromecánico; prácticas concretas de equipos registradas por separado.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Official principles of electromechanical maintenance module; specific equipment practicals recorded separately.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Offizielles Modul Grundlagen der elektromechanischen Instandhaltung; konkrete Geräteübungen separat dokumentiert.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "electromechanical maintenance",
+        "mantenimiento electromecanico",
+        "elektromechanische instandhaltung",
+        "pneumatics",
+        "neumatica",
+        "hydraulics",
+        "hidraulica"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGM; suplemento Europass FPGM, Principios de Mantenimiento Electromecánico"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "materials-characterisation-theory",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación reglada",
+          "name": "Caracterización de materiales (formación)",
+          "context": "Materiales y operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Formación en propiedades de metales, polímeros, cerámicas y vidrios, ensayos destructivos y no destructivos, fatiga, metalografía y corrosión.",
+          "link": "#education",
+          "order": 120
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Vocational qualification",
+          "name": "Materials characterisation (training)",
+          "context": "Materials and unit operations · IES Virgen de la Paloma",
+          "detail": "Training in properties of metals, polymers, ceramics and glass, destructive and non-destructive tests, fatigue, metallography and corrosion.",
+          "link": "#education",
+          "order": 120
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Berufsausbildung",
+          "name": "Werkstoffcharakterisierung (Ausbildung)",
+          "context": "Werkstoffe und Grundoperationen · IES Virgen de la Paloma",
+          "detail": "Ausbildung zu Eigenschaften von Metallen, Polymeren, Keramiken und Glas, zerstörenden und zerstörungsfreien Prüfungen, Ermüdung, Metallografie und Korrosion.",
+          "link": "#education",
+          "order": 120
+        }
+      },
+      "expanded": {
+        "es": [
+          "Ensayo de Materiales; prácticas documentadas de dureza, tracción, Charpy y metalografía figuran por separado.",
+          "Contenido formativo documentado; no acredita manejo autónomo de equipos, ejecución clínica ni habilitación profesional."
+        ],
+        "en": [
+          "Materials testing; documented hardness, tensile, Charpy and metallography practicals are listed separately.",
+          "Documented curriculum content; not evidence of independent equipment operation, clinical practice or professional authorisation."
+        ],
+        "de": [
+          "Werkstoffprüfung; dokumentierte Härte-, Zug-, Charpy- und Metallografieübungen sind separat aufgeführt.",
+          "Dokumentierter Ausbildungsinhalt; kein Nachweis selbstständiger Gerätebedienung, klinischer Tätigkeit oder Berufszulassung."
+        ]
+      },
+      "aliases": [
+        "non destructive testing",
+        "NDT",
+        "ensayos no destructivos",
+        "zerstorungsfreie prufung",
+        "materials characterisation",
+        "caracterizacion de materiales",
+        "werkstoffcharakterisierung"
+      ],
+      "review": {
+        "basis": [
+          "Certificación académica FPGM; Europass; resumen global Ensayo de Materiales; cuestiones prácticas 1-2"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-11-30",
+        "verification": "curriculum-only"
+      }
+    },
+    {
+      "id": "granulometry",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Análisis granulométrico por tamizado",
+          "context": "Materiales y operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Tratamiento académico de datos de tamizado: masas por fracción, porcentajes retenidos y pasantes, curvas diferenciales y acumuladas.",
+          "link": "#education",
+          "order": 121
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Particle-size analysis by sieving",
+          "context": "Materials and unit operations · IES Virgen de la Paloma",
+          "detail": "Academic processing of sieving data: mass fractions, retained and passing percentages, differential and cumulative curves.",
+          "link": "#education",
+          "order": 121
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Korngrößenanalyse durch Siebung",
+          "context": "Werkstoffe und Grundoperationen · IES Virgen de la Paloma",
+          "detail": "Ausbildungsbezogene Auswertung von Siebdaten: Fraktionsmassen, Rückstands- und Durchgangsanteile sowie differentielle und kumulative Kurven.",
+          "link": "#education",
+          "order": 121
+        }
+      },
+      "expanded": {
+        "es": [
+          "Hoja de cálculo de análisis granulométrico con masas por luz de malla.",
+          "La hoja acredita tratamiento de datos de práctica; no demuestra manejo autónomo de un analizador granulométrico."
+        ],
+        "en": [
+          "Particle-size analysis spreadsheet with masses by sieve aperture.",
+          "The spreadsheet documents academic data processing; not independent operation of a particle-size analyser."
+        ],
+        "de": [
+          "Tabellenkalkulation zur Korngrößenanalyse mit Massen nach Siebweite.",
+          "Die Tabelle belegt die Auswertung von Übungsdaten; keine selbstständige Bedienung eines Partikelgrößenanalysators."
+        ]
+      },
+      "aliases": [
+        "granulometria",
+        "granulometry",
+        "particle size analysis",
+        "sieve analysis",
+        "tamizado",
+        "korngrossenanalyse",
+        "siebanalyse"
+      ],
+      "review": {
+        "basis": [
+          "Muestreo y Operaciones Unitarias: gráficos de análisis granulométrico, datos de práctica 19"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30",
+        "verification": "academic-record"
+      }
+    },
+    {
+      "id": "packaging-materials-analysis",
+      "area": "analytical",
+      "topic": "materials",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Análisis de materiales de envases multicapa",
+          "context": "Materiales y operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Práctica de separación y pesaje de componentes de un envase multicapa de cartón, polietileno y aluminio, con comparación de proporciones y cálculo de errores.",
+          "link": "#education",
+          "order": 122
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Multilayer packaging materials analysis",
+          "context": "Materials and unit operations · IES Virgen de la Paloma",
+          "detail": "Practical separation and weighing of cardboard, polyethylene and aluminium layers in packaging, with proportion comparisons and error calculations.",
+          "link": "#education",
+          "order": 122
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Analyse von Mehrschichtverpackungen",
+          "context": "Werkstoffe und Grundoperationen · IES Virgen de la Paloma",
+          "detail": "Übung zur Trennung und Wägung von Karton-, Polyethylen- und Aluminiumschichten einer Verpackung mit Anteilsvergleich und Fehlerberechnung.",
+          "link": "#education",
+          "order": 122
+        }
+      },
+      "expanded": {
+        "es": [
+          "Informe y tabla de datos de la práctica Tetrabrik.",
+          "Trabajo académico con registro de datos; no constituye un resultado validado ni experiencia profesional."
+        ],
+        "en": [
+          "Report and data table for the Tetrabrik practical.",
+          "Academic work with data records; not a validated result or professional experience."
+        ],
+        "de": [
+          "Bericht und Datentabelle der Tetrabrik-Übung.",
+          "Ausbildungsarbeit mit Datendokumentation; kein validiertes Ergebnis und keine Berufserfahrung."
+        ]
+      },
+      "aliases": [
+        "packaging materials",
+        "materiales de envases",
+        "verpackungsmaterialien",
+        "multilayer packaging"
+      ],
+      "review": {
+        "basis": [
+          "Almacenamiento y Distribución en el Laboratorio: práctica Tetrabrik, datos experimentales y conclusiones"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-11-30",
+        "verification": "academic-record"
+      }
+    },
+    {
+      "id": "occupational-risk-training",
+      "area": "analytical",
+      "topic": "training",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación complementaria",
+          "name": "Prevención de riesgos laborales, nivel básico",
+          "context": "Formación complementaria · IES Virgen de la Paloma",
+          "detail": "Formación certificada de nivel básico en prevención de riesgos laborales dentro del ciclo de Operaciones de Laboratorio, con alcance español.",
+          "link": "#education",
+          "order": 123
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Additional training course",
+          "name": "Basic occupational risk prevention",
+          "context": "Additional training · IES Virgen de la Paloma",
+          "detail": "Certified basic-level occupational risk prevention training within the Laboratory Operations qualification, in the Spanish context.",
+          "link": "#education",
+          "order": 123
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Weiterbildungskurs",
+          "name": "Grundausbildung Arbeitsschutz",
+          "context": "Zusatzqualifikationen · IES Virgen de la Paloma",
+          "detail": "Bescheinigte Grundausbildung zum Arbeitsschutz im Rahmen des Abschlusses Laboroperationen, im spanischen Kontext.",
+          "link": "#education",
+          "order": 123
+        }
+      },
+      "expanded": {
+        "es": [
+          "Certificado del IES Virgen de la Paloma, 15 de junio de 2023.",
+          "Formación complementaria certificada; no acredita ejercicio profesional autónomo ni reconocimiento extranjero."
+        ],
+        "en": [
+          "Certificate from IES Virgen de la Paloma, 15 June 2023.",
+          "Certified additional training; not independent professional practice or foreign recognition."
+        ],
+        "de": [
+          "Bescheinigung des IES Virgen de la Paloma vom 15. Juni 2023.",
+          "Zertifizierte Weiterbildung; kein Nachweis selbstständiger Berufsausübung oder ausländischer Anerkennung."
+        ]
+      },
+      "aliases": [
+        "prevencion de riesgos laborales",
+        "occupational risk prevention",
+        "arbeitsschutz grundausbildung"
+      ],
+      "review": {
+        "basis": [
+          "Certificado original de PRL básico, revisado visualmente"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-11-30",
+        "verification": "course-certificate"
+      }
+    },
+    {
+      "id": "healthcare-management-training",
+      "area": "analytical",
+      "topic": "training",
+      "source": "CEAC",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Formación complementaria",
+          "name": "Gestión de centros sanitarios",
+          "context": "Formación complementaria · CEAC",
+          "detail": "Curso de especialidad en Gestión de centros sanitarios completado en 2025.",
+          "link": "#education",
+          "order": 124
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Additional training course",
+          "name": "Healthcare facility management",
+          "context": "Additional training · CEAC",
+          "detail": "Specialisation course in healthcare facility management completed in 2025.",
+          "link": "#education",
+          "order": 124
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Weiterbildungskurs",
+          "name": "Management von Gesundheitseinrichtungen",
+          "context": "Zusatzqualifikationen · CEAC",
+          "detail": "2025 abgeschlossener Spezialisierungskurs zum Management von Gesundheitseinrichtungen.",
+          "link": "#education",
+          "order": 124
+        }
+      },
+      "expanded": {
+        "es": [
+          "Diploma del curso de especialidad, 14 de marzo de 2025.",
+          "Formación complementaria certificada; no acredita ejercicio profesional autónomo ni reconocimiento extranjero."
+        ],
+        "en": [
+          "Specialisation course diploma, 14 March 2025.",
+          "Certified additional training; not independent professional practice or foreign recognition."
+        ],
+        "de": [
+          "Diplom des Spezialisierungskurses vom 14. März 2025.",
+          "Zertifizierte Weiterbildung; kein Nachweis selbstständiger Berufsausübung oder ausländischer Anerkennung."
+        ]
+      },
+      "aliases": [
+        "healthcare facility management",
+        "gestion de centros sanitarios",
+        "management von gesundheitseinrichtungen"
+      ],
+      "review": {
+        "basis": [
+          "Diploma Curso de especialidad en Gestión de centros sanitarios CEAC, texto del original"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-11-30",
+        "verification": "course-certificate"
       }
     }
   ],
@@ -4230,7 +6414,27 @@
         "buccal-cytology",
         "histological-slide-microscopy",
         "academic-bacterial-staining",
-        "academic-serial-dilution"
+        "academic-serial-dilution",
+        "haematology-instrument-theory",
+        "haemostasis-coagulation-theory",
+        "transfusion-theory",
+        "clinical-body-fluids-theory",
+        "special-clinical-chemistry-theory",
+        "autoimmunity-allergy-theory",
+        "hla-typing-theory",
+        "clinical-mycology-theory",
+        "clinical-parasitology-theory",
+        "clinical-virology-theory",
+        "nucleic-acid-hybridisation-theory",
+        "sequencing-theory",
+        "pcr-variants-theory",
+        "chromatography-theory",
+        "advanced-microscopy-theory",
+        "quality-statistics-theory",
+        "quality-systems-lims-theory",
+        "biobank-transport-theory",
+        "general-pathophysiology",
+        "healthcare-management-training"
       ]
     },
     "research": {
@@ -4255,7 +6459,17 @@
         "if",
         "animal-functions",
         "research-centrifugation",
-        "research-lab-organisation"
+        "research-lab-organisation",
+        "autoimmunity-allergy-theory",
+        "hla-typing-theory",
+        "clinical-virology-theory",
+        "nucleic-acid-hybridisation-theory",
+        "cloning-theory",
+        "sequencing-theory",
+        "pcr-variants-theory",
+        "advanced-microscopy-theory",
+        "biobank-transport-theory",
+        "general-pathophysiology"
       ]
     },
     "pharma": {
@@ -4274,7 +6488,9 @@
         "academic-sops",
         "glp-sop",
         "internal-qc",
-        "traceability"
+        "traceability",
+        "quality-systems-lims-theory",
+        "lab-storage-theory"
       ]
     },
     "food": {
@@ -4295,7 +6511,8 @@
         "bradford-protein",
         "titratable-acidity",
         "wet-gluten",
-        "academic-bacterial-staining"
+        "academic-bacterial-staining",
+        "packaging-materials-analysis"
       ]
     },
     "analytical": {
@@ -4326,7 +6543,14 @@
         "cooling-mixtures",
         "thermal-decomposition",
         "academic-serial-dilution",
-        "laboratory-safety-organisation"
+        "laboratory-safety-organisation",
+        "chromatography-theory",
+        "lab-storage-theory",
+        "lab-auxiliary-services-theory",
+        "electromechanical-theory",
+        "materials-characterisation-theory",
+        "granulometry",
+        "packaging-materials-analysis"
       ]
     },
     "environment": {
@@ -4351,7 +6575,8 @@
         "cod",
         "ammonium",
         "sample-fusion",
-        "random-sampling"
+        "random-sampling",
+        "granulometry"
       ]
     },
     "quality": {
@@ -4379,7 +6604,15 @@
         "academic-serial-dilution",
         "research-lab-organisation",
         "automation-robotics-training",
-        "laboratory-safety-organisation"
+        "laboratory-safety-organisation",
+        "quality-statistics-theory",
+        "quality-systems-lims-theory",
+        "lab-storage-theory",
+        "lab-auxiliary-services-theory",
+        "electromechanical-theory",
+        "materials-characterisation-theory",
+        "occupational-risk-training",
+        "healthcare-management-training"
       ]
     }
   },

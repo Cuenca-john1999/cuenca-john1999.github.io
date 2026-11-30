@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R] /Count 10 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R] /Count 13 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 7336 >>
+<< /Length 7964 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -26,7 +26,7 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (1 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (1 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio cl\355nico y hospitalario) Tj ET
 BT /F1 10.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 642.00 Tm (M\351todos y t\351cnicas agrupados por \341rea, con el contexto en el que adquir\355 cada competencia.) Tj ET
 0.09 0.17 0.27 rg 44 610.8 507 22 re f
@@ -35,73 +35,77 @@ BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 617.80 Tm (Aplicaci\363n o formaci\363n) T
 0.95 0.97 0.99 rg 44 553.1999999999999 507 52.599999999999994 re f
 BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 594.80 Tm (Hematolog\355a) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 581.30 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 594.80 Tm (Formaci\363n en \355ndices eritrocitarios, morfolog\355a celular,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 581.60 Tm (hemoglobina, alteraciones de la serie roja y fundamentos de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 568.40 Tm (hematolog\355a diagn\363stica.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 594.80 Tm (Formaci\363n en sangre y hematopoyesis, \355ndices eritrocitarios,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 581.60 Tm (morfolog\355a celular, hemoglobina, anemias y fundamentos del) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 568.40 Tm (estudio de las series roja, blanca y plaquetaria.) Tj ET
 0.82 0.86 0.90 RG 0.6 w 44 553.1999999999999 m 551 553.1999999999999 l S
 BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 542.20 Tm (An\341lisis bioqu\355mico) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 528.70 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 542.20 Tm (Formaci\363n en par\341metros bioqu\355micos, equilibrio hidroelectrol\355tico) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 529.00 Tm (y \341cido-base, electrolitos y m\351todos de determinaci\363n enzim\341tica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 513.8 m 551 513.8 l S
-0.95 0.97 0.99 rg 44 461.19999999999993 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 502.80 Tm (Microbiolog\355a cl\355nica) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 489.30 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 502.80 Tm (Formaci\363n en microbiolog\355a cl\355nica: cultivo, recuento,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 489.60 Tm (identificaci\363n de microorganismos, sensibilidad antimicrobiana y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 476.40 Tm (seguridad biol\363gica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 461.19999999999993 m 551 461.19999999999993 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 450.20 Tm (Inmunodiagn\363stico) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 436.70 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 450.20 Tm (Formaci\363n en inmunoensayos, inmunodifusi\363n, principios de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 437.00 Tm (citometr\355a de flujo, FACS e inmunofenotipado.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 421.79999999999995 m 551 421.79999999999995 l S
-0.95 0.97 0.99 rg 44 369.19999999999993 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 410.80 Tm (Gesti\363n de muestras biol\363gicas) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 397.30 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 410.80 Tm (Formaci\363n reglada en identificaci\363n, recepci\363n, documentaci\363n,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 397.60 Tm (conservaci\363n y gesti\363n de muestras biol\363gicas en la fase) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 384.40 Tm (preanal\355tica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 369.19999999999993 m 551 369.19999999999993 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 358.20 Tm (Biolog\355a molecular y citogen\351tica) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 344.70 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 358.20 Tm (M\363dulo de formaci\363n profesional.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 332.0999999999999 m 551 332.0999999999999 l S
-0.95 0.97 0.99 rg 44 284.3999999999999 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 321.10 Tm (Antibiograma) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 307.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 297.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 321.10 Tm (Pr\341ctica de difusi\363n en disco y medici\363n de halos de inhibici\363n,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 307.90 Tm (con registro de incidencias experimentales.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 284.3999999999999 m 551 284.3999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 273.40 Tm (Microscop\355a \363ptica) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 259.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 249.30 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 273.40 Tm (Microscop\355a de campo claro con preparaciones en fresco y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 260.20 Tm (te\361idas; observaci\363n de bacterias, levaduras y hongos) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 247.00 Tm (filamentosos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 231.79999999999993 m 551 231.79999999999993 l S
-0.95 0.97 0.99 rg 44 184.0999999999999 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 220.80 Tm (Filtraci\363n de membrana) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 207.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 196.70 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 220.80 Tm (An\341lisis microbiol\363gico de aguas mediante membrana de 0,45) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 207.60 Tm (\265m, incubaci\363n en medios de cultivo y c\341lculo de UFC/100 mL.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 184.0999999999999 m 551 184.0999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 173.10 Tm (Recuento microbiol\363gico y UFC) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 159.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 149.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 173.10 Tm (Diluciones y recuento de colonias en pr\341cticas de agua, suelo y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 159.90 Tm (alimentos; c\341lculo de UFC por volumen o masa y registro de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 146.70 Tm (resultados.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 131.49999999999991 m 551 131.49999999999991 l S
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 542.20 Tm (Formaci\363n en metabolismo de gl\372cidos, l\355pidos y prote\355nas, urea,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 529.00 Tm (creatinina, bilirrubina, \341cido \372rico, actividad enzim\341tica,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 515.80 Tm (electrolitos, equilibrio \341cido-base y fundamentos de gasometr\355a.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 500.5999999999999 m 551 500.5999999999999 l S
+0.95 0.97 0.99 rg 44 447.9999999999999 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 489.60 Tm (Microbiolog\355a cl\355nica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 476.10 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 489.60 Tm (Formaci\363n en microbiolog\355a cl\355nica: cultivo, recuento,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 476.40 Tm (identificaci\363n de microorganismos, sensibilidad antimicrobiana y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 463.20 Tm (seguridad biol\363gica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 447.9999999999999 m 551 447.9999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 437.00 Tm (Inmunodiagn\363stico) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 423.50 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 437.00 Tm (Formaci\363n en aglutinaci\363n, precipitaci\363n, inmunodifusi\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 423.80 Tm (inmunofijaci\363n, inmunoensayos, serolog\355a, principios de citometr\355a) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 410.60 Tm (de flujo, FACS e inmunofenotipado.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 395.39999999999986 m 551 395.39999999999986 l S
+0.95 0.97 0.99 rg 44 342.79999999999984 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 384.40 Tm (Gesti\363n de muestras biol\363gicas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 370.90 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 384.40 Tm (Formaci\363n reglada en identificaci\363n, recepci\363n, documentaci\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 371.20 Tm (conservaci\363n y gesti\363n preanal\355tica de muestras biol\363gicas,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 358.00 Tm (incluidos tipos de muestra y anticoagulantes.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 342.79999999999984 m 551 342.79999999999984 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 331.80 Tm (Biolog\355a molecular y citogen\351tica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 318.30 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 331.80 Tm (Formaci\363n en organizaci\363n del genoma, cariotipo, bandeo) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 318.60 Tm (cromos\363mico, anomal\355as num\351ricas y estructurales, ciclo celular y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 305.40 Tm (fundamentos del cultivo para estudios citogen\351ticos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 290.1999999999998 m 551 290.1999999999998 l S
+0.95 0.97 0.99 rg 44 242.49999999999983 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 279.20 Tm (Antibiograma) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 265.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 255.10 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 279.20 Tm (Pr\341ctica de difusi\363n en disco y medici\363n de halos de inhibici\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 266.00 Tm (con registro de incidencias experimentales.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 242.49999999999983 m 551 242.49999999999983 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 231.50 Tm (Microscop\355a \363ptica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 218.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 207.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 231.50 Tm (Microscop\355a de campo claro con preparaciones en fresco y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 218.30 Tm (te\361idas; observaci\363n de bacterias, levaduras y hongos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 205.10 Tm (filamentosos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 189.89999999999984 m 551 189.89999999999984 l S
+0.95 0.97 0.99 rg 44 142.19999999999982 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 178.90 Tm (Filtraci\363n de membrana) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 165.40 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 154.80 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 178.90 Tm (An\341lisis microbiol\363gico de aguas mediante membrana de 0,45) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 165.70 Tm (\265m, incubaci\363n en medios de cultivo y c\341lculo de UFC/100 mL.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 142.19999999999982 m 551 142.19999999999982 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 131.20 Tm (Recuento microbiol\363gico y UFC) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 117.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 107.10 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 131.20 Tm (Diluciones y recuento de colonias en pr\341cticas de agua, suelo y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 118.00 Tm (alimentos; c\341lculo de UFC por volumen o masa y registro de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 104.80 Tm (resultados.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 89.59999999999982 m 551 89.59999999999982 l S
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 8178 >>
+<< /Length 8004 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -112,7 +116,7 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (2 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (2 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio cl\355nico y hospitalario) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
@@ -188,13 +192,142 @@ BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 117.60 Tm (Pr\341ctica acad\351mic
 BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 143.60 Tm (Tinci\363n simple con azul de metileno de una muestra de yogur y) Tj ET
 BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 130.40 Tm (observaci\363n \363ptica de morfolog\355as bacterianas en pr\341cticas.) Tj ET
 0.82 0.86 0.90 RG 0.6 w 44 104.99999999999997 m 551 104.99999999999997 l S
-BT /F1 9.1 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 90.00 Tm (La formaci\363n cl\355nica y las pr\341cticas de investigaci\363n se describen por separado en el cat\341logo.) Tj ET
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
+<< /Length 8018 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (3 / 13) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio cl\355nico y hospitalario) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Recuentos y analizadores) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (hematol\363gicos \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Formaci\363n en recuento de eritrocitos, leucocitos y plaquetas,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (c\341maras de recuento, fundamentos de autoanalizadores y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (revisi\363n morfol\363gica de extensiones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Hemostasia y coagulaci\363n) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 553.90 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 540.40 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Formaci\363n reglada en hemostasia, coagulaci\363n y fundamentos de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (sus pruebas de laboratorio.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 527.8 m 551 527.8 l S
+0.95 0.97 0.99 rg 44 475.19999999999993 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 516.80 Tm (Inmunohematolog\355a y transfusi\363n) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 504.30 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 490.80 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 516.80 Tm (Formaci\363n en compatibilidad sangu\355nea, obtenci\363n y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 503.60 Tm (conservaci\363n de componentes sangu\355neos y fundamentos de las) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 490.40 Tm (pruebas de Coombs.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 475.19999999999993 m 551 475.19999999999993 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 464.20 Tm (Bioqu\355mica de heces y otros fluidos) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 451.70 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 438.20 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 464.20 Tm (Formaci\363n sobre determinaciones en heces, l\355quido) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 451.00 Tm (cefalorraqu\355deo, l\355quido sinovial, l\355quidos serosos y semen;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 437.80 Tm (fundamentos de estudios f\355sicos, bioqu\355micos y microsc\363picos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 422.5999999999999 m 551 422.5999999999999 l S
+0.95 0.97 0.99 rg 44 369.9999999999999 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 411.60 Tm (Endocrinolog\355a y estudios) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 399.10 Tm (bioqu\355micos especiales \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 385.60 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 411.60 Tm (Formaci\363n en determinaciones hormonales, marcadores) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 398.40 Tm (tumorales, monitorizaci\363n de f\341rmacos, toxicolog\355a anal\355tica y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 385.20 Tm (fundamentos del cribado neonatal y prenatal.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 369.9999999999999 m 551 369.9999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 359.00 Tm (Autoinmunidad e hipersensibilidad) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 346.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 333.00 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 359.00 Tm (Formaci\363n en autoanticuerpos, ANA, anti-ADN, factor reumatoide,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 345.80 Tm (inmunofluorescencia indirecta, inmunoensayos y fundamentos del) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 332.60 Tm (estudio de hipersensibilidad.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 317.39999999999986 m 551 317.39999999999986 l S
+0.95 0.97 0.99 rg 44 277.9999999999999 507 39.4 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 306.40 Tm (Micolog\355a cl\355nica \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 292.90 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 306.40 Tm (Formaci\363n en hongos de inter\351s cl\355nico, identificaci\363n y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 293.20 Tm (fundamentos de los m\351todos micol\363gicos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 277.9999999999999 m 551 277.9999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 267.00 Tm (Parasitolog\355a cl\355nica \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 253.50 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 267.00 Tm (Formaci\363n en protozoos, helmintos, muestras fecales y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 253.80 Tm (sangu\355neas, y principios de identificaci\363n microsc\363pica,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 240.60 Tm (inmunol\363gica y molecular.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 225.3999999999999 m 551 225.3999999999999 l S
+0.95 0.97 0.99 rg 44 172.7999999999999 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 214.40 Tm (Virolog\355a cl\355nica \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 200.90 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 214.40 Tm (Formaci\363n en estructura, clasificaci\363n y replicaci\363n viral, y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 201.20 Tm (fundamentos de identificaci\363n por m\351todos celulares,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 188.00 Tm (inmunol\363gicos y moleculares.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 172.7999999999999 m 551 172.7999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 161.80 Tm (Modalidades de microscop\355a) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 149.30 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 135.80 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 161.80 Tm (Formaci\363n en fundamentos de campo oscuro, contraste de fases,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 148.60 Tm (DIC, fluorescencia, confocal y microscop\355a electr\363nica;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 135.40 Tm (digitalizaci\363n de im\341genes.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 120.1999999999999 m 551 120.1999999999999 l S
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2689 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (4 / 13) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio cl\355nico y hospitalario) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Biobancos y transporte de muestras) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Formaci\363n en conservaci\363n, criopreservaci\363n, almacenamiento,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (codificaci\363n, transporte de muestras, trazabilidad y fundamentos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (de biobancos y requisitos \351tico-legales.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Fisiopatolog\355a general) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 552.90 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Formaci\363n en estructura del organismo, mecanismos de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (enfermedad, trastornos inmunitarios, infecciones, neoplasias y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 540.00 Tm (alteraciones cardiovasculares, respiratorias, urinarias, digestivas y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 526.80 Tm (endocrinometab\363licas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 511.59999999999997 m 551 511.59999999999997 l S
+BT /F1 9.1 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 496.60 Tm (La formaci\363n cl\355nica y las pr\341cticas de investigaci\363n se describen por separado en el cat\341logo.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
 << /Length 7201 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
@@ -206,7 +339,7 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (3 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (5 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Investigaci\363n biom\351dica) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
@@ -281,11 +414,11 @@ BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 121.10 Tm (Participaci\363n en t
 0.82 0.86 0.90 RG 0.6 w 44 94.99999999999997 m 551 94.99999999999997 l S
 endstream
 endobj
-11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
 endobj
-12 0 obj
-<< /Length 3778 >>
+16 0 obj
+<< /Length 7330 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -296,7 +429,7 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (4 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (6 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Investigaci\363n biom\351dica) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
@@ -311,30 +444,66 @@ BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (realizaci\363n de pro
 BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 571.30 Tm (Manejo, anestesia y procedimientos) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 557.80 Tm (Curso con pr\341cticas supervisadas |) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 547.20 Tm (Dynamimed) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (Programa de experimentaci\363n animal que incluye manejo,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (bienestar, principios de anestesia y procedimientos; curso con) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.90 Tm (componente pr\341ctico presencial.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 529.6999999999999 m 551 529.6999999999999 l S
-0.95 0.97 0.99 rg 44 480.0999999999999 507 49.6 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 518.70 Tm (Centrifugaci\363n de muestras) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 506.20 Tm (biol\363gicas) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 492.70 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 518.70 Tm (Uso de centr\355fugas en los flujos de preparaci\363n y procesamiento) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.50 Tm (de muestras biol\363gicas durante las pr\341cticas de inmunolog\355a.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 480.0999999999999 m 551 480.0999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 469.10 Tm (Gesti\363n de material e inventario de) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 456.60 Tm (investigaci\363n) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 443.10 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 469.10 Tm (Participaci\363n en gesti\363n de material, esterilizaci\363n, pedidos,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 455.90 Tm (almacenamiento de muestras e inventarios durante las pr\341cticas.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 430.4999999999999 m 551 430.4999999999999 l S
-BT /F1 9.1 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 415.50 Tm (El curso A+B+C acredita la formaci\363n; la capacitaci\363n individual se rige por el procedimiento administrativo correspondiente.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (Curso con pr\341cticas presenciales cuyo programa incluye) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (bienestar y 3R, reconocimiento de dolor y sufrimiento, cuidado,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.90 Tm (manejo, eutanasia, procedimientos m\355nimamente invasivos,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 531.70 Tm (anestesia y principios de cirug\355a.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 516.5 m 551 516.5 l S
+0.95 0.97 0.99 rg 44 466.9 507 49.6 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 505.50 Tm (Centrifugaci\363n de muestras) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 493.00 Tm (biol\363gicas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 479.50 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.50 Tm (Uso de centr\355fugas en los flujos de preparaci\363n y procesamiento) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 492.30 Tm (de muestras biol\363gicas durante las pr\341cticas de inmunolog\355a.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 466.9 m 551 466.9 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 455.90 Tm (Gesti\363n de material e inventario de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 443.40 Tm (investigaci\363n) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 429.90 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 455.90 Tm (Participaci\363n en gesti\363n de material, esterilizaci\363n, pedidos,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 442.70 Tm (almacenamiento de muestras e inventarios durante las pr\341cticas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 417.29999999999995 m 551 417.29999999999995 l S
+0.95 0.97 0.99 rg 44 364.69999999999993 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 406.30 Tm (Histocompatibilidad y tipificaci\363n) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 393.80 Tm (HLA \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 380.30 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 406.30 Tm (Formaci\363n en sistema HLA, compatibilidad para trasplantes,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 393.10 Tm (anticuerpos anti-HLA y fundamentos de tipificaci\363n molecular,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 379.90 Tm (PCR-SSO y Luminex.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 364.69999999999993 m 551 364.69999999999993 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 353.70 Tm (Hibridaci\363n de \341cidos nucleicos) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 341.20 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 327.70 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 353.70 Tm (Formaci\363n en hibridaci\363n con sondas, Dot, Southern y Northern) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 340.50 Tm (blot, microarrays, FISH y CISH; fundamentos de detecci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 327.30 Tm (alteraciones cromos\363micas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 312.0999999999999 m 551 312.0999999999999 l S
+0.95 0.97 0.99 rg 44 272.69999999999993 507 39.4 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 301.10 Tm (Clonaci\363n molecular \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 287.60 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 301.10 Tm (Formaci\363n en ADN recombinante, vectores, c\351lulas) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 287.90 Tm (hospedadoras, construcci\363n de vectores y selecci\363n de clones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 272.69999999999993 m 551 272.69999999999993 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 261.70 Tm (Secuenciaci\363n de \341cidos nucleicos) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 249.20 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 235.70 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 261.70 Tm (Formaci\363n en fundamentos de secuenciaci\363n, m\351todo de Sanger) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 248.50 Tm (y estrategias de secuenciaci\363n a gran escala.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 223.09999999999994 m 551 223.09999999999994 l S
+0.95 0.97 0.99 rg 44 170.49999999999994 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 212.10 Tm (Variantes de PCR y qPCR) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 199.60 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 186.10 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 212.10 Tm (Formaci\363n en fundamentos de PCR convencional, multiplex,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 198.90 Tm (anidada, RT-PCR y PCR cuantitativa en tiempo real; ciclo umbral) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 185.70 Tm (y cin\351tica de amplificaci\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 170.49999999999994 m 551 170.49999999999994 l S
+BT /F1 9.1 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 155.50 Tm (El curso A+B+C acredita la formaci\363n; la capacitaci\363n individual se rige por el procedimiento administrativo correspondiente.) Tj ET
 endstream
 endobj
-13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
 endobj
-14 0 obj
+18 0 obj
 << /Length 7190 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
@@ -346,7 +515,7 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (5 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (7 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
@@ -422,198 +591,11 @@ BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 101.10 Tm (Trabajo seg\372n proc
 0.82 0.86 0.90 RG 0.6 w 44 74.99999999999991 m 551 74.99999999999991 l S
 endstream
 endobj
-15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
-endobj
-16 0 obj
-<< /Length 7385 >>
-stream
-0.09 0.17 0.27 rg 0 825 595 17 re f
-BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
-BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
-BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
-BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
-0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (6 / 10) Tj ET
-BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
-0.09 0.17 0.27 rg 44 635 507 22 re f
-BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
-BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
-0.95 0.97 0.99 rg 44 592.9 507 37.1 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Control estad\355stico interno) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Autocontrol mediante controles internos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 592.9 m 551 592.9 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 581.90 Tm (Documentaci\363n t\351cnica) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 568.40 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 581.90 Tm (Gu\355as de trabajo, fichas de datos, instrucciones y resoluci\363n de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 568.70 Tm (incidencias.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 553.5 m 551 553.5 l S
-0.95 0.97 0.99 rg 44 500.9 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 542.50 Tm (Trazabilidad y Thermal Excel) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 529.00 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 542.50 Tm (Registros, lotes, etiquetas y actualizaci\363n de bases de datos;) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 529.30 Tm (documentaci\363n de comprobaci\363n y recuperaci\363n de f\363rmulas en) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 516.10 Tm (Thermal Excel.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 500.9 m 551 500.9 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 489.90 Tm (Instrumentaci\363n y mantenimiento) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 476.40 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 489.90 Tm (Apoyo a calibraci\363n, operaci\363n, monitorizaci\363n y resoluci\363n de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 476.70 Tm (incidencias.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 461.5 m 551 461.5 l S
-0.95 0.97 0.99 rg 44 413.8 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 450.50 Tm (Valoraciones HCl/NaOH) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 437.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 426.40 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 450.50 Tm (Pr\341ctica formativa de qu\355mica anal\355tica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 413.8 m 551 413.8 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 402.80 Tm (Conductimetr\355a y potenciometr\355a) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 389.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 378.70 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 402.80 Tm (Pr\341cticas acad\351micas fisicoqu\355micas.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 366.1 m 551 366.1 l S
-0.95 0.97 0.99 rg 44 318.40000000000003 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 355.10 Tm (Turbidez y nitratos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 341.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 331.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 355.10 Tm (Pr\341cticas acad\351micas de an\341lisis.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 318.40000000000003 m 551 318.40000000000003 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 307.40 Tm (Preparaci\363n de disoluciones) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 293.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 283.30 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 307.40 Tm (Pr\341ctica formativa.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 270.70000000000005 m 551 270.70000000000005 l S
-0.95 0.97 0.99 rg 44 204.90000000000003 507 65.8 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 259.70 Tm (Monitorizaci\363n microbiol\363gica) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 247.20 Tm (ambiental) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 233.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 223.10 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 259.70 Tm (Control microbiol\363gico del aire con placas de sedimentaci\363n,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 246.50 Tm (superficies con placas RODAC y manipuladores con hisopos;) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 233.30 Tm (incubaci\363n, recuento y c\341lculo de UFC por superficie y, cuando) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 220.10 Tm (corresponde, tiempo de exposici\363n.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 204.90000000000003 m 551 204.90000000000003 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 193.90 Tm (An\341lisis microbiol\363gico de) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 181.40 Tm (alimentos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 167.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 157.30 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 193.90 Tm (Pr\341ctica de an\341lisis de alimentos con recuento en placa,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 180.70 Tm (diluciones, observaci\363n de mohos y evaluaci\363n de resultados en) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 167.50 Tm (grupo.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 144.70000000000005 m 551 144.70000000000005 l S
-0.95 0.97 0.99 rg 44 92.10000000000005 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 133.70 Tm (Microbiolog\355a de suelos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 120.20 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 109.60 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 133.70 Tm (Homogeneizaci\363n de muestras de suelo, diluciones seriadas,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 120.50 Tm (siembra en superficie, incubaci\363n, aislamiento, recuento de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 107.30 Tm (colonias, c\341lculo de UFC por gramo y tinci\363n de Gram.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 92.10000000000005 m 551 92.10000000000005 l S
-endstream
-endobj
-17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
-endobj
-18 0 obj
-<< /Length 7933 >>
-stream
-0.09 0.17 0.27 rg 0 825 595 17 re f
-BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
-BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
-BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
-BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
-0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (7 / 10) Tj ET
-BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
-0.09 0.17 0.27 rg 44 635 507 22 re f
-BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
-BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
-0.95 0.97 0.99 rg 44 582.3 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Espectrofotometr\355a UV-Vis) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 594.90 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Preparaci\363n de patrones, medida de absorbancia y rectas de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (calibraci\363n en pr\341cticas de nitratos y prote\355nas.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 582.3 m 551 582.3 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 571.30 Tm (Cuantificaci\363n de prote\355nas por) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 558.80 Tm (Bradford) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 545.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 534.70 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (Pr\341cticas de cuantificaci\363n de prote\355nas con colorante) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (Coomassie, curva de calibraci\363n y revisi\363n de la calidad del) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.90 Tm (ajuste.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 522.0999999999999 m 551 522.0999999999999 l S
-0.95 0.97 0.99 rg 44 469.4999999999999 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 511.10 Tm (Gravimetr\355a) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 497.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 487.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 511.10 Tm (Pr\341cticas de gravimetr\355a por evaporaci\363n y precipitaci\363n de n\355quel) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 497.90 Tm (con dimetilglioxima, con registro de masas y c\341lculos; resultados) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 484.70 Tm (sujetos a revisi\363n.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 469.4999999999999 m 551 469.4999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 458.50 Tm (Valoraciones redox y) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 446.00 Tm (complexom\351tricas) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 432.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 421.90 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 458.50 Tm (Preparaci\363n y valoraci\363n de permanganato y determinaci\363n de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 445.30 Tm (dureza del agua mediante EDTA, con c\341lculos de concentraci\363n.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 409.2999999999999 m 551 409.2999999999999 l S
-0.95 0.97 0.99 rg 44 361.5999999999999 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 398.30 Tm (Extracci\363n y an\341lisis de l\355pidos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 384.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 374.20 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 398.30 Tm (Extracci\363n de grasas mediante Soxhlet y cuantificaci\363n) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 385.10 Tm (gravim\351trica en una pr\341ctica de an\341lisis de alimentos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 361.5999999999999 m 551 361.5999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 350.60 Tm (Muestreo de suelos y) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 338.10 Tm (caracterizaci\363n) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 324.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 314.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 350.60 Tm (Muestreo y registro de propiedades f\355sicas y qu\355micas del suelo,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 337.40 Tm (incluidas humedad, pH, textura y densidad aparente.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 301.3999999999999 m 551 301.3999999999999 l S
-0.95 0.97 0.99 rg 44 241.19999999999993 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 290.40 Tm (Reducci\363n y homogeneizaci\363n de) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 277.90 Tm (muestras) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 264.40 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 253.80 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 290.40 Tm (Reducci\363n del tama\361o de muestras s\363lidas mediante cuarteo) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 277.20 Tm (manual, con control de masas y representatividad.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 241.19999999999993 m 551 241.19999999999993 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 230.20 Tm (Destilaci\363n simple) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 216.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 206.10 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 230.20 Tm (Montaje de destilaci\363n y registro de temperaturas y fracciones) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 217.00 Tm (durante una pr\341ctica de separaci\363n.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 193.49999999999994 m 551 193.49999999999994 l S
-0.95 0.97 0.99 rg 44 133.29999999999995 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 182.50 Tm (Ensayos mec\341nicos y) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 170.00 Tm (metalogr\341ficos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 156.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 145.90 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 182.50 Tm (Proyecto pr\341ctico grupal con ensayos de dureza, tracci\363n,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 169.30 Tm (impacto Charpy, preparaci\363n de probetas y observaci\363n) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 156.10 Tm (metalogr\341fica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 133.29999999999995 m 551 133.29999999999995 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 122.30 Tm (Calidad del agua de laboratorio) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 108.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 98.20 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 122.30 Tm (Comparaci\363n de aguas de red, destiladas y osmotizadas) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 109.10 Tm (mediante conductividad y pruebas de composici\363n i\363nica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 85.59999999999995 m 551 85.59999999999995 l S
-endstream
-endobj
 19 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
 endobj
 20 0 obj
-<< /Length 8286 >>
+<< /Length 7404 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -624,93 +606,85 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (8 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (8 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
-0.95 0.97 0.99 rg 44 582.3 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Espectroscop\355a infrarroja) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 594.90 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (An\341lisis de espectros IR de aceites de oliva y girasol: n\372meros de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (onda, transmitancia y lectura de picos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 582.3 m 551 582.3 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 571.30 Tm (Calibraci\363n de term\363metros) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 557.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 547.20 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (Pr\341ctica grupal de calibraci\363n a dos puntos, registro de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (temperatura, correcci\363n por presi\363n atmosf\351rica y c\341lculo de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.90 Tm (desviaciones.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 529.6999999999999 m 551 529.6999999999999 l S
-0.95 0.97 0.99 rg 44 469.49999999999994 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 518.70 Tm (Micropipetas y mantenimiento) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 506.20 Tm (b\341sico) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 492.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 482.10 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 518.70 Tm (Dosificaci\363n con micropipetas y pr\341ctica de mantenimiento de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.50 Tm (primer nivel: inspecci\363n, estanqueidad, limpieza y montaje seg\372n) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 492.30 Tm (el PNT docente.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 469.49999999999994 m 551 469.49999999999994 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 458.50 Tm (Medici\363n y calibraci\363n de pH) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 445.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 434.40 Tm (Paloma / CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 458.50 Tm (Uso de pH-metro y tiras indicadoras, calibraci\363n y cuidado del) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 445.30 Tm (electrodo en pr\341cticas de qu\355mica y t\351cnicas generales.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 421.79999999999995 m 551 421.79999999999995 l S
-0.95 0.97 0.99 rg 44 369.19999999999993 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 410.80 Tm (Medici\363n volum\351trica) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 397.30 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 410.80 Tm (Manejo de material graduado y aforado, pipetas, probetas y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 397.60 Tm (matraces; lectura de menisco y comparaci\363n de mediciones en) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 384.40 Tm (pr\341cticas grupales.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 369.19999999999993 m 551 369.19999999999993 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 358.20 Tm (Pesaje y medida de masas) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 344.70 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 358.20 Tm (Pr\341ctica grupal con balanzas de laboratorio, tara, medida de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 345.00 Tm (masas, cuidado del equipo y registro de resultados.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 329.79999999999995 m 551 329.79999999999995 l S
-0.95 0.97 0.99 rg 44 277.19999999999993 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 318.80 Tm (Elaboraci\363n de PNT de laboratorio) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 305.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 294.70 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 318.80 Tm (Elaboraci\363n de procedimientos acad\351micos para pH-metro,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 305.60 Tm (micropipetas y estufa de secado, con instrucciones y registros de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 292.40 Tm (mantenimiento.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 277.19999999999993 m 551 277.19999999999993 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 266.20 Tm (Equipos de seguridad y emergencia) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 252.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 242.10 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 266.20 Tm (Pr\341ctica de limpieza, inspecci\363n y mantenimiento de ducha de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 253.00 Tm (seguridad y lavaojos, con registro de comprobaciones.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 229.49999999999994 m 551 229.49999999999994 l S
-0.95 0.97 0.99 rg 44 190.09999999999994 507 39.4 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 218.50 Tm (Cristalizaci\363n y purificaci\363n) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 205.00 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 218.50 Tm (Pr\341ctica grupal de separaci\363n y purificaci\363n de sustancias por) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 205.30 Tm (cristalizaci\363n, con observaci\363n de los cristales obtenidos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 190.09999999999994 m 551 190.09999999999994 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 179.10 Tm (Identificaci\363n de gl\372cidos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 165.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 155.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 179.10 Tm (Ensayos cualitativos de az\372cares reductores mediante Fehling y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 165.90 Tm (detecci\363n de almid\363n con Lugol; hidr\363lisis y comparaci\363n de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 152.70 Tm (resultados en alimentos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 137.49999999999994 m 551 137.49999999999994 l S
-0.95 0.97 0.99 rg 44 89.79999999999994 507 47.7 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 126.50 Tm (Refractometr\355a) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 113.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 102.40 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 126.50 Tm (Manejo de refract\363metro de mano en pr\341cticas de an\341lisis de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 113.30 Tm (zumos y gl\372cidos.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 89.79999999999994 m 551 89.79999999999994 l S
+0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Control estad\355stico interno) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Autocontrol estad\355stico interno del trabajo anal\355tico y seguimiento) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (de los procedimientos de Celignis; no implica validaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (m\351todos ni liberaci\363n de resultados.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Documentaci\363n t\351cnica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 552.90 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Gu\355as de trabajo, fichas de datos, instrucciones y resoluci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (incidencias.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 538 m 551 538 l S
+0.95 0.97 0.99 rg 44 485.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 527.00 Tm (Trazabilidad y Thermal Excel) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 513.50 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 527.00 Tm (Registros, lotes, etiquetas y actualizaci\363n de bases de datos;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 513.80 Tm (documentaci\363n de comprobaci\363n y recuperaci\363n de f\363rmulas en) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 500.60 Tm (Thermal Excel.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 485.4 m 551 485.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 474.40 Tm (Instrumentaci\363n y mantenimiento) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 460.90 Tm (Pr\341cticas de laboratorio | Celignis) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 474.40 Tm (Operaci\363n de equipos anal\355ticos, calibraci\363n, monitorizaci\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 461.20 Tm (mantenimiento y resoluci\363n de incidencias durante pr\341cticas,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 448.00 Tm (seg\372n la carta original de Celignis.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 432.79999999999995 m 551 432.79999999999995 l S
+0.95 0.97 0.99 rg 44 380.19999999999993 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 421.80 Tm (Valoraciones HCl/NaOH) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 408.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 397.70 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 421.80 Tm (Pr\341cticas de valoraci\363n y estandarizaci\363n de HCl y NaOH, patr\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 408.60 Tm (primario, determinaci\363n del peso equivalente de un \341cido) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 395.40 Tm (problema y an\341lisis de una mezcla alcalina.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 380.19999999999993 m 551 380.19999999999993 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 369.20 Tm (Conductimetr\355a y potenciometr\355a) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 355.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 345.10 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 369.20 Tm (Pr\341cticas acad\351micas fisicoqu\355micas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 332.49999999999994 m 551 332.49999999999994 l S
+0.95 0.97 0.99 rg 44 284.79999999999995 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 321.50 Tm (Turbidez y nitratos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 308.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 297.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 321.50 Tm (Pr\341cticas acad\351micas de an\341lisis.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 284.79999999999995 m 551 284.79999999999995 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 273.80 Tm (Preparaci\363n de disoluciones) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 260.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 249.70 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 273.80 Tm (Pr\341ctica formativa.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 237.09999999999997 m 551 237.09999999999997 l S
+0.95 0.97 0.99 rg 44 171.29999999999995 507 65.8 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 226.10 Tm (Monitorizaci\363n microbiol\363gica) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 213.60 Tm (ambiental) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 200.10 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 189.50 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 226.10 Tm (Control microbiol\363gico del aire con placas de sedimentaci\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 212.90 Tm (superficies con placas RODAC y manipuladores con hisopos;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 199.70 Tm (incubaci\363n, recuento y c\341lculo de UFC por superficie y, cuando) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 186.50 Tm (corresponde, tiempo de exposici\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 171.29999999999995 m 551 171.29999999999995 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 160.30 Tm (An\341lisis microbiol\363gico de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 147.80 Tm (alimentos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 134.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 123.70 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 160.30 Tm (Pr\341ctica de an\341lisis de alimentos con recuento en placa,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 147.10 Tm (diluciones, observaci\363n de mohos y evaluaci\363n de resultados en) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 133.90 Tm (grupo.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 111.09999999999995 m 551 111.09999999999995 l S
 endstream
 endobj
 21 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
 endobj
 22 0 obj
-<< /Length 8247 >>
+<< /Length 8091 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -721,93 +695,93 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (9 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 528.48 31.00 Tm (9 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
 0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Corrosi\363n electroqu\355mica) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Microbiolog\355a de suelos) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 594.90 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Ensayo grupal de corrosi\363n del acero en distintos ambientes,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (pesaje inicial y final, c\341lculo de p\351rdida de masa y observaci\363n de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (cambios.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Homogeneizaci\363n de muestras de suelo, diluciones seriadas,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (siembra en superficie, incubaci\363n, aislamiento, recuento de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (colonias, c\341lculo de UFC por gramo y tinci\363n de Gram.) Tj ET
 0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Producci\363n y medida de gases) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Espectrofotometr\355a UV-Vis) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 552.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 542.30 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Pr\341ctica de obtenci\363n y recogida de gas, medici\363n de volumen y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (c\341lculos estequiom\351tricos y de rendimiento de reacci\363n.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Preparaci\363n de patrones, medida de absorbancia y rectas de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (calibraci\363n en pr\341cticas de nitratos y prote\355nas.) Tj ET
 0.82 0.86 0.90 RG 0.6 w 44 529.6999999999999 m 551 529.6999999999999 l S
-0.95 0.97 0.99 rg 44 477.0999999999999 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 518.70 Tm (Acidez titulable de alimentos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 505.20 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 494.60 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 518.70 Tm (Valoraci\363n \341cido-base de leche y vinagres comerciales,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.50 Tm (estandarizaci\363n de NaOH con patr\363n primario y c\341lculos de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 492.30 Tm (acidez en pr\341cticas.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 477.0999999999999 m 551 477.0999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 466.10 Tm (Determinaci\363n de gluten h\372medo) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 452.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 442.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 466.10 Tm (Determinaci\363n gravim\351trica de gluten h\372medo en harina de trigo y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 452.90 Tm (ensayo cualitativo de almid\363n con yodo, con registros de la) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 439.70 Tm (pr\341ctica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 424.4999999999999 m 551 424.4999999999999 l S
-0.95 0.97 0.99 rg 44 371.89999999999986 507 52.599999999999994 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 413.50 Tm (Cin\351tica qu\355mica experimental) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 400.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 389.40 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 413.50 Tm (Ensayos de tiempo de reacci\363n frente a concentraci\363n y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 400.30 Tm (temperatura; registro, representaci\363n y comparaci\363n de datos) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 387.10 Tm (experimentales.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 371.89999999999986 m 551 371.89999999999986 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 360.90 Tm (Disgregaci\363n de muestras por) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 348.40 Tm (fusi\363n) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 334.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 324.30 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 360.90 Tm (Pr\341ctica de disgregaci\363n de sulfato de bario por fusi\363n alcalina en) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 347.70 Tm (mufla, tratamiento posterior de la muestra y registro de masas.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 311.6999999999999 m 551 311.6999999999999 l S
-0.95 0.97 0.99 rg 44 251.4999999999999 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 300.70 Tm (Tensi\363n superficial por) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 288.20 Tm (estalagmometr\355a) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 274.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 264.10 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 300.70 Tm (Medici\363n comparativa por recuento de gotas, con registro de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 287.50 Tm (temperatura y comparaci\363n de disoluciones en pr\341ctica) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 274.30 Tm (fisicoqu\355mica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 251.4999999999999 m 551 251.4999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 240.50 Tm (Densidad por picnometr\355a) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 227.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 216.40 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 240.50 Tm (Pesadas con picn\363metro y comparaci\363n de masas de l\355quidos a) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 227.30 Tm (temperatura registrada como parte de una pr\341ctica fisicoqu\355mica.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 203.7999999999999 m 551 203.7999999999999 l S
-0.95 0.97 0.99 rg 44 143.5999999999999 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 192.80 Tm (Muestreo aleatorio y tama\361o de) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 180.30 Tm (muestra) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 166.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 156.20 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 192.80 Tm (Muestreo aleatorio simple con tama\361os de muestra diferentes y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 179.60 Tm (c\341lculo de proporciones y errores en una poblaci\363n modelo.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 143.5999999999999 m 551 143.5999999999999 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 132.60 Tm (Mezclas frigor\355ficas y control) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 120.10 Tm (t\351rmico) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 106.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 96.00 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 132.60 Tm (Preparaci\363n de mezclas frigor\355ficas, registro de temperaturas,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 119.40 Tm (representaci\363n de datos y c\341lculos t\351rmicos en una pr\341ctica de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 106.20 Tm (servicios auxiliares.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 83.3999999999999 m 551 83.3999999999999 l S
+0.95 0.97 0.99 rg 44 469.49999999999994 507 60.2 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 518.70 Tm (Cuantificaci\363n de prote\355nas por) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 506.20 Tm (Bradford) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 492.70 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 482.10 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 518.70 Tm (Pr\341cticas de extracci\363n de la fracci\363n proteica de leche mediante) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.50 Tm (separaci\363n y cuantificaci\363n por Bradford, con curvas de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 492.30 Tm (calibraci\363n y revisi\363n de limitaciones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 469.49999999999994 m 551 469.49999999999994 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 458.50 Tm (Gravimetr\355a) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 445.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 434.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 458.50 Tm (Pr\341cticas de gravimetr\355a por evaporaci\363n y precipitaci\363n de n\355quel) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 445.30 Tm (con dimetilglioxima, con registro de masas y c\341lculos; resultados) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 432.10 Tm (sujetos a revisi\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 416.9 m 551 416.9 l S
+0.95 0.97 0.99 rg 44 356.7 507 60.2 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 405.90 Tm (Valoraciones redox y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 393.40 Tm (complexom\351tricas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 379.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 369.30 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 405.90 Tm (Preparaci\363n y valoraci\363n de permanganato, determinaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 392.70 Tm (per\363xido de hidr\363geno comercial y dureza del agua mediante) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 379.50 Tm (EDTA, con registros y c\341lculos acad\351micos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 356.7 m 551 356.7 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 345.70 Tm (Extracci\363n y an\341lisis de l\355pidos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 332.20 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 321.60 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 345.70 Tm (Extracci\363n de grasas mediante Soxhlet y cuantificaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 332.50 Tm (gravim\351trica en una pr\341ctica de an\341lisis de alimentos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 309 m 551 309 l S
+0.95 0.97 0.99 rg 44 248.8 507 60.2 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 298.00 Tm (Muestreo de suelos y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 285.50 Tm (caracterizaci\363n) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 272.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 261.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 298.00 Tm (Muestreo y registro de propiedades f\355sicas y qu\355micas del suelo,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 284.80 Tm (incluidas humedad, pH, textura y densidad aparente.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 248.8 m 551 248.8 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 237.80 Tm (Reducci\363n y homogeneizaci\363n de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 225.30 Tm (muestras) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 211.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 201.20 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 237.80 Tm (Reducci\363n del tama\361o de muestras s\363lidas mediante cuarteo) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 224.60 Tm (manual, con control de masas y representatividad.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 188.60000000000002 m 551 188.60000000000002 l S
+0.95 0.97 0.99 rg 44 140.90000000000003 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 177.60 Tm (Destilaci\363n simple) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 164.10 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 153.50 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 177.60 Tm (Montaje de destilaci\363n y registro de temperaturas y fracciones) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 164.40 Tm (durante una pr\341ctica de separaci\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 140.90000000000003 m 551 140.90000000000003 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 129.90 Tm (Ensayos mec\341nicos y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 117.40 Tm (metalogr\341ficos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 103.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 93.30 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 129.90 Tm (Proyecto pr\341ctico grupal con ensayos de dureza, tracci\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 116.70 Tm (impacto Charpy, preparaci\363n de probetas y observaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 103.50 Tm (metalogr\341fica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 80.70000000000003 m 551 80.70000000000003 l S
 endstream
 endobj
 23 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
 endobj
 24 0 obj
-<< /Length 3889 >>
+<< /Length 8309 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -818,72 +792,384 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competenc
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 523.48 31.00 Tm (10 / 10) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 523.48 31.00 Tm (10 / 13) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 582.3 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Calidad del agua de laboratorio) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 594.90 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Comparaci\363n de aguas de red, destiladas y osmotizadas) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (mediante conductividad y pruebas de composici\363n i\363nica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 582.3 m 551 582.3 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 571.30 Tm (Espectroscop\355a infrarroja) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 557.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 547.20 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (An\341lisis de espectros IR de aceites de oliva y girasol: n\372meros de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (onda, transmitancia y lectura de picos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 534.5999999999999 m 551 534.5999999999999 l S
+0.95 0.97 0.99 rg 44 481.9999999999999 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 523.60 Tm (Calibraci\363n de term\363metros) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 510.10 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 499.50 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 523.60 Tm (Pr\341ctica grupal de calibraci\363n a dos puntos, registro de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 510.40 Tm (temperatura, correcci\363n por presi\363n atmosf\351rica y c\341lculo de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 497.20 Tm (desviaciones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 481.9999999999999 m 551 481.9999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 471.00 Tm (Micropipetas y mantenimiento) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 458.50 Tm (b\341sico) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 445.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 434.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 471.00 Tm (Dosificaci\363n con micropipetas y pr\341ctica de mantenimiento de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 457.80 Tm (primer nivel: inspecci\363n, estanqueidad, limpieza y montaje seg\372n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 444.60 Tm (el PNT docente.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 421.7999999999999 m 551 421.7999999999999 l S
+0.95 0.97 0.99 rg 44 374.0999999999999 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 410.80 Tm (Medici\363n y calibraci\363n de pH) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 397.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 386.70 Tm (Paloma / CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 410.80 Tm (Uso de pH-metro y tiras indicadoras, calibraci\363n y cuidado del) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 397.60 Tm (electrodo en pr\341cticas de qu\355mica y t\351cnicas generales.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 374.0999999999999 m 551 374.0999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 363.10 Tm (Medici\363n volum\351trica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 349.60 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 363.10 Tm (Manejo de material graduado y aforado, pipetas, probetas y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 349.90 Tm (matraces; lectura de menisco y comparaci\363n de mediciones en) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 336.70 Tm (pr\341cticas grupales.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 321.4999999999999 m 551 321.4999999999999 l S
+0.95 0.97 0.99 rg 44 282.0999999999999 507 39.4 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 310.50 Tm (Pesaje y medida de masas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 297.00 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 310.50 Tm (Pr\341ctica grupal con balanzas de laboratorio, tara, medida de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 297.30 Tm (masas, cuidado del equipo y registro de resultados.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 282.0999999999999 m 551 282.0999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 271.10 Tm (Elaboraci\363n de PNT de laboratorio) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 257.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 247.00 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 271.10 Tm (Elaboraci\363n de procedimientos acad\351micos para pH-metro,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 257.90 Tm (micropipetas y estufa de secado, con instrucciones y registros de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 244.70 Tm (mantenimiento.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 229.49999999999991 m 551 229.49999999999991 l S
+0.95 0.97 0.99 rg 44 181.7999999999999 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 218.50 Tm (Equipos de seguridad y emergencia) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 205.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 194.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 218.50 Tm (Pr\341ctica de limpieza, inspecci\363n y mantenimiento de ducha de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 205.30 Tm (seguridad y lavaojos, con registro de comprobaciones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 181.7999999999999 m 551 181.7999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 170.80 Tm (Cristalizaci\363n y purificaci\363n) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 157.30 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 170.80 Tm (Pr\341ctica grupal de separaci\363n y purificaci\363n de sustancias por) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 157.60 Tm (cristalizaci\363n, con observaci\363n de los cristales obtenidos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 142.3999999999999 m 551 142.3999999999999 l S
+0.95 0.97 0.99 rg 44 89.7999999999999 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 131.40 Tm (Identificaci\363n de gl\372cidos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 117.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 107.30 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 131.40 Tm (Ensayos cualitativos de az\372cares reductores mediante Fehling y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 118.20 Tm (detecci\363n de almid\363n con Lugol; hidr\363lisis y comparaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 105.00 Tm (resultados en alimentos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 89.7999999999999 m 551 89.7999999999999 l S
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 7978 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 523.48 31.00 Tm (11 / 13) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 582.3 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Refractometr\355a) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 594.90 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Manejo de refract\363metro de mano en pr\341cticas de an\341lisis de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (zumos y gl\372cidos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 582.3 m 551 582.3 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 571.30 Tm (Corrosi\363n electroqu\355mica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 557.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 547.20 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (Ensayo grupal de corrosi\363n del acero en distintos ambientes,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (pesaje inicial y final, c\341lculo de p\351rdida de masa y observaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.90 Tm (cambios.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 529.6999999999999 m 551 529.6999999999999 l S
+0.95 0.97 0.99 rg 44 481.99999999999994 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 518.70 Tm (Producci\363n y medida de gases) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 505.20 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 494.60 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 518.70 Tm (Pr\341ctica de obtenci\363n y recogida de gas, medici\363n de volumen y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.50 Tm (c\341lculos estequiom\351tricos y de rendimiento de reacci\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 481.99999999999994 m 551 481.99999999999994 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 471.00 Tm (Acidez titulable de alimentos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 457.50 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 446.90 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 471.00 Tm (Valoraci\363n \341cido-base de leche y vinagres comerciales,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 457.80 Tm (estandarizaci\363n de NaOH con patr\363n primario y c\341lculos de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 444.60 Tm (acidez en pr\341cticas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 429.4 m 551 429.4 l S
+0.95 0.97 0.99 rg 44 376.79999999999995 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 418.40 Tm (Determinaci\363n de gluten h\372medo) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 404.90 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 394.30 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 418.40 Tm (Determinaci\363n gravim\351trica de gluten h\372medo en harina de trigo y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 405.20 Tm (ensayo cualitativo de almid\363n con yodo, con registros de la) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 392.00 Tm (pr\341ctica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 376.79999999999995 m 551 376.79999999999995 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 365.80 Tm (Cin\351tica qu\355mica experimental) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 352.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 341.70 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 365.80 Tm (Ensayos de tiempo de reacci\363n frente a concentraci\363n y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 352.60 Tm (temperatura; registro, representaci\363n y comparaci\363n de datos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 339.40 Tm (experimentales.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 324.19999999999993 m 551 324.19999999999993 l S
+0.95 0.97 0.99 rg 44 263.99999999999994 507 60.2 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 313.20 Tm (Disgregaci\363n de muestras por) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 300.70 Tm (fusi\363n) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 287.20 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 276.60 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 313.20 Tm (Pr\341ctica de disgregaci\363n de sulfato de bario por fusi\363n alcalina en) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 300.00 Tm (mufla, tratamiento posterior de la muestra y registro de masas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 263.99999999999994 m 551 263.99999999999994 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 253.00 Tm (Tensi\363n superficial por) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 240.50 Tm (estalagmometr\355a) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 227.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 216.40 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 253.00 Tm (Medici\363n comparativa por recuento de gotas, con registro de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 239.80 Tm (temperatura y comparaci\363n de disoluciones en pr\341ctica) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 226.60 Tm (fisicoqu\355mica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 203.79999999999995 m 551 203.79999999999995 l S
+0.95 0.97 0.99 rg 44 156.09999999999997 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 192.80 Tm (Densidad por picnometr\355a) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 179.30 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 168.70 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 192.80 Tm (Pesadas con picn\363metro y comparaci\363n de masas de l\355quidos a) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 179.60 Tm (temperatura registrada como parte de una pr\341ctica fisicoqu\355mica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 156.09999999999997 m 551 156.09999999999997 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 145.10 Tm (Muestreo aleatorio y tama\361o de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 132.60 Tm (muestra) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 119.10 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 108.50 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 145.10 Tm (Muestreo aleatorio simple con tama\361os de muestra diferentes y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 131.90 Tm (c\341lculo de proporciones y errores en una poblaci\363n modelo.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 95.89999999999996 m 551 95.89999999999996 l S
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 8321 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 523.48 31.00 Tm (12 / 13) Tj ET
 BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
 0.09 0.17 0.27 rg 44 635 507 22 re f
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
 BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
 0.95 0.97 0.99 rg 44 569.8 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Descomposici\363n t\351rmica y) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (estequiometr\355a) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Mezclas frigor\355ficas y control) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (t\351rmico) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
 BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 582.40 Tm (Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Pr\341ctica de descomposici\363n t\351rmica de bicarbonato, pesaje de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (reactivo y producto, y c\341lculo de relaciones molares.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Preparaci\363n de mezclas frigor\355ficas, registro de temperaturas,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (representaci\363n de datos y c\341lculos t\351rmicos en una pr\341ctica de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (servicios auxiliares.) Tj ET
 0.82 0.86 0.90 RG 0.6 w 44 569.8 m 551 569.8 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 558.80 Tm (Disoluciones y diluciones seriadas) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 545.30 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.80 Tm (Preparaci\363n acad\351mica de disoluciones de s\363lidos y l\355quidos y) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 545.60 Tm (diluciones seriadas, con c\341lculos de concentraci\363n y factor de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 532.40 Tm (diluci\363n.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 517.1999999999999 m 551 517.1999999999999 l S
-0.95 0.97 0.99 rg 44 456.99999999999994 507 60.2 re f
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 506.20 Tm (Fundamentos de automatizaci\363n y) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 493.70 Tm (rob\363tica) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 480.20 Tm (Formaci\363n complementaria | Instituto) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 469.60 Tm (Tecnol\363gico MasterD) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 506.20 Tm (Formaci\363n complementaria certificada en aut\363matas) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 493.00 Tm (programables, comunicaciones industriales, SCADA y rob\363tica) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 479.80 Tm (colaborativa, incluido PolyScope.) Tj ET
-0.82 0.86 0.90 RG 0.6 w 44 456.99999999999994 m 551 456.99999999999994 l S
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 446.00 Tm (Seguridad qu\355mica y gesti\363n de) Tj ET
-BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 433.50 Tm (residuos) Tj ET
-BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 420.00 Tm (Formaci\363n reglada | IES Virgen de la Paloma) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 446.00 Tm (Formaci\363n reglada en seguridad y organizaci\363n del laboratorio,) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 432.80 Tm (clasificaci\363n de peligros, documentaci\363n de reactivos y gesti\363n de) Tj ET
-BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 419.60 Tm (residuos.) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 558.80 Tm (Descomposici\363n t\351rmica y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 546.30 Tm (estequiometr\355a) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 532.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 522.20 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.80 Tm (Pr\341ctica de descomposici\363n t\351rmica de bicarbonato, pesaje de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 545.60 Tm (reactivo y producto, y c\341lculo de relaciones molares.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 509.59999999999997 m 551 509.59999999999997 l S
+0.95 0.97 0.99 rg 44 457 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 498.60 Tm (Disoluciones y diluciones seriadas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 485.10 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 498.60 Tm (Preparaci\363n acad\351mica de disoluciones de s\363lidos y l\355quidos y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 485.40 Tm (diluciones seriadas, con c\341lculos de concentraci\363n y factor de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 472.20 Tm (diluci\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 457 m 551 457 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 446.00 Tm (Fundamentos de automatizaci\363n y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 433.50 Tm (rob\363tica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 420.00 Tm (Formaci\363n complementaria | Instituto) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 409.40 Tm (Tecnol\363gico MasterD) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 446.00 Tm (Ense\361anza no reglada certificada en aut\363matas programables,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 432.80 Tm (comunicaciones industriales, SCADA y rob\363tica colaborativa,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 419.60 Tm (incluido PolyScope; diploma de Master.D con menci\363n Universal) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 406.40 Tm (Robots.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 391.2 m 551 391.2 l S
+0.95 0.97 0.99 rg 44 338.6 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 380.20 Tm (Seguridad qu\355mica y gesti\363n de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 367.70 Tm (residuos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 354.20 Tm (Formaci\363n reglada | IES Virgen de la Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 380.20 Tm (Formaci\363n reglada en seguridad y organizaci\363n del laboratorio,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 367.00 Tm (clasificaci\363n de peligros, documentaci\363n de reactivos y gesti\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 353.80 Tm (residuos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 338.6 m 551 338.6 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 327.60 Tm (Cromatograf\355a instrumental) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 315.10 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 301.60 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 327.60 Tm (Formaci\363n en fundamentos de cromatograf\355a plana, en columna,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 314.40 Tm (de gases y HPLC; selecci\363n conceptual de m\351todos de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 301.20 Tm (separaci\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 286 m 551 286 l S
+0.95 0.97 0.99 rg 44 236.4 507 49.6 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 275.00 Tm (Control estad\355stico de resultados) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 262.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 249.00 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 275.00 Tm (Formaci\363n en error, precisi\363n, exactitud, regresi\363n, sensibilidad,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 261.80 Tm (especificidad, gr\341ficos de Levey-Jennings y reglas de Westgard.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 236.4 m 551 236.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 225.40 Tm (Sistemas de calidad y LIMS) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 212.90 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 199.40 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 225.40 Tm (Formaci\363n en documentaci\363n de calidad, principios de auditor\355a,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 212.20 Tm (trazabilidad, sistemas de informaci\363n de laboratorio y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 199.00 Tm (fundamentos de ISO 9001, 15189 y 17025.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 183.8 m 551 183.8 l S
+0.95 0.97 0.99 rg 44 131.20000000000002 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 172.80 Tm (Almacenamiento, etiquetado y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 160.30 Tm (distribuci\363n \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 146.80 Tm (Formaci\363n reglada | IES Virgen de la Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 172.80 Tm (Formaci\363n en recepci\363n, inventario, clasificaci\363n, compatibilidad) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 159.60 Tm (qu\355mica, almacenamiento, embalaje y etiquetado de productos y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 146.40 Tm (muestras.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 131.20000000000002 m 551 131.20000000000002 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 120.20 Tm (Instalaciones y servicios auxiliares) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 107.70 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 94.20 Tm (Formaci\363n reglada | IES Virgen de la Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 120.20 Tm (Formaci\363n en instalaciones de agua, suministro de gases, vac\355o,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 107.00 Tm (calefacci\363n y refrigeraci\363n, sus componentes y par\341metros de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 93.80 Tm (funcionamiento.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 78.60000000000002 m 551 78.60000000000002 l S
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 5309 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Cat\341logo de competencias t\351cnicas) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 523.48 31.00 Tm (13 / 13) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Laboratorio qu\355mico, anal\355tico e industrial) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Mantenimiento electromec\341nico) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Formaci\363n reglada | IES Virgen de la Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Formaci\363n reglada en elementos mec\341nicos, neum\341tica,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (hidr\341ulica, instalaciones y m\341quinas el\351ctricas y mantenimiento) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (de primer nivel.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Caracterizaci\363n de materiales) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 553.90 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 540.40 Tm (Formaci\363n reglada | IES Virgen de la Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Formaci\363n en propiedades de metales, pol\355meros, cer\341micas y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (vidrios, ensayos destructivos y no destructivos, fatiga,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 540.00 Tm (metalograf\355a y corrosi\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 524.8 m 551 524.8 l S
+0.95 0.97 0.99 rg 44 464.59999999999997 507 60.2 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 513.80 Tm (An\341lisis granulom\351trico por) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 501.30 Tm (tamizado) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 487.80 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 477.20 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 513.80 Tm (Tratamiento acad\351mico de datos de tamizado: masas por) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 500.60 Tm (fracci\363n, porcentajes retenidos y pasantes, curvas diferenciales y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 487.40 Tm (acumuladas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 464.59999999999997 m 551 464.59999999999997 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 453.60 Tm (An\341lisis de materiales de envases) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 441.10 Tm (multicapa) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 427.60 Tm (Pr\341ctica acad\351mica | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 417.00 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 453.60 Tm (Pr\341ctica de separaci\363n y pesaje de componentes de un envase) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 440.40 Tm (multicapa de cart\363n, polietileno y aluminio, con comparaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 427.20 Tm (proporciones y c\341lculo de errores.) Tj ET
 0.82 0.86 0.90 RG 0.6 w 44 404.4 m 551 404.4 l S
+0.95 0.97 0.99 rg 44 344.2 507 60.2 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 393.40 Tm (Prevenci\363n de riesgos laborales,) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 380.90 Tm (nivel b\341sico) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 367.40 Tm (Formaci\363n complementaria | IES Virgen de la) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 356.80 Tm (Paloma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 393.40 Tm (Formaci\363n certificada de nivel b\341sico en prevenci\363n de riesgos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 380.20 Tm (laborales dentro del ciclo de Operaciones de Laboratorio, con) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 367.00 Tm (alcance espa\361ol.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 344.2 m 551 344.2 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 333.20 Tm (Gesti\363n de centros sanitarios) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 319.70 Tm (Formaci\363n complementaria | CEAC) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 333.20 Tm (Curso de especialidad en Gesti\363n de centros sanitarios) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 320.00 Tm (completado en 2025.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 304.8 m 551 304.8 l S
 endstream
 endobj
 xref
-0 25
+0 31
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000177 00000 n 
-0000000274 00000 n 
-0000000376 00000 n 
-0000000512 00000 n 
-0000007899 00000 n 
-0000008035 00000 n 
-0000016264 00000 n 
-0000016401 00000 n 
-0000023654 00000 n 
-0000023792 00000 n 
-0000027622 00000 n 
-0000027760 00000 n 
-0000035002 00000 n 
-0000035140 00000 n 
-0000042577 00000 n 
-0000042715 00000 n 
-0000050700 00000 n 
-0000050838 00000 n 
-0000059176 00000 n 
-0000059314 00000 n 
-0000067613 00000 n 
-0000067751 00000 n 
+0000000198 00000 n 
+0000000295 00000 n 
+0000000397 00000 n 
+0000000533 00000 n 
+0000008548 00000 n 
+0000008684 00000 n 
+0000016739 00000 n 
+0000016876 00000 n 
+0000024946 00000 n 
+0000025084 00000 n 
+0000027825 00000 n 
+0000027963 00000 n 
+0000035216 00000 n 
+0000035354 00000 n 
+0000042736 00000 n 
+0000042874 00000 n 
+0000050116 00000 n 
+0000050254 00000 n 
+0000057710 00000 n 
+0000057848 00000 n 
+0000065991 00000 n 
+0000066129 00000 n 
+0000074490 00000 n 
+0000074628 00000 n 
+0000082658 00000 n 
+0000082796 00000 n 
+0000091169 00000 n 
+0000091307 00000 n 
 trailer
-<< /Size 25 /Root 1 0 R >>
+<< /Size 31 /Root 1 0 R >>
 startxref
-71692
+96668
 %%EOF
