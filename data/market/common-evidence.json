@@ -5421,7 +5421,16 @@
         "Echtzeit PCR",
         "multiplex PCR",
         "nested PCR",
-        "PCR anidada"
+        "PCR anidada",
+        "RT-PCR",
+        "reverse transcription PCR",
+        "PCR transcriptasa inversa",
+        "PCR in situ",
+        "PCR multiplex",
+        "PCR nested",
+        "PCR en tiempo real",
+        "PCR quantification",
+        "quantitative Echtzeit PCR"
       ],
       "review": {
         "basis": [
@@ -6427,8 +6436,6 @@
         "clinical-virology-theory",
         "nucleic-acid-hybridisation-theory",
         "sequencing-theory",
-        "pcr-variants-theory",
-        "chromatography-theory",
         "advanced-microscopy-theory",
         "quality-statistics-theory",
         "quality-systems-lims-theory",

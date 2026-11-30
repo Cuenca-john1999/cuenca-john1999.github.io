@@ -75,3 +75,13 @@ assert(!has(analyse(data,'Pycnometry is not required.'),'density-pycnometry'));
 assert.equal(data.skills.find(s=>s.id==='density-pycnometry').locales.es.level,'Práctica académica');
 assert.equal(data.skills.find(s=>s.id==='research-centrifugation').locales.es.level,'Prácticas de laboratorio');
 console.log('Document audit terminology and evidence-level tests passed.');
+
+// Theoretical curricular coverage must not be interpreted as practical execution.
+for(const offer of ['qPCR required.','RT-qPCR required.','RT-PCR required.','multiplex PCR required.','PCR anidada required.','PCR-SSO required.']){const result=analyse(data,offer);assert(!has(result,'pcr'),offer+' must not promote conventional PCR');assert(result.gaps.some(x=>['qpcr','pcr-variants-practice'].includes(x.id)),offer+' practical scope');}
+assert(has(analyse(data,'PCR required.'),'pcr'));
+assert(has(analyse(data,'RT-PCR required.'),'pcr-variants-theory'));
+assert.equal(analyse(data,'HPLC required.').route,'analytical');
+assert(analyse(data,'HPLC required.').gaps.some(x=>x.id==='hplc'));
+assert.equal(data.skills.find(x=>x.id==='chromatography-theory').locales.es.level,'Formación reglada');
+assert.equal(data.skills.find(x=>x.id==='pcr-variants-theory').locales.es.level,'Formación reglada');
+console.log('Curriculum-versus-practical PCR and chromatography checks passed.');

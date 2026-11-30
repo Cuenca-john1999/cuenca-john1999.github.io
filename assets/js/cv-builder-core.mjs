@@ -69,7 +69,8 @@ export const gaps=[
 {id:"primary-culture",terms:["primary cell culture","primary cell cultures","primare zellkultur","primaren zellkulturen","primarzellkultur","cultivo celular primario","cultivos celulares primarios"],label:{es:"Cultivo de células primarias",en:"Primary cell culture",de:"Primärzellkultur"}},
 {id:"animal-live",terms:["umgang mit versuchstieren","handling of laboratory animals","manejo de animales de experimentacion"],label:{es:"Experiencia en manejo de animales de experimentación",en:"Laboratory animal handling experience",de:"Erfahrung im Umgang mit Versuchstieren"}},
 {id:"animal-authorisation",terms:["animal experimentation licence","animal experimentation license","versuchstierkunde nachweis","autorizacion de experimentacion animal"],label:{es:"Habilitación en experimentación animal",en:"Animal experimentation authorisation",de:"Befähigungsnachweis in der Versuchstierkunde"}},
-{id:"qpcr",terms:["qPCR","RT-qPCR","real time PCR","Echtzeit PCR","quantitative Echtzeit PCR","PCR en tiempo real"],label:{es:"PCR cuantitativa en tiempo real (qPCR)",en:"Quantitative real-time PCR (qPCR)",de:"Quantitative Echtzeit-PCR (qPCR)"}},
+{id:"pcr-variants-practice",terms:["RT-PCR","reverse transcription PCR","PCR transcriptasa inversa","multiplex PCR","PCR multiplex","nested PCR","PCR anidada","PCR in situ","PCR-SSO","PCR-SSP"],label:{es:"Experiencia práctica con variantes específicas de PCR",en:"Hands-on experience with specific PCR variants",de:"Praktische Erfahrung mit spezifischen PCR-Varianten"}},
+{id:"qpcr",terms:["qPCR","RT-qPCR","real time PCR","Echtzeit PCR","quantitative Echtzeit PCR","PCR en tiempo real","quantitative PCR","PCR cuantitativa"],label:{es:"PCR cuantitativa en tiempo real (qPCR)",en:"Quantitative real-time PCR (qPCR)",de:"Quantitative Echtzeit-PCR (qPCR)"}},
 {id:"gmp",terms:["GMP","cGMP","BPF","good manufacturing practice","buenas practicas de fabricacion","gute herstellungspraxis","cleanroom","sala limpia","reinraum"],label:{es:"GMP / salas limpias",en:"GMP / cleanrooms",de:"GMP / Reinraum"}},
 {id:"lal",terms:["LAL","endotoxin","endotoxins","endotoxinas","endotoxine"],label:{es:"LAL / endotoxinas",en:"LAL / endotoxins",de:"LAL / Endotoxine"}},
 {id:"bioburden",terms:["bioburden","pharmacopoeial sterility","sterility testing","esterilidad farmacopeica","sterilitatstest","arzneibuch"],label:{es:"Bioburden / ensayos farmacopéicos de esterilidad",en:"Bioburden / pharmacopoeial sterility tests",de:"Bioburden / Arzneibuch-Sterilitätsprüfung"}},
@@ -89,7 +90,7 @@ export function analyse(data,offer){
    return rows;
  };
  for(const s of data.skills){
-   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:real time pcr|echtzeit pcr|pcr en tiempo real|qpcr)\b/.test(row.text));
+   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/.test(row.text));
    if(!rows.length)continue;
    const best=strongest(rows);if(best.priority==='not-required'){notRequired.push({id:s.id,label:Object.fromEntries(['es','en','de'].map(l=>[l,s.locales[l].name])),priority:best.priority,passage:best.passage});continue;}
    const found=[...new Set(rows.filter(x=>x.priority!=='not-required').map(x=>x.term))];
@@ -97,6 +98,7 @@ export function analyse(data,offer){
  }
  for(const hit of context.hits){for(const [i,id] of hit.skills.entries()){
    if(!allowed.has(id)||notRequired.some(x=>x.id===id)&&!matches.has(id))continue;
+   if(id==='pcr'&&/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/.test(norm(hit.passage))&&!matches.has(id))continue;
    const row=matches.get(id)||{id,terms:[],score:0,kind:hit.fieldContext?'field':'related',reasons:[],priority:hit.priority,passage:hit.passage};
    if(row.kind==='field'&&!hit.fieldContext)row.kind='related';row.score+=Math.max(1,5-i)+weight[hit.priority];row.reasons.push(hit.id);row.priority=strongest([row,hit]).priority;matches.set(id,row);
  }}
