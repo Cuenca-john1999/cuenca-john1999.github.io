@@ -11,14 +11,14 @@ async function unzipLocal(file){
  if(file.size>8*1024*1024)throw Error('Plantilla demasiado grande.');
  const bytes=new Uint8Array(await file.arrayBuffer()),d=new DataView(bytes.buffer),u16=i=>d.getUint16(i,true),u32=i=>d.getUint32(i,true);
  let end=bytes.length-22;while(end>=Math.max(0,bytes.length-65557)&&(u32(end)!==0x06054b50||end+22+u16(end+20)!==bytes.length))end--;
- if(end<0||u32(end)!==0x06054b50||u16(end+4)||u16(end+6))throw Error('DOCX no válido.');
+ if(end<Math.max(0,bytes.length-65557)||u32(end)!==0x06054b50||u16(end+4)||u16(end+6))throw Error('DOCX no válido.');
  const count=u16(end+10);let pos=u32(end+16),total=0;const out=[],seen=new Set(),dec=new TextDecoder('utf-8',{fatal:true});
  if(count>300||u16(end+8)!==count||pos+u32(end+12)!==end)throw Error('DOCX no compatible.');
  for(let i=0;i<count;i++){
   if(pos+46>end||u32(pos)!==0x02014b50)throw Error('Índice ZIP inválido.');
   const flags=u16(pos+8),method=u16(pos+10),len=u32(pos+20),size=u32(pos+24),n=u16(pos+28),extra=u16(pos+30),comment=u16(pos+32),off=u32(pos+42);
   if(flags&1||![0,8].includes(method)||pos+46+n+extra+comment>end||off+30>bytes.length||u32(off)!==0x04034b50)throw Error('Plantilla comprimida no compatible.');
-  const name=dec.decode(bytes.slice(pos+46,pos+46+n));if(!name||name.includes('\\')||name.startsWith('/')||name.split('/').includes('..')||seen.has(name)||/vbaProject|\.bin$/i.test(name))throw Error('Contenido DOCX no permitido.');
+  const name=dec.decode(bytes.slice(pos+46,pos+46+n));if(!name||name.includes('\\')||name.startsWith('/')||name.split('/').includes('..')||seen.has(name)||/vbaProject|\/embeddings\//i.test(name))throw Error('Contenido DOCX no permitido.');
   seen.add(name);total+=size;if(size>16*1024*1024||total>32*1024*1024)throw Error('Plantilla demasiado grande.');
   const offset=off+30+u16(off+26)+u16(off+28);if(offset+len>pos)throw Error('Datos ZIP inválidos.');
   let contents=bytes.slice(offset,offset+len);

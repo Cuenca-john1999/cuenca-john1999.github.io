@@ -33,6 +33,17 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
    await page.locator('#cv-offer').fill('PCR');assert.equal(await page.locator('#cv-use-suggestions').count(),0);
    await page.locator('#cv-analyse').click();await page.locator('#cv-clear-offers').click();assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.equal(await page.locator('#cv-second-offer').inputValue(),'');assert.equal(await page.locator('#cv-use-suggestions').count(),0);
   }
+  const before=await page.locator('#cv-builder [data-skill-id]:checked').evaluateAll(nodes=>nodes.map(n=>n.dataset.skillId));
+  await page.locator('#cv-format-select').selectOption('abbreviated');
+  assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);
+  assert.equal(await page.locator('#cv-cva-download-docx').isEnabled(),false);
+  assert.deepEqual(await page.locator('#cv-builder [data-skill-id]:checked').evaluateAll(nodes=>nodes.map(n=>n.dataset.skillId)),before);
+  await page.locator('#cv-cva-controls>summary').click();
+  await page.locator('#cv-cva-email').fill('synthetic@example.invalid');await page.locator('#cv-cva-email').blur();
+  const draftDownload=page.waitForEvent('download');await page.locator('#cv-download-pdf').click();const draftFile=await draftDownload;
+  assert.match(draftFile.suggestedFilename(),/CVA-draft\.pdf$/);const draftText=(await readFile(await draftFile.path())).toString('ascii');assert.match(draftText,/BORRADOR DE REVISI/);assert.match(draftText,/\/Count [1-4]\b/);assert(draftText.includes('synthetic@example.invalid'));
+  await page.locator('#cv-cva-clear').click();assert.equal(await page.locator('#cv-cva-email').inputValue(),'');
+  await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-cva-controls').isVisible(),false);
   await page.locator('#cv-builder').screenshot({path:'test-output/'+engine+'-'+width+'-'+lang+'-inline-cv-builder.png'});assert.deepEqual(errors,[]);
  }
  await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),8);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);await page.close();

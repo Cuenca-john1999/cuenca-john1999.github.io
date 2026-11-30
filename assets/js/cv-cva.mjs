@@ -42,6 +42,9 @@ export function buildCVA(data,cv,model,input={}){
  if(summary.length>CVA_MAX_SUMMARY)throw Error('Parte B: máximo 5.000 caracteres, espacios incluidos.');
  const contributions={};
  for(const [id,title] of CVA_CONTRIBUTIONS){const items=rows(input[id]);if(items.length>10)throw Error(title+': máximo 10 aportaciones.');contributions[id]=items;}
+ if(a.birth&&!/^\d{2}\/\d{2}\/\d{4}$/.test(a.birth))throw Error('Fecha de nacimiento: dd/mm/aaaa.');
+ if(a.orcid&&!/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/i.test(a.orcid))throw Error('ORCID: formato 0000-0000-0000-0000.');
+ if(a.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a.email))throw Error('Dirección email no válida.');
  const missing=CVA_FIELDS.filter(([id])=>id!=='web'&&!a[id]).map(([,label])=>label);
  return {date:dateNow(),a,history,education,summary,contributions,missing};
 }
@@ -58,7 +61,7 @@ export function renderCVADraft(data,cv,model){
  function ensure(n){if(y-n<BOTTOM)finish();}
  function para(s,b=false,gap=5){for(const line of wrap(s,R-L,b)){ensure(14);text(line,L,y,b);y-=14;}y-=gap;}
  function heading(s){const lines=wrap(s,R-L,true);ensure(lines.length*14+30);y-=7;para(s,true,4);}
- function row(cells,widths){const lines=cells.map((v,i)=>wrap(v,widths[i]-10,i===0)),h=Math.max(...lines.map(a=>a.length))*14+10;ensure(h);let x=L;for(let i=0;i<cells.length;i++){ops.push('0.45 0.45 0.45 RG .45 w '+x.toFixed(2)+' '+(y+5-h).toFixed(2)+' '+widths[i].toFixed(2)+' '+h.toFixed(2)+' re S\n');lines[i].forEach((line,j)=>text(line,x+5,y-6-j*14,i===0));x+=widths[i];}y-=h;}
+ function row(cells,widths){const lines=cells.map((v,i)=>wrap(v,widths[i]-10,i===0)),h=Math.max(...lines.map(a=>a.length))*14+10;if(h>TOP-BOTTOM-20)throw Error('Fila demasiado extensa para el borrador.');ensure(h);let x=L;for(let i=0;i<cells.length;i++){ops.push('0.45 0.45 0.45 RG .45 w '+x.toFixed(2)+' '+(y+5-h).toFixed(2)+' '+widths[i].toFixed(2)+' '+h.toFixed(2)+' re S\n');lines[i].forEach((line,j)=>text(line,x+5,y-6-j*14,i===0));x+=widths[i];}y-=h;}
  const M=R-L,shown=id=>c.a[id]||'[Pendiente]';
  para('CURRICULUM VITAE ABREVIADO (CVA)',true);
  para('BORRADOR DE REVISIÓN - NO PRESENTAR COMO CVA OFICIAL AEI.',true);

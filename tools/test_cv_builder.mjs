@@ -47,8 +47,24 @@ console.log('13 vacancy regressions passed.');
 // Format dispatch preserves the exact existing PDF and blocks unfinished templates.
 const {availableCVFormats,getCVFormat,renderCVFormat,cvFormatFilename,formatDescription,formatQRNote}=await import('../assets/js/cv-formats.mjs');
 const formatCopy=read('cv-builder-ui.json');
-assert.deepEqual(availableCVFormats().map(f=>f.id),['classic']);
-assert.throws(()=>getCVFormat('abbreviated'),/unavailable/);
+assert.deepEqual(availableCVFormats().map(f=>f.id),['classic','abbreviated']);
 assert.throws(()=>getCVFormat('toString'),/unavailable/);
-for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),'JMC-CV-'+lang+'-research.pdf');assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);assert.throws(()=>renderCVFormat(data,cv,m,'abbreviated'),/unavailable/);}
-console.log('CV format dispatch: standard PDF compatibility and unavailable-format guard passed.');
+for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),'JMC-CV-'+lang+'-research.pdf');assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);const draft=renderCVFormat(data,cv,m,'abbreviated');assert(draft.startsWith('%PDF-1.4'));assert(draft.includes('BORRADOR DE REVISI'));assert.match(draft,/\/Count [1-4]\b/);assert.equal(cvFormatFilename(m,'abbreviated'),'JMC-CV-es-research-CVA-draft.pdf');}
+console.log('CV format dispatch: standard PDF compatibility and CVA review draft passed.');
+const {buildCVA,CVA_FIELDS,renderCVADraft}=await import('../assets/js/cv-cva.mjs');
+for(const lang of ['es','en','de'])for(const [role,route] of Object.entries(data.routes)){
+ const m=compose(data,cv,lang,role,route.skills.slice(0,MAX_SKILLS));
+ const c=buildCVA(data,cv,m);
+ assert(c.summary.length<=5000);assert(c.missing.includes('DNI, NIE, Pasaporte'));assert(c.missing.includes('Puesto'));assert(!c.missing.includes('URL Web'));
+ assert(c.history.some(r=>r[1].includes('prácticas FCT')));assert(c.education.length===2);assert(Object.values(c.contributions).every(a=>a.length===0));
+ const out=renderCVADraft(data,cv,m);assert.match(out,/\/Count [1-4]\b/);assert(!out.includes('test@example.invalid'));
+}
+const cvaModel=compose(data,cv,'es','research',['cd4-cd14','hacat','pcr']);
+assert.throws(()=>buildCVA(data,cv,cvaModel,{summary:'x'.repeat(5001)}),/5.000/);
+assert.throws(()=>buildCVA(data,cv,cvaModel,{c1:Array(11).fill('test').join('\n')}),/10 aportaciones/);
+assert.throws(()=>buildCVA(data,cv,cvaModel,{orcid:'bad'}),/ORCID/);
+assert.throws(()=>buildCVA(data,cv,cvaModel,{interruptions:'no separator'}),/Interrupciones/);
+assert.throws(()=>renderCVADraft(data,cv,{...cvaModel,cva:{c1:Array(10).fill('Contribution '.repeat(200)).join('\n')}}),/cuatro páginas/);
+const cvaDraft=buildCVA(data,cv,cvaModel,{email:'test@example.invalid',c3:'Proyecto de prueba; datos ficticios'});
+assert.equal(cvaDraft.a.email,'test@example.invalid');assert.equal(cvaDraft.contributions.c3.length,1);assert(cvaDraft.summary.includes('PBMC'));assert(cvaDraft.summary.includes('Prácticas de laboratorio'));
+console.log('CVA structure, private-field defaults, limits, and draft pagination checked.');

@@ -1,6 +1,7 @@
 import {analyse,compose,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=a1c129e42139';
 import {zip} from './cv-builder-zip.mjs';
-import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=362f6640b2bc';
+import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=b9d2370290ae';
+import {createCVAControls,cvaCopy} from './cv-cva-ui.mjs?v=83a3a1bf9330';
 import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=ad20e7e4a14d';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=a8d99130326c';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
@@ -183,9 +184,9 @@ function renderSelection(){
  box.scrollTop=scroll;if(focused)Array.from(box.querySelectorAll('[data-skill-id]')).find(n=>n.dataset.skillId===focused)?.focus({preventScroll:true});
  refs.count.textContent=t().count+': '+state.ids.length+' / '+MAX_SKILLS;refs.progress.max=MAX_SKILLS;refs.progress.value=state.ids.length;refs.all.checked=state.all;
 }
-function model(){return compose(data,cv,state.lang,state.role,state.ids);}
+function model(){const m=compose(data,cv,state.lang,state.role,state.ids);if(state.format==='abbreviated')m.cva=refs.cva?.values()||{};return m;}
 function renderPreview(){
- const m=t(),summary=refs.summary;const description=formatDescription(state.format,state.lang,m);refs.formatMeta.textContent=description;refs.qrNote.textContent=formatQRNote(state.format,state.lang,m);summary.replaceChildren();for(const b of refs.exports)b.disabled=!state.ids.length;
+ const m=t(),summary=refs.summary;const description=formatDescription(state.format,state.lang,m);refs.formatMeta.textContent=description;refs.qrNote.textContent=formatQRNote(state.format,state.lang,m);summary.replaceChildren();const isCVA=state.format==='abbreviated',c=cvaCopy(state.lang);refs.exports[0].textContent=isCVA?c.draft:m.pdf;refs.exports[1].textContent=isCVA?c.view:m.open;refs.exports[2].textContent=isCVA?c.zip:m.zip;refs.cva?.refresh(isCVA);for(const b of refs.exports)b.disabled=!state.ids.length;
  if(!state.ids.length){summary.append(el('p',state.analysis?m.noTailored:m.none));refreshPDFPreview();return;}
  try{const c=model(),v=c.variant,locale=cv[state.lang];summary.append(el('p',v.subtitle,'cv-summary-role'),el('p',description,'muted'));const tags=el('div',undefined,'cv-tags');for(const id of state.ids)tags.append(el('span',skill(id).locales[state.lang].name,'cv-tag'));summary.append(tags);}
  catch(e){summary.append(el('p',m.error));for(const b of refs.exports)b.disabled=true;}refreshPDFPreview();
@@ -214,6 +215,7 @@ function render(){
  refs.list=el('div',undefined,'cv-selection');refs.list.id='cv-skill-list';left.append(refs.list);
  const formats=availableCVFormats();if(formats.length>1){const select=el('select');select.id='cv-format-select';for(const format of formats){const option=el('option',format.labels[state.lang]);option.value=format.id;select.append(option);}select.value=state.format;select.addEventListener('change',()=>{getCVFormat(select.value);state.format=select.value;renderPreview();});right.append(label(formatSelectorLabel[state.lang],select));}
  refs.summary=el('div',undefined,'cv-summary');refs.summary.id='cv-summary';right.append(refs.summary);
+ refs.cva=createCVAControls(state.lang,renderPreview,()=>({data,cv,model:model()}),save);right.append(refs.cva.panel);
  const pdf=btn(m.pdf,()=>downloadPDF(),'cv-download-pdf',true),view=btn(m.open,()=>downloadPDF(true),'cv-open-pdf');const downloads=el('div',undefined,'cv-downloads');downloads.append(pdf,view);right.append(downloads);
 
  const actual=el('details',undefined,'cv-disclosure');actual.id='cv-pdf-preview';const object=el('object');object.id='cv-pdf-frame';object.type='application/pdf';object.setAttribute('aria-label',m.actualPreview);object.className='cv-pdf-frame';object.append(el('p',m.previewFallback));refs.qrNote=el('p',formatQRNote(state.format,state.lang,m),'muted');actual.append(el('summary',m.actualPreview),object,refs.qrNote);refs.pdfFrame=object;refs.pdfDetails=actual;actual.addEventListener('toggle',refreshPDFPreview);right.append(actual);
