@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {analyse,compose,generate,composeExtended,generateExtended,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
+import {analyse,compose,generate,composeExtended,generateExtended,recommendCVSkills,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/market/'+p,import.meta.url),'utf8'));
 const data=read('common-evidence.json'),cv=read('cv.json');
 const has=(r,id)=>r.matches.some(x=>x.id===id);
@@ -43,6 +43,33 @@ for(const c of regression){
  assert.equal(result.route,c.route,c.id);
 }
 console.log('13 vacancy regressions passed.');
+// Recommendation policy: explicit required evidence outranks thematic matches,
+// a negated requirement is not selected, and theoretical knowledge stays theoretical.
+const syntheticSelection={route:'research',matches:[
+ {id:'hacat',kind:'field',priority:'required',score:100},
+ {id:'elisa',kind:'direct',priority:'preferred',score:99},
+ {id:'pcr-variants-theory',kind:'direct',priority:'required',score:12},
+ {id:'pcr',kind:'direct',priority:'required',score:13},
+ {id:'western-blot',kind:'direct',priority:'not-required',score:100}
+],notRequired:[{id:'western-blot'}]};
+assert.deepEqual(recommendCVSkills(data,syntheticSelection,3),['pcr','pcr-variants-theory','elisa']);
+assert.deepEqual(recommendCVSkills(data,syntheticSelection,1),['pcr']);
+assert.deepEqual(recommendCVSkills(data,{matches:[],route:'general'},12),[]);
+for(const lang of ['es','en','de']){
+ const onlyTheory=compose(data,cv,lang,'clinical',['haematology','haemostasis-coagulation-theory']);
+ assert(!/Experiencia práctica|Practical laboratory experience|Praktische Laborerfahrung/.test(onlyTheory.variant.profile));
+ assert(onlyTheory.variant.profile.includes(data.skills.find(s=>s.id==='haematology').locales[lang].name));
+ const mixed=compose(data,cv,lang,'research',['pcr','pcr-variants-theory']);
+ assert(mixed.variant.profile.includes(data.skills.find(s=>s.id==='pcr').locales[lang].name));
+ assert(mixed.variant.profile.includes(data.skills.find(s=>s.id==='pcr-variants-theory').locales[lang].name));
+ assert(mixed.variant.profile.length<=235);
+ for(const sample of regression){
+  const result=analyse(data,(sample.prefix||'').repeat(sample.repeat||0)+sample.text);
+  const selection=recommendCVSkills(data,result);
+  if(selection.length)assert(generate(data,cv,compose(data,cv,lang,result.route,selection)).includes('/Count 2'));
+ }
+}
+console.log('Evidence-aware CV selection and localized profile regressions passed.');
 
 // Format dispatch preserves the exact existing PDF and blocks unfinished templates.
 const {availableCVFormats,getCVFormat,renderCVFormat,cvFormatFilename,formatDescription,formatQRNote}=await import('../assets/js/cv-formats.mjs');

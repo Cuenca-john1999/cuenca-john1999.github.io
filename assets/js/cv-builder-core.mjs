@@ -108,6 +108,34 @@ export function analyse(data,offer){
  const gapHits=[];for(const g of gaps){const rows=termHits(g.terms).filter(row=>!(g.id==='mtl'&&context.clinical.researchAlternative&&/\b(?:mtla|mtl)\b/.test(row.text)&&!/\b(?:anerkennung|berufserlaubnis|clinical registration|professional registration)\b/.test(row.text)));if(!rows.length)continue;const best=strongest(rows),item={...g,priority:best.priority,passage:best.passage};if(best.priority==='not-required')notRequired.push(item);else gapHits.push(item);}
  return {matches:ranked,gaps:[...gapHits,...context.gaps],notRequired,route:context.school?'school':context.clinical.medical?'clinical':context.clinical.researchAlternative?'research':routeScores[0]?.[1]>0?routeScores[0][0]:'general',context:context.hits,clinical:context.clinical,factIds:context.factIds};
 }
+// CV selection is a separate, deterministic policy; it does not change fit verdicts.
+const evidenceLevel=s=>s.locales.es.level;
+const evidenceRank=s=>({
+ 'Prácticas de laboratorio':4,'Práctica académica':3,'Curso con prácticas supervisadas':3,
+ 'Formación reglada':2,'Formación complementaria':1
+})[evidenceLevel(s)]||0;
+const pendingEvidence=s=>s.review?.verification==='previous-entry-pending-source-reopen';
+const weakerScope=s=>pendingEvidence(s)||s.review?.verification==='group-work-context';
+const referenceRank=s=>['original-reference','reference-supported-participation'].includes(s.review?.verification)?2:s.review?.verification?1:0;
+const requirementRank=h=>({required:4,duty:3,unspecified:2,preferred:1})[h.priority]||0;
+const relationRank=h=>({direct:3,related:2,field:1})[h.kind]||0;
+export function recommendCVSkills(data,result,limit=MAX_SKILLS){
+ if(!result||!Number.isInteger(limit)||limit<1)return [];
+ const catalogue=new Map(data.skills.map(s=>[s.id,s])),route=new Set(focusRoutes(data)[result.route]?.skills||[]);
+ const excluded=new Set((result.notRequired||[]).map(h=>h.id));
+ const matches=new Map();
+ for(const h of result.matches||[]){if(!catalogue.has(h.id)||h.priority==='not-required'||(excluded.has(h.id)&&h.kind!=='direct'))continue;if(!matches.has(h.id))matches.set(h.id,h);}
+ // An explicit required/duty technique precedes thematic associations. Evidence
+ // level and provenance break ties; related context never becomes an exact match.
+ const tier=h=>h.kind==='direct'?(h.priority==='required'||h.priority==='duty'?4:3):h.kind==='related'?2:1;
+ return [...matches.values()].sort((a,b)=>{
+  const x=catalogue.get(a.id),y=catalogue.get(b.id);
+  return tier(b)-tier(a)||requirementRank(b)-requirementRank(a)||
+   Number(weakerScope(x))-Number(weakerScope(y))||evidenceRank(y)-evidenceRank(x)||
+   referenceRank(y)-referenceRank(x)||Number(route.has(b.id))-Number(route.has(a.id))||
+   relationRank(b)-relationRank(a)||(b.score||0)-(a.score||0)||a.id.localeCompare(b.id);
+ }).slice(0,limit).map(h=>h.id);
+}
 export function selectIds(data,ids){
  const allowed=new Set(data.skills.map(s=>s.id)),unique=[...new Set(ids)];
  if(unique.length===0||unique.length>MAX_SKILLS||unique.some(id=>!allowed.has(id)))throw Error('Invalid selection');
@@ -118,6 +146,25 @@ es:{intro:"Técnico de laboratorio con dos titulaciones oficiales españolas de 
 en:{intro:"Laboratory technician with two official Spanish vocational qualifications.",focus:"Selected skills grouped by training and placement context",fallback:["FCT placement in immunology and molecular biology.","Erasmus+ placement in biomass analysis."],academic:"Training and practical work at the indicated level",labels:{food:"Laboratory Technician | Food Microbiology",environment:"Laboratory Technician | Environment and Biomass",quality:"Laboratory Technician | Quality and Metrology"}},
 de:{intro:"Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen.",focus:"Ausgewählte Kompetenzen nach Ausbildungskontext",fallback:["FCT-Praktikum in Immunologie und Molekularbiologie.","Erasmus+-Praktikum in der Biomasseanalytik."],academic:"Ausbildung und praktische Übungen auf dem angegebenen Niveau",labels:{food:"Laborfachkraft | Lebensmittelmikrobiologie",environment:"Laborfachkraft | Umwelt und Biomasse",quality:"Laborfachkraft | Qualität und Messtechnik"}}
 };
+// Use localized, catalogue-backed names only; describe practice and theory separately.
+function tailoredProfile(lang,skills,intro){
+ const copy=({
+ es:{placement:'Prácticas en',academic:'Práctica académica en',supervised:'Curso con prácticas supervisadas en',theory:'Formación reglada en',complement:'Formación complementaria en'},
+ en:{placement:'Laboratory placements in',academic:'Academic practical training in',supervised:'Supervised course practice in',theory:'Vocational training in',complement:'Additional training in'},
+ de:{placement:'Laborpraktika in',academic:'Praktische Ausbildung in',supervised:'Betreute Kurspraktika in',theory:'Berufsausbildung in',complement:'Zusatzqualifikation in'}
+ })[lang];
+ const kinds={'Prácticas de laboratorio':'placement','Práctica académica':'academic','Curso con prácticas supervisadas':'supervised','Formación reglada':'theory','Formación complementaria':'complement'};
+ const groups=new Map();
+ for(const s of skills){if(weakerScope(s))continue;const kind=kinds[evidenceLevel(s)];if(!kind)continue;if(!groups.has(kind))groups.set(kind,[]);groups.get(kind).push(s.locales[lang].name);}
+ let profile=intro;
+ // Prioritize the first ranked evidence group, then a different level if space permits.
+ for(const [kind,names] of [...groups].slice(0,2)){
+  const unique=[...new Set(names)];let chosen=[];
+  for(const name of unique.slice(0,3)){const next=[...chosen,name],candidate=profile+' '+copy[kind]+' '+next.join('; ')+'.';if(candidate.length>235)break;chosen=next;}
+  if(chosen.length)profile+=' '+copy[kind]+' '+chosen.join('; ')+'.';
+ }
+ return profile;
+}
 export function compose(data,cv,lang,route,ids,contact=''){
  if(!['es','en','de'].includes(lang))throw Error('Invalid language');
  ids=selectIds(data,ids);
@@ -136,10 +183,10 @@ export function compose(data,cv,lang,route,ids,contact=''){
  });};
  const placement=placed.map((arr,i)=>arr.length?group(arr):[m.fallback[i]]);
  if(route==='school')placement[0].push(facts.inventory[lang]);
- const order=placed[1].length>placed[0].length?[1,0]:[0,1];
- const priority=academic.length>=Math.max(placed[0].length,placed[1].length)&&academic.length?'academic':order[0]===1?'celignis':'princesa';
- const topicNames=[...new Set(skills.map(s=>data.topics[s.topic][lang]))].slice(0,3);
- let profile=m.intro+' '+({es:'Experiencia práctica de laboratorio y formación especializada en',en:'Practical laboratory experience and specialised training in',de:'Praktische Laborerfahrung und fachliche Ausbildung in'})[lang]+' '+topicNames.join('; ')+'.';
+ const firstIndex=items=>items.length?ids.indexOf(items[0].id):Infinity;
+ const order=firstIndex(placed[1])<firstIndex(placed[0])?[1,0]:[0,1];
+ const priority=firstIndex(academic)<Math.min(firstIndex(placed[0]),firstIndex(placed[1]))?'academic':order[0]===1?'celignis':'princesa';
+ let profile=tailoredProfile(lang,skills,m.intro);
  if(contact.length>150||/[\r\n]/.test(contact)||Array.from(contact).some(c=>c.charCodeAt(0)>255||c.charCodeAt(0)<32))throw Error('Invalid contact');
  if(route==='school')profile=({es:'Técnico de laboratorio con dos titulaciones oficiales españolas de FP y experiencia como instructor de robótica educativa STEM. Formación práctica de laboratorio, complementada con prácticas de organización de material y documentación. Formación básica en prevención de riesgos laborales.',en:'Laboratory technician with two official Spanish vocational qualifications and experience as an educational robotics instructor. Academic laboratory practical training, complemented by placement experience in laboratory organisation and documentation. Basic occupational risk prevention training.',de:'Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen und Erfahrung als Dozent für Bildungsrobotik. Praktische Laborausbildung, ergänzt durch Praktikumserfahrung in Labororganisation und Dokumentation. Grundausbildung Arbeitsschutz.'})[lang];
  return {lang,role,route,ids,contact,variant:{subtitle:route==='school'?({es:'Técnico de laboratorio | Apoyo a la enseñanza de ciencias',en:'Laboratory Technician | Science Education Support',de:'Laborfachkraft | Naturwissenschaftlicher Unterricht'})[lang]:m.labels[route]||base.subtitle,profile,placements:placement,academic:group(academic),priority,order,school:route==='school'}};
