@@ -32,7 +32,8 @@ export function assessment(data,result,offer){
  let verdict='fitInsufficient';
  if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
  else if(direct.length||experienceFacts.length)verdict=essential.length||checks.some(x=>x.id==='mtl'&&x.priority==='required')?'fitReview':'fitPossible';
- else if(partial.length||field.length||supportingFacts.includes('qualification')||supportingFacts.includes('safety'))verdict='fitPartialVerdict';
+ // Theory on a method with an explicit practical gap remains visible but cannot alone improve the overall verdict.
+ else if(partial.some(x=>!((x.id==='pcr-variants-theory'&&gaps.some(g=>['qpcr','pcr-variants-practice'].includes(g.id)))||(x.id==='chromatography-theory'&&gaps.some(g=>g.id==='hplc'))))||field.length||supportingFacts.includes('qualification')||supportingFacts.includes('safety'))verdict='fitPartialVerdict';
  else if(checks.length)verdict='fitLow';
  return {matches,gaps,unknown,direct,partial,field,checks,essential,experienceFacts,supportingFacts,verdict};
 }

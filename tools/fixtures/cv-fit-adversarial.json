@@ -437,7 +437,9 @@
     "lang": "en",
     "text": "Only candidates with a PhD and HPLC experience will be considered.",
     "verdict": "fitLow",
-    "expected": [],
+    "expected": [
+      "skill:chromatography-theory"
+    ],
     "gaps": [
       "hplc"
     ],
@@ -1265,7 +1267,9 @@
     "id": "qpcr-de",
     "lang": "de",
     "text": "Quantitative Echtzeit-PCR erforderlich.",
-    "expected": [],
+    "expected": [
+      "skill:pcr-variants-theory"
+    ],
     "blocked": [
       "skill:pcr"
     ],
@@ -1284,7 +1288,9 @@
     "id": "qpcr-en",
     "lang": "en",
     "text": "Real-time PCR required.",
-    "expected": [],
+    "expected": [
+      "skill:pcr-variants-theory"
+    ],
     "blocked": [
       "skill:pcr"
     ],
@@ -1303,7 +1309,9 @@
     "id": "qpcr-es",
     "lang": "es",
     "text": "PCR en tiempo real imprescindible.",
-    "expected": [],
+    "expected": [
+      "skill:pcr-variants-theory"
+    ],
     "blocked": [
       "skill:pcr"
     ],
@@ -1473,7 +1481,9 @@
     "id": "desired-heading",
     "lang": "de",
     "text": "Wünschenswerte Zusatzqualifikationen\nHPLC\nGMP",
-    "expected": [],
+    "expected": [
+      "skill:chromatography-theory"
+    ],
     "blocked": [],
     "gaps": [
       "hplc",
