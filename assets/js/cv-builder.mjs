@@ -1,7 +1,7 @@
 import {analyse,compose,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=128a49324b5b';
 import {zip} from './cv-builder-zip.mjs';
 import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=b2d0973e6f0a';
-import {createCVAControls,cvaCopy} from './cv-cva-ui.mjs?v=83a3a1bf9330';
+import {createCVAControls,cvaCopy} from './cv-cva-ui.mjs?v=c59bbce000df';
 import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=c4461d8afb8f';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=a8d99130326c';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
@@ -9,7 +9,9 @@ const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)
 const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=evidence-audit-20261130b',root));if(!r.ok)throw Error('Load');return r.json();};
 let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')||document.documentElement.lang;if(!['es','en','de'].includes(lang))lang='en';
 const standalone=mount?.dataset.cvStandalone==='true';
-const state={lang,format:DEFAULT_CV_FORMAT,role:'general',ids:[],offer:'',second:'',search:'',analysis:null,comparison:null,docs:new Set(),all:false,topic:'',advanced:false,extra:false,details:false};
+const requestedFormat=new URLSearchParams(location.search).get('format');
+const initialFormat=['cva','abbreviated'].includes(requestedFormat)?'abbreviated':DEFAULT_CV_FORMAT;
+const state={lang,format:initialFormat,showOutput:initialFormat==='abbreviated',role:'general',ids:[],offer:'',second:'',search:'',analysis:null,comparison:null,docs:new Set(),all:false,topic:'',advanced:false,extra:false,details:false};
 let data,cv,copy,recruit,refs={},semanticWorker=null,semanticTimer=null,translationRevision=0;
 const semantic={busy:false,status:'',rows:[],offer:'',passages:0,review:null};
 const skill=id=>data.skills.find(s=>s.id===id),t=()=>copy[state.lang];
@@ -81,7 +83,7 @@ function cancelSemantic(){
  clearTimeout(semanticTimer);semantic.busy=false;semantic.status='';
 }
 function invalidateSemantic(){cancelSemantic();semantic.rows=[];semantic.offer='';semantic.passages=0;semantic.review=null;renderSemantic();}
-function invalidateVacancies(){translationRevision++;refs.translation?.replaceChildren();const hadAnalysis=Boolean(state.analysis||state.comparison);state.analysis=null;state.comparison=null;if(semantic.busy||semantic.rows.length||semantic.offer||semantic.status)invalidateSemantic();if(hadAnalysis){renderAnalysis();renderSelection();refs.output.hidden=!refs.manual.open;}}
+function invalidateVacancies(){translationRevision++;refs.translation?.replaceChildren();const hadAnalysis=Boolean(state.analysis||state.comparison);state.analysis=null;state.comparison=null;if(semantic.busy||semantic.rows.length||semantic.offer||semantic.status)invalidateSemantic();if(hadAnalysis){renderAnalysis();renderSelection();refs.output.hidden=!refs.manual.open&&!state.showOutput;}}
 function clearVacancies(){state.offer='';state.second='';$('cv-offer').value='';$('cv-second-offer').value='';invalidateVacancies();if(semanticWorker){semanticWorker.terminate();semanticWorker=null;}$('cv-offer').focus();}
 function recommendedSelection(){
  const primary=(state.analysis?.matches||[]).filter(h=>h.priority==='required'||h.priority==='duty'||h.kind==='direct').map(h=>h.id);
@@ -94,7 +96,7 @@ let previewUrl=null;
 function refreshPDFPreview(){
  if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}
  if(!refs.pdfFrame||!refs.pdfDetails?.open||!state.ids.length){if(refs.pdfFrame)refs.pdfFrame.removeAttribute('data');return;}
- try{previewUrl=URL.createObjectURL(pdfBlob());refs.pdfFrame.data=previewUrl;}catch(e){status(t().error);}
+ try{previewUrl=URL.createObjectURL(pdfBlob());refs.pdfFrame.data=previewUrl;}catch(e){refs.pdfFrame.removeAttribute('data');status(t().error+(state.format==='abbreviated'?' '+String(e.message||e):''));}
 }
 function updateSemanticBrief(){const brief=$('cv-semantic-brief'),deep=$('cv-fit-deep');if(deep)deep.disabled=semantic.busy;if(brief){brief.hidden=!semantic.review;brief.textContent=semantic.review?t().deepReady:'';}}
 function renderSemantic(){
@@ -186,7 +188,7 @@ function renderSelection(){
 }
 function model(){const m=compose(data,cv,state.lang,state.role,state.ids);if(state.format==='abbreviated')m.cva=refs.cva?.values()||{};return m;}
 function renderPreview(){
- const m=t(),summary=refs.summary;const description=formatDescription(state.format,state.lang,m);refs.formatMeta.textContent=description;refs.qrNote.textContent=formatQRNote(state.format,state.lang,m);summary.replaceChildren();const isCVA=state.format==='abbreviated',c=cvaCopy(state.lang);refs.exports[0].textContent=isCVA?c.draft:m.pdf;refs.exports[1].textContent=isCVA?c.view:m.open;refs.exports[2].textContent=isCVA?c.zip:m.zip;refs.cva?.refresh(isCVA);for(const b of refs.exports)b.disabled=!state.ids.length;
+ const m=t(),summary=refs.summary;const description=formatDescription(state.format,state.lang,m);refs.formatMeta.textContent=description;refs.qrNote.textContent=formatQRNote(state.format,state.lang,m);summary.replaceChildren();const isCVA=state.format==='abbreviated',c=cvaCopy(state.lang);refs.exports[0].textContent=isCVA?c.draft:m.pdf;refs.exports[1].textContent=isCVA?c.view:m.open;refs.exports[2].textContent=isCVA?c.zip:m.zip;const validCVA=refs.cva?.refresh(isCVA);for(const b of refs.exports)b.disabled=!state.ids.length||(isCVA&&validCVA===false);
  if(!state.ids.length){summary.append(el('p',state.analysis?m.noTailored:m.none));refreshPDFPreview();return;}
  try{const c=model(),v=c.variant,locale=cv[state.lang];summary.append(el('p',v.subtitle,'cv-summary-role'),el('p',description,'muted'));const tags=el('div',undefined,'cv-tags');for(const id of state.ids)tags.append(el('span',skill(id).locales[state.lang].name,'cv-tag'));summary.append(tags);}
  catch(e){summary.append(el('p',m.error));for(const b of refs.exports)b.disabled=true;}refreshPDFPreview();
@@ -194,14 +196,16 @@ function renderPreview(){
 function save(blob,name,preview=false){const url=URL.createObjectURL(blob),a=el('a');a.href=url;if(preview){a.target='_blank';a.rel='noopener';}else a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),preview?300000:60000);}
 function pdfBlob(){return new Blob([renderCVFormat(data,cv,model(),state.format)],{type:'application/pdf'});}
 function name(){return cvFormatFilename({lang:state.lang,route:state.role},state.format);}
-function downloadPDF(preview=false){try{save(pdfBlob(),name(),preview);status(t().done);}catch(e){status(t().error);}}
+function downloadPDF(preview=false){try{save(pdfBlob(),name(),preview);status(t().done);}catch(e){status(t().error+(state.format==='abbreviated'?' '+String(e.message||e):''));}}
 async function downloadZIP(){
  try{const blob=pdfBlob(),fileName=name(),docs=[...state.docs];refs.exports.forEach(b=>b.disabled=true);status(t().working);const entries=[{name:fileName,bytes:new Uint8Array(await blob.arrayBuffer())}];for(const path of docs){const url=new URL(path,root);if(url.origin!==location.origin||!url.pathname.includes('/assets/documents/')||!url.pathname.endsWith('.pdf'))throw Error('Invalid file');const r=await fetch(url);if(!r.ok)throw Error('Download');const bytes=new Uint8Array(await r.arrayBuffer());if(String.fromCharCode(...bytes.slice(0,5))!=='%PDF-')throw Error('Invalid PDF');entries.push({name:url.pathname.split('/').pop(),bytes});}save(zip(entries),fileName.replace('.pdf','.zip'));status(t().done);}
- catch(e){status(t().error);}finally{renderPreview();}
+ catch(e){status(t().error+(state.format==='abbreviated'?' '+String(e.message||e):''));}finally{renderPreview();}
 }
 function render(){
  const m=t(),app=mount;app.lang=state.lang;app.setAttribute('aria-label',m.title);if(standalone){document.documentElement.lang=state.lang;document.title=m.title+' | Jhon M. Cuenca';const back=document.getElementById('cv-back');if(back){back.textContent='Jhon M. Cuenca · '+m.back;back.href=new URL(state.lang==='en'?'':state.lang+'/',root).href;}}if(previewUrl){URL.revokeObjectURL(previewUrl);previewUrl=null;}app.replaceChildren();
  const head=el('div',undefined,'cv-head'),headText=el('div'),meta=el('div',undefined,'cv-meta');headText.append(el(standalone?'h1':'h3',m.title,'cv-title'),el('p',m.intro,'cv-intro'));refs.formatMeta=el('span',formatDescription(state.format,state.lang,m),'cv-format');meta.append(refs.formatMeta,el('small',m.local));head.append(headText,meta);app.append(head);
+ const startCopy=({es:{start:'Preparar CV sin oferta',hint:'Elige el modelo. Puedes analizar una vacante o generar el documento directamente con una selección de competencias.'},en:{start:'Prepare CV without vacancy',hint:'Choose a format. Analyse a vacancy or generate a document directly from selected skills.'},de:{start:'Lebenslauf ohne Stellenanzeige erstellen',hint:'Format wählen. Eine Stellenanzeige analysieren oder den Lebenslauf direkt aus ausgewählten Kompetenzen erstellen.'}})[state.lang];
+ const start=el('div',undefined,'cv-panel');start.id='cv-format-panel';const formatControls=el('div',undefined,'cv-controls'),select=el('select');select.id='cv-format-select';for(const format of availableCVFormats()){const option=el('option',format.labels[state.lang]);option.value=format.id;select.append(option);}select.value=state.format;select.setAttribute('aria-controls','cv-output');select.addEventListener('change',()=>{getCVFormat(select.value);state.format=select.value;state.showOutput=true;refs.output.hidden=false;renderPreview();});const startButton=btn(startCopy.start,()=>{state.showOutput=true;refs.output.hidden=false;renderPreview();refs.output.scrollIntoView({block:'nearest'});},'cv-prepare-direct',true);startButton.setAttribute('aria-controls','cv-output');formatControls.append(label(formatSelectorLabel[state.lang],select),startButton);start.append(formatControls,el('p',startCopy.hint,'muted'));app.append(start);
  const profile=panel(m.step1),controls=el('div',undefined,'cv-controls'),role=el('select');role.id='cv-role';
  for(const [id,title] of [['general',m.general],...Object.entries(focusRoutes(data)).map(([id,r])=>[id,r.labels[state.lang]])]){const o=el('option',title);o.value=id;role.append(o);}role.value=state.role;role.addEventListener('change',()=>{state.role=role.value;state.all=false;state.topic='';state.search='';refs.search.value='';refs.topic.value='';choose(presetIds());});refs.role=role;
  controls.append(label(m.role,role));profile.append(controls);
@@ -213,13 +217,13 @@ function render(){
  const tally=el('div',undefined,'cv-tally');refs.count=el('span');refs.count.id='cv-selected-count';refs.count.setAttribute('aria-live','polite');refs.progress=el('progress');refs.progress.setAttribute('aria-label',m.count);tally.append(refs.count,refs.progress);left.append(tally);
  const actions=el('div',undefined,'cv-actions'),all=el('input');all.type='checkbox';all.id='cv-all';all.checked=state.all;all.addEventListener('change',()=>{state.all=all.checked;renderSelection();});refs.all=all;const allLabel=el('label',undefined,'cv-inline');allLabel.append(all,el('span',m.showAll));actions.append(allLabel,btn(m.preset,()=>choose(presetIds()),'cv-preset'),btn(m.clear,()=>choose([]),'cv-clear'));left.append(actions,el('p',m.max,'muted'));
  refs.list=el('div',undefined,'cv-selection');refs.list.id='cv-skill-list';left.append(refs.list);
- const formats=availableCVFormats();if(formats.length>1){const select=el('select');select.id='cv-format-select';for(const format of formats){const option=el('option',format.labels[state.lang]);option.value=format.id;select.append(option);}select.value=state.format;select.addEventListener('change',()=>{getCVFormat(select.value);state.format=select.value;renderPreview();});right.append(label(formatSelectorLabel[state.lang],select));}
+
  refs.summary=el('div',undefined,'cv-summary');refs.summary.id='cv-summary';right.append(refs.summary);
  refs.cva=createCVAControls(state.lang,renderPreview,()=>({data,cv,model:model()}),save);right.append(refs.cva.panel);
  const pdf=btn(m.pdf,()=>downloadPDF(),'cv-download-pdf',true),view=btn(m.open,()=>downloadPDF(true),'cv-open-pdf');const downloads=el('div',undefined,'cv-downloads');downloads.append(pdf,view);right.append(downloads);
 
  const actual=el('details',undefined,'cv-disclosure');actual.id='cv-pdf-preview';const object=el('object');object.id='cv-pdf-frame';object.type='application/pdf';object.setAttribute('aria-label',m.actualPreview);object.className='cv-pdf-frame';object.append(el('p',m.previewFallback));refs.qrNote=el('p',formatQRNote(state.format,state.lang,m),'muted');actual.append(el('summary',m.actualPreview),object,refs.qrNote);refs.pdfFrame=object;refs.pdfDetails=actual;actual.addEventListener('toggle',refreshPDFPreview);right.append(actual);
- refs.status=el('p',undefined,'cv-status');refs.status.setAttribute('role','status');right.append(refs.status);const manual=el('details',undefined,'cv-disclosure');manual.id='cv-manual';manual.append(el('summary',m.manual),profile,left);refs.manual=manual;const output=el('div',undefined,'cv-output');output.id='cv-output';output.hidden=!state.analysis;refs.output=output;output.append(right);app.append(output,manual);manual.addEventListener('toggle',()=>{output.hidden=!manual.open&&!state.analysis;});
+ refs.status=el('p',undefined,'cv-status');refs.status.setAttribute('role','status');right.append(refs.status);const manual=el('details',undefined,'cv-disclosure');manual.id='cv-manual';manual.append(el('summary',m.manual),profile,left);refs.manual=manual;const output=el('div',undefined,'cv-output');output.id='cv-output';output.hidden=!state.analysis&&!state.showOutput;refs.output=output;output.append(right);app.append(output,manual);manual.addEventListener('toggle',()=>{output.hidden=!manual.open&&!state.analysis&&!state.showOutput;});
  const extra=el('details',undefined,'cv-disclosure');extra.id='cv-extra';extra.open=state.extra;extra.addEventListener('toggle',()=>state.extra=extra.open);extra.append(el('summary',m.extra));const pack=el('div',undefined,'cv-disclosure-body');
  pack.append(el('p',m.packageNote,'muted'));const docs=el('fieldset',undefined,'cv-docs');docs.append(el('legend',m.package));const paths=['assets/documents/europass-clinical-biomedical-laboratory.pdf','assets/documents/europass-laboratory-operations.pdf',...recruit[state.lang].names.map(n=>'assets/documents/'+state.lang+'/'+n+'.pdf')];for(const [i,path] of paths.entries()){const c=el('input');c.type='checkbox';c.checked=state.docs.has(path);c.addEventListener('change',()=>c.checked?state.docs.add(path):state.docs.delete(path));const l=el('label',undefined,'cv-inline');l.append(c,el('span',recruit[state.lang].files[i+1]));docs.append(l);}const z=btn(m.zip,downloadZIP,'cv-download-zip',true);pack.append(docs,z);extra.append(pack);output.append(extra);
  if(!standalone){const link=el('a',m.full,'cv-full-link');link.href=new URL('cv-builder/?lang='+state.lang,root).href;app.append(link);}

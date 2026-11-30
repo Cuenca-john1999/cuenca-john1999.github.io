@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {chromium,webkit} from 'playwright';
 const base=process.env.PORTFOLIO_URL||'http://127.0.0.1:8765/';
+const expectedSkills=JSON.parse(await readFile(new URL('../data/market/common-evidence.json',import.meta.url),'utf8')).skills.length;
 for(const [engine,launcher] of Object.entries({chromium,webkit})){
  const browser=await launcher.launch({headless:true});
  try{for(const width of [1440,390]){
@@ -12,10 +13,13 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),8);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   assert.equal(await page.locator('#cv-advanced').count(),1);assert.equal(await page.locator('#cv-extra').getAttribute('open'),null);
   await page.locator('.opening-actions a[href="#cv-builder"]').click();await page.locator('#cv-builder').scrollIntoViewIfNeeded();
+  assert.equal(await page.locator('#cv-format-select').isVisible(),true);assert.equal(await page.locator('#cv-output').isVisible(),false);
+  await page.locator('#cv-format-select').selectOption('abbreviated');assert.equal(await page.locator('#cv-output').isVisible(),true);assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.equal(await page.locator('#cv-manual').getAttribute('open'),null);
+  await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-cva-controls').isVisible(),false);
   const bounds=await page.locator('#cv-builder').boundingBox();assert(bounds&&bounds.x>=-1&&bounds.x+bounds.width<=width+1);
   await page.locator('#cv-manual>summary').click();await page.locator('#cv-role').selectOption('pharma');assert.equal(await page.locator('[data-skill-id="microbial-environmental-sampling"]').isChecked(),true);
-  await page.locator('#cv-all').check();assert.equal(await page.locator('#cv-skill-list [data-skill-id]').count(),125);
-  await page.locator('#cv-skill-search').fill('PCR');assert(await page.locator('#cv-skill-list [data-skill-id]').count()<125);await page.locator('#cv-skill-search').fill('');
+  await page.locator('#cv-all').check();assert.equal(await page.locator('#cv-skill-list [data-skill-id]').count(),expectedSkills);
+  await page.locator('#cv-skill-search').fill('PCR');assert(await page.locator('#cv-skill-list [data-skill-id]').count()<expectedSkills);await page.locator('#cv-skill-search').fill('');
   if(lang==='es'){
    const pathologyOffer=await readFile(new URL('./fixtures/cv-pathology-42988.txt',import.meta.url),'utf8');await page.locator('#cv-offer').fill(pathologyOffer);await page.locator('#cv-analyse').click();assert.match(await page.locator('#cv-analysis-results .cv-verdict').first().innerText(),/Encaje técnico/);assert.match(await page.locator('#cv-analysis-results .cv-fit-reason').first().innerText(),/Laboratorio Clínico y Biomédico/);assert.match(await page.locator('#cv-analysis-results .cv-fit-reason').first().innerText(),/Inmunohistoquímica/);assert(await page.locator('.cv-fit-section').count()>=2);assert(await page.locator('.cv-fit-source').count()>=1);assert.equal(await page.locator('.cv-fit-source-grid').first().evaluate(e=>getComputedStyle(e).display),'grid');assert.equal(await page.locator('#cv-fit-deep').count(),1);assert.match(await page.locator('#cv-summary').innerText(),/Inmunohistoquímica/);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);await page.locator('#cv-clear-offers').click();
    await page.locator('#cv-offer').fill('RODAC UFC autoclave SOP GMP LAL');
@@ -39,6 +43,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   assert.equal(await page.locator('#cv-cva-download-docx').isEnabled(),false);
   assert.deepEqual(await page.locator('#cv-builder [data-skill-id]:checked').evaluateAll(nodes=>nodes.map(n=>n.dataset.skillId)),before);
   await page.locator('#cv-cva-controls>summary').click();
+  await page.locator('#cv-cva-summary-preview>summary').click();assert.match(await page.locator('#cv-cva-summary-count').innerText(),/5000/);assert((await page.locator('#cv-cva-summary-text').textContent()).length>50);await page.locator('#cv-cva-use-summary').click();assert((await page.locator('#cv-cva-summary').inputValue()).length>50);
   await page.locator('#cv-cva-email').fill('synthetic@example.invalid');await page.locator('#cv-cva-email').blur();
   const draftDownload=page.waitForEvent('download');await page.locator('#cv-download-pdf').click();const draftFile=await draftDownload;
   assert.match(draftFile.suggestedFilename(),/CVA-draft\.pdf$/);const draftText=(await readFile(await draftFile.path())).toString('ascii');assert.match(draftText,/BORRADOR DE REVISI/);assert.match(draftText,/\/Count [1-4]\b/);assert(draftText.includes('synthetic@example.invalid'));
@@ -46,6 +51,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-cva-controls').isVisible(),false);
   await page.locator('#cv-builder').screenshot({path:'test-output/'+engine+'-'+width+'-'+lang+'-inline-cv-builder.png'});assert.deepEqual(errors,[]);
  }
- await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),8);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);await page.close();
+ await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),8);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);
+ await page.goto(base+'cv-builder/?lang=es&format=cva');await page.locator('#cv-format-select').waitFor({state:'visible'});assert.equal(await page.locator('#cv-format-select').inputValue(),'abbreviated');assert.equal(await page.locator('#cv-output').isVisible(),true);assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();}
 }

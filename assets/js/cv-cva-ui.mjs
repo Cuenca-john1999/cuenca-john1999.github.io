@@ -10,6 +10,7 @@ export const cvaCopy=lang=>copy[lang]||copy.en;
 export function createCVAControls(lang,onChange,getContext,save){
  const l=cvaCopy(lang),panel=make('details');panel.className='cv-disclosure';panel.id='cv-cva-controls';panel.hidden=true;
  panel.append(make('summary',l.title));
+ const summaryCopy=({es:{preview:'Ver resumen B generado',use:'Usar el resumen automático como texto editable',length:'caracteres',auto:'Resumen automático'},en:{preview:'Review generated Part B summary',use:'Use automatic summary as editable text',length:'characters',auto:'Automatic summary'},de:{preview:'Erzeugte Zusammenfassung B ansehen',use:'Automatische Zusammenfassung als bearbeitbaren Text übernehmen',length:'Zeichen',auto:'Automatische Zusammenfassung'}})[lang]||{};
  const content=make('div');content.className='cv-disclosure-body';content.append(make('p',l.notice));
  const fields=new Map();
  function input(id,label,max,area=false){
@@ -19,7 +20,11 @@ export function createCVAControls(lang,onChange,getContext,save){
  const a=make('div');a.className='cv-controls';
  for(const [id,title,max] of CVA_FIELDS)a.append(input(id,title+(id==='web'?' (opcional)':id==='keywords'?' (automático si vacío)':''),max));
  fields.get('web').value='https://cuenca-john1999.github.io/';content.append(a);
- content.append(input('interruptions',l.history,1000,true),input('summary',l.summary,CVA_MAX_SUMMARY,true),make('p',l.contribution));
+ content.append(input('interruptions',l.history,1000,true),input('summary',l.summary,CVA_MAX_SUMMARY,true));
+ const summaryCount=make('p');summaryCount.id='cv-cva-summary-count';summaryCount.className='muted';summaryCount.setAttribute('aria-live','polite');
+ const summaryPreview=make('details');summaryPreview.id='cv-cva-summary-preview';const summaryText=make('p');summaryText.id='cv-cva-summary-text';summaryText.style.whiteSpace='pre-wrap';const useSummary=make('button',summaryCopy.use);useSummary.type='button';useSummary.id='cv-cva-use-summary';summaryPreview.append(make('summary',summaryCopy.preview),summaryText,useSummary);content.append(summaryCount,summaryPreview,make('p',l.contribution));
+ fields.get('summary').addEventListener('input',()=>{summaryCount.textContent=fields.get('summary').value.length+' / '+CVA_MAX_SUMMARY+' '+summaryCopy.length;});
+ useSummary.addEventListener('click',()=>{try{const {data,cv,model}=getContext();fields.get('summary').value=buildCVA(data,cv,model,{...values(),summary:''}).summary;onChange();fields.get('summary').focus();}catch(e){status.textContent=l.error+String(e.message||e);}});
  for(const [id,title,help] of CVA_CONTRIBUTIONS)content.append(input(id,title+' — '+help,3000,true));
  const file=make('input');file.id='cv-cva-template';file.type='file';file.accept='.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document';
  const fileLabel=make('label');fileLabel.append(make('span',l.template),file);content.append(fileLabel);
@@ -32,8 +37,8 @@ export function createCVAControls(lang,onChange,getContext,save){
  const values=()=>Object.fromEntries([...fields].map(([id,node])=>[id,node.value]));
  function refresh(enabled){
   panel.hidden=!enabled;
-  if(!enabled)return;
-  try{const {data,cv,model}=getContext(),c=buildCVA(data,cv,model,values());status.textContent=c.missing.length?l.missing+c.missing.join(', '):l.ready;exportButton.disabled=busy||!file.files.length||c.missing.length>0;}catch(e){status.textContent=l.error+String(e.message||e);exportButton.disabled=true;}
+  if(!enabled)return true;
+  try{const {data,cv,model}=getContext(),c=buildCVA(data,cv,model,values());summaryText.textContent=c.summary;summaryCount.textContent=(!fields.get('summary').value.trim()?summaryCopy.auto+' · ':'')+c.summary.length+' / '+CVA_MAX_SUMMARY+' '+summaryCopy.length;useSummary.disabled=!!fields.get('summary').value.trim();status.textContent=c.missing.length?l.missing+c.missing.join(', '):l.ready;exportButton.disabled=busy||!file.files.length||c.missing.length>0;return true;}catch(e){summaryText.textContent='';summaryCount.textContent=fields.get('summary').value.length+' / '+CVA_MAX_SUMMARY+' '+summaryCopy.length;useSummary.disabled=true;status.textContent=l.error+String(e.message||e);exportButton.disabled=true;return false;}
  }
  file.addEventListener('change',onChange);
  clear.addEventListener('click',()=>{for(const n of fields.values())n.value='';fields.get('web').value='https://cuenca-john1999.github.io/';file.value='';onChange();});
