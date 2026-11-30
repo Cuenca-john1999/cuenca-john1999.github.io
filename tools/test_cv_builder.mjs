@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {analyse,compose,generate,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
+import {analyse,compose,generate,composeExtended,generateExtended,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/market/'+p,import.meta.url),'utf8'));
 const data=read('common-evidence.json'),cv=read('cv.json');
 const has=(r,id)=>r.matches.some(x=>x.id===id);
@@ -47,10 +47,20 @@ console.log('13 vacancy regressions passed.');
 // Format dispatch preserves the exact existing PDF and blocks unfinished templates.
 const {availableCVFormats,getCVFormat,renderCVFormat,cvFormatFilename,formatDescription,formatQRNote}=await import('../assets/js/cv-formats.mjs');
 const formatCopy=read('cv-builder-ui.json');
-assert.deepEqual(availableCVFormats().map(f=>f.id),['classic','abbreviated']);
+assert.deepEqual(availableCVFormats().map(f=>f.id),['classic','extended','abbreviated']);
 assert.throws(()=>getCVFormat('toString'),/unavailable/);
 for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),'JMC-CV-'+lang+'-research.pdf');assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);const draft=renderCVFormat(data,cv,m,'abbreviated');assert(draft.startsWith('%PDF-1.4'));assert(draft.includes('BORRADOR DE REVISI'));assert.match(draft,/\/Count [1-4]\b/);assert.equal(cvFormatFilename(m,'abbreviated'),'JMC-CV-es-research-CVA-draft.pdf');}
-console.log('CV format dispatch: standard PDF compatibility and CVA review draft passed.');
+for(const lang of ['es','en','de']){
+ const all=data.skills.map(s=>s.id),model=composeExtended(data,cv,lang,'general',all);
+ assert.deepEqual(model.extendedIds,all);assert.equal(model.ids.length,8);
+ const pdf=renderCVFormat(data,cv,model,'extended');assert.equal(pdf,generateExtended(data,cv,model));assert(Number(pdf.match(/\/Count (\d+)/)[1])>2);
+ const streams=[...pdf.matchAll(/stream\n([\s\S]*?)endstream/g)].slice(2);
+ const numbers=streams.flatMap(s=>[...s[1].matchAll(/Tm \((\d+)\. /g)].map(m=>Number(m[1])));
+ assert.deepEqual(numbers,all.map((_,i)=>i+1),'Every selected skill must have its own appendix row');
+ assert.equal(cvFormatFilename(model,'extended'),'JMC-CV-'+lang+'-general-complete.pdf');
+}
+assert.throws(()=>composeExtended(data,cv,'es','general',['fake-id']));
+console.log('CV format dispatch: standard PDF compatibility, complete CV inventory and CVA review draft passed.');
 const {buildCVA,CVA_FIELDS,renderCVADraft}=await import('../assets/js/cv-cva.mjs');
 for(const lang of ['es','en','de'])for(const [role,route] of Object.entries(data.routes)){
  const m=compose(data,cv,lang,role,route.skills.slice(0,MAX_SKILLS));

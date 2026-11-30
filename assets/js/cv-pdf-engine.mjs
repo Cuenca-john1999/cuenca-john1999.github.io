@@ -74,6 +74,21 @@ export function buildDossiers(read, custom=null){
  }
 
 
+ // An extended CV is a single PDF: the established two-page profile plus
+ // a paginated, explicitly evidence-labelled inventory of EVERY selected skill.
+ function extendedAppendix(ids){
+   if(!ids?.length)return [];
+   if(new Set(ids).size!==ids.length)throw Error("Duplicate extended CV skill");
+   const title=({es:"Anexo de competencias",en:"Skills appendix",de:"Kompetenzanhang"})[lang];
+   const subtitle=({es:"Competencias y conocimientos seleccionados, con nivel y procedencia.",en:"Selected skills and knowledge, with evidence level and source.",de:"Ausgewählte Kompetenzen und Kenntnisse mit Nachweisniveau und Quelle."})[lang];
+   const entries=ids.map(id=>{const s=data.skills.find(s=>s.id===id);if(!s)throw Error("Unknown extended CV skill "+id);return s;}).sort((a,b)=>a.locales[lang].order-b.locales[lang].order);
+   const rows=entries.map((s,i)=>{const v=s.locales[lang],n=wrap((i+1)+". "+v.name,10.4,M-14,true),m=wrap(v.level+" | "+s.source+" | "+data.topics[s.topic][lang],9.1,M-14);return {n,m,h:n.length*13+m.length*12+9};});
+   function start(page,total){const c=canvas();let y=header(c,lang,title,t.market+"  /  CV",page,total);y=c.para(subtitle,L,y,10,M,13,false,C.muted)-10;return {c,y};}
+   const batches=[];let offset=0;
+   while(offset<rows.length){let {y}=start(1,1),from=offset;while(offset<rows.length&&y-rows[offset].h>=60){y-=rows[offset].h;offset++;}if(offset===from)throw Error("Extended CV row too tall");batches.push(rows.slice(from,offset));}
+   return batches.map((batch,i)=>{let {c,y}=start(i+3,batches.length+2);for(const [j,row] of batch.entries()){if(j%2===0)c.rect(L,y-row.h+3,M,row.h,C.pale);let yy=y-8;for(const line of row.n){c.text(line,L+7,yy,10.4,true);yy-=13;}for(const line of row.m){c.text(line,L+7,yy,9.1,false,C.muted);yy-=12;}y-=row.h;}return c.raw();});
+ }
+ const appendix=custom?.extendedIds?extendedAppendix(custom.extendedIds):[];
  const cvLocale=cv[lang],layout=cvLocale.layout;
  for(const [role,ids] of (custom?[[custom.role,custom.ids]]:Object.entries(cv.selections))){
    const v=custom?custom.variant:cvLocale.variants[role];
@@ -87,7 +102,7 @@ export function buildDossiers(read, custom=null){
    const heading=(c,s,y)=>{const z=polished?11.2:10.7;center(c,s,y,z,true);if(custom){const half=(M-width(s,z,true))/2-11;if(half>10){c.rect(L,y+3,half,.55,"0.67 0.67 0.67");c.rect(R-half,y+3,half,.55,"0.67 0.67 0.67");}}return y-(polished?21:18)};
    const bullet=(c,s,y)=>{c.rect(L+10,y+2,2.4,2.4,black);return p(c,s,y,L+18,bodySize)-(polished?2.7:2)};
    const qr=["0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000111111101000011101010011111110000","0000100000101110110011000010000010000","0000101110100100100010110010111010000","0000101110101010001101111010111010000","0000101110100101001010011010111010000","0000100000100111010111111010000010000","0000111111101010101010101011111110000","0000000000001110100111001000000000000","0000101101110111110111101010010110000","0000000100010110111100110111100010000","0000011110101010110010100001101100000","0000011000010110000100110101100010000","0000111010110110101001001000011000000","0000011111010110101100011010001110000","0000111010111111110000010011001110000","0000111001010110101010011001100100000","0000011010100000001100111001110100000","0000011111000001001100101001011100000","0000100101111001011110000011101000000","0000000010001011011001001100001000000","0000010011101110111111101111111000000","0000000000001001100011101000111110000","0000111111101010001001011010110100000","0000100000101110111100001000110000000","0000101110100010100001001111101100000","0000101110101111000101110100110010000","0000101110101001100010101001001010000","0000100000100011000000001111010100000","0000111111101001000000111011000100000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000"];
-   const footer=(c,page)=>{if(custom){c.rect(page===2?L+49:L,43,page===2?M-49:M,.5,"0.72 0.72 0.72");right(c,page+" / 2",29,8);center(c,"Jhon M. Cuenca · cuenca-john1999.github.io",29,7.8,false,grey);if(page===2){const step=1.2;c.rect(L,2,44.4,44.4,"1 1 1");for(let r=0;r<qr.length;r++)for(let j=0;j<qr[r].length;j++)if(qr[r][j]==="1")c.rect(L+j*step,2+(qr.length-1-r)*step,step,step,black);}}else center(c,"Jhon M. Cuenca · cuenca-john1999.github.io",24.5,7.8,false,grey);};
+   const footer=(c,page)=>{if(custom){c.rect(page===2?L+49:L,43,page===2?M-49:M,.5,"0.72 0.72 0.72");right(c,page+" / "+(2+appendix.length),29,8);center(c,"Jhon M. Cuenca · cuenca-john1999.github.io",29,7.8,false,grey);if(page===2){const step=1.2;c.rect(L,2,44.4,44.4,"1 1 1");for(let r=0;r<qr.length;r++)for(let j=0;j<qr[r].length;j++)if(qr[r][j]==="1")c.rect(L+j*step,2+(qr.length-1-r)*step,step,step,black);}}else center(c,"Jhon M. Cuenca · cuenca-john1999.github.io",24.5,7.8,false,grey);};
    function entry(c,company,job,place,date,y,bullets){
      const avail=R-L-width(place,8.8)-12;
      for(const line of wrap(company.toUpperCase(),9.2,avail,true)){c.text(line,L,y,9.2,true,black);if(line===wrap(company.toUpperCase(),9.2,avail,true)[0])right(c,place,y);y-=12}
@@ -142,7 +157,7 @@ export function buildDossiers(read, custom=null){
    if(y<49)throw Error("CV page 2 overflow "+lang+" "+role+" "+y);
    footer(second,2);
    const path=role==="general"?"assets/documents/Jhon_M_Cuenca_CV_"+lang.toUpperCase()+".pdf":"assets/documents/"+lang+"/cv-"+role+".pdf";
-   out[path]=pdf([first.raw(),second.raw()]);lastError=null;break;
+   out[path]=pdf([first.raw(),second.raw(),...appendix]);lastError=null;break;
    }catch(error){lastError=error;if(!custom)throw error;}}
    if(lastError)throw lastError;
  }

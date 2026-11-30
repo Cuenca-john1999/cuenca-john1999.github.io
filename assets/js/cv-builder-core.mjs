@@ -1,4 +1,4 @@
-import {buildDossiers} from './cv-pdf-engine.mjs?v=4';
+import {buildDossiers} from './cv-pdf-engine.mjs?v=377f32748d9e';
 import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=a9cb3dd9bc74';
 export {focusRoutes,facts};
 export const MAX_SKILLS=12;
@@ -143,6 +143,19 @@ export function compose(data,cv,lang,route,ids,contact=''){
  if(contact.length>150||/[\r\n]/.test(contact)||Array.from(contact).some(c=>c.charCodeAt(0)>255||c.charCodeAt(0)<32))throw Error('Invalid contact');
  if(route==='school')profile=({es:'Técnico de laboratorio con dos titulaciones oficiales españolas de FP y experiencia como instructor de robótica educativa STEM. Formación práctica de laboratorio, complementada con prácticas de organización de material y documentación. Formación básica en prevención de riesgos laborales.',en:'Laboratory technician with two official Spanish vocational qualifications and experience as an educational robotics instructor. Academic laboratory practical training, complemented by placement experience in laboratory organisation and documentation. Basic occupational risk prevention training.',de:'Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen und Erfahrung als Dozent für Bildungsrobotik. Praktische Laborausbildung, ergänzt durch Praktikumserfahrung in Labororganisation und Dokumentation. Grundausbildung Arbeitsschutz.'})[lang];
  return {lang,role,route,ids,contact,variant:{subtitle:route==='school'?({es:'Técnico de laboratorio | Apoyo a la enseñanza de ciencias',en:'Laboratory Technician | Science Education Support',de:'Laborfachkraft | Naturwissenschaftlicher Unterricht'})[lang]:m.labels[route]||base.subtitle,profile,placements:placement,academic:group(academic),priority,order,school:route==='school'}};
+}
+export function composeExtended(data,cv,lang,route,ids,contact=''){
+ const unique=[...new Set(ids)],allowed=new Set(data.skills.map(s=>s.id));
+ if(!unique.length||unique.some(id=>!allowed.has(id)))throw Error('Invalid extended selection');
+ // Keep the introductory CV concise. The complete selection is retained in the appendix.
+ return {...compose(data,cv,lang,route,unique.slice(0,8),contact),extendedIds:unique};
+}
+export function generateExtended(data,cv,custom){
+ if(!custom.extendedIds?.length)throw Error('Missing extended CV selection');
+ const files=buildDossiers(p=>p.endsWith('common-evidence.json')?JSON.stringify(data):p.endsWith('cv.json')?JSON.stringify(cv):'',custom);
+ const values=Object.values(files),count=Number(values[0]?.match(/\/Count (\d+)/)?.[1]);
+ if(values.length!==1||!values[0].startsWith('%PDF-1.4')||!(count>2))throw Error('Invalid extended PDF');
+ return values[0];
 }
 export function generate(data,cv,custom){
  const files=buildDossiers(p=>p.endsWith('common-evidence.json')?JSON.stringify(data):p.endsWith('cv.json')?JSON.stringify(cv):'',custom);
