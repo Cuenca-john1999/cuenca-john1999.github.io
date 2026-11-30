@@ -16,7 +16,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   assert.equal(await page.locator('#cv-advanced').count(),1);assert.equal(await page.locator('#cv-extra').count(),0);
   await page.locator('.opening-actions a[href="#cv-builder"]').click();await page.locator('#cv-builder').scrollIntoViewIfNeeded();
-  assert.equal(await page.locator('#cv-format-select').isVisible(),true);assert.equal(await page.locator('#cv-output').isVisible(),false);
+  assert.equal(await page.locator('#cv-format-select').isVisible(),true);assert.deepEqual(await page.locator('#cv-format-select option').evaluateAll(nodes=>nodes.map(n=>n.value)),['classic','extended']);assert.equal(await page.locator('#cv-output').isVisible(),false);
   await page.locator('#cv-prepare-direct').click();assert.equal(await page.locator('#cv-output').isVisible(),true);assert.equal(await page.locator('#cv-cva-controls,#cv-letter-tools,#cv-extra').count(),0);
   assert((await page.locator('#cv-summary .cv-summary-role + p').textContent()).length>210);
   assert.match(await page.locator('#cv-preset-inventory>summary').textContent(),/^[3-9][0-9]/);assert.equal(await page.locator('#cv-quality-pdf-status').getAttribute('data-valid'),'true');
@@ -49,5 +49,6 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   await page.locator('#cv-builder').screenshot({path:'test-output/'+engine+'-'+width+'-'+lang+'-inline-cv-builder.png'});assert.deepEqual(errors,[]);
  }
  await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);
+ await page.goto(base+'cv-builder/?lang=es&format=cva');await page.locator('#cv-format-select').waitFor({state:'visible'});assert.equal(await page.locator('#cv-format-select').inputValue(),'classic');assert.equal(await page.locator('#cv-cva-controls,#cv-letter-tools,#cv-extra').count(),0);assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();}
 }

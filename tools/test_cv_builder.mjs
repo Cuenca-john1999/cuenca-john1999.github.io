@@ -14,7 +14,7 @@ for(const lang of ['es','en','de']){
  for(let i=0;i<data.skills.length;i+=9){const ids=data.skills.slice(i,i+MAX_SKILLS).map(s=>s.id);assert(generate(data,cv,compose(data,cv,lang,'general',ids)).includes('/Count 2'));}
 }
 assert.throws(()=>compose(data,cv,'es','general',['fake-id']));assert.throws(()=>compose(data,cv,'es','general',[]));assert.equal(compose(data,cv,'es','general',data.skills.slice(0,MAX_SKILLS+1).map(s=>s.id)).ids.length,MAX_SKILLS+1);
-const env=compose(data,cv,'es','pharma',['microbial-environmental-sampling','glp-sop']);assert(env.variant.academic.join(' ').includes('RODAC'));assert(env.variant.placements[1].join(' ').includes('GLP'));
+const env=compose(data,cv,'es','pharma',['microbial-environmental-sampling','glp-sop']);assert(env.variant.academic.join(' ').includes(data.skills.find(s=>s.id==='microbial-environmental-sampling').locales.es.name));assert(!env.variant.academic.join(' ').includes('RODAC'),'Pending source details stay outside the recruitment CV');assert(env.variant.placements[1].join(' ').includes('GLP'));
 const ids=['pcr','hacat','cd4-cd14'];const publicPDF=generate(data,cv,compose(data,cv,'en','research',ids));assert(generate(data,cv,compose(data,cv,'en','research',ids,'test@example.invalid')).includes('test@example.invalid'));assert(!publicPDF.includes('test@example.invalid'));assert.notEqual(publicPDF,generate(data,cv,compose(data,cv,'en','research',['elisa'])));console.log('CV builder matcher and PDF tests passed.');
 
 const school=analyse(data,'Our school science department needs someone to assemble apparatus for practical experiments, make solutions, prepare cultures, maintain equipment, manage inventory and follow health and safety regulations. Support teachers and students. Microsoft Office and English B2. Safeguarding and risk assessments are required.');
@@ -163,3 +163,20 @@ for(const lang of ['es','en','de'])for(const count of [13,25,40,data.skills.leng
  assert.deepEqual(model.ids,ids);const audit=checkCVPDF(data,ids,lang,pdf,'classic');assert(audit.valid);assert(audit.pages>2);
 }
 console.log('Standard CV accepts long selections and preserves every selected skill in its paginated PDF.');
+
+ // Public-facing CV wording is separate from evidence metadata. Legal/technical
+ // limits remain in the fit assessment and evidence catalogue, not CV boilerplate.
+ const defensive=/no capacitación individual|no acredita por sí solo|not individual authorisation|keine individuelle Sachkundeanerkennung|sin atribuir|without claiming|ohne behauptete|ohne Methodenvalidierung|no de validación diagnóstica|rather than diagnostic validation|ohne diagnostische Befundvalidierung|Curso con prácticas supervisadas|Course with supervised practice|Kurs mit beaufsichtigter Praxis/i;
+ for(const lang of ['es','en','de']){
+  for(const route of Object.keys(publicModels)){
+   const m=composePreset(data,cv,lang,route),text=extractCVText(generate(data,cv,m));
+   assert(!defensive.test(text),lang+' '+route+' defensive CV copy');
+  }
+  for(const ids of [['animal-functions'],['animal-procedures'],['animal-samples'],['pcr-variants-theory'],data.skills.map(s=>s.id)]){
+   const m=compose(data,cv,lang,'research',ids),pdf=generate(data,cv,m);
+   assert(checkCVPDF(data,ids,lang,pdf,'classic').valid);
+   assert(!defensive.test(extractCVText(pdf)));
+  }
+ }
+ assert.equal(data.skills.find(s=>s.id==='animal-functions').locales.es.level,'Curso con prácticas supervisadas');
+ console.log('Positive public CV wording and unchanged evidence classifications checked.');

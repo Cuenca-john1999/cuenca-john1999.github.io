@@ -102,3 +102,6 @@ The twelve-skill value is a recommendation for compact vacancy suggestions, not 
 
 ## Current supported workflow (supersedes historical CVA/letter/ZIP sections)
 Only standard and complete CV formats are exposed. The CVA, cover-letter draft and builder ZIP package have been retired from the interface; old CVA URLs fall back to standard CV. Legacy isolated CVA modules remain for historical regression tests. Public PDFs remain directly viewable/downloadable.
+
+## Recruitment copy and document library cleanup (2026-11-30)
+The public CV wording no longer repeats negative caveats about individual authorisation, GMP, diagnostic validation or method validation. Animal experimentation is presented as additional practical training; the internal evidence levels remain unchanged. The public document-centre package was also removed. Named and legacy CV downloads are regenerated from the same editorial model. The nine public cards and direct links remain in every language; the workbench and fit evaluator retain documented scope and legal conditions. Current browser checks must expect two formats, nine public cards and no letter/CVA/package controls. Historical CVA source/tests remain isolated and not part of the active UI.
