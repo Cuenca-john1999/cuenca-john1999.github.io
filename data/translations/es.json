@@ -219,15 +219,15 @@
     "additional": {
       "badge": "3 credenciales documentadas",
       "title": "Certificaciones y formación complementaria",
-      "body": "Funciones A+B+C en Experimentación Animal (Orden ECC/566/2015) · curso con prácticas presenciales. A: cuidado de animales; B: eutanasia; C: realización de procedimientos. El programa formal incluye bienestar animal y 3R, reconocimiento del dolor, sufrimiento y angustia, métodos humanitarios de sacrificio, procedimientos mínimamente invasivos, anestesia para procedimientos menores, anestesia avanzada para procedimientos quirúrgicos o prolongados y principios de cirugía. Durante la parte práctica supervisada realicé personalmente manejo de animales, inyecciones, anestesia, procedimientos quirúrgicos para la obtención de muestras/tejidos y obtención/extracción de muestras animales. También participé en procedimientos supervisados que incluían eutanasia. Gestión de Centros Sanitarios · 100 h · 2025. Prevención de Riesgos Laborales de nivel básico · 2023.",
+      "body": "Funciones A+B+C en Experimentación Animal (Orden ECC/566/2015) · curso con prácticas presenciales. A: cuidado de animales; B: eutanasia; C: realización de procedimientos. El programa formal incluye bienestar animal y 3R, reconocimiento del dolor, sufrimiento y angustia, métodos humanitarios de sacrificio, procedimientos mínimamente invasivos, anestesia para procedimientos menores, anestesia avanzada para procedimientos quirúrgicos o prolongados y principios de cirugía. Durante las prácticas del curso realicé personalmente manejo de animales, inyecciones, anestesia, procedimientos quirúrgicos para la obtención de muestras/tejidos y obtención/extracción de muestras animales. También participé en procedimientos que incluían eutanasia durante el curso. Gestión de Centros Sanitarios · 100 h · 2025. Prevención de Riesgos Laborales de nivel básico · 2023.",
       "animal": {
         "meta": "Dynamimed · Orden ECC/566/2015 · Diploma expedido en 2024",
         "title": "Curso de Experimentación Animal · Funciones A+B+C",
-        "scope": "Curso reconocido que abarca las funciones A (cuidado de animales), B (eutanasia) y C (realización de procedimientos). El diploma acredita la superación del curso. La capacitación individual requiere el procedimiento administrativo correspondiente.",
+        "scope": "Diploma de formación en experimentación animal: funciones A (cuidado de animales), B (eutanasia) y C (realización de procedimientos), conforme al programa de la Orden ECC/566/2015.",
         "programWelfare": "Bienestar animal y 3R · reconocimiento del dolor, sufrimiento y angustia · métodos humanitarios de sacrificio",
         "programProcedures": "Procedimientos mínimamente invasivos · anestesia para procedimientos menores · anestesia avanzada para procedimientos quirúrgicos o prolongados",
         "programSurgery": "Principios de cirugía",
-        "practice": "Durante la parte práctica supervisada realicé personalmente manejo de animales, inyecciones, anestesia, procedimientos quirúrgicos para la obtención de muestras/tejidos y obtención/extracción de muestras animales. También participé en procedimientos supervisados que incluían eutanasia."
+        "practice": "Durante las prácticas del curso realicé personalmente manejo de animales, inyecciones, anestesia, procedimientos quirúrgicos para la obtención de muestras/tejidos y obtención/extracción de muestras animales. También participé en procedimientos que incluían eutanasia durante el curso."
       },
       "healthcare": {
         "meta": "100 h · 2025",
@@ -287,7 +287,7 @@
       "description": "Competencias adquiridas durante la formación profesional, cursos certificados y proyectos académicos.",
       "microbiology": "Microbiología clínica y ambiental · placas RODAC · medios y autoclave · aislamiento, UFC, tinciones y filtración",
       "virology": "Virología · revisión bibliográfica sobre bacteriofagoterapia",
-      "animalModels": "Curso de Experimentación Animal · Funciones A+B+C · prácticas supervisadas · cuidado, eutanasia, procedimientos, anestesia y principios quirúrgicos"
+      "animalModels": "Curso de Experimentación Animal · Funciones A+B+C · formación práctica · cuidado, eutanasia, procedimientos, anestesia y principios quirúrgicos"
     }
   },
   "projectCards": {

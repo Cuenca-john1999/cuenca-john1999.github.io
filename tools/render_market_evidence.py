@@ -21,7 +21,7 @@ def render_rows(language):
         more = f'<details class="market-note"><summary>{e(t["details"])}</summary><p><strong>{e(t["equipment"])}:</strong> {e(expanded[0])}</p><p><strong>{e(t["scope"])}:</strong> {e(expanded[1])}</p></details>' if expanded else ""
         output.append(f'''                    <article class="market-skill" data-market-skill data-area="{a(v["area"])}" data-level="{a(v["level"])}" data-topic="{a(item["topic"])}" data-routes="{a(route_ids)}" data-skill-key="{item["id"]}">
                         <div><h3>{e(v["name"])}</h3><p>{e(v["context"])}</p></div>
-                        <div><p class="market-evidence">{e(v["level"])}</p><p>{e(v["detail"])}</p><a class="document-link" href="{v["link"]}">{cta}</a>{extra}{more}</div>
+                        <div><p class="market-evidence">{e({"Curso con prácticas supervisadas":"Formación práctica complementaria","Course with supervised practice":"Additional practical training","Kurs mit beaufsichtigter Praxis":"Ergänzende praktische Ausbildung"}.get(v["level"],v["level"]))}</p><p>{e(v["detail"])}</p><a class="document-link" href="{v["link"]}">{cta}</a>{extra}{more}</div>
                     </article>''')
     return "\n".join(output)
 def render_partial(language):

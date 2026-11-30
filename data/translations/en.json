@@ -219,15 +219,15 @@
     "additional": {
       "badge": "3 documented credentials",
       "title": "Certifications & Additional Training",
-      "body": "Animal Experimentation - Functions A+B+C (Order ECC/566/2015) · supervised practical course. A: care of animals; B: euthanasia of animals; C: performance of procedures. The formal programme covers animal welfare and the 3Rs, recognition of pain, suffering and distress, humane killing methods, minimally invasive procedures, anaesthesia for minor procedures, advanced anaesthesia for surgical or prolonged procedures, and principles of surgery. During the supervised practical component, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in supervised procedures involving euthanasia. Healthcare Centre Management · 100 h · 2025. Basic Level Occupational Risk Prevention · 2023.",
+      "body": "Animal Experimentation - Functions A+B+C (Order ECC/566/2015) · course with practical training. A: care of animals; B: euthanasia of animals; C: performance of procedures. The formal programme covers animal welfare and the 3Rs, recognition of pain, suffering and distress, humane killing methods, minimally invasive procedures, anaesthesia for minor procedures, advanced anaesthesia for surgical or prolonged procedures, and principles of surgery. During the practical component of the course, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in procedures involving euthanasia during the course. Healthcare Centre Management · 100 h · 2025. Basic Level Occupational Risk Prevention · 2023.",
       "animal": {
         "meta": "Spanish Order ECC/566/2015 · Course diploma 2024",
         "title": "Animal Experimentation course · Functions A+B+C",
-        "scope": "Course covering the Spanish functions A (animal care), B (euthanasia) and C (procedures). The diploma records course completion. Individual authorisation and recognition are subject to the applicable national procedures.",
+        "scope": "Training diploma in animal experimentation: Spanish functions A (animal care), B (euthanasia) and C (procedures), covering the programme under Order ECC/566/2015.",
         "programWelfare": "Animal welfare & 3Rs · recognition of pain, suffering and distress · humane killing methods",
         "programProcedures": "Minimally invasive procedures · anaesthesia for minor procedures · advanced anaesthesia for surgical or prolonged procedures",
         "programSurgery": "Principles of surgery",
-        "practice": "During the supervised practical component, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in supervised procedures involving euthanasia."
+        "practice": "During the practical component of the course, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in procedures involving euthanasia during the course."
       },
       "healthcare": {
         "meta": "100 h · 2025",
@@ -287,7 +287,7 @@
       "description": "Skills developed through vocational training, certified courses and academic projects.",
       "microbiology": "Clinical microbiology",
       "virology": "Virology · Bacteriophage literature review",
-      "animalModels": "Animal Experimentation course · Functions A+B+C · supervised practical training · care, euthanasia, procedures, anaesthesia and surgical principles"
+      "animalModels": "Animal Experimentation course · Functions A+B+C · practical training · care, euthanasia, procedures, anaesthesia and surgical principles"
     }
   },
   "projectCards": {

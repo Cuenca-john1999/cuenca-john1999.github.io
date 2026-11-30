@@ -219,15 +219,15 @@
     "additional": {
       "badge": "3 dokumentierte Nachweise",
       "title": "Zertifikate & Zusatzqualifikationen",
-      "body": "Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit beaufsichtigter Praxis. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im beaufsichtigten Praxisteil führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich unter Aufsicht an Verfahren mit, die eine Euthanasie einschlossen. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023.",
+      "body": "Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit praktischer Ausbildung. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im Praxisteil des Kurses führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich im Kurs an Verfahren mit, die eine Euthanasie einschlossen. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023.",
       "animal": {
         "meta": "Dynamimed · spanischer Erlass ECC/566/2015 · Diplom 2024",
         "title": "Kurs Versuchstierkunde · Funktionen A+B+C",
-        "scope": "Kurs zu den spanischen Funktionen A (Tierpflege), B (Tötung/Euthanasie) und C (Durchführung von Verfahren). Das Kursdiplom belegt den Abschluss des Kurses. Die individuelle Sachkundeanerkennung richtet sich nach den gesetzlichen Voraussetzungen.",
+        "scope": "Kursdiplom in Versuchstierkunde: spanische Funktionen A (Tierpflege), B (Euthanasie) und C (Durchführung von Verfahren) gemäß dem Ausbildungsprogramm des Erlasses ECC/566/2015.",
         "programWelfare": "Tierwohl & 3R · Erkennen von Schmerz, Leiden und Angst · tierschutzgerechte Tötungsmethoden",
         "programProcedures": "Minimalinvasive Verfahren · Anästhesie bei kleineren Eingriffen · fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren",
         "programSurgery": "Grundlagen der Chirurgie",
-        "practice": "Im beaufsichtigten Praxisteil führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich unter Aufsicht an Verfahren mit, die eine Euthanasie einschlossen."
+        "practice": "Im Praxisteil des Kurses führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich im Kurs an Verfahren mit, die eine Euthanasie einschlossen."
       },
       "healthcare": {
         "meta": "100 Std. · 2025",
@@ -287,7 +287,7 @@
       "description": "Kompetenzen aus der Berufsausbildung, zertifizierten Zusatzkursen und akademischen Projekten.",
       "microbiology": "Klinische Mikrobiologie",
       "virology": "Virologie · Literaturarbeit zur Bakteriophagentherapie",
-      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · beaufsichtigte Praxis · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen"
+      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · praktische Ausbildung · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen"
     }
   },
   "projectCards": {
