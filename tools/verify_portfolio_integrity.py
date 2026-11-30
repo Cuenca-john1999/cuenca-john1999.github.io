@@ -178,7 +178,7 @@ def check_required_content() -> None:
 
     required_animal_scope = (
         "animal handling, injections, anaesthesia",
-        "supervised procedures involving euthanasia",
+        "procedures involving euthanasia during the course",
     )
     for phrase in required_animal_scope:
         if phrase not in published_text:
@@ -581,7 +581,7 @@ def check_cache_busting() -> None:
 def check_spain_market() -> None:
     page = (ROOT / "es" / "index.html").read_text(encoding="utf-8")
     dictionary = load_translations()["es"]
-    for marker in ("Selector de país", "Madrid, España", "Movilidad en toda España", "FP de Grado Superior · Sanidad", "FP de Grado Medio · Química", "La capacitación individual requiere el procedimiento administrativo correspondiente"):
+    for marker in ("Selector de país", "Madrid, España", "Movilidad en toda España", "FP de Grado Superior · Sanidad", "FP de Grado Medio · Química", "Diploma de formación en experimentación animal: funciones A"):
         if marker not in page:
             fail(f"Spain market marker missing: {marker}")
     for marker in ("Anerkennung", "Bonn–Colonia", "9,25/10", "8,69/10", 'class="academic-result-list"'):
