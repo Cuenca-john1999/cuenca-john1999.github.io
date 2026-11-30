@@ -38,8 +38,15 @@ export function buildCVA(data,cv,model,input={}){
  const paragraphs=['Técnico de laboratorio con dos titulaciones oficiales españolas de Formación Profesional, en Sanidad y Química.'];
  for(const [key,items] of groups)paragraphs.push(key+'. '+items.join(' '));
  if(model.route==='research')paragraphs.push(cv.es.project);
- const summary=clean(input.summary)||paragraphs.join('\n\n');
- if(summary.length>CVA_MAX_SUMMARY)throw Error('Parte B: máximo 5.000 caracteres, espacios incluidos.');
+ // For larger selections use complete names grouped by level and source.
+ let automatic=paragraphs.join('\n\n');
+ if(skills.length>12){
+  const compact=new Map();
+  for(const s of skills){const v=s.locales.es,key=v.level+' · '+s.source;if(!compact.has(key))compact.set(key,[]);compact.get(key).push(v.name);}
+  automatic=[paragraphs[0],...[...compact].map(([key,names])=>key+': '+names.join('; ')+'.'),...(model.route==='research'?[cv.es.project]:[])].join('\n\n');
+ }
+ const summary=clean(input.summary)||automatic;
+ if(summary.length>CVA_MAX_SUMMARY)throw Error('Parte B: máximo 5.000 caracteres, espacios incluidos. Puedes editar el resumen sin perder la selección de competencias.');
  const contributions={};
  for(const [id,title] of CVA_CONTRIBUTIONS){const items=rows(input[id]);if(items.length>10)throw Error(title+': máximo 10 aportaciones.');contributions[id]=items;}
  if(a.birth&&!/^\d{2}\/\d{2}\/\d{4}$/.test(a.birth))throw Error('Fecha de nacimiento: dd/mm/aaaa.');

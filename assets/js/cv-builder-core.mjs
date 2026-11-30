@@ -1,6 +1,7 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=45aad0b64378';
 import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=a9cb3dd9bc74';
 export {focusRoutes,facts};
+// Recommended compact selection, NOT a catalogue or export limit.
 export const MAX_SKILLS=12;
 const aliases={
 "haematology":["hematologia","hematology","haematology","hamatologie","hemograma","blood count","blutbild"],
@@ -138,7 +139,7 @@ export function recommendCVSkills(data,result,limit=MAX_SKILLS){
 }
 export function selectIds(data,ids){
  const allowed=new Set(data.skills.map(s=>s.id)),unique=[...new Set(ids)];
- if(unique.length===0||unique.length>MAX_SKILLS||unique.some(id=>!allowed.has(id)))throw Error('Invalid selection');
+ if(unique.length===0||unique.some(id=>!allowed.has(id)))throw Error('Invalid selection');
  return unique;
 }
 const messages={
@@ -171,7 +172,7 @@ export function compose(data,cv,lang,route,ids,contact=''){
  ids=selectIds(data,ids);
  if(route!=='general'&&!focusRoutes(data)[route])throw Error('Invalid role');
  const role=({food:'pharma',environment:'analytical',quality:'analytical',school:'general'})[route]||route;
- const m=messages[lang],base=cv[lang].variants[role],skills=ids.map(id=>data.skills.find(s=>s.id===id));
+ const m=messages[lang],base=cv[lang].variants[role],skills=ids.slice(0,MAX_SKILLS).map(id=>data.skills.find(s=>s.id===id));
  const placed=['La Princesa','Celignis'].map(src=>skills.filter(s=>s.source===src));
  const academic=skills.filter(s=>!['La Princesa','Celignis'].includes(s.source));
  // Compact source-labelled claims avoid turning curriculum topics into hands-on experience.
@@ -508,6 +509,8 @@ export function generateExtended(data,cv,custom){
  return values[0];
 }
 export function generate(data,cv,custom){
+ // A long manual selection automatically uses the existing paginated appendix.
+ if(custom.ids.length>MAX_SKILLS)return generateExtended(data,cv,composeExtended(data,cv,custom.lang,custom.route,custom.ids,custom.contact));
  const files=buildDossiers(p=>p.endsWith('common-evidence.json')?JSON.stringify(data):p.endsWith('cv.json')?JSON.stringify(cv):'',custom);
  const values=Object.values(files);if(values.length!==1||!values[0].startsWith('%PDF-1.4')||!values[0].includes('/Count 2'))throw Error('Invalid output');
  return values[0];

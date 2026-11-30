@@ -29,7 +29,7 @@ export function extractCVText(pdf){
 export function checkCVPDF(data,ids,lang,pdf,format){
  const text=extractCVText(pdf),body=' '+norm(text)+' ',pages=Number(String(pdf).match(/\/Count\s+(\d+)/)?.[1]||0);
  const missing=format==='abbreviated'?[]:unique(ids).filter(id=>{const s=data.skills.find(s=>s.id===id);return !s||!body.includes(' '+norm(s.locales[lang].name)+' ');});
- return {pages,hasText:!!text.trim(),missing,valid:!!text.trim()&&pages>0&&missing.length===0&&(format==='classic'?pages===2:format==='abbreviated'?pages<=4:pages>2)};
+ return {pages,hasText:!!text.trim(),missing,valid:!!text.trim()&&pages>0&&missing.length===0&&(format==='classic'?(ids.length>12?pages>=2:pages===2):format==='abbreviated'?pages<=4:pages>2)};
 }
 // Academic work is an optional Part B addition, not a funded research project or publication.
 // Exclude the microbiology series because part of its provenance is still pending.

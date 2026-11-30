@@ -1,4 +1,4 @@
-import {CVA_FIELDS,CVA_CONTRIBUTIONS,CVA_MAX_SUMMARY,buildCVA} from './cv-cva.mjs';
+import {CVA_FIELDS,CVA_CONTRIBUTIONS,CVA_MAX_SUMMARY,buildCVA} from './cv-cva.mjs?v=b05e21e184db';
 import {fillCVATemplate} from './cv-cva-docx.mjs';
 const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;};
 const copy={

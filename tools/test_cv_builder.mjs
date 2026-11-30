@@ -13,7 +13,7 @@ for(const lang of ['es','en','de']){
  for(const [role,route] of Object.entries(data.routes)){const ids=route.skills.slice(0,MAX_SKILLS);const m=compose(data,cv,lang,role,ids);assert.deepEqual(m.ids,ids);assert(generate(data,cv,m).includes('/Count 2'));}
  for(let i=0;i<data.skills.length;i+=9){const ids=data.skills.slice(i,i+MAX_SKILLS).map(s=>s.id);assert(generate(data,cv,compose(data,cv,lang,'general',ids)).includes('/Count 2'));}
 }
-assert.throws(()=>compose(data,cv,'es','general',['fake-id']));assert.throws(()=>compose(data,cv,'es','general',[]));assert.throws(()=>compose(data,cv,'es','general',data.skills.slice(0,MAX_SKILLS+1).map(s=>s.id)));
+assert.throws(()=>compose(data,cv,'es','general',['fake-id']));assert.throws(()=>compose(data,cv,'es','general',[]));assert.equal(compose(data,cv,'es','general',data.skills.slice(0,MAX_SKILLS+1).map(s=>s.id)).ids.length,MAX_SKILLS+1);
 const env=compose(data,cv,'es','pharma',['microbial-environmental-sampling','glp-sop']);assert(env.variant.academic.join(' ').includes('RODAC'));assert(env.variant.placements[1].join(' ').includes('GLP'));
 const ids=['pcr','hacat','cd4-cd14'];const publicPDF=generate(data,cv,compose(data,cv,'en','research',ids));assert(generate(data,cv,compose(data,cv,'en','research',ids,'test@example.invalid')).includes('test@example.invalid'));assert(!publicPDF.includes('test@example.invalid'));assert.notEqual(publicPDF,generate(data,cv,compose(data,cv,'en','research',['elisa'])));console.log('CV builder matcher and PDF tests passed.');
 
@@ -157,3 +157,9 @@ console.log('Curriculum-versus-practical PCR and chromatography checks passed.')
 const publicModels=read('cv-public-models.json');assert.equal(Object.keys(publicModels).length,9);
 for(const [route,locales] of Object.entries(publicModels))for(const lang of ['es','en','de']){const m=composePreset(data,cv,lang,route),file=locales[lang].filename;assert.equal(cvFormatFilename(m),file);assert.equal(readFileSync(new URL('../assets/documents/'+lang+'/'+file,import.meta.url),'ascii'),generate(data,cv,m));}
 console.log('All 27 named public CVs match their editorial generator.');
+
+for(const lang of ['es','en','de'])for(const count of [13,25,40,data.skills.length]){
+ const ids=data.skills.slice(0,count).map(s=>s.id),model=compose(data,cv,lang,'general',ids),pdf=generate(data,cv,model);
+ assert.deepEqual(model.ids,ids);const audit=checkCVPDF(data,ids,lang,pdf,'classic');assert(audit.valid);assert(audit.pages>2);
+}
+console.log('Standard CV accepts long selections and preserves every selected skill in its paginated PDF.');

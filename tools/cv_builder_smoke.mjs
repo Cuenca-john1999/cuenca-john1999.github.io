@@ -57,10 +57,11 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   assert.match(draftFile.suggestedFilename(),/CVA_AEI-2026_Borrador_ES\.pdf$/);const draftText=(await readFile(await draftFile.path())).toString('ascii');assert.match(draftText,/BORRADOR DE REVISI/);assert.match(draftText,/\/Count [1-4]\b/);assert(draftText.includes('synthetic@example.invalid'));
   await page.locator('#cv-cva-clear').click();assert.equal(await page.locator('#cv-cva-email').inputValue(),'');
   await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-cva-controls').isVisible(),false);
-  await page.locator('#cv-select-all-skills').click();assert.equal(await page.locator('#cv-format-select').inputValue(),'extended');assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedSkills);
+  await page.locator('#cv-select-all-skills').click();assert.equal(await page.locator('#cv-format-select').inputValue(),'classic');assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedSkills);
   assert.match(await page.locator('#cv-selected-count').textContent(),new RegExp(expectedSkills+' / '+expectedSkills));
-  const completeDownload=page.waitForEvent('download');await page.locator('#cv-download-pdf').click();const completeFile=await completeDownload;assert.match(completeFile.suggestedFilename(),/_(Completo|Complete|Vollstaendig)_(ES|EN|DE)\.pdf$/);const completePDF=(await readFile(await completeFile.path())).toString('ascii');assert(Number(completePDF.match(/\/Count (\d+)/)[1])>2);
-  await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedSkills);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),false);
+  const completeDownload=page.waitForEvent('download');await page.locator('#cv-download-pdf').click();const completeFile=await completeDownload;assert.match(completeFile.suggestedFilename(),/^Jhon-M-Cuenca_CV_.*_(ES|EN|DE)\.pdf$/);const completePDF=(await readFile(await completeFile.path())).toString('ascii');assert(Number(completePDF.match(/\/Count (\d+)/)[1])>2);
+  await page.locator('#cv-format-select').selectOption('extended');assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedSkills);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
+  await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedSkills);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   await page.locator('#cv-preset').click();assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   await page.locator('#cv-builder').screenshot({path:'test-output/'+engine+'-'+width+'-'+lang+'-inline-cv-builder.png'});assert.deepEqual(errors,[]);
  }
