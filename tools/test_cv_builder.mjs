@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {analyse,compose,generate,composeExtended,generateExtended,recommendCVSkills,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
+import {analyse,compose,composePreset,presetCVIds,generate,composeExtended,generateExtended,recommendCVSkills,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
 import {reviewCV,checkCVPDF,extractCVText,compareCVSelection,draftApplicationLetter,academicProjects,projectSummary} from '../assets/js/cv-quality.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/market/'+p,import.meta.url),'utf8'));
 const data=read('common-evidence.json'),cv=read('cv.json');
@@ -14,7 +14,7 @@ for(const lang of ['es','en','de']){
  for(let i=0;i<data.skills.length;i+=9){const ids=data.skills.slice(i,i+MAX_SKILLS).map(s=>s.id);assert(generate(data,cv,compose(data,cv,lang,'general',ids)).includes('/Count 2'));}
 }
 assert.throws(()=>compose(data,cv,'es','general',['fake-id']));assert.throws(()=>compose(data,cv,'es','general',[]));assert.throws(()=>compose(data,cv,'es','general',data.skills.slice(0,MAX_SKILLS+1).map(s=>s.id)));
-const env=compose(data,cv,'es','pharma',['microbial-environmental-sampling','glp-sop']);assert(env.variant.academic.join(' ').includes('RODAC'));assert(env.variant.placements[1].join(' ').includes('Celignis'));
+const env=compose(data,cv,'es','pharma',['microbial-environmental-sampling','glp-sop']);assert(env.variant.academic.join(' ').includes('RODAC'));assert(env.variant.placements[1].join(' ').includes('GLP'));
 const ids=['pcr','hacat','cd4-cd14'];const publicPDF=generate(data,cv,compose(data,cv,'en','research',ids));assert(generate(data,cv,compose(data,cv,'en','research',ids,'test@example.invalid')).includes('test@example.invalid'));assert(!publicPDF.includes('test@example.invalid'));assert.notEqual(publicPDF,generate(data,cv,compose(data,cv,'en','research',['elisa'])));console.log('CV builder matcher and PDF tests passed.');
 
 const school=analyse(data,'Our school science department needs someone to assemble apparatus for practical experiments, make solutions, prepare cultures, maintain equipment, manage inventory and follow health and safety regulations. Support teachers and students. Microsoft Office and English B2. Safeguarding and risk assessments are required.');
@@ -141,3 +141,14 @@ console.log('Curriculum-versus-practical PCR and chromatography checks passed.')
  }
  const projects=academicProjects(read('scientific-library.json'));assert.equal(projects.length,4);assert(!projects.some(p=>p.id==='academic-microbiology'));for(const project of projects)assert(projectSummary(project).includes('Alcance:'));
  console.log('CV quality review, text extraction, selection comparison, letter drafts and academic project scope checked.');
+
+ // All editorial presets are complete professional narratives, not the short
+ // selected-skill list. Their highlights must remain extractable in both pages.
+ for(const lang of ['es','en','de'])for(const route of ['general',...Object.keys(data.routes),'school']){
+  const m=composePreset(data,cv,lang,route);
+  assert.equal(m.ids.length,12);assert.deepEqual(m.ids,presetCVIds(data,route));
+  assert(m.variant.profile.length>210);assert(m.variant.placements.every(p=>p.length>=2));
+  assert(!m.variant.placements.flat().some(p=>p.includes(' | La Princesa:')||p.includes(' | Celignis:')));
+  const pdf=generate(data,cv,m);assert(checkCVPDF(data,m.ids,lang,pdf,'classic').valid,lang+' '+route);
+ }
+ console.log('27 editorial CV presets: profile, evidence highlights, placement narratives and PDF extraction checked.');

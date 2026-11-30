@@ -10,14 +10,15 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
  for(const [lang,path] of [['es','es/'],['en',''],['de','de/']]){
   await page.goto(base+path,{waitUntil:'domcontentloaded'});await page.locator('#cv-download-pdf').waitFor({state:'attached'});await page.locator('#home-cv').waitFor({state:'attached'});assert.equal(await page.locator('#home-cv').getAttribute('open'),null);
   assert.equal(await page.locator('#cv-builder').count(),1);assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-builder').getAttribute('lang'),lang);
-  assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),8);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
+  assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   assert.equal(await page.locator('#cv-advanced').count(),1);assert.equal(await page.locator('#cv-extra').getAttribute('open'),null);
   await page.locator('.opening-actions a[href="#cv-builder"]').click();await page.locator('#cv-builder').scrollIntoViewIfNeeded();
   assert.equal(await page.locator('#cv-format-select').isVisible(),true);assert.equal(await page.locator('#cv-output').isVisible(),false);
   await page.locator('#cv-format-select').selectOption('abbreviated');assert.equal(await page.locator('#cv-output').isVisible(),true);assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.equal(await page.locator('#cv-manual').getAttribute('open'),null);
   await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-cva-controls').isVisible(),false);
+  assert((await page.locator('#cv-summary .cv-summary-role + p').textContent()).length>210);
   const bounds=await page.locator('#cv-builder').boundingBox();assert(bounds&&bounds.x>=-1&&bounds.x+bounds.width<=width+1);
-  await page.locator('#cv-manual>summary').click();await page.locator('#cv-role').selectOption('pharma');assert.equal(await page.locator('[data-skill-id="microbial-environmental-sampling"]').isChecked(),true);
+  await page.locator('#cv-manual>summary').click();await page.locator('#cv-role').selectOption('pharma');assert.equal(await page.locator('[data-skill-id="membrane-filtration"]').isChecked(),true);
   await page.locator('#cv-all').check();assert.equal(await page.locator('#cv-skill-list [data-skill-id]').count(),expectedSkills);
   await page.locator('#cv-skill-search').fill('PCR');assert(await page.locator('#cv-skill-list [data-skill-id]').count()<expectedSkills);await page.locator('#cv-skill-search').fill('');
   if(lang==='es'){
@@ -59,7 +60,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   await page.locator('#cv-preset').click();assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   await page.locator('#cv-builder').screenshot({path:'test-output/'+engine+'-'+width+'-'+lang+'-inline-cv-builder.png'});assert.deepEqual(errors,[]);
  }
- await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),8);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);
+ await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);
  await page.goto(base+'cv-builder/?lang=es&format=cva');await page.locator('#cv-format-select').waitFor({state:'visible'});assert.equal(await page.locator('#cv-format-select').inputValue(),'abbreviated');assert.equal(await page.locator('#cv-output').isVisible(),true);assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();}
 }
