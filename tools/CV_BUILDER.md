@@ -99,3 +99,6 @@ Nine editorial CVs per language are available with separate browser-view and dow
 
 ## Unrestricted selection and automatic pagination
 The twelve-skill value is a recommendation for compact vacancy suggestions, not a selection or export cap. All formats accept the complete catalogue in the selector. Standard manual CVs with more than twelve selected skills use the paginated appendix automatically, preserving all selected IDs. The explicit complete format is still available. CVA uses the full selection as its basis, with a grouped compact summary for larger selections, subject to the editable summary's 5,000-character limit and the four-page draft limit. The interface displays the actual generated PDF page count after validation. The select-all action preserves the chosen format. Existing editorial public PDF files are unchanged. The document-centre pages are synchronized with the nine public CV cards.
+
+## Current supported workflow (supersedes historical CVA/letter/ZIP sections)
+Only standard and complete CV formats are exposed. The CVA, cover-letter draft and builder ZIP package have been retired from the interface; old CVA URLs fall back to standard CV. Legacy isolated CVA modules remain for historical regression tests. Public PDFs remain directly viewable/downloadable.

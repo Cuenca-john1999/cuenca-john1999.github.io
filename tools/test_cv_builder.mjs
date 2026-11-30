@@ -75,9 +75,9 @@ console.log('Evidence-aware CV selection and localized profile regressions passe
 // Format dispatch preserves the exact existing PDF and blocks unfinished templates.
 const {availableCVFormats,getCVFormat,renderCVFormat,cvFormatFilename,formatDescription,formatQRNote}=await import('../assets/js/cv-formats.mjs');
 const formatCopy=read('cv-builder-ui.json');
-assert.deepEqual(availableCVFormats().map(f=>f.id),['classic','extended','abbreviated']);
-assert.throws(()=>getCVFormat('toString'),/unavailable/);
-for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),({es:'Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf',en:'Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf',de:'Jhon-M-Cuenca_CV_Biomedizinische-Forschung_DE.pdf'})[lang]);assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);const draft=renderCVFormat(data,cv,m,'abbreviated');assert(draft.startsWith('%PDF-1.4'));assert(draft.includes('BORRADOR DE REVISI'));assert.match(draft,/\/Count [1-4]\b/);assert.equal(cvFormatFilename(m,'abbreviated'),'Jhon-M-Cuenca_CVA_AEI-2026_Borrador_ES.pdf');}
+assert.deepEqual(availableCVFormats().map(f=>f.id),['classic','extended']);
+assert.throws(()=>getCVFormat('toString'),/unavailable/);assert.throws(()=>getCVFormat('abbreviated'),/unavailable/);
+for(const lang of ['es','en','de']){const result=analyse(data,'PCR, ELISA, cell culture');const chosen=result.matches.slice(0,8).map(x=>x.id);const m=compose(data,cv,lang,'research',chosen);assert.equal(renderCVFormat(data,cv,m),generate(data,cv,m));assert.equal(cvFormatFilename(m),({es:'Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf',en:'Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf',de:'Jhon-M-Cuenca_CV_Biomedizinische-Forschung_DE.pdf'})[lang]);assert.equal(formatDescription('classic',lang,formatCopy[lang]),formatCopy[lang].format);assert.equal(formatQRNote('classic',lang,formatCopy[lang]),formatCopy[lang].qrNote);}
 for(const lang of ['es','en','de']){
  const all=data.skills.map(s=>s.id),model=composeExtended(data,cv,lang,'general',all);
  assert.deepEqual(model.extendedIds,all);assert.equal(model.ids.length,8);
