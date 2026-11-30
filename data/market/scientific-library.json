@@ -592,7 +592,7 @@
       "ref": "Further reading",
       "context": "Evidence / context",
       "note": "Technical note",
-      "date": "Updated 28 November 2026",
+      "date": "Updated 30 November 2026",
       "nav": "Library",
       "projects": "Academic projects and practical work",
       "cases": "Experimental troubleshooting",
@@ -615,7 +615,7 @@
       "ref": "Lectura de referencia",
       "context": "Evidencia / contexto",
       "note": "Nota técnica",
-      "date": "Actualizado el 28 de noviembre de 2026",
+      "date": "Actualizado el 30 de noviembre de 2026",
       "nav": "Biblioteca",
       "projects": "Proyectos y prácticas académicas",
       "cases": "Resolución de problemas experimentales",
@@ -638,7 +638,7 @@
       "ref": "Weiterführende Literatur",
       "context": "Nachweis / Kontext",
       "note": "Technische Notiz",
-      "date": "Aktualisiert am 28. November 2026",
+      "date": "Aktualisiert am 30. November 2026",
       "nav": "Bibliothek",
       "projects": "Ausbildungsprojekte und praktische Arbeiten",
       "cases": "Experimentelle Fehleranalyse",
@@ -915,6 +915,50 @@
         "Einzelbericht · IES Virgen de la Paloma · Februar-März 2023",
         "Der Bericht enthält sechs Albuminstandards, Absorption bei 595 nm und eine Regressionsgerade mit angegebenem R² von 0,4936. Eine Milchprobe wurde einmal untersucht.",
         "Mehrere Standards wichen von der Geraden ab. Fehler bei der Vorbereitung oder Messung wurden erwogen, aber nicht bestätigt. Die berechnete Konzentration wird nicht als zuverlässiges quantitatives Ergebnis dargestellt."
+      ]
+    },
+    {
+      "id": "gravimetry-consistency",
+      "skill": "gravimetry",
+      "es": [
+        "Gravimetría: revisión de la coherencia del cálculo",
+        "Informe de práctica P07 · IES Virgen de la Paloma",
+        "El informe recoge gravimetría por evaporación y precipitación de níquel con dimetilglioxima, con registros de masas y cálculos.",
+        "Se identifican discrepancias entre diferencias de masa y valores calculados. La práctica documenta trabajo académico con el método, no una concentración validada ni una causa de error confirmada."
+      ],
+      "en": [
+        "Gravimetry: checking calculation consistency",
+        "Practical report P07 · IES Virgen de la Paloma",
+        "The report records evaporation gravimetry and nickel precipitation with dimethylglyoxime, including mass records and calculations.",
+        "Discrepancies exist between mass differences and calculated values. The exercise documents academic work with the method, not a validated concentration or a confirmed cause of error."
+      ],
+      "de": [
+        "Gravimetrie: Prüfung der Berechnungskonsistenz",
+        "Praktikumsbericht P07 · IES Virgen de la Paloma",
+        "Der Bericht dokumentiert Verdampfungsgravimetrie und Nickelfällung mit Dimethylglyoxim sowie Massenwerte und Berechnungen.",
+        "Zwischen Massendifferenzen und berechneten Werten bestehen Abweichungen. Die Übung belegt die Anwendung im Ausbildungskontext, keine validierte Konzentration oder bestätigte Fehlerursache."
+      ]
+    },
+    {
+      "id": "kinetics-comparison",
+      "skill": "chemical-kinetics",
+      "es": [
+        "Cinética química: comparación de tiempos de reacción",
+        "Informe de práctica QA 15 · IES Virgen de la Paloma",
+        "Se registraron tiempos de reacción variando concentración y temperatura; el informe contiene tablas de resultados y su representación gráfica.",
+        "El trabajo permite comparar el comportamiento observado bajo distintas condiciones. No se presenta como determinación validada de una ley cinética ni de parámetros cinéticos."
+      ],
+      "en": [
+        "Chemical kinetics: comparing reaction times",
+        "Practical report QA 15 · IES Virgen de la Paloma",
+        "Reaction times were recorded under varying concentration and temperature conditions; the report contains result tables and graphical representations.",
+        "The work allows comparison of observed behaviour across conditions. It is not presented as a validated determination of a rate law or kinetic parameters."
+      ],
+      "de": [
+        "Reaktionskinetik: Vergleich von Reaktionszeiten",
+        "Praktikumsbericht QA 15 · IES Virgen de la Paloma",
+        "Reaktionszeiten wurden bei unterschiedlichen Konzentrationen und Temperaturen erfasst; der Bericht enthält Ergebnistabellen und grafische Darstellungen.",
+        "Die Arbeit ermöglicht einen Vergleich des beobachteten Verhaltens unter verschiedenen Bedingungen. Sie wird nicht als validierte Bestimmung eines Geschwindigkeitsgesetzes oder kinetischer Parameter dargestellt."
       ]
     }
   ],

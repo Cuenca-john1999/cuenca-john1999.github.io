@@ -115,5 +115,21 @@
     "Class handouts and protocol possession are not proof of performance; no new publication, grant, clinical authorisation, animal authorisation or autonomous responsibility is inferred.",
     "All new academic skills are training evidence, not professional experience. The recommendation-supported placement additions remain placement evidence.",
     "Confidential procedures, third-party details, grades, practice-hour totals and private identifiers are excluded."
-  ]
+  ],
+  "workbenchCases": [
+    {
+      "id": "gravimetry-consistency",
+      "source": "Informe de práctica P07 · IES Virgen de la Paloma"
+    },
+    {
+      "id": "kinetics-comparison",
+      "source": "Informe de práctica QA 15 · IES Virgen de la Paloma"
+    }
+  ],
+  "validation": {
+    "termAliasesChecked": 105,
+    "existingVacancyRegressions": 13,
+    "classicCVRenderCases": 54,
+    "scope": "Direct checks using repository modules; browser and full CI status tracked separately."
+  }
 }
