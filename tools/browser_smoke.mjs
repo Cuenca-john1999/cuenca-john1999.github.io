@@ -31,6 +31,9 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await page.screenshot({path:`test-output/${engine}-${viewport.width}-${lang}-selector.png`});
                 await selector.locator('summary').click();
                 await page.locator('.home-compact').waitFor({state:'attached'});
+                const skillTotal = page.locator('[data-skill-total]');
+                await skillTotal.waitFor({state:'visible'});
+                assert.equal(await skillTotal.textContent(), String(expectedSkills), `Home catalogue total mismatch (${lang})`);
                 const navText=await page.locator('.site-header .site-nav a').allTextContents();
                 const navStyle=await page.locator('.site-header .site-nav').evaluate(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.letterSpacing,s.textTransform,s.backgroundColor,s.borderRadius,s.padding];});
                 assert.equal(await page.locator('details[data-home-disclosure][open]').count(),0);
@@ -55,6 +58,7 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 const controlHeights=await page.locator('[data-market-filters] input,[data-market-filters] select,[data-market-filters] button').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().height));
                 assert.ok(Math.max(...controlHeights)-Math.min(...controlHeights)<2,'Filter controls must have a consistent height');
                 assert.equal(await page.locator('[data-market-skill]').count(),expectedSkills);
+                assert.equal(await page.locator('[data-market-count]').textContent(), ({en:`${expectedSkills} of ${expectedSkills} skills`,es:`${expectedSkills} de ${expectedSkills} competencias`,de:`${expectedSkills} von ${expectedSkills} Fachkompetenzen`})[lang]);
                 await page.locator('[data-market-route]').selectOption('pharma');
                 assert.equal(await page.locator('[data-market-skill]:not([hidden])').count(),catalogue.routes.pharma.skills.length);
                 await page.locator('[data-market-reset]').click();

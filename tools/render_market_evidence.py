@@ -29,6 +29,9 @@ def render_partial(language):
     source = (ROOT / "data/market" / f"{name}-sections.html").read_text(encoding="utf-8")
     if source.count("<!-- COMMON-SKILLS -->") != 1:
         raise SystemExit("Missing or duplicated shared catalogue marker")
+    if source.count("<!-- COMMON-SKILL-COUNT -->") != 1:
+        raise SystemExit("Missing or duplicated shared catalogue count marker")
+    source = source.replace("<!-- COMMON-SKILL-COUNT -->", str(len(DATA["skills"])))
     topics = "".join(f'<option value="{html.escape(key)}">{html.escape(labels[language], quote=False)}</option>' for key, labels in DATA["topics"].items())
     routes = "".join(f'<option value="{html.escape(key)}">{html.escape(route["labels"][language], quote=False)}</option>' for key, route in DATA["routes"].items())
     return source.replace("<!-- COMMON-ROUTES -->", routes).replace("<!-- COMMON-TOPICS -->", topics).replace("<!-- COMMON-SKILLS -->", render_rows(language))

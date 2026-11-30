@@ -640,6 +640,14 @@ def check_shared_evidence() -> None:
         found = re.findall(r'data-skill-key="([^"]+)"', source)
         if set(found) != keys or len(found) != len(keys):
             fail(f"catalogue differs from shared evidence for {lang}")
+        explorer = (ROOT / Path(path).parent / "technical/index.html").read_text(encoding="utf-8")
+        for name, markup in ((path, source), (f"{lang}/technical/", explorer)):
+            entries = re.findall(r'data-skill-key="([^"]+)"', markup)
+            if len(entries) != len(keys) or set(entries) != keys:
+                fail(f"catalogue differs from shared evidence in {name}")
+            counts = re.findall(r'<p[^>]*\bdata-market-count\b[^>]*>\s*(\d+)\b', markup)
+            if counts != [str(len(keys))]:
+                fail(f"static catalogue counter differs from shared evidence in {name}: {counts}")
 
 def check_scientific_library() -> None:
     data = json.loads((ROOT / "data/market/scientific-library.json").read_text(encoding="utf-8"))

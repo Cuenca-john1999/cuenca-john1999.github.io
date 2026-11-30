@@ -38,6 +38,8 @@ if(main){
  }
  const fields=byId(({es:'areas-profesionales',de:'berufsfelder',en:'professional-fields'})[lang]);
  const catalogue=byId(({es:'catalogo-tecnico',de:'fachkatalog',en:'technical-catalogue'})[lang]);
+ // The generated catalogue is still attached here; count its entries before compacting the home page.
+ const skillCount=catalogue ? String(new Set(Array.from(catalogue.querySelectorAll('[data-market-skill][data-skill-key]'),entry=>entry.dataset.skillKey)).size) : '—';
  const equipment=byId(({es:'instrumentacion',de:'geraete',en:'equipment'})[lang]);
  const skills=byId('skills');
  if(skills&&fields&&catalogue&&equipment){
@@ -45,7 +47,7 @@ if(main){
   if(technical){skills.append(technical);for(const el of [fields,catalogue,equipment])el.classList.add('home-nested-section');}
   const roles=hub?.querySelector('[data-home-role-panel]');
   if(roles&&technical){const roleGroup=disclosure('home-roles',l.roles,'',[roles]);if(roleGroup)technical.querySelector('.home-disclosure-body').prepend(roleGroup);}
-  // Inside the technical group, avoid opening 81 rows and all equipment by default.
+  // Inside the technical group, avoid opening all catalogue rows and all equipment by default.
   for(const [el,id] of [[catalogue,'home-catalogue'],[equipment,'home-equipment']]){
    const heading=el.querySelector('h2');if(heading){const d=disclosure(id,heading.textContent.trim(),'',[el]);if(d)d.classList.add('home-inner-disclosure');}
   }
@@ -65,7 +67,7 @@ if(main){
  byId('home-documents')?.replaceWith(tile(words[1],words[5],'documents/','home-documents-link'));
  for(const a of main.querySelectorAll('a[href]')){const href=a.getAttribute('href');if(href.startsWith('#')){const id=href.slice(1),to=redirect(id);if(to)a.href=to+'/'+(id.startsWith('home-')?'':href);}else if(href.startsWith('?focus='))a.href='technical/'+href;}
  const hero=main.querySelector('.opening-composition');
- if(hero){const stats=node('div','portfolio-metrics');for(const [n,label] of [['81',words[9]],['2',words[10]],['2',words[11]],['3',words[12]]]){const item=node('div','portfolio-metric');item.append(node('strong','',n),node('small','',label));stats.append(item);}hero.querySelector('.opening-actions')?.before(stats);
+ if(hero){const stats=node('div','portfolio-metrics');for(const [n,label] of [[skillCount,words[9]],['2',words[10]],['2',words[11]],['3',words[12]]]){const item=node('div','portfolio-metric');const value=node('strong','',n);if(label===words[9])value.dataset.skillTotal='';item.append(value,node('small','',label));stats.append(item);}hero.querySelector('.opening-actions')?.before(stats);
  const form=node('form','portfolio-search'),lab=node('label','',words[6]),input=node('input');input.id='portfolio-search';input.type='search';input.placeholder=words[7];input.maxLength=120;lab.htmlFor=input.id;const results=node('div','portfolio-search-results');results.setAttribute('aria-live','polite');form.append(lab,input,results);hero.append(form);
  const root=new URL('../../',import.meta.url),norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ß/g,'ss');let revision=0;
  const searchCopy=({en:['Some search sources could not be loaded. Try again.','Searching…'],es:['No se pudieron cargar algunas fuentes. Inténtalo de nuevo.','Buscando…'],de:['Einige Suchquellen konnten nicht geladen werden. Bitte erneut versuchen.','Suche läuft…']})[lang];
