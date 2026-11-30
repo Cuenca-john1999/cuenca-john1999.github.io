@@ -80,7 +80,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 20362 >>
+<< /Length 21608 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 225.32 789.00 Tm (ADDITIONAL EXPERIENCE) Tj ET
@@ -139,13 +139,21 @@ BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 243.68 343.20 Tm (TECHNICAL SKILLS) Tj ET
 0.67 0.67 0.67 rg 362.3216 346.1999999999996 188.6784 0.55 re f
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 322.20 Tm (Laboratory placement) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 309.10 Tm (HaCaT cell culture \267 CD4/CD14 isolation \267 PCR \267 ELISA \267 CHNOS \267 Volatile matter \267 TGA \267 GLP and SOPs \267 Internal statistical) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 296.00 Tm (quality control) Tj ET
-BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 278.90 Tm (Academic practical training) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 265.80 Tm (UV-Vis spectrophotometry \267 Microbial enumeration and CFU) Tj ET
-BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 248.70 Tm (Vocational qualification) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 235.60 Tm (Haematology) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 218.50 Tm (Native Spanish | English B2 | German A2, preparing for certification. Microsoft Office, Google Workspace and scientific) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 205.40 Tm (databases.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 296.00 Tm (quality control \267 RNA extraction \267 Electrophoresis \267 Transgenic mouse genotyping \267 Western blot \267 Human sample processing \267) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 282.90 Tm (Animal samples and tissues \267 Immunohistochemistry \267 Immunofluorescence \267 Centrifugation of biological samples \267 Research) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 269.80 Tm (laboratory materials and inventory \267 Moisture and ash \267 Fixed carbon \267 Ash melting \267 BMP and biogas \267 Instrumentation and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 256.70 Tm (maintenance \267 Technical documentation \267 Traceability and Thermal Excel) Tj ET
+BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 239.60 Tm (Academic practical training) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 226.50 Tm (UV-Vis spectrophotometry \267 Microbial enumeration and CFU \267 Infrared spectroscopy \267 HCl/NaOH titrations \267 Gravimetric) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 213.40 Tm (analysis \267 Membrane filtration \267 Light microscopy \267 Microbial staining) Tj ET
+BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 196.30 Tm (Vocational qualification) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 183.20 Tm (Haematology \267 Biochemical analysis \267 Clinical microbiology \267 Immunodiagnostics \267 Biological sample management \267 Molecular) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 170.10 Tm (biology and cytogenetics) Tj ET
+BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 203.23 150.00 Tm (LANGUAGES AND DIGITAL TOOLS) Tj ET
+0.67 0.67 0.67 rg 44 152.99999999999952 148.2296 0.55 re f
+0.67 0.67 0.67 rg 402.7704 152.99999999999952 148.2296 0.55 re f
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 129.00 Tm (Native Spanish | English B2 | German A2, preparing for certification. Microsoft Office, Google Workspace and scientific) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 115.90 Tm (databases.) Tj ET
 0.72 0.72 0.72 rg 93 43 458 0.5 re f
 BT /F1 8 Tf 0.32 0.32 0.32 rg 1 0 0 1 535.43 29.00 Tm (2 / 2) Tj ET
 BT /F1 7.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 220.11 29.00 Tm (Jhon M. Cuenca \267 cuenca-john1999.github.io) Tj ET
@@ -600,5 +608,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-26611
+27857
 %%EOF

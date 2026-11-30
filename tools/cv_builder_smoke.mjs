@@ -17,6 +17,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   await page.locator('#cv-format-select').selectOption('abbreviated');assert.equal(await page.locator('#cv-output').isVisible(),true);assert.equal(await page.locator('#cv-cva-controls').isVisible(),true);assert.equal(await page.locator('#cv-offer').inputValue(),'');assert.equal(await page.locator('#cv-manual').getAttribute('open'),null);
   await page.locator('#cv-format-select').selectOption('classic');assert.equal(await page.locator('#cv-cva-controls').isVisible(),false);
   assert((await page.locator('#cv-summary .cv-summary-role + p').textContent()).length>210);
+  assert.match(await page.locator('#cv-preset-inventory>summary').textContent(),/^[3-9][0-9]/);assert.equal(await page.locator('#cv-quality-pdf-status').getAttribute('data-valid'),'true');
   const bounds=await page.locator('#cv-builder').boundingBox();assert(bounds&&bounds.x>=-1&&bounds.x+bounds.width<=width+1);
   await page.locator('#cv-manual>summary').click();await page.locator('#cv-role').selectOption('pharma');assert.equal(await page.locator('[data-skill-id="membrane-filtration"]').isChecked(),true);
   await page.locator('#cv-all').check();assert.equal(await page.locator('#cv-skill-list [data-skill-id]').count(),expectedSkills);

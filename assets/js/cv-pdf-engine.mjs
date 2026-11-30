@@ -149,10 +149,11 @@ export function buildDossiers(read, custom=null){
    const certOrder=role==="research"?[1,2,0,3]:role==="clinical"?[0,2,1,3]:[2,3,0,1];
    for(const i of certOrder){second.text(layout.certNames[i],L,y,9.2,true,black);right(second,["2025","2023 / 2024","2023","2018 - 2020"][i],y);y-=12;y=p(second,layout.certBodies[i],y,L+8,8.9)-5}
    y-=5;y=heading(second,layout.skills,y);
-   const selected=ids.map(id=>{const s=data.skills.find(s=>s.id===id);if(!s)throw Error("Unknown skill "+id);return s;});
+   const selected=(custom?.inventoryIds||ids).map(id=>{const s=data.skills.find(s=>s.id===id);if(!s)throw Error("Unknown skill "+id);return s;});
    const grouped=new Map();
    for(const s of selected){const item=s.locales[lang],key=item.level;if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item.name);}
    for(const [label,items] of grouped){y=p(second,label,y,L+4,9.2,true);y=p(second,items.join(" · "),y,L+4,9)-4}
+   if(custom?.inventoryIds){y-=3;y=heading(second,({es:"IDIOMAS Y HERRAMIENTAS DIGITALES",en:"LANGUAGES AND DIGITAL TOOLS",de:"SPRACHEN UND DIGITALE KENNTNISSE"})[lang],y);}
    y=p(second,cvLocale.languages,y,L+4,9)-4;
    if(y<49)throw Error("CV page 2 overflow "+lang+" "+role+" "+y);
    footer(second,2);

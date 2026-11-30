@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {analyse,compose,composePreset,presetCVIds,generate,composeExtended,generateExtended,recommendCVSkills,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
+import {analyse,compose,composePreset,presetCVIds,presetInventoryIds,generate,composeExtended,generateExtended,recommendCVSkills,MAX_SKILLS} from '../assets/js/cv-builder-core.mjs';
 import {reviewCV,checkCVPDF,extractCVText,compareCVSelection,draftApplicationLetter,academicProjects,projectSummary} from '../assets/js/cv-quality.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/market/'+p,import.meta.url),'utf8'));
 const data=read('common-evidence.json'),cv=read('cv.json');
@@ -149,6 +149,7 @@ console.log('Curriculum-versus-practical PCR and chromatography checks passed.')
   assert.equal(m.ids.length,12);assert.deepEqual(m.ids,presetCVIds(data,route));
   assert(m.variant.profile.length>210);assert(m.variant.placements.every(p=>p.length>=2));
   assert(!m.variant.placements.flat().some(p=>p.includes(' | La Princesa:')||p.includes(' | Celignis:')));
-  const pdf=generate(data,cv,m);assert(checkCVPDF(data,m.ids,lang,pdf,'classic').valid,lang+' '+route);
+  assert.deepEqual(m.inventoryIds,presetInventoryIds(data,route));assert(m.inventoryIds.length>=30);assert(m.ids.every(id=>m.inventoryIds.includes(id)));assert(!m.inventoryIds.some(id=>data.skills.find(s=>s.id===id).review?.verification==='previous-entry-pending-source-reopen'));
+  const pdf=generate(data,cv,m);assert(checkCVPDF(data,m.inventoryIds,lang,pdf,'classic').valid,lang+' '+route);
  }
  console.log('27 editorial CV presets: profile, evidence highlights, placement narratives and PDF extraction checked.');

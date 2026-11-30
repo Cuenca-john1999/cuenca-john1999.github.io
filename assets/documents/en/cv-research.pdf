@@ -74,7 +74,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 20193 >>
+<< /Length 21730 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 225.32 789.00 Tm (ADDITIONAL EXPERIENCE) Tj ET
@@ -134,9 +134,21 @@ BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 243.68 343.20 Tm (TECHNICAL SKILLS) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 322.20 Tm (Laboratory placement) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 309.10 Tm (HaCaT cell culture \267 CD4/CD14 isolation \267 Human sample processing \267 RNA extraction \267 PCR \267 Electrophoresis \267 Transgenic) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 296.00 Tm (mouse genotyping \267 Western blot \267 ELISA \267 Immunohistochemistry \267 Immunofluorescence \267 Research laboratory materials and) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 282.90 Tm (inventory) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 265.80 Tm (Native Spanish | English B2 | German A2, preparing for certification. Microsoft Office, Google Workspace and scientific) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 252.70 Tm (databases.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 282.90 Tm (inventory \267 Cytokine-stimulated cell culture \267 Animal samples and tissues \267 Centrifugation of biological samples \267 GLP and) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 269.80 Tm (SOPs \267 Internal statistical quality control \267 Technical documentation \267 Instrumentation and maintenance) Tj ET
+BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 252.70 Tm (Course with supervised practice) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 239.60 Tm (Functions A+B+C \267 Animal handling, anaesthesia and procedures) Tj ET
+BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 222.50 Tm (Academic practical training) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 209.40 Tm (Light microscopy \267 Bradford protein assay \267 Solutions and serial dilutions \267 UV-Vis spectrophotometry) Tj ET
+BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 192.30 Tm (Vocational qualification) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 179.20 Tm (Molecular biology and cytogenetics \267 Immunodiagnostics \267 Histocompatibility and HLA typing \(training\) \267 Nucleic acid) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 166.10 Tm (hybridisation \(training\) \267 Molecular cloning \(training\) \267 Nucleic acid sequencing \(training\) \267 PCR variants and qPCR \(training\) \267) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 153.00 Tm (Microscopy modalities \(training\) \267 Biological sample management) Tj ET
+BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 203.23 132.90 Tm (LANGUAGES AND DIGITAL TOOLS) Tj ET
+0.67 0.67 0.67 rg 44 135.89999999999952 148.2296 0.55 re f
+0.67 0.67 0.67 rg 402.7704 135.89999999999952 148.2296 0.55 re f
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 111.90 Tm (Native Spanish | English B2 | German A2, preparing for certification. Microsoft Office, Google Workspace and scientific) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 98.80 Tm (databases.) Tj ET
 0.72 0.72 0.72 rg 93 43 458 0.5 re f
 BT /F1 8 Tf 0.32 0.32 0.32 rg 1 0 0 1 535.43 29.00 Tm (2 / 2) Tj ET
 BT /F1 7.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 220.11 29.00 Tm (Jhon M. Cuenca \267 cuenca-john1999.github.io) Tj ET
@@ -591,5 +603,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-25789
+27326
 %%EOF
