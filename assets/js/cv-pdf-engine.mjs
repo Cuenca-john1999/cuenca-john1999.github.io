@@ -76,7 +76,7 @@ export function buildDossiers(read, custom=null){
 
  // An extended CV is a single PDF: the established two-page profile plus
  // a paginated, explicitly evidence-labelled inventory of EVERY selected skill.
- function extendedAppendix(ids){
+ function extendedAppendix(ids,bodyPages=2){
    if(!ids?.length)return [];
    if(new Set(ids).size!==ids.length)throw Error("Duplicate extended CV skill");
    const title=({es:"Anexo de competencias",en:"Skills appendix",de:"Kompetenzanhang"})[lang];
@@ -86,11 +86,100 @@ export function buildDossiers(read, custom=null){
    function start(page,total){const c=canvas();let y=header(c,lang,title,t.market+"  /  CV",page,total);y=c.para(subtitle,L,y,10,M,13,false,C.muted)-10;return {c,y};}
    const batches=[];let offset=0;
    while(offset<rows.length){let {y}=start(1,1),from=offset;while(offset<rows.length&&y-rows[offset].h>=60){y-=rows[offset].h;offset++;}if(offset===from)throw Error("Extended CV row too tall");batches.push(rows.slice(from,offset));}
-   return batches.map((batch,i)=>{let {c,y}=start(i+3,batches.length+2);for(const [j,row] of batch.entries()){if(j%2===0)c.rect(L,y-row.h+3,M,row.h,C.pale);let yy=y-8;for(const line of row.n){c.text(line,L+7,yy,10.4,true);yy-=13;}for(const line of row.m){c.text(line,L+7,yy,9.1,false,C.muted);yy-=12;}y-=row.h;}return c.raw();});
+   return batches.map((batch,i)=>{let {c,y}=start(i+bodyPages+1,batches.length+bodyPages);for(const [j,row] of batch.entries()){if(j%2===0)c.rect(L,y-row.h+3,M,row.h,C.pale);let yy=y-8;for(const line of row.n){c.text(line,L+7,yy,10.4,true);yy-=13;}for(const line of row.m){c.text(line,L+7,yy,9.1,false,C.muted);yy-=12;}y-=row.h;}return c.raw();});
  }
  const cvLevel=s=>s.locales.es.level==="Curso con prácticas supervisadas"?({es:"Formación práctica complementaria",en:"Additional practical training",de:"Ergänzende praktische Ausbildung"})[lang]:s.locales[lang].level;
- const appendix=custom?.extendedIds?extendedAppendix(custom.extendedIds):[];
+ const appendix=custom?.extendedIds&&!custom.flow?extendedAppendix(custom.extendedIds):[];
  const cvLocale=cv[lang],layout=cvLocale.layout;
+ // Flow layout for interactive CVs. Every selected item is in the CV body;
+ // the optional appendix is an additional index, never a substitute for the body.
+ function applicationPages(){
+  const v=custom.variant,black="0 0 0",grey="0.32 0.32 0.32",z=9.6,lead=13.1;
+  const labels=({es:{academic:"FORMACIÓN Y PRÁCTICAS ACADÉMICAS",languages:"IDIOMAS Y HERRAMIENTAS DIGITALES",continued:"Continuación"},en:{academic:"ACADEMIC TRAINING AND PRACTICAL WORK",languages:"LANGUAGES AND DIGITAL TOOLS",continued:"Continued"},de:{academic:"AUSBILDUNG UND PRAKTISCHE ÜBUNGEN",languages:"SPRACHEN UND DIGITALE KENNTNISSE",continued:"Fortsetzung"}})[lang];
+  const center=(c,s,y,size,b=false,color=black)=>c.text(s,(595-width(s,size,b))/2,y,size,b,color);
+  const right=(c,s,y,size=8.8)=>c.text(s,R-width(s,size),y,size,false,grey);
+  function layoutBody(forceTwo=false){
+   const pages=[];let c,y,section='',entryTitle='';
+   function newPage(continuation=false){
+    c=canvas();pages.push(c);
+    if(pages.length===1){
+     center(c,"Jhon M. Cuenca",792,18.2,true);y=773;
+     for(const line of wrap(v.subtitle,10.4,M,true)){center(c,line,y,10.4,true);y-=13;}
+     for(const line of wrap(cvLocale.mobility+(custom.contact?" | "+custom.contact:""),8.4,M)){center(c,line,y-1,8.4);y-=11;}
+     center(c,"cuenca-john1999.github.io"+(lang==="en"?"/":"/"+lang+"/"),y-2,8.4);y-=19;
+     c.rule(L+4,y,M-8);y-=22;
+    }else{
+     center(c,"Jhon M. Cuenca",813,9.2,true,grey);y=789;
+     if(continuation&&section){drawHeading(section+" - "+labels.continued);if(entryTitle)drawEntryTitle(entryTitle);}
+    }
+   }
+   function ensure(h,continuation=true){if(y-h<62)newPage(continuation);if(y-h<62)throw Error("CV block too tall");}
+   function drawHeading(s){const size=10.7;for(const line of wrap(s,size,M,true)){center(c,line,y,size,true);y-=13;}y-=8;}
+   function drawEntryTitle(s){for(const line of wrap(s,9.3,M,true)){c.text(line,L,y,9.3,true,black);y-=12;}y-=2;}
+   function heading(s,next=32){const h=wrap(s,10.7,M,true).length*13+8;ensure(h+next,false);section=s;entryTitle='';drawHeading(s);}
+   function subheading(s,next=28){const h=wrap(s,9.3,M,true).length*12+2;ensure(h+next,true);entryTitle=s;drawEntryTitle(s);}
+   function block(s,{bullet=false,bold=false,size=z,indent=0,gap=4}={}){
+    const x=L+(bullet?18:indent),lines=wrap(s,size,R-x,bold),height=lines.length*lead+gap;
+    ensure(height);if(bullet)c.rect(L+10,y+2,2.4,2.4,black);
+    for(const line of lines){c.text(line,x,y,size,bold,black);y-=lead;}y-=gap;
+   }
+   const bulletText=item=>item.name+(item.detail?": "+item.detail:".");
+   const bulletHeight=s=>wrap(s,z,M-18).length*lead+4;
+   function entry(company,job,place,date,bullets){
+    const first=company.toUpperCase()+" | "+place,second=job+" | "+date;
+    subheading(first,wrap(second,z,M,true).length*lead+4+(bullets[0]?bulletHeight(bullets[0]):0));
+    block(second,{bold:true});for(const b of bullets)block(b,{bullet:true});y-=5;entryTitle='';
+   }
+   function academic(){
+    if(!custom.academicGroups.length)return;
+    const g0=custom.academicGroups[0],label=g0.source+" | "+g0.level;
+    heading(labels.academic,wrap(label,9.3,M,true).length*12+2+bulletHeight(bulletText(g0.rows[0])));
+    for(const group of custom.academicGroups){
+     subheading(group.source+" | "+group.level,bulletHeight(bulletText(group.rows[0])));
+     for(const item of group.rows)block(bulletText(item),{bullet:true});
+     y-=4;entryTitle='';
+    }
+   }
+   newPage();heading(layout.profile,wrap(v.profile,z,M-4).length*lead+4);block(v.profile,{indent:4});y-=6;
+   if(v.priority==="academic")academic();
+   heading(layout.experience,65);
+   for(const i of v.order)entry(cvLocale.exp[i][0],layout.job[i],layout.location[i],i===0?"03/2025 - 06/2025":"03/2023 - 05/2023",v.placements[i]);
+   if(v.priority!=="academic")academic();
+   if(forceTwo&&pages.length===1)newPage(false);
+   heading(layout.additional,65);
+   for(const [company,job,place,date,body] of layout.additionalRows)entry(company,job,place,date,[body]);
+   heading(layout.education,55);
+   const quals=["Técnico Superior en Laboratorio Clínico y Biomédico","Técnico en Operaciones de Laboratorio"],schools=["CEAC FP OFICIAL","IES VIRGEN DE LA PALOMA"];
+   const qorder=custom.role==="analytical"||custom.role==="pharma"?[1,0]:[0,1];
+   for(const i of qorder){
+    subheading(schools[i],wrap(quals[i],z,M,true).length*lead+wrap(layout.formal,z,M-8).length*lead+25);
+    block(quals[i]+" | "+(i===0?"2023 - 2025":"2021 - 2023"),{bold:true});
+    block(layout.formal,{indent:8});
+    if(i===0&&(custom.role==="general"||custom.role==="research"))block(cvLocale.project,{bullet:true});
+    y-=6;entryTitle='';
+   }
+   heading(layout.cert,50);
+   const certOrder=custom.role==="research"?[1,2,0,3]:custom.role==="clinical"?[0,2,1,3]:[2,3,0,1];
+   for(const i of certOrder){
+    subheading(layout.certNames[i]+" | "+["2025","2023 / 2024","2023","2018 - 2020"][i],wrap(layout.certBodies[i],z,M-8).length*lead+4);
+    block(layout.certBodies[i],{indent:8});entryTitle='';
+   }
+   heading(labels.languages,35);block(cvLocale.languages,{indent:4});
+   return pages;
+  }
+  let pages=layoutBody();if(pages.length===1)pages=layoutBody(true);
+  const annex=custom.extendedIds?extendedAppendix(custom.extendedIds,pages.length):[],total=pages.length+annex.length;
+  const qr=["0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000111111101000011101010011111110000","0000100000101110110011000010000010000","0000101110100100100010110010111010000","0000101110101010001101111010111010000","0000101110100101001010011010111010000","0000100000100111010111111010000010000","0000111111101010101010101011111110000","0000000000001110100111001000000000000","0000101101110111110111101010010110000","0000000100010110111100110111100010000","0000011110101010110010100001101100000","0000011000010110000100110101100010000","0000111010110110101001001000011000000","0000011111010110101100011010001110000","0000111010111111110000010011001110000","0000111001010110101010011001100100000","0000011010100000001100111001110100000","0000011111000001001100101001011100000","0000100101111001011110000011101000000","0000000010001011011001001100001000000","0000010011101110111111101111111000000","0000000000001001100011101000111110000","0000111111101010001001011010110100000","0000100000101110111100001000110000000","0000101110100010100001001111101100000","0000101110101111000101110100110010000","0000101110101001100010101001001010000","0000100000100011000000001111010100000","0000111111101001000000111011000100000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000","0000000000000000000000000000000000000"];
+  for(const [i,page] of pages.entries()){
+   const n=i+1;page.rect(n===2?L+49:L,43,n===2?M-49:M,.5,"0.72 0.72 0.72");right(page,n+" / "+total,29,8);center(page,"Jhon M. Cuenca · cuenca-john1999.github.io",29,7.8,false,grey);
+   if(n===2){const step=1.2;page.rect(L,2,44.4,44.4,"1 1 1");for(let r=0;r<qr.length;r++)for(let j=0;j<qr[r].length;j++)if(qr[r][j]==="1")page.rect(L+j*step,2+(qr.length-1-r)*step,step,step,black);}
+  }
+  return [...pages.map(c=>c.raw()),...annex];
+ }
+ if(custom?.flow){
+  const path=custom.role==="general"?"assets/documents/Jhon_M_Cuenca_CV_"+lang.toUpperCase()+".pdf":"assets/documents/"+lang+"/cv-"+custom.role+".pdf";
+  out[path]=pdf(applicationPages());continue;
+ }
  for(const [role,ids] of (custom?[[custom.role,custom.ids]]:Object.entries(cv.selections))){
    let lastError;
    for(const mode of custom?[0,1,2]:[1]){try{

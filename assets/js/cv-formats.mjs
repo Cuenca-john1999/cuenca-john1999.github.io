@@ -1,10 +1,10 @@
 // Presentation formats are independent of vacancy matching and the selected evidence.
 // The AEI option prepares a Spanish CVA; PDF output is explicitly a review draft.
-import {generate,generateExtended} from './cv-builder-core.mjs?v=22c79ec6d0f3';
+import {generate,generateExtended} from './cv-builder-core.mjs?v=99b14f376106';
 export const DEFAULT_CV_FORMAT='classic';
 const formats=Object.freeze({
  classic:Object.freeze({id:'classic',enabled:true,labels:Object.freeze({es:'CV habitual',en:'Standard CV',de:'Standard-Lebenslauf'}),suffix:'',render:generate}),
- extended:Object.freeze({id:'extended',enabled:true,labels:Object.freeze({es:'CV completo (con anexo de competencias)',en:'Complete CV (with skills appendix)',de:'Vollständiger Lebenslauf (mit Kompetenzanhang)'}),suffix:'-complete',render:generateExtended,description:{es:'A4 · extensión automática · PDF único',en:'A4 · automatic pagination · single PDF',de:'A4 · automatische Seitenzahl · eine PDF-Datei'},qrNote:{es:'El perfil inicial destaca hasta ocho competencias; el anexo incluye toda la selección con su nivel y procedencia.',en:'The introductory CV highlights up to eight skills; the appendix contains the complete selection with its level and source.',de:'Das Kurzprofil hebt bis zu acht Kompetenzen hervor; der Anhang enthält die gesamte Auswahl mit Nachweisniveau und Quelle.'}})
+ extended:Object.freeze({id:'extended',enabled:true,labels:Object.freeze({es:'CV completo (con anexo de competencias)',en:'Complete CV (with skills appendix)',de:'Vollständiger Lebenslauf (mit Kompetenzanhang)'}),suffix:'-complete',render:generateExtended,description:{es:'A4 · extensión automática · PDF único',en:'A4 · automatic pagination · single PDF',de:'A4 · automatische Seitenzahl · eine PDF-Datei'},qrNote:{es:'El CV desarrolla toda la selección; el anexo añade un índice de competencias con nivel y procedencia.',en:'The CV develops the complete selection; the appendix adds a skills index with level and source.',de:'Der Lebenslauf enthält die gesamte Auswahl; der Anhang ergänzt ein Kompetenzverzeichnis mit Nachweisniveau und Quelle.'}})
 
 });
 export const formatSelectorLabel=Object.freeze({es:'Formato de CV',en:'CV format',de:'Lebenslaufformat'});

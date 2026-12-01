@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {chromium,webkit} from 'playwright';
 const base=process.env.PORTFOLIO_URL||'http://127.0.0.1:8765/';
-const expectedSkills=JSON.parse(await readFile(new URL('../data/market/common-evidence.json',import.meta.url),'utf8')).skills.length;
+import {presetInventoryIds} from '../assets/js/cv-builder-core.mjs';
+const data=JSON.parse(await readFile(new URL('../data/market/common-evidence.json',import.meta.url),'utf8')),expectedSkills=data.skills.length,expectedPreset=presetInventoryIds(data,'general').length;
 for(const [engine,launcher] of Object.entries({chromium,webkit})){
  const browser=await launcher.launch({headless:true});
  try{for(const width of [1440,390]){
@@ -15,7 +16,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   const url=await publicCards.first().locator('[data-cv-preview]').evaluate(a=>a.href);const response=await page.request.get(url);assert(response.ok());assert.equal((await response.body()).subarray(0,8).toString(),'%PDF-1.4');
   await page.goto(base+path,{waitUntil:'domcontentloaded'});await page.locator('#cv-download-pdf').waitFor({state:'attached'});await page.locator('#home-cv').waitFor({state:'attached'});assert.equal(await page.locator('#home-cv').getAttribute('open'),null);
   assert.equal(await page.locator('#cv-builder').count(),1);assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-builder').getAttribute('lang'),lang);
-  assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
+  assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedPreset);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   assert.equal(await page.locator('#cv-advanced').count(),1);assert.equal(await page.locator('#cv-extra').count(),0);
   await page.locator('.opening-actions a[href="#cv-builder"]').click();await page.locator('#cv-builder').scrollIntoViewIfNeeded();
   assert.equal(await page.locator('#cv-format-select').isVisible(),true);assert.deepEqual(await page.locator('#cv-format-select option').evaluateAll(nodes=>nodes.map(n=>n.value)),['classic','extended']);assert.equal(await page.locator('#cv-output').isVisible(),false);
@@ -50,7 +51,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   await page.locator('#cv-preset').click();assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   await page.locator('#cv-builder').screenshot({path:'test-output/'+engine+'-'+width+'-'+lang+'-inline-cv-builder.png'});assert.deepEqual(errors,[]);
  }
- await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);
+ await page.goto(base+'cv-builder/?lang=es');await page.locator('#cv-download-pdf').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').getAttribute('lang'),'es');assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-personal-mode,#cv-contact-input').count(),0);assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedPreset);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);assert.deepEqual(errors,[]);
  await page.goto(base+'cv-builder/?lang=es&format=cva');await page.locator('#cv-format-select').waitFor({state:'visible'});assert.equal(await page.locator('#cv-format-select').inputValue(),'classic');assert.equal(await page.locator('#cv-cva-controls,#cv-letter-tools,#cv-extra').count(),0);assert.deepEqual(errors,[]);await page.close();
  }}finally{await browser.close();}
 }

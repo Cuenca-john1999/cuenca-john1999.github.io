@@ -1,4 +1,4 @@
-import {buildDossiers} from './cv-pdf-engine.mjs?v=49fc7bd339bd';
+import {buildDossiers} from './cv-pdf-engine.mjs?v=73653276ca7f';
 import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=747fa931d187';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.
@@ -168,7 +168,7 @@ en:{intro:"Laboratory technician with two official Spanish vocational qualificat
 de:{intro:"Laborfachkraft mit zwei offiziellen spanischen Berufsabschlüssen.",focus:"Ausgewählte Kompetenzen nach Ausbildungskontext",fallback:["FCT-Praktikum in Immunologie und Molekularbiologie.","Erasmus+-Praktikum in der Biomasseanalytik."],academic:"Ausbildung und praktische Übungen auf dem angegebenen Niveau",labels:{food:"Laborfachkraft | Lebensmittelmikrobiologie",environment:"Laborfachkraft | Umwelt und Biomasse",quality:"Laborfachkraft | Qualität und Messtechnik"}}
 };
 // Use localized, catalogue-backed names only; describe practice and theory separately.
-function tailoredProfile(lang,skills,intro){
+function tailoredProfile(lang,skills,intro,maxLength=235,maxGroups=2){
  const copy=({
  es:{placement:'Prácticas en',academic:'Práctica académica en',supervised:'Formación práctica complementaria en',theory:'Formación reglada en',complement:'Formación complementaria en'},
  en:{placement:'Laboratory placements in',academic:'Academic practical training in',supervised:'Additional practical training in',theory:'Vocational training in',complement:'Additional training in'},
@@ -180,9 +180,9 @@ function tailoredProfile(lang,skills,intro){
  const joinNames=names=>names.length<2?names.join(''):names.slice(0,-1).join(', ')+({es:' y ',en:' and ',de:' und '})[lang]+names.at(-1);
  let profile=intro;
  // Prioritize the first ranked evidence group, then a different level if space permits.
- for(const [kind,names] of [...groups].slice(0,2)){
+ for(const [kind,names] of [...groups].slice(0,maxGroups)){
   const unique=[...new Set(names)];let chosen=[];
-  for(const name of unique.slice(0,3)){const next=[...chosen,name],candidate=profile+' '+copy[kind]+' '+joinNames(next)+'.';if(candidate.length>235)break;chosen=next;}
+  for(const name of unique.slice(0,3)){const next=[...chosen,name],candidate=profile+' '+copy[kind]+' '+joinNames(next)+'.';if(candidate.length>maxLength)break;chosen=next;}
   if(chosen.length)profile+=' '+copy[kind]+' '+joinNames(chosen)+'.';
  }
  return profile;
@@ -516,6 +516,43 @@ export function composePreset(data,cv,lang,route,contact=''){
  const variant={...m.variant,profile:editorial.profiles[route][i],placements:[text(a),text(b)],academic:text(academic),priority,order:priority==='celignis'?[1,0]:[0,1]};
  return {...m,variant,compactVariant:variant,preset:true,inventoryIds:presetInventoryIds(data,route)};
 }
+// Production application composer: the recommendation is a ranking, not a cut-off.
+// Public editorial presets keep their separately authored, reproducible layout.
+export function recommendApplicationSkills(data,result){
+ return recommendCVSkills(data,result,data.skills.length);
+}
+export function composeApplication(data,cv,lang,route,ids,contact='',format='classic'){
+ ids=selectIds(data,ids);
+ const model=compose(data,cv,lang,route,ids,contact);
+ const selected=ids.map(id=>data.skills.find(s=>s.id===id));
+ const safeDetail=s=>{
+  const original=s.locales[lang].detail;
+  if(pendingEvidence(s)||!original)return '';
+  // Retain positive, supported content preceding a scope disclaimer. Never
+  // turn a participation/supervised clause into an independent task claim.
+  const excluded=/no acredit|no implica|no equivale|no constituye|no autoriza|sin atribuir|sin acreditar|supervisad|no verificado|pendiente|not accredited|not authori[sz]|does not|not imply|not equivalent|not confirmed|not verified|without claiming|supervised|pending|keine |nicht |ohne |beaufsichtigt|betreut|ausstehend/i;
+  const d=original.split(/;\s*/).filter(clause=>!excluded.test(clause)).join('; ').trim();
+  if(!d||/^(?:practica formativa|práctica formativa|academic practice|praktische uebung|praktische übung)\.?$/i.test(d))return '';
+  return d.replace(/^Formación reglada en /i,'').replace(/^Vocational training in /i,'').replace(/^Berufsausbildung in /i,'').replace(/^(.)/,c=>c.toUpperCase()).replace(/([^.!?])$/,'$1.');
+ };
+ const row=s=>({id:s.id,name:s.locales[lang].name,detail:safeDetail(s),source:s.source,level:cvLevel(s,lang)});
+ const placed=['La Princesa','Celignis'].map(source=>selected.filter(s=>s.source===source).map(row));
+ const academic=new Map();
+ for(const s of selected.filter(s=>!['La Princesa','Celignis'].includes(s.source))){
+  const item=row(s),key=item.source+' | '+item.level;
+  if(!academic.has(key))academic.set(key,{source:item.source,level:item.level,rows:[]});
+  academic.get(key).rows.push(item);
+ }
+ const bullet=item=>item.name+(item.detail?': '+item.detail:'.');
+ const placements=placed.map((rows,i)=>rows.length?rows.map(bullet):[messages[lang].fallback[i]]);
+ if(route==='school')placements[0].push(facts.inventory[lang]);
+ const qualification=({es:'Técnico de laboratorio con titulaciones oficiales españolas en Laboratorio Clínico y Biomédico y Operaciones de Laboratorio.',en:'Laboratory technician with official Spanish vocational qualifications in Clinical and Biomedical Laboratory work and Laboratory Operations.',de:'Laborfachkraft mit offiziellen spanischen Berufsabschlüssen in klinischer und biomedizinischer Laboranalytik sowie Laborbetrieb.'})[lang];
+ const profile=route==='school'?model.variant.profile:tailoredProfile(lang,selected,qualification,430,4);
+ const academicGroups=[...academic.values()];
+ const variant={...model.variant,profile,placements,academic:academicGroups.flatMap(g=>g.rows.map(bullet))};
+ return {...model,variant,compactVariant:variant,flow:true,academicGroups,placementRows:placed,inventoryIds:undefined,...(format==='extended'?{extendedIds:ids}:{} )};
+}
+
 export function composeExtended(data,cv,lang,route,ids,contact=''){
  const unique=[...new Set(ids)],allowed=new Set(data.skills.map(s=>s.id));
  if(!unique.length||unique.some(id=>!allowed.has(id)))throw Error('Invalid extended selection');
@@ -530,6 +567,11 @@ export function generateExtended(data,cv,custom){
  return values[0];
 }
 export function generate(data,cv,custom){
+ if(custom.flow){
+  const files=buildDossiers(p=>p.endsWith('common-evidence.json')?JSON.stringify(data):p.endsWith('cv.json')?JSON.stringify(cv):'',custom);
+  const values=Object.values(files);if(values.length!==1||!values[0].startsWith('%PDF-1.4'))throw Error('Invalid application PDF');
+  return values[0];
+ }
  // A long manual selection automatically uses the existing paginated appendix.
  if(custom.ids.length>MAX_SKILLS)return generateExtended(data,cv,composeExtended(data,cv,custom.lang,custom.route,custom.ids,custom.contact));
  const files=buildDossiers(p=>p.endsWith('common-evidence.json')?JSON.stringify(data):p.endsWith('cv.json')?JSON.stringify(cv):'',custom);

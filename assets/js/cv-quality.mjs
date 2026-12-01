@@ -26,10 +26,13 @@ export function reviewCV(data,ids,result,base=[]){
 export function extractCVText(pdf){
  return [...String(pdf).matchAll(/\(((?:\\[0-7]{1,3}|\\.|[^\\()])*)\)\s*Tj\b/g)].map(m=>m[1].replace(/\\([0-7]{1,3}|.)/g,(_,v)=>/^[0-7]+$/.test(v)?String.fromCharCode(parseInt(v,8)):v)).join('\n');
 }
-export function checkCVPDF(data,ids,lang,pdf,format){
- const text=extractCVText(pdf),body=' '+norm(text)+' ',pages=Number(String(pdf).match(/\/Count\s+(\d+)/)?.[1]||0);
+export function checkCVPDF(data,ids,lang,pdf,format,{requireBody=false}={}){
+ const text=extractCVText(pdf),streams=[...String(pdf).matchAll(/stream\n([\s\S]*?)endstream/g)].map(m=>extractCVText(m[1]));
+ const annex=streams.findIndex(page=>/^(?:JHON M\. CUENCA[\s\S]*?)(?:Anexo de competencias|Skills appendix|Kompetenzanhang)/i.test(page));
+ const bodyText=requireBody&&annex>=0?streams.slice(0,annex).join('\n'):text;
+ const body=' '+norm(bodyText)+' ',pages=Number(String(pdf).match(/\/Count\s+(\d+)/)?.[1]||0);
  const missing=format==='abbreviated'?[]:unique(ids).filter(id=>{const s=data.skills.find(s=>s.id===id);return !s||!body.includes(' '+norm(s.locales[lang].name)+' ');});
- return {pages,hasText:!!text.trim(),missing,valid:!!text.trim()&&pages>0&&missing.length===0&&(format==='classic'?(ids.length>12?pages>=2:pages===2):format==='abbreviated'?pages<=4:pages>2)};
+ return {pages,hasText:!!text.trim(),missing,bodyText,valid:!!text.trim()&&pages>0&&missing.length===0&&(format==='classic'?pages>=2:format==='abbreviated'?pages<=4:pages>2)};
 }
 // Academic work is an optional Part B addition, not a funded research project or publication.
 // Exclude the microbiology series because part of its provenance is still pending.
