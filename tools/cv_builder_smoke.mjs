@@ -8,10 +8,12 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
  try{for(const width of [1440,390]){
  const page=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  for(const [lang,path] of [['es','es/'],['en',''],['de','de/']]){
-  await page.goto(base+path,{waitUntil:'domcontentloaded'});await page.locator('#cv-download-pdf').waitFor({state:'attached'});await page.locator('#home-cv').waitFor({state:'attached'});assert.equal(await page.locator('#home-cv').getAttribute('open'),null);
+  // Public CVs live in the document centre after the home layout split.
+  await page.goto(base+path+'documents/',{waitUntil:'domcontentloaded'});
   const publicCards=page.locator('[data-public-cv]');assert.equal(await publicCards.count(),9);
   for(const card of await publicCards.all()){const preview=card.locator('[data-cv-preview]'),download=card.locator('[data-cv-download]');assert.equal(await preview.getAttribute('target'),'_blank');assert.equal(await preview.getAttribute('download'),null);assert.equal(await preview.getAttribute('href'),await download.getAttribute('href'));assert.match(await download.getAttribute('download'),/^Jhon-M-Cuenca_CV_.*\.pdf$/);}
   const url=await publicCards.first().locator('[data-cv-preview]').evaluate(a=>a.href);const response=await page.request.get(url);assert(response.ok());assert.equal((await response.body()).subarray(0,8).toString(),'%PDF-1.4');
+  await page.goto(base+path,{waitUntil:'domcontentloaded'});await page.locator('#cv-download-pdf').waitFor({state:'attached'});await page.locator('#home-cv').waitFor({state:'attached'});assert.equal(await page.locator('#home-cv').getAttribute('open'),null);
   assert.equal(await page.locator('#cv-builder').count(),1);assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-builder').getAttribute('lang'),lang);
   assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),12);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   assert.equal(await page.locator('#cv-advanced').count(),1);assert.equal(await page.locator('#cv-extra').count(),0);
