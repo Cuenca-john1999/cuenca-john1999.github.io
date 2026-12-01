@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=49fc7bd339bd';
-import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=a9cb3dd9bc74';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=58188b90f795';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.
 export const MAX_SKILLS=12;
@@ -8,19 +8,20 @@ const aliases={
 "biochemistry":["bioquimica clinica","clinical chemistry","clinical biochemistry","klinische chemie","klinische biochemie"],
 "clinical-microbiology":["microbiologia clinica","clinical microbiology","klinische mikrobiologie"],
 "immunodiagnostics":["inmunodiagnostico","immunodiagnostics","immundiagnostik","flow cytometry","citometria de flujo","durchflusszytometrie","FACS","immunophenotyping","inmunofenotipado","immunphanotypisierung"],
-"sample-management":["gestion de muestras","sample handling","sample management","probenmanagement"],
+"sample-management":["gestion de muestras","procesamiento de muestras biologicas","sample handling","sample management","probenmanagement"],
 "rna-extraction":["extraccion de arn","rna extraction","rna isolation","rna extraktion","rna isolierung","isolation of ribonucleic acid","rna purification","purificacion de arn","aislamiento de arn","rna aufreinigung"],
 "pcr":["PCR","polymerase chain reaction","reaccion en cadena de la polimerasa","polymerase chain reaction amplification","polymerase kettenreaktion"],
 "electrophoresis":["electroforesis","electrophoresis","elektrophorese","agarose gel","gel de agarosa"],
 "genotyping":["genotipado","genotyping","genotypisierung"],
 "western-blot":["western blot","immunoblot"],
-"hacat":["HaCaT","cultivo celular","cell culture","zellkultur","adherent cell","adherent mammalian cell culture","cultivo de celulas adherentes","adharente zellkultur"],
+"hacat":["HaCaT","cultivo celular","cell culture","zellkultur","adherent cell","adherent mammalian cell culture","cultivo de celulas adherentes","cultivos celulares adherentes","cultivo celular adherente","pases celulares","adharente zellkultur"],
 "cytokine-culture":["cytokine stimulation","estimulacion con citocinas","zytokinstimulation"],
-"human-samples":["human samples","muestras humanas","humanproben"],
+"human-samples":["human samples","muestras humanas","humanproben","sangre periferica","buffy coat","peripheral blood","blood serum"],
 "cd4-cd14":["PBMC","CD4","CD14","peripheral blood mononuclear cells"],
 "elisa":["ELISA","enzyme linked immunosorbent assay","ensayo inmunoabsorbente ligado a enzimas","enzymgebundener immunadsorptionstest"],
 "ihc":["inmunohistoquimica","immunohistochemistry","immunhistochemie","IHC"],
 "if":["inmunofluorescencia","immunofluorescence","immunfluoreszenz"],
+"animal-samples":["muestras y tejidos murinos","muestras murinas","tejidos murinos","murine tissues","murine samples"],
 "animal-functions":["experimentacion animal","animal experimentation","versuchstierkunde"],
 "moisture-ash":["moisture","humedad","feuchte","ash content","contenido de cenizas","aschegehalt"],
 "volatile-matter":["materia volatil","volatile matter","fluchtige bestandteile","volatile matter content","contenido de materia volatil","gehalt an fluchtigen bestandteilen"],
@@ -33,7 +34,7 @@ const aliases={
 "cod":["COD","DQO","CSB"],
 "ammonium":["ammonium","amonio","ammonia"],
 "nir":["NIR","near infrared","infrarrojo cercano","nahinfrarot"],
-"glp-sop":["GLP","BPL","good laboratory practice","SOP","SOPs","PNT","standard operating procedures","arbeitsanweisungen"],
+"glp-sop":["GLP","BPL","good laboratory practice","SOP","SOPs","PNT","standard operating procedures","procedimientos normalizados","procedimientos normalizados de trabajo","buenas practicas de laboratorio","arbeitsanweisungen"],
 "internal-qc":["internal quality control","control interno de calidad","interne qualitatskontrolle","statistical quality control"],
 "technical-documentation":["technical documentation","documentacion tecnica","technische dokumentation"],
 "traceability":["traceability","trazabilidad","ruckverfolgbarkeit"],
@@ -42,12 +43,12 @@ const aliases={
 "antibiogram":["antibiogram","antibiograma","antibiogramm","disk diffusion","disc diffusion","difusion en disco"],
 "microscopy":["microscopy","microscopia","mikroskopie"],
 "membrane-filtration":["membrane filtration","filtracion por membrana","filtracion de membrana","membranfiltration"],
-"microbial-environmental-sampling":["environmental monitoring","monitorizacion ambiental","control microbiologico ambiental","umgebungsmonitoring","RODAC","contact plates","settle plates","placas de sedimentacion","abklatschplatten","sedimentationsplatten","swabs","hisopos","tupfer"],
+"microbial-environmental-sampling":["environmental monitoring","monitorizacion microbiologica","monitorizacion ambiental","control microbiologico ambiental","umgebungsmonitoring","RODAC","contact plates","settle plates","placas de sedimentacion","abklatschplatten","sedimentationsplatten","swabs","hisopos","tupfer"],
 "microbial-enumeration":["CFU","UFC","KBE","colony counting","plate count","microbial enumeration","recuento de colonias","keimzahlbestimmung","viable colony count","recuento de colonias viables","lebendkeimzahl"],
 "microbial-staining":["gram staining","tincion de gram","gram farbung","endospore staining"],
 "culture-media-preparation":["media preparation","culture media","preparacion de medios","medios de cultivo","nahrmedien","autoclave","autoclaving","autoklavieren","autoclavado","aseptic techniques","tecnicas asepticas","aseptische techniken","prepare growth media","preparation of nutrient media","preparar medios nutritivos","nahrmedien herstellen"],
 "food-microbiology":["food microbiology","microbiologia alimentaria","lebensmittelmikrobiologie"],
-"microbial-isolation-identification":["microbial identification","bacterial identification","identificacion bacteriana","API 20 E","keimisolierung"],
+"microbial-isolation-identification":["microbial identification","bacterial identification","identificacion microbiologica","identificacion bacteriana","API 20 E","keimisolierung"],
 "soil-microbiology":["soil microbiology","microbiologia de suelos","bodenmikrobiologie"],
 "urinalysis":["urinalysis","urine sediment","analisis de orina","sedimento urinario","urinanalytik"],
 "capillary-blood-smear":["blood smear","blood smears","blood film","blood films","capillary sampling","frotis sanguineo","puncion capilar","blutausstrich","peripheral blood films","extension de sangre periferica","peripherer blutausstrich"],
@@ -74,7 +75,7 @@ export const gaps=[
 {id:"qpcr",terms:["qPCR","RT-qPCR","real time PCR","Echtzeit PCR","quantitative Echtzeit PCR","PCR en tiempo real","quantitative PCR","PCR cuantitativa"],label:{es:"PCR cuantitativa en tiempo real (qPCR)",en:"Quantitative real-time PCR (qPCR)",de:"Quantitative Echtzeit-PCR (qPCR)"}},
 {id:"gmp",terms:["GMP","cGMP","BPF","good manufacturing practice","buenas practicas de fabricacion","gute herstellungspraxis","cleanroom","sala limpia","reinraum"],label:{es:"GMP / salas limpias",en:"GMP / cleanrooms",de:"GMP / Reinraum"}},
 {id:"lal",terms:["LAL","endotoxin","endotoxins","endotoxinas","endotoxine"],label:{es:"LAL / endotoxinas",en:"LAL / endotoxins",de:"LAL / Endotoxine"}},
-{id:"bioburden",terms:["bioburden","pharmacopoeial sterility","sterility testing","esterilidad farmacopeica","sterilitatstest","arzneibuch"],label:{es:"Bioburden / ensayos farmacopéicos de esterilidad",en:"Bioburden / pharmacopoeial sterility tests",de:"Bioburden / Arzneibuch-Sterilitätsprüfung"}},
+{id:"bioburden",terms:["bioburden","biocarga","ensayos de esterilidad","pharmacopoeial sterility","sterility testing","esterilidad farmacopeica","sterilitatstest","arzneibuch"],label:{es:"Bioburden / ensayos farmacopéicos de esterilidad",en:"Bioburden / pharmacopoeial sterility tests",de:"Bioburden / Arzneibuch-Sterilitätsprüfung"}},
 {id:"mtl",terms:["MTL","MTLA","anerkennung","berufserlaubnis","clinical registration","professional registration"],label:{es:"Reconocimiento o habilitación profesional",en:"Professional recognition or registration",de:"Berufsanerkennung / Berufserlaubnis"}},
 {id:"hplc",terms:["HPLC","UHPLC","UPLC","GC-MS","LC-MS"],label:{es:"HPLC / técnicas cromatográficas instrumentales específicas",en:"HPLC / specific instrumental chromatography",de:"HPLC / spezifische instrumentelle Chromatografie"}},
 {id:"language",terms:["German B2","Deutsch B2","aleman B2","German C1","Deutsch C1","aleman C1","English C1","Englisch C1","ingles C1"],label:{es:"Nivel lingüístico solicitado",en:"Requested language proficiency",de:"Gefordertes Sprachniveau"}}
@@ -107,7 +108,7 @@ export function analyse(data,offer){
  const text=norm(chunks.filter(x=>x.priority!=='not-required').map(x=>x.passage).join(' ')),roleHints={analytical:/\b(?:instrumentelle analytik|analytische chemie|analysengerat\w*|analytical chemistry|instrumental analysis|analisis fisicoquimic\w*|ensayos fisicoquimic\w*|quimica analitica)\b/,food:/\b(?:food laboratory|food microbiology|lebensmittelmikrobiologie|industria alimentaria|microbiologia alimentaria)\b/,environment:/\b(?:biomass analysis|biomasseanalytik|analisis de biomasa)\b/,clinical:/\b(?:klinische chemie|clinical diagnostics|diagnostico clinico)\b/};
  const routeScores=Object.entries(data.routes).map(([id,r])=>[id,ranked.filter(x=>r.skills.includes(x.id)).reduce((n,x)=>n+x.score,0)+(roleHints[id]?.test(text)?24:0)]).sort((a,b)=>b[1]-a[1]);
  const gapHits=[];for(const g of gaps){const rows=termHits(g.terms).filter(row=>!(g.id==='mtl'&&context.clinical.researchAlternative&&/\b(?:mtla|mtl)\b/.test(row.text)&&!/\b(?:anerkennung|berufserlaubnis|clinical registration|professional registration)\b/.test(row.text)));if(!rows.length)continue;const best=strongest(rows),item={...g,priority:best.priority,passage:best.passage};if(best.priority==='not-required')notRequired.push(item);else gapHits.push(item);}
- return {matches:ranked,gaps:[...gapHits,...context.gaps],notRequired,route:context.school?'school':context.clinical.medical?'clinical':context.clinical.researchAlternative?'research':routeScores[0]?.[1]>0?routeScores[0][0]:'general',context:context.hits,clinical:context.clinical,factIds:context.factIds};
+ return {matches:ranked,gaps:[...gapHits,...context.gaps],notRequired,route:context.school?'school':context.clinical.medical?'clinical':context.clinical.researchAlternative||context.clinical.researchRole?'research':context.clinical.pharmaRole?'pharma':routeScores[0]?.[1]>0?routeScores[0][0]:'general',context:context.hits,clinical:context.clinical,factIds:context.factIds};
 }
 // CV selection is a separate, deterministic policy; it does not change fit verdicts.
 const evidenceLevel=s=>s.locales.es.level;

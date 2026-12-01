@@ -53,3 +53,9 @@ for(const c of adversarial){const r=analyse(data,c.text),f=assessment(data,r,c.t
 console.log('Requirement-level reports checked for '+adversarial.length+' vacancies');
 
 for(const lang of ['es','en','de']){const sections=summarySections(data,immResult,immFit,lang,facts);const practice=sections.find(s=>s.kind==='practice');assert(practice?.cards.some(c=>c.source==='La Princesa'));for(const card of practice.cards)assert.equal(new Set(card.items.map(x=>x.name)).size,card.items.length);const optional=sections.find(s=>s.kind==='optional');assert(optional?.items.length);}
+
+// Full-length vacancy tests: headings, qualification versus job role, optional criteria,
+// and mandatory doctorate cannot be compensated by incidental matches.
+const realistic=JSON.parse(readFileSync(new URL('./fixtures/cv-fit-realistic-es.json',import.meta.url),'utf8'));
+for(const x of realistic){const r=analyse(data,x.offer),v=assessment(data,r,x.offer);assert.equal(r.route,x.route);assert.equal(v.verdict,x.verdict);assert(!v.checks.some(h=>/requisitos valorables/i.test(h.passage)));}
+const first=realistic[0],rFirst=analyse(data,first.offer),fFirst=assessment(data,rFirst,first.offer);assert(!rFirst.clinical.medical);assert(fFirst.supportingFacts.includes('clinicalQualification'));assert.equal(fFirst.essential.length,0);assert(rFirst.matches.some(h=>h.id==='hacat'));assert(rFirst.matches.some(h=>h.id==='human-samples'));const second=realistic[1],rSecond=analyse(data,second.offer),fSecond=assessment(data,rSecond,second.offer);assert(fSecond.gaps.some(g=>g.id==='gmp'&&g.priority==='duty'));assert(fSecond.unknown.some(h=>h.id==='duration'&&h.priority==='preferred'));assert(assessment(data,analyse(data,realistic[2].offer),realistic[2].offer).doctoral.length);console.log('Three realistic Spanish vacancy regressions passed');

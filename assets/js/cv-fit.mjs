@@ -1,4 +1,4 @@
-import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=a9cb3dd9bc74';
+import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=58188b90f795';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
@@ -15,6 +15,9 @@ export function assessment(data,result,offer){
  constraints.push(['licence',/\b(?:driving licen[cs]e|driver s licen[cs]e|fuhrerschein|permiso de conducir|carne de conducir)\b/,{es:'Permiso de conducir',en:'Driving licence',de:'Führerschein'}]);
  for(const {passage,priority} of requirementRows(offer)){
   const n=normalize(passage);if(priority==='not-required')continue;
+  // Acceptance of curricular placements is a condition the documented placements satisfy,
+  // not a separate unknown requirement.
+  if(/\b(?:se aceptaran practicas curriculares|se aceptan practicas curriculares|curricular placements (?:are )?accepted|internships (?:are )?accepted|praktika werden anerkannt)\b/.test(n)&&matches.some(h=>h.status==='direct'&&h.kind!=='field'))continue;
   const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='qualification'&&allowsVocational(passage))&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch(?:kenntnisse)?)\b.{0,55}\bb2\b/.test(n)&&!/\b(?:[ac][12]|fluent|fliessend|fluidez|native|verhandlungssicher)\b/.test(n)));
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
   if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n||s.length>=12&&n.startsWith(s)))unknown.push({passage,priority,status:'unknown'});
@@ -29,13 +32,18 @@ export function assessment(data,result,offer){
  // The evidence level is independent of the retrieval method. A task-level
  // relationship does not establish identical duties or independent responsibility.
  // Recruitment conditions are listed separately, not used as negative character claims.
+ // A mandatory doctorate cannot be compensated by incidental technical matches.
+ // Do not infer exclusion for an explicitly offered vocational/equivalent alternative.
+ const doctoral=unknown.filter(x=>x.id==='qualification'&&x.priority==='required'&&/\b(?:phd|doctorate|doctorado|promotion|doktorgrad)\b/.test(normalize(x.passage))&&!/\b(?:or|oder|o)\s+(?:equivalent|comparable|gleichwertig\w*|vergleichbar\w*|experiencia equivalente|titulacion equivalente|formacion profesional|fp|berufsausbildung)\b/.test(normalize(x.passage)));
+ const coreDutyGap=checks.some(x=>x.priority==='duty'&&['gmp','lal','bioburden','laboratory-it','validation'].includes(x.id));
  let verdict='fitInsufficient';
- if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
- else if(direct.length||experienceFacts.length)verdict=essential.length||checks.some(x=>x.id==='mtl'&&x.priority==='required')?'fitReview':'fitPossible';
+ if(doctoral.length)verdict='fitLow';
+ else if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
+ else if(direct.length||experienceFacts.length)verdict=essential.length||coreDutyGap||checks.some(x=>x.id==='mtl'&&x.priority==='required')?'fitReview':'fitPossible';
  // Theory on a method with an explicit practical gap remains visible but cannot alone improve the overall verdict.
  else if(partial.some(x=>!((x.id==='pcr-variants-theory'&&gaps.some(g=>['qpcr','pcr-variants-practice'].includes(g.id)))||(x.id==='chromatography-theory'&&gaps.some(g=>g.id==='hplc'))))||field.length||supportingFacts.includes('qualification')||supportingFacts.includes('safety'))verdict='fitPartialVerdict';
  else if(checks.length)verdict='fitLow';
- return {matches,gaps,unknown,direct,partial,field,checks,essential,experienceFacts,supportingFacts,verdict};
+ return {matches,gaps,unknown,direct,partial,field,checks,essential,experienceFacts,supportingFacts,verdict,doctoral};
 }
 
 // Write a vacancy-specific explanation using only the curated evidence and detected conditions.

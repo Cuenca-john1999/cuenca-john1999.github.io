@@ -72,10 +72,15 @@ export const medicalRolePattern=/\b(?:medizinisch(?:e[rnms]?)?\s+(?:r\s+)?techno
 export function clinicalContext(text){
  const n=normalize(requirementRows(text).filter(x=>x.priority!=='not-required').map(x=>x.passage).join('\n')),medical=medicalRolePattern.test(n);
  const research=/\b(?:forschungsgruppe|forschung|research (?:group|technician|laboratory)|investigacion|experimentelle immunologie|molekularbiologie|molecular biology|biologia molecular)\b/.test(n);
+ // A qualification mentioned in requirements is not the job title.
+ const opening=normalize(String(text).split(/\n/).filter(l=>l.trim()).slice(0,5).join(' '));
+ const researchRole=/\b(?:tecnico (?:de laboratorio )?(?:de |en )?investigacion|research (?:technician|assistant|scientist)|cientifico (?:senior|de investigacion)|wissenschaftliche assistenz|technische assistenz.{0,80}forschung|biomedizinische forschung)\b/.test(opening);
+ const pharmaRole=/\b(?:industria farmaceutica|pharmaceutical (?:industry|laboratory)|pharmazeutische industrie|control de calidad microbiologico|microbiological quality control)\b/.test(opening);
  const alternative=research&&/\b(?:bta|cta)\b/.test(n)&&/\b(?:mta|mtla|mtl)\b/.test(n);
- const pathology=medical&&!alternative&&/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(n);
+ const nonclinicalRole=(researchRole||pharmaRole)&&!medicalRolePattern.test(normalize(String(text).split(/\n/).find(l=>l.trim())||''));
+ const pathology=medical&&!alternative&&!nonclinicalRole&&/\b(?:pathologie|pathology|patologia|histopatholog\w*|histopatolog\w*)\b/.test(n);
  const equivalent=/\b(?:vergleichbar\w* qualifikation|gleichwertig\w* qualifikation|equivalent qualification|comparable qualification|titulacion equivalente|cualificacion comparable)\b/.test(n);
- return {medical:medical&&!alternative,pathology,equivalent,researchAlternative:alternative};
+ return {medical:medical&&!alternative&&!nonclinicalRole,pathology,equivalent,researchAlternative:alternative,researchRole:researchRole&&!medicalRolePattern.test(normalize(String(text).split(/\n/).find(l=>l.trim())||'')),pharmaRole:pharmaRole&&!medicalRolePattern.test(normalize(String(text).split(/\n/).find(l=>l.trim())||''))};
 }
 const rules=[
   [
@@ -558,11 +563,11 @@ const headings=[
  ['benefits',/^(?:we offer|what we offer|our offer|benefits|perks|wir bieten(?: ihnen)?|was wir bieten|unser angebot|vorteile|ofrecemos|que ofrecemos|beneficios|te ofrecemos)$/],
  ['application',/^(?:how to apply|application|apply now|bewerbung|jetzt bewerben|como solicitar|solicitud|como postular)$/],
  ['required',/^(?:required qualifications|required skills|essential criteria|essential requirements|mandatory requirements|minimum qualifications|must have|pflichtanforderungen|zwingende voraussetzungen|muss kriterien|erforderliche qualifikationen|requisitos obligatorios|requisitos imprescindibles|requisitos minimos)$/],
- ['preferred',/^(?:preferred qualifications|preferred skills|preferred|desirable criteria|desirable|nice to have|wunschenswert|von vorteil|wunschqualifikationen|wunschenswerte zusatzqualifikationen|wunschenswerte qualifikationen|requisitos deseables|se valorara|deseable)$/],
+ ['preferred',/^(?:preferred qualifications|preferred skills|preferred|desirable criteria|desirable|nice to have|wunschenswert|von vorteil|wunschqualifikationen|wunschenswerte zusatzqualifikationen|wunschenswerte qualifikationen|requisitos deseables|requisitos valorables|aspectos valorables|se valorara|deseable|valorable)$/],
  ['duty',/^(?:duties|responsibilities|tasks|your tasks|your responsibilities|what you will do|diese aufgaben erwarten sie bei uns|ihre aufgaben|aufgaben|tatigkeiten|funciones|tareas|responsabilidades|tus funciones)$/],
  ['unspecified',/^(?:requirements|qualifications|your profile|what we look for|person specification|wir wunschen uns von ihnen|ihr profil|voraussetzungen|anforderungen|qualifikationen|requisitos|perfil|perfil requerido|que buscamos)$/]
 ];
-const offeredTraining=n=>/\b(?:training (?:is )?provided|training opportunities|training will be provided|schulung wird angeboten|weiterbildungsmoglichkeiten|formacion (?:a cargo|ofrecida|incluida))\b/.test(n);
+const offeredTraining=n=>/\b(?:training (?:is )?provided|training opportunities|training will be provided|schulung wird angeboten|weiterbildungsmoglichkeiten|formacion (?:a cargo|ofrecida|incluida)|(?:la empresa )?(?:proporcionara|ofrecera|impartira) formacion)\b/.test(n);
 export function allowsVocational(passage){
  const n=normalize(passage);
  return /\b(?:or|oder|o)\s+(?:an? |eine?r? |una? )?(?:vocational (?:laboratory )?(?:qualification|training|diploma)|berufsausbildung|berufsabschluss|formacion profesional|titulacion de fp|fp)\b/.test(n);
