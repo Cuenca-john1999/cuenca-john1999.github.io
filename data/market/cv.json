@@ -82,7 +82,7 @@
         "Curso de especialidad en Gestión de Centros Sanitarios",
         "Formación en experimentación animal: funciones A+B+C (Orden ECC/566/2015).",
         "Formación de nivel básico en Prevención de Riesgos Laborales",
-        "Formación en Automatización y Robótica"
+        "Formación en Automatización y Robótica (MasterD, mención Universal Robots)."
       ],
       "additionalRows": [
         [
@@ -90,7 +90,7 @@
           "Instructor de Robótica Educativa",
           "Madrid, España",
           "FORM-ED 2020-2021 | WASHI 2020",
-          "Docencia STEM; preparación de materiales didácticos y organización de clases."
+          "Docencia STEM, planificación y organización de clases, preparación de materiales didácticos y gestión de recursos."
         ],
         [
           "KARMA SUMINISTROS INTEGRALES",
@@ -213,7 +213,8 @@
           ]
         ]
       }
-    }
+    },
+    "distinction": "Diploma por excelente aprovechamiento en Operaciones de Laboratorio (2023)."
   },
   "en": {
     "title": "Curriculum vitae",
@@ -298,7 +299,7 @@
         "Healthcare Centre Management specialisation course",
         "Animal experimentation training: functions A+B+C (Order ECC/566/2015).",
         "Basic-level occupational risk prevention training",
-        "Automation and Robotics training"
+        "Automation and Robotics training (MasterD, Universal Robots mention)."
       ],
       "additionalRows": [
         [
@@ -306,7 +307,7 @@
           "Au pair - daily-living support",
           "Germany",
           "From 01/2026",
-          "Daily routines, organisation and practical support."
+          "STEM teaching, lesson planning and organisation, learning materials and resource management."
         ],
         [
           "FORM-ED / WASHI",
@@ -436,7 +437,8 @@
           ]
         ]
       }
-    }
+    },
+    "distinction": "Diploma for excellent achievement in Laboratory Operations (2023)."
   },
   "de": {
     "title": "Lebenslauf",
@@ -521,7 +523,7 @@
         "Spezialisierungskurs Management von Gesundheitseinrichtungen",
         "Ausbildung in Versuchstierkunde: Funktionen A+B+C (Orden ECC/566/2015).",
         "Grundausbildung Arbeitsschutz",
-        "Ausbildung in Automatisierung und Robotik"
+        "Ausbildung in Automatisierung und Robotik (MasterD, Universal Robots)."
       ],
       "additionalRows": [
         [
@@ -529,7 +531,7 @@
           "Au-pair - Alltagsunterstützung",
           "Deutschland",
           "Ab 01/2026",
-          "Alltagsroutinen, Organisation und praktische Unterstützung."
+          "STEM-Unterricht, Unterrichtsplanung und Organisation, Unterrichtsmaterialien und Ressourcenverwaltung."
         ],
         [
           "FORM-ED / WASHI",
@@ -659,7 +661,8 @@
           ]
         ]
       }
-    }
+    },
+    "distinction": "Diplom für hervorragende Leistungen in der Laborausbildung (2023)."
   },
   "selections": {
     "general": [

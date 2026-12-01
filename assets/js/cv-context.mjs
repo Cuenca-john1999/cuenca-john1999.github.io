@@ -22,9 +22,9 @@ export const schoolFocus={
 };
 export const facts={
   "teaching": {
-    "es": "Instructor de robótica educativa: docencia STEM, materiales didácticos y organización de clases (FORM-ED / WASHI).",
-    "en": "Educational robotics instructor: STEM teaching, learning materials and class organisation (FORM-ED / WASHI).",
-    "de": "Dozent für Bildungsrobotik: STEM-Unterricht, Unterrichtsmaterialien und Organisation (FORM-ED / WASHI)."
+    "es": "Instructor de robótica educativa: docencia STEM, planificación y organización de clases, preparación de materiales didácticos y gestión de recursos (FORM-ED / WASHI).",
+    "en": "Educational robotics instructor: STEM teaching, lesson planning, learning materials and resource management (FORM-ED / WASHI).",
+    "de": "Dozent für Bildungsrobotik: STEM-Unterricht, Unterrichtsplanung, Unterrichtsmaterialien und Ressourcenverwaltung (FORM-ED / WASHI)."
   },
   "inventory": {
     "es": "Inventario de laboratorio y organización de material durante las prácticas en La Princesa.",
@@ -485,10 +485,11 @@ rules.push(
  ["gene-expression-general",["Análisis de expresión génica","Gene expression analysis","Analyse der Genexpression"],["analyse der genexpression|untersuchung\\w* der genexpression|gene expression analysis|analisis de la expresion genica"],["rna-extraction","pcr"],null],
  ["buffer-preparation",["Preparación de tampones y reactivos","Buffer and reagent preparation","Puffer- und Reagenzienherstellung"],["herstellung von puffern|puffer\\w* und reagenzien.{0,35}herstell\\w*|preparation of buffers|preparacion de tampones"],["solutions"],null],
  ["laboratory-inventory",["Organización de material de laboratorio","Laboratory inventory organisation","Organisation des Laborinventars"],["laborinventar\\w*|laborbestand\\w*|laboratory inventory|inventario de laboratorio"],[],"inventory"],
- ["handover-specific",["Introducción a procedimientos de laboratorio","Introduction to laboratory procedures","Einweisung in Laborabläufe"],["einweisung neuer mitarbeiter|einweisung.{0,50}laborablauf\\w*|induction of new laboratory staff|formacion de nuevos trabajadores"],[],"handover"],
+ ["handover-specific",["Introducción a procedimientos de laboratorio","Introduction to laboratory procedures","Einweisung in Laborabläufe"],["einweisung neuer mitarbeiter|einweisung.{0,50}laborablauf\\w*|induction of new laboratory staff|training (?:of |for )?(?:incoming|new|replacement) (?:laboratory )?(?:staff|interns|trainees)|handover training|formacion de nuevos trabajadores|formacion de (?:los )?(?:nuevos )?practicantes|formacion de practicantes de relevo|einarbeitung nachfolgender praktikanten"],[],"handover"],
  ["quality-safety-general",["Seguridad y calidad de laboratorio","Laboratory safety and quality","Qualität und Sicherheit im Labor"],["qualitats und sicherheitsstandards im labor|sicherheitsstandards im labor|laboratory safety and quality standards|normas de calidad y seguridad de laboratorio"],["academic-sops"],"safety"],
  ["animal-handling-related",["Manejo de animales de experimentación","Laboratory animal handling","Umgang mit Versuchstieren"],["umgang mit versuchstieren|handling of laboratory animals|manejo de animales de experimentacion"],["animal-procedures","animal-functions"],null]
 );
+rules.push(["teaching-stem-specific",["Docencia STEM y preparación de clases","STEM teaching and lesson planning","STEM-Unterricht und Unterrichtsplanung"],["docencia stem|ensenanza stem|planificacion de clases|planificacion de cursos|stem teaching|lesson planning|teaching stem|unterrichtsplanung|stem unterricht|mint unterricht"],[],"teaching"]);
 // An explicit general practical-training requirement is related to documented
 // academic exercises, not a claim of professional microbiology experience.
 rules.push(["microbiology-training",["Formación práctica en microbiología","Practical microbiology training","Praktische Ausbildung in Mikrobiologie"],["practical (?:training|coursework) in microbiology","formacion practica en microbiologia","praktische ausbildung in mikrobiologie"],["microbial-enumeration","membrane-filtration","microbial-staining"],null]);

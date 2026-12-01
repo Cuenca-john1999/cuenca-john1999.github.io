@@ -1,11 +1,11 @@
-import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=99b14f376106';
+import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=53eb139a8810';
 import {reviewCV,checkCVPDF} from './cv-quality.mjs?v=1fb599442fba';
-import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=796e01e843fa';
-import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=e6153fdd620e';
-import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=c3d2dfe4eae0';
+import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=cd8aff4461a0';
+import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=b3b7bd8f5408';
+import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=208f95e68320';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
-const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=application-chain-20261201',root));if(!r.ok)throw Error('Load');return r.json();};
+const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=evidence-expansion-20261201-2',root));if(!r.ok)throw Error('Load');return r.json();};
 let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')||document.documentElement.lang;if(!['es','en','de'].includes(lang))lang='en';
 const standalone=mount?.dataset.cvStandalone==='true';
 const requestedFormat=new URLSearchParams(location.search).get('format');
@@ -162,7 +162,7 @@ function runSemantic(){
  if(!state.analysis)runAnalysis();else cancelSemantic();
  semantic.offer=offer;semantic.rows=[];semantic.review=null;semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
  try{
-  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=33435b8ddb9b',import.meta.url),{type:'module'});
+  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=49d499483b52',import.meta.url),{type:'module'});
   const worker=semanticWorker;
   function fail(){if(worker!==semanticWorker)return;worker.terminate();semanticWorker=null;clearTimeout(semanticTimer);semantic.busy=false;semantic.status=t().semanticError;renderSemantic();}
   worker.onerror=fail;worker.onmessageerror=fail;

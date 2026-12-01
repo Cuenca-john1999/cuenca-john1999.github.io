@@ -156,6 +156,7 @@ export function buildDossiers(read, custom=null){
     block(quals[i]+" | "+(i===0?"2023 - 2025":"2021 - 2023"),{bold:true});
     block(layout.formal,{indent:8});
     if(i===0&&(custom.role==="general"||custom.role==="research"))block(cvLocale.project,{bullet:true});
+    if(i===1&&custom.role==="general"&&cvLocale.distinction)block(cvLocale.distinction,{bullet:true});
     y-=6;entryTitle='';
    }
    heading(layout.cert,50);
@@ -233,6 +234,7 @@ export function buildDossiers(read, custom=null){
      second.text(qual,L,y,9.2,true,black);right(second,date,y);y-=12;
      y=p(second,layout.formal,y,L+8,8.9)-2;
      if(i===0&&(role==="general"||role==="research"))y=bullet(second,cvLocale.project,y);
+     if(i===1&&role==="general"&&cvLocale.distinction)y=bullet(second,cvLocale.distinction,y);
      y-=7;
    }
    y=heading(second,layout.cert,y);

@@ -1,5 +1,5 @@
 import {readFileSync} from 'node:fs';
-import {analyse,gaps} from '../assets/js/cv-builder-core.mjs';
+import {analyse,gaps,presetInventoryIds} from '../assets/js/cv-builder-core.mjs';
 import {assessment} from '../assets/js/cv-fit.mjs';
 // Exhaustive coverage of the currently curated skill labels in all locales.
 // The test catalogue is the input, never a hard-coded count of today's skills.
@@ -51,3 +51,86 @@ const failed=results.filter(x=>x.errors.length);
 for(const x of failed)console.error(x.id+': '+x.errors.join('; '));
 console.log((results.length-failed.length)+'/'+results.length+' catalogue cases passed');
 if(failed.length)process.exitCode=1;
+
+// Regression: re-opened original evidence must not disappear from job matching.
+const evidenceExpansionCases=[
+  [
+    "Responsibilities:\nTraining incoming laboratory staff and interns.",
+    "fact",
+    "handover"
+  ],
+  [
+    "Funciones:\nFormación de los nuevos practicantes.",
+    "fact",
+    "handover"
+  ],
+  [
+    "Ihre Aufgaben:\nEinarbeitung nachfolgender Praktikanten.",
+    "fact",
+    "handover"
+  ],
+  [
+    "Responsibilities:\nDesign laboratory protocols\nScientific databases",
+    "skill",
+    "research-lab-organisation"
+  ],
+  [
+    "Funciones:\nRedacción científica\nRevisión bibliográfica",
+    "skill",
+    "scientific-literature"
+  ],
+  [
+    "Funciones:\nCálculo del rendimiento de reacciones químicas",
+    "skill",
+    "reaction-yield"
+  ],
+  [
+    "Funciones:\nDeterminación del peso equivalente de un ácido",
+    "skill",
+    "titration"
+  ],
+  [
+    "Funciones:\nDeterminación de la dureza total del agua",
+    "skill",
+    "redox-complexometric-titration"
+  ],
+  [
+    "Funciones:\nPlanificación de cursos\nEnseñanza STEM",
+    "fact",
+    "teaching"
+  ],
+  [
+    "Funciones:\nManejo de animales y anestesia",
+    "skill",
+    "animal-procedures"
+  ],
+  [
+    "Funciones:\nDiseño de laboratorios moleculares\nSeparación de áreas pre-PCR y post-PCR",
+    "skill",
+    "molecular-lab-layout"
+  ],
+  [
+    "Funciones:\nDiseño de laboratorios moleculares\nSeparación de áreas pre-PCR y post-PCR",
+    "blocked",
+    "pcr"
+  ],
+  [
+    "Requisitos obligatorios:\nPCR convencional",
+    "skill",
+    "pcr"
+  ],
+  [
+    "Required qualifications:\nHPLC",
+    "gap",
+    "hplc"
+  ],
+  [
+    "Required qualifications:\nAnimal experimentation licence",
+    "gap",
+    "animal-authorisation"
+  ]
+];
+for(const [offer,kind,id] of evidenceExpansionCases){const r=analyse(data,offer);const ok=kind==='fact'?r.factIds.includes(id):kind==='gap'?r.gaps.some(x=>x.id===id):kind==='blocked'?!r.matches.some(x=>x.id===id):r.matches.some(x=>x.id===id);if(!ok)throw Error('Evidence expansion regression: '+id+' / '+offer);}
+const editorialCoverage=new Set(['general',...Object.keys(data.routes),'school'].flatMap(r=>presetInventoryIds(data,r)));
+const uncovered=data.skills.filter(s=>!editorialCoverage.has(s.id)&&s.review?.verification!=='previous-entry-pending-source-reopen');if(uncovered.length)throw Error('No editorial CV covers: '+uncovered.map(s=>s.id).join(', '));
+console.log(evidenceExpansionCases.length+' original-evidence regressions and complete eligible preset coverage passed');

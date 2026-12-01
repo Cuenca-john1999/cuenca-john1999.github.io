@@ -7,9 +7,20 @@
     "molecular-lab-layout",
     "scientific-literature"
   ],
-  "scope": "Original references and academic reports re-opened. P5/P6 guides located; completed personal records remain pending. Celignis reference reviewed through readable English reproduction; signed original remains authoritative.",
+  "scope": "Source-led expansion, all public artefacts regenerated. P5/P6 guides located; completed personal records remain pending. Celignis reference reviewed through readable English reproduction; signed original remains authoritative.",
   "checks": {
     "catalogue": 2109,
+    "adversarialFixtures": 107,
+    "matrix": 394,
+    "firstCounts": {
+      "ids": 20,
+      "academic": 6,
+      "placement": [
+        11,
+        3
+      ],
+      "pages": 2
+    },
     "pdf": [
       {
         "l": "es",
@@ -20,49 +31,49 @@
       {
         "l": "es",
         "route": "clinical",
-        "skills": 41,
+        "skills": 45,
         "pages": 2
       },
       {
         "l": "es",
         "route": "research",
-        "skills": 34,
-        "pages": 2
-      },
-      {
-        "l": "es",
-        "route": "pharma",
-        "skills": 33,
-        "pages": 2
-      },
-      {
-        "l": "es",
-        "route": "analytical",
         "skills": 37,
         "pages": 2
       },
       {
         "l": "es",
-        "route": "food",
-        "skills": 33,
+        "route": "pharma",
+        "skills": 34,
         "pages": 2
       },
       {
         "l": "es",
-        "route": "environment",
+        "route": "analytical",
+        "skills": 45,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "food",
         "skills": 35,
         "pages": 2
       },
       {
         "l": "es",
+        "route": "environment",
+        "skills": 38,
+        "pages": 2
+      },
+      {
+        "l": "es",
         "route": "quality",
-        "skills": 33,
+        "skills": 35,
         "pages": 2
       },
       {
         "l": "es",
         "route": "school",
-        "skills": 34,
+        "skills": 36,
         "pages": 2
       },
       {
@@ -74,49 +85,49 @@
       {
         "l": "en",
         "route": "clinical",
-        "skills": 41,
+        "skills": 45,
         "pages": 2
       },
       {
         "l": "en",
         "route": "research",
-        "skills": 34,
-        "pages": 2
-      },
-      {
-        "l": "en",
-        "route": "pharma",
-        "skills": 33,
-        "pages": 2
-      },
-      {
-        "l": "en",
-        "route": "analytical",
         "skills": 37,
         "pages": 2
       },
       {
         "l": "en",
-        "route": "food",
-        "skills": 33,
+        "route": "pharma",
+        "skills": 34,
         "pages": 2
       },
       {
         "l": "en",
-        "route": "environment",
+        "route": "analytical",
+        "skills": 45,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "food",
         "skills": 35,
         "pages": 2
       },
       {
         "l": "en",
+        "route": "environment",
+        "skills": 38,
+        "pages": 2
+      },
+      {
+        "l": "en",
         "route": "quality",
-        "skills": 33,
+        "skills": 35,
         "pages": 2
       },
       {
         "l": "en",
         "route": "school",
-        "skills": 34,
+        "skills": 36,
         "pages": 2
       },
       {
@@ -128,49 +139,49 @@
       {
         "l": "de",
         "route": "clinical",
-        "skills": 41,
+        "skills": 45,
         "pages": 2
       },
       {
         "l": "de",
         "route": "research",
-        "skills": 34,
-        "pages": 2
-      },
-      {
-        "l": "de",
-        "route": "pharma",
-        "skills": 33,
-        "pages": 2
-      },
-      {
-        "l": "de",
-        "route": "analytical",
         "skills": 37,
         "pages": 2
       },
       {
         "l": "de",
-        "route": "food",
-        "skills": 33,
+        "route": "pharma",
+        "skills": 34,
         "pages": 2
       },
       {
         "l": "de",
-        "route": "environment",
+        "route": "analytical",
+        "skills": 45,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "food",
         "skills": 35,
         "pages": 2
       },
       {
         "l": "de",
+        "route": "environment",
+        "skills": 38,
+        "pages": 2
+      },
+      {
+        "l": "de",
         "route": "quality",
-        "skills": 33,
+        "skills": 35,
         "pages": 2
       },
       {
         "l": "de",
         "route": "school",
-        "skills": 34,
+        "skills": 36,
         "pages": 2
       },
       {
@@ -209,7 +220,12 @@
         "skills": 128,
         "pages": 15
       }
+    ],
+    "presetCoverage": 126,
+    "presetExcluded": [
+      "microbial-environmental-sampling",
+      "soil-microbiology"
     ]
   },
-  "limits": "Repository module execution and text integrity only; full browser/CI verification remains separate."
+  "limits": "Repository module execution and text integrity; full browser/CI verification remains separate."
 }
