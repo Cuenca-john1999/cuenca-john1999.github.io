@@ -26,13 +26,104 @@ export function reviewCV(data,ids,result,base=[]){
 export function extractCVText(pdf){
  return [...String(pdf).matchAll(/\(((?:\\[0-7]{1,3}|\\.|[^\\()])*)\)\s*Tj\b/g)].map(m=>m[1].replace(/\\([0-7]{1,3}|.)/g,(_,v)=>/^[0-7]+$/.test(v)?String.fromCharCode(parseInt(v,8)):v)).join('\n');
 }
-export function checkCVPDF(data,ids,lang,pdf,format,{requireBody=false}={}){
- const text=extractCVText(pdf),streams=[...String(pdf).matchAll(/stream\n([\s\S]*?)endstream/g)].map(m=>extractCVText(m[1]));
- const annex=streams.findIndex(page=>/^(?:JHON M\. CUENCA[\s\S]*?)(?:Anexo de competencias|Skills appendix|Kompetenzanhang)/i.test(page));
- const bodyText=requireBody&&annex>=0?streams.slice(0,annex).join('\n'):text;
- const body=' '+norm(bodyText)+' ',pages=Number(String(pdf).match(/\/Count\s+(\d+)/)?.[1]||0);
- const missing=format==='abbreviated'?[]:unique(ids).filter(id=>{const s=data.skills.find(s=>s.id===id);return !s||!body.includes(' '+norm(s.locales[lang].name)+' ');});
- return {pages,hasText:!!text.trim(),missing,bodyText,valid:!!text.trim()&&pages>0&&missing.length===0&&(format==='classic'?pages>=2:format==='abbreviated'?pages<=4:pages>2)};
+// Validate the exact uncompressed PDF dialect emitted by cv-pdf-engine.
+// This is intentionally not a general PDF parser or an ATS certification.
+function inspectGeneratedPDF(pdf){
+ const fail=reason=>({valid:false,reason,streams:[]});
+ if(typeof pdf!=='string'||!pdf.startsWith('%PDF-1.4\n')||/[^\x00-\x7f]/.test(pdf))return fail('header');
+ const end=pdf.match(/startxref\n(\d+)\n%%EOF\n$/);
+ if(!end)return fail('eof');
+ const xrefAt=Number(end[1]);
+ if(!Number.isSafeInteger(xrefAt)||xrefAt<=0||xrefAt>=pdf.length)return fail('xref-offset');
+ const xref=pdf.slice(xrefAt).match(/^xref\n0 (\d+)\n([\s\S]*?)trailer\n<< \/Size (\d+) \/Root 1 0 R >>\nstartxref\n(\d+)\n%%EOF\n$/);
+ if(!xref||Number(xref[1])!==Number(xref[3])||Number(xref[4])!==xrefAt)return fail('xref');
+ const size=Number(xref[1]),lines=xref[2].trimEnd().split('\n');
+ if(size<7||lines.length!==size||lines[0]!=='0000000000 65535 f ') {
+  // trimEnd affects only the very last entry, not the free entry.
+  return fail('xref-size');
+ }
+ const offsets=[0],objects=[null];
+ for(let i=1;i<size;i++){
+  const m=lines[i].match(/^(\d{10}) 00000 n ?$/);
+  if(!m)return fail('xref-entry');
+  const off=Number(m[1]);
+  if(off<=offsets[i-1]||off>=xrefAt||!pdf.startsWith(i+' 0 obj\n',off))return fail('object-offset');
+  offsets.push(off);
+ }
+ for(let i=1;i<size;i++){
+  const chunk=pdf.slice(offsets[i],offsets[i+1]??xrefAt);
+  const marker=i+' 0 obj\n';
+  if(!chunk.endsWith('\nendobj\n'))return fail('object-end');
+  objects.push(chunk.slice(marker.length,-'\nendobj\n'.length));
+ }
+ if(objects[1]!=='<< /Type /Catalog /Pages 2 0 R >>')return fail('catalog');
+ const tree=objects[2]?.match(/^<< \/Type \/Pages \/Kids \[([\d R]+)\] \/Count (\d+) >>$/);
+ if(!tree)return fail('page-tree');
+ const kids=[...tree[1].matchAll(/(\d+) 0 R/g)].map(m=>Number(m[1])),pages=Number(tree[2]);
+ if(pages<1||kids.length!==pages||new Set(kids).size!==pages||size!==5+2*pages||kids.some((id,i)=>id!==5+2*i))return fail('page-count');
+ const streams=[];
+ for(const id of kids){
+  const page=objects[id];
+  if(!page?.includes('/Type /Page /Parent 2 0 R /MediaBox [0 0 595 842]')||!page.endsWith('/Contents '+(id+1)+' 0 R >>'))return fail('page-reference');
+  const contents=objects[id+1]?.match(/^<< \/Length (\d+) >>\nstream\n([\s\S]*?)endstream$/);
+  if(!contents||Number(contents[1])!==contents[2].length)return fail('stream-length');
+  const raw=contents[2],ops=[...raw.matchAll(/BT \/F[12] ([\d.]+) Tf [^\n]+? 1 0 0 1 (-?[\d.]+) (-?[\d.]+) Tm \((?:\\[0-7]{1,3}|\\.|[^\\()])*\) Tj ET/g)];
+  if(!ops.length||ops.length!==[...raw.matchAll(/\bTj ET\b/g)].length)return fail('text-operators');
+  if(ops.some(op=>{const [z,x,y]=op.slice(1).map(Number);return ![z,x,y].every(Number.isFinite)||z<6||z>32||x<43||x>552||y<24||y>821;}))return fail('text-position');
+  streams.push(raw);
+ }
+ return {valid:true,reason:'',streams,pages};
+}
+const displayText=s=>String(s).normalize('NFC').replace(/[–—]/g,'-').replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();
+function bodyBulletRows(streams){
+ const rows=[];
+ for(const stream of streams){
+  let current=null;
+  function flush(){if(current?.length)rows.push(displayText(current.join(' ')));current=null;}
+  for(const line of stream.split('\n')){
+   if(/^0 0 0 rg 54 [\d.]+ 2\.4 2\.4 re f$/.test(line)){flush();current=[];continue;}
+   if(current){
+    if(/ 1 0 0 1 62(?:\.00)? [\d.]+ Tm /.test(line)&&line.includes(' Tj ET'))current.push(extractCVText(line));
+    else flush();
+   }
+  }
+  flush();
+ }
+ return rows;
+}
+function appendixRows(streams){
+ const rows=[];
+ for(const raw of streams){
+  for(const line of raw.split('\n')){
+   if(!/^BT \/F2 10\.4 Tf .* 1 0 0 1 51\.00 [\d.]+ Tm /.test(line))continue;
+   const content=extractCVText(line),start=content.match(/^(\d+)\. (.*)$/);
+   if(start)rows.push({number:Number(start[1]),name:start[2]});
+   else if(rows.length)rows.at(-1).name+=' '+content;
+  }
+ }
+ return rows.map(row=>({...row,name:displayText(row.name)}));
+}
+export function checkCVPDF(data,ids,lang,pdf,format,{requireBody=false,expectedEntries=[]}={}){
+ const text=extractCVText(pdf);
+ const structural=format==='abbreviated'?{valid:true,streams:[],pages:Number(String(pdf).match(/\/Count\s+(\d+)/)?.[1]||0)}:inspectGeneratedPDF(pdf);
+ const pages=structural.pages||0,streams=structural.streams;
+ const annex=streams.findIndex(page=>/^(?:JHON M\. CUENCA[\s\S]*?)(?:Anexo de competencias|Skills appendix|Kompetenzanhang)/i.test(extractCVText(page)));
+ const main=requireBody&&annex>=0?streams.slice(0,annex):streams;
+ const bodyText=requireBody?main.map(extractCVText).join('\n'):text;
+ const body=' '+norm(bodyText)+' ',rows=requireBody?bodyBulletRows(main):[];
+ const missing=format==='abbreviated'?[]:unique(ids).filter(id=>{
+  const s=data.skills.find(s=>s.id===id);if(!s?.locales?.[lang])return true;
+  const name=displayText(s.locales[lang].name);
+  if(requireBody)return rows.filter(row=>row===name+'.'||row.startsWith(name+': ')).length!==1;
+  return !body.includes(' '+norm(name)+' ');
+ });
+ const formatOK=format==='classic'?pages>=2&&(!requireBody||annex<0):format==='extended'?pages>2&&(!requireBody||annex>=2):format==='abbreviated'?pages>0&&pages<=4:false;
+ const missingDetails=requireBody?expectedEntries.filter(e=>!rows.includes(displayText(e.name+(e.detail?': '+e.detail:'.')))).map(e=>e.id):[];
+ const appendix=requireBody&&format==='extended'&&annex>=0?appendixRows(streams.slice(annex)):[];
+ const expectedAppendix=unique(ids).map(id=>data.skills.find(s=>s.id===id)).filter(Boolean).sort((a,b)=>a.locales[lang].order-b.locales[lang].order);
+ const appendixOK=!requireBody||format!=='extended'||(appendix.length===expectedAppendix.length&&appendix.every((r,i)=>r.number===i+1&&r.name===displayText(expectedAppendix[i].locales[lang].name)));
+ const reason=structural.reason||(!formatOK?'format':missing.length?'body-inventory':missingDetails.length?'body-detail':!appendixOK?'appendix-inventory':'');
+ return {pages,hasText:!!text.trim(),missing,missingDetails,bodyText,rows,appendix,structural:structural.valid,reason,valid:structural.valid&&!!text.trim()&&missing.length===0&&missingDetails.length===0&&formatOK&&appendixOK};
 }
 // Academic work is an optional Part B addition, not a funded research project or publication.
 // Exclude the microbiology series because part of its provenance is still pending.

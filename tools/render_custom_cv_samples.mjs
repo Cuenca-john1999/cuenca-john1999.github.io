@@ -12,18 +12,26 @@ for(const l of ['es','en','de'])for(const route of ['school','research','pharma'
 const {composePreset}=await import('../assets/js/cv-builder-core.mjs');
 for(const lang of ['es','en','de'])for(const route of ['general',...Object.keys(data.routes),'school'])writeFileSync('test-output/custom-cv-preset-'+lang+'-'+route+'.pdf',generate(data,cv,composePreset(data,cv,lang,route)),'ascii');
 
-// Render the actual application composer used by the interactive UI, not the
-// legacy short composer. CI checks the real PDFs with Poppler and the QR reader.
+// Render the real interactive application path and provide independent
+// expected content for the external PDF renderer/text extractor.
 const {composeApplication,recommendApplicationSkills,generateExtended}=await import('../assets/js/cv-builder-core.mjs');
 const offers=JSON.parse(readFileSync(new URL('./fixtures/cv-fit-realistic-es.json',import.meta.url),'utf8'));
+const manifest={};
+function saveApplication(name,model,extended=false,reference=false){
+ const pdf=extended?generateExtended(data,cv,model):generate(data,cv,model);
+ writeFileSync('test-output/'+name,pdf,'ascii');
+ manifest[name]={extended,reference,entries:[...model.placementRows.flat(),...model.academicGroups.flatMap(g=>g.rows)].map(({id,name,detail})=>({id,name,detail}))};
+}
 for(const lang of ['es','en','de']){
  for(const [i,x] of offers.entries()){
   const r=analyse(data,x.offer),ids=recommendApplicationSkills(data,r);
-  const model=composeApplication(data,cv,lang,r.route,ids);
-  writeFileSync('test-output/custom-cv-application-'+lang+'-'+i+'.pdf',generate(data,cv,model),'ascii');
+  saveApplication('custom-cv-application-'+lang+'-'+i+'.pdf',composeApplication(data,cv,lang,r.route,ids),false,i===0);
  }
  const all=data.skills.map(s=>s.id);
- writeFileSync('test-output/custom-cv-application-'+lang+'-all.pdf',generate(data,cv,composeApplication(data,cv,lang,'general',all)),'ascii');
- const r=analyse(data,offers[0].offer),ids=recommendApplicationSkills(data,r),model=composeApplication(data,cv,lang,r.route,ids,'','extended');
- writeFileSync('test-output/custom-cv-application-'+lang+'-extended.pdf',generateExtended(data,cv,model),'ascii');
+ saveApplication('custom-cv-application-'+lang+'-all.pdf',composeApplication(data,cv,lang,'general',all));
+ const r=analyse(data,offers[0].offer),ids=recommendApplicationSkills(data,r);
+ saveApplication('custom-cv-application-'+lang+'-extended.pdf',composeApplication(data,cv,lang,r.route,ids,'','extended'),true);
+ // Exercise both evidence-order extremes independently of the 20-skill offer.
+ saveApplication('custom-cv-application-'+lang+'-reversed.pdf',composeApplication(data,cv,lang,'research',[...all].reverse()));
 }
+writeFileSync('test-output/application-pdf-manifest.json',JSON.stringify(manifest,null,2),'utf8');
