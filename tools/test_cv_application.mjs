@@ -53,3 +53,14 @@ for(const lang of ['es','en','de']){
 assert.deepEqual(recommendApplicationSkills(data,analyse(data,'')),[]);
 assert.throws(()=>composeApplication(data,cv,'es','general',[]));assert.throws(()=>composeApplication(data,cv,'es','general',['fake-id']));
 console.log(cases+' application-chain PDF cases passed: full body, details, provenance, all catalogue skills, vacancy fixtures, pagination, format and stress combinations');
+
+// Multilingual experience rows must remain assigned to the correct employer.
+for(const lang of ['en','de']){
+ const rows=cv[lang].layout.additionalRows;
+ const household=rows.find(r=>/au.?pair/i.test(r[1]));
+ const teaching=rows.find(r=>r[0]==='FORM-ED / WASHI');
+ assert(household&&teaching);
+ assert(!/STEM|lesson planning|Unterricht/i.test(household[4]));
+ assert(/STEM|Unterricht/i.test(teaching[4]));
+ assert(/resource management|Ressourcenverwaltung/i.test(teaching[4]));
+}
