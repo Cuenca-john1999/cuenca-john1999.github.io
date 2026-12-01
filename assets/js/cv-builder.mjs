@@ -1,11 +1,11 @@
-import {analyse,compose,composePreset,presetCVIds,presetInventoryIds,composeExtended,recommendCVSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=22c79ec6d0f3';
+import {analyse,compose,composePreset,presetCVIds,presetInventoryIds,composeExtended,recommendCVSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=003373592770';
 import {reviewCV,checkCVPDF} from './cv-quality.mjs?v=ccfb5582099e';
 import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=a3a48e5f480d';
-import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=dff7253b9232';
-import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=be2e4473ffdb';
+import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=e6153fdd620e';
+import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=c3d2dfe4eae0';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
-const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=fit-review-20261201',root));if(!r.ok)throw Error('Load');return r.json();};
+const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=fit-rating-20261201',root));if(!r.ok)throw Error('Load');return r.json();};
 let lang=mount?.dataset.cvLang||new URLSearchParams(location.search).get('lang')||document.documentElement.lang;if(!['es','en','de'].includes(lang))lang='en';
 const standalone=mount?.dataset.cvStandalone==='true';
 const requestedFormat=new URLSearchParams(location.search).get('format');
@@ -45,10 +45,11 @@ function renderAnalysis(){
  function check(hit){const d=el('details',undefined,'cv-fit-item');const title=hit.label?.[lang]||hit.passage.slice(0,100)+(hit.passage.length>100?'…':'');d.append(el('summary',title),el('p',passageText(hit),'muted'));return d;}
  function show(result,title,offer){
   const fit=assessment(data,result,offer),block=el('div',undefined,'cv-fit-report'),overview=el('section',undefined,'cv-fit-overview');
-  overview.setAttribute('aria-label',m.fitTitle);overview.tabIndex=-1;overview.dataset.verdict=fit.verdict;
+  const rating=rateAssessment(data,result,fit,offer,analyse,facts);
+  overview.setAttribute('aria-label',m.fitTitle);overview.tabIndex=-1;overview.dataset.verdict=rating;
   if(state.comparison)overview.append(el('p',title,'muted'));
   const explanation=explainAssessment(data,result,fit,lang,facts);
-  overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[fit.verdict],'cv-verdict'),el('p',m[fit.verdict+'Text'],'cv-fit-lead'));
+  overview.append(el('p',m.fitTitle,'cv-fit-kicker'),el('h3',m[rating],'cv-verdict'),el('p',m[rating+'Text'],'cv-fit-lead'));
   const reason=el('div',undefined,'cv-fit-reason'),sections=summarySections(data,result,fit,lang,facts);
   for(const section of sections){
    const part=el('section',undefined,'cv-fit-section');part.dataset.kind=section.kind||'standard';part.append(el('h4',section.title));
@@ -56,7 +57,7 @@ function renderAnalysis(){
     const cards=el('div',undefined,'cv-fit-source-grid');
     for(const card of section.cards){const article=el('article',undefined,'cv-fit-source');article.append(el('h5',card.source));
      const items=el('ul',undefined,'cv-fit-evidence-list');
-     for(const item of card.items){const li=el('li');li.append(el('strong',item.name));if(item.detail)li.append(el('p',item.detail));items.append(li);}
+     for(const item of card.items){const li=el('li');li.append(el('strong',item.name));if(item.kind==='related'||item.priority==='preferred'){const label=[item.kind==='related'?({es:'Competencia relacionada',en:'Related skill',de:'Verwandte Kompetenz'})[lang]:'',item.priority==='preferred'?m.priorities.preferred:''].filter(Boolean).join(' · ');li.append(el('span',label,'cv-fit-item-meta'));}if(item.detail)li.append(el('p',item.detail));items.append(li);}
      article.append(items);cards.append(article);
     }
     if(cards.childElementCount)part.append(cards);for(const note of section.notes||[])part.append(el('p',note,'cv-fit-context-note'));
@@ -111,8 +112,9 @@ function renderSemantic(){
  if(semantic.review){
   const review=semantic.review,report=el('section',undefined,'cv-fit-overview');report.id='cv-semantic-assessment';
   const base=assessment(data,state.analysis,state.offer),detail=detailedAssessment(data,state.analysis,base,state.offer,review,analyse,facts),keyName=key=>{const [kind,id]=key.split(':');return kind==='skill'?skill(id).locales[state.lang].name:t().factNames[id]||facts[id][state.lang];};
-  report.dataset.verdict=base.verdict;
-  report.append(el('p',m.semanticFitTitle,'cv-fit-kicker'),el('h4',m[base.verdict],'cv-verdict'),el('p',m[base.verdict+'Text'],'cv-fit-lead'),el('p',m.deepMethod,'muted'));
+  const rating=rateAssessment(data,state.analysis,base,state.offer,analyse,facts,detail);
+  report.dataset.verdict=rating;
+  report.append(el('p',m.semanticFitTitle,'cv-fit-kicker'),el('h4',m[rating],'cv-verdict'),el('p',m[rating+'Text'],'cv-fit-lead'),el('p',m.deepMethod,'muted'));
   const counts=el('div',undefined,'cv-fit-counts');
   for(const [label,value] of [[m.deepPractice,detail.practical.length],[m.deepTraining,detail.training.length],[m.deepOpen,detail.open.length]]){const cell=el('div');cell.append(el('strong',String(value)),el('span',label));counts.append(cell);}
   report.append(counts,el('p',m.deepCountNote,'muted'));
@@ -160,7 +162,7 @@ function runSemantic(){
  if(!state.analysis)runAnalysis();else cancelSemantic();
  semantic.offer=offer;semantic.rows=[];semantic.review=null;semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
  try{
-  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=e2acfbee1de1',import.meta.url),{type:'module'});
+  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=33435b8ddb9b',import.meta.url),{type:'module'});
   const worker=semanticWorker;
   function fail(){if(worker!==semanticWorker)return;worker.terminate();semanticWorker=null;clearTimeout(semanticTimer);semantic.busy=false;semantic.status=t().semanticError;renderSemantic();}
   worker.onerror=fail;worker.onmessageerror=fail;

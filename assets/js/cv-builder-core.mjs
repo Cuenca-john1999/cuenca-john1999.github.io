@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=49fc7bd339bd';
-import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=3bd2eb59e9d7';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=747fa931d187';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.
 export const MAX_SKILLS=12;
@@ -78,21 +78,39 @@ export const gaps=[
 {id:"bioburden",terms:["bioburden","biocarga","ensayos de esterilidad","pharmacopoeial sterility","sterility testing","esterilidad farmacopeica","sterilitatstest","arzneibuch"],label:{es:"Bioburden / ensayos farmacopéicos de esterilidad",en:"Bioburden / pharmacopoeial sterility tests",de:"Bioburden / Arzneibuch-Sterilitätsprüfung"}},
 {id:"mtl",terms:["MTL","MTLA","anerkennung","berufserlaubnis","clinical registration","professional registration"],label:{es:"Reconocimiento o habilitación profesional",en:"Professional recognition or registration",de:"Berufsanerkennung / Berufserlaubnis"}},
 {id:"hplc",terms:["HPLC","UHPLC","UPLC","GC-MS","LC-MS"],label:{es:"HPLC / técnicas cromatográficas instrumentales específicas",en:"HPLC / specific instrumental chromatography",de:"HPLC / spezifische instrumentelle Chromatografie"}},
+{id:"maldi-tof",terms:["MALDI-TOF","MALDI TOF"],label:{es:"Experiencia con MALDI-TOF",en:"MALDI-TOF experience",de:"Erfahrung mit MALDI-TOF"}},
+{id:"crispr",terms:["CRISPR","CRISPR-Cas9"],label:{es:"Edición genética mediante CRISPR",en:"CRISPR gene editing",de:"Geneditierung mit CRISPR"}},
 {id:"language",terms:["German B2","Deutsch B2","aleman B2","German C1","Deutsch C1","aleman C1","English C1","Englisch C1","ingles C1"],label:{es:"Nivel lingüístico solicitado",en:"Requested language proficiency",de:"Gefordertes Sprachniveau"}}
 ];
 const norm=s=>String(s).replace(/ß/g,"ss").normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function contains(text,term){const q=norm(term);return q.length>=2&&(' '+text+' ').includes(' '+q+' ');}
+// A named PCR variant must not hide a separately requested conventional PCR.
+const variantPCR=/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/g;
+const conventionalPCR=text=>!text.match(variantPCR)||/\bpcr\b|\bpolymerase chain reaction\b|\breaccion en cadena de la polimerasa\b|\bpolymerase kettenreaktion\b/.test(text.replace(variantPCR,' '));
+// Only simple OR alternatives with an exact documented institutional method
+// are resolved automatically. Compound or ambiguous alternatives remain open.
+function satisfiedMethodAlternative(data,passage){
+ const n=norm(passage);
+ if(!/\b(?:or|oder|o)\b/.test(n)||/\b(?:and|und|y|et|years?|jahre|anos|degree|doctorate|phd|doctorado|promotion|doktorgrad|studium|qualification|anerkennung)\b/.test(n))return '';
+ const options=n.split(/\s+(?:or|oder|o)\s+/);
+ for(const option of options){
+  const t=option.replace(/\b(?:experience (?:with|in)|experiencia (?:en|con)|erfahrung mit|knowledge of|kenntnisse in|is required|ist erforderlich|es obligatorio|es obligatoria|required|mandatory|essential|obligatori[oa]s?|imprescindible|erforderlich|zwingend|experience|experiencia|erfahrung)\b/g,' ').replace(/\s+/g,' ').trim();
+  if(!t||gaps.some(g=>g.terms.some(q=>contains(t,q))))continue;
+  if(data.skills.some(s=>s.locales.es.level==='Prácticas de laboratorio'&&[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)].some(a=>norm(a)===t)))return t;
+ }
+ return '';
+}
 export function analyse(data,offer){
  const context=interpret(offer),matches=new Map(),allowed=new Set(data.skills.map(s=>s.id)),notRequired=[...context.notRequired],coveredPassages=new Set();
  // Split comma-separated requirements for term-level modality; preserve full clauses for task interpretation.
- const chunks=requirementRows(offer).map(({passage,priority})=>({text:norm(passage),passage:passage.slice(0,400),priority}));
+ const chunks=requirementRows(offer).map(({passage,priority})=>({text:(priority==='required'&&satisfiedMethodAlternative(data,passage))||norm(passage),passage:passage.slice(0,400),priority}));
  const weight={required:4,duty:3,preferred:1,unspecified:2,'not-required':0};
  const termHits=terms=>{
    const rows=[];for(const term of terms)for(const chunk of chunks)if(contains(chunk.text,term))rows.push({...chunk,term});
    return rows;
  };
  for(const s of data.skills){
-   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='culture-media-preparation'||!cellMediaContext(row.text)).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/.test(row.text));
+   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='culture-media-preparation'||!cellMediaContext(row.text)).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||conventionalPCR(row.text));
    if(!rows.length)continue;
    for(const row of rows)coveredPassages.add(row.passage);
    const best=strongest(rows);if(best.priority==='not-required'){notRequired.push({id:s.id,label:Object.fromEntries(['es','en','de'].map(l=>[l,s.locales[l].name])),priority:best.priority,passage:best.passage});continue;}
@@ -101,7 +119,7 @@ export function analyse(data,offer){
  }
  for(const hit of context.hits){for(const [i,id] of hit.skills.entries()){
    if(!allowed.has(id)||notRequired.some(x=>x.id===id)&&!matches.has(id))continue;
-   if(id==='pcr'&&/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/.test(norm(hit.passage))&&!matches.has(id))continue;
+   if(id==='pcr'&&!conventionalPCR(norm(hit.passage))&&!matches.has(id))continue;
    const row=matches.get(id)||{id,terms:[],score:0,kind:hit.fieldContext?'field':'related',reasons:[],priority:hit.priority,passage:hit.passage};
    if(row.kind==='field'&&!hit.fieldContext)row.kind='related';row.score+=Math.max(1,5-i)+weight[hit.priority];row.reasons.push(hit.id);row.priority=strongest([row,hit]).priority;matches.set(id,row);
  }}

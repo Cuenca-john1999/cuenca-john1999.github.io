@@ -611,7 +611,7 @@
     "id": "mixed-country",
     "lang": "es",
     "text": "Técnico de laboratorio. Zellkultur, PCR, ELISA. German B2 required.",
-    "verdict": "fitPossible",
+    "verdict": "fitReview",
     "expected": [
       "skill:hacat",
       "skill:pcr",
@@ -621,7 +621,7 @@
       "language"
     ],
     "blocked": [],
-    "source": "Synthetic adversarial vacancy",
+    "source": "Synthetic adversarial vacancy; mandatory German B2 is a separate unresolved entry condition, not a favourable overall verdict",
     "set": "fit-adversarial"
   },
   {

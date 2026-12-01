@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {analyse,facts} from '../assets/js/cv-builder-core.mjs';
-import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation,translationChunks} from '../assets/js/cv-fit.mjs';
+import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation,translationChunks} from '../assets/js/cv-fit.mjs';
 const data=JSON.parse(readFileSync(new URL('../data/market/common-evidence.json',import.meta.url),'utf8'));
 const offer='PCR required. Haematology required. GMP required. A driving licence is mandatory. PCR and 5 years of experience required.';
 const result=assessment(data,analyse(data,offer),offer);
@@ -61,3 +61,57 @@ for(const x of realistic){const r=analyse(data,x.offer),v=assessment(data,r,x.of
 const first=realistic[0],rFirst=analyse(data,first.offer),fFirst=assessment(data,rFirst,first.offer);assert(!rFirst.clinical.medical);assert(fFirst.supportingFacts.includes('clinicalQualification'));assert.equal(fFirst.essential.length,0);assert(rFirst.matches.some(h=>h.id==='hacat'));assert(rFirst.matches.some(h=>h.id==='human-samples'));const second=realistic[1],rSecond=analyse(data,second.offer),fSecond=assessment(data,rSecond,second.offer);assert(fSecond.gaps.some(g=>g.id==='gmp'&&g.priority==='duty'));assert(fSecond.unknown.some(h=>h.id==='duration'&&h.priority==='preferred'));assert(assessment(data,analyse(data,realistic[2].offer),realistic[2].offer).doctoral.length);console.log('Three realistic Spanish vacancy regressions passed');
 
 assert.equal(fFirst.checks.length,0);assert(!rFirst.matches.some(h=>h.id==='culture-media-preparation'));assert.equal(fSecond.essential.length,0);assert(rSecond.context.some(h=>h.id==='microbiology-training'));assert(rSecond.matches.some(h=>h.id==='culture-media-preparation'));console.log('Repeated requirements and cell-specific media context verified');
+
+ // Overview must preserve ALL matching evidence, not the recommended CV subset.
+ function assertCompleteOverview(r,f,lang){
+  const sections=summarySections(data,r,f,lang,facts);
+  const practice=sections.find(s=>s.kind==='practice');
+  assert.deepEqual((practice?.cards||[]).flatMap(c=>c.items.map(x=>x.id)).sort(),f.direct.map(x=>x.id).sort());
+  const name=h=>data.skills.find(s=>s.id===h.id).locales[lang].name;
+  assert.deepEqual((sections.find(s=>s.kind==='training')?.items||[]).sort(),[...new Set(f.partial.map(name))].sort());
+  for(const h of f.field)assert(sections.some(s=>s.paragraphs.some(p=>p.includes(name(h)))),h.id+' missing field skill');
+  for(const [kind,hits] of [['conditions',f.checks.filter(x=>x.priority!=='preferred')],['optional',f.checks.filter(x=>x.priority==='preferred')]]){
+   assert.deepEqual((sections.find(s=>s.kind===kind)?.items||[]).sort(),[...new Set(hits.map(x=>x.label?.[lang]||x.passage).filter(Boolean))].sort());
+  }
+ }
+ for(const c of [...realistic.map(x=>x.offer),...adversarial.map(x=>x.text),pathologyOffer]){
+  const r=analyse(data,c),f=assessment(data,r,c);
+  for(const lang of ['es','en','de'])assertCompleteOverview(r,f,lang);
+ }
+ // Stress test independently of recogniser: every catalogue item and source must survive presentation.
+ const allHits=data.skills.map(s=>({id:s.id,priority:'required',kind:'direct',score:1,passage:s.locales.es.name}));
+ const allResult={route:'research',matches:allHits,gaps:[],factIds:[],context:[],notRequired:[],clinical:{}};
+ const allFit=assessment(data,allResult,'');
+ for(const lang of ['es','en','de'])assertCompleteOverview(allResult,allFit,lang);
+ console.log('Complete overview coverage, including the entire catalogue in three locales, verified');
+ 
+// Exact pasted Markdown headings must not introduce empty requirements.
+const markdownOffer=first.offer.replace(/^(Funciones|Requisitos obligatorios|Requisitos valorables):$/gm,'**$1:**\n');
+const markdownResult=analyse(data,markdownOffer),markdownFit=assessment(data,markdownResult,markdownOffer);
+assert.equal(markdownFit.verdict,'fitPossible');assert.equal(markdownFit.checks.length,0);
+assert.equal(markdownFit.direct.length,fFirst.direct.length);assert.equal(markdownFit.partial.length,fFirst.partial.length);
+for(const lang of ['es','en','de'])assertCompleteOverview(markdownResult,markdownFit,lang);
+
+// Ordinal fit rating: independent of the number of displayed or CV-selected skills.
+const rate=offer=>{const r=analyse(data,offer),f=assessment(data,r,offer);return rateAssessment(data,r,f,offer,analyse,facts);};
+assert.equal(rate(first.offer),'fitVeryHigh');
+assert.equal(rate(second.offer),'fitReview');
+assert.equal(rate(realistic[2].offer),'fitLow');
+assert.equal(rate(markdownOffer),'fitVeryHigh');
+for(const [offer,expected] of [
+ ['PCR required.','fitPossible'],
+ ['PCR required. ELISA required.','fitHigh'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nRequired qualifications:\nClinical laboratory qualification','fitVeryHigh'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nRequired qualifications:\nClinical laboratory qualification\nDesirable:\nHPLC','fitVeryHigh'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nRequired qualifications:\nClinical laboratory qualification\nGerman B2','fitReview'],
+ ['Haematology required.','fitPartialVerdict'],
+ ['ELISA required. PhD required.','fitLow'],
+ ['Welcome to our company.','fitInsufficient'],
+ ['PCR required. Enhanced DBS check required.','fitReview'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nMALDI-TOF','fitReview'],
+ ['PCR required. PCR required. PCR required.','fitPossible'],
+ ['PCR required. ELISA preferred.','fitPossible'],
+ ['PCR erforderlich. ELISA erforderlich.','fitHigh'],
+ ['PCR obligatorio. ELISA obligatorio.','fitHigh']
+])assert.equal(rate(offer),expected,offer);
+console.log('Seven distinct public fit ratings and mandatory-condition regressions verified');

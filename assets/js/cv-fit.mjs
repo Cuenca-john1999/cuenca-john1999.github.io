@@ -1,12 +1,12 @@
-import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=3bd2eb59e9d7';
+import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=747fa931d187';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
  const gaps=(result.gaps||[]).map(hit=>({...hit,status:'gap'}));
  const seen=[...(result.coveredPassages||[]),...[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>hit.passage||'')].map(normalize).filter(Boolean);
  const constraints=[
- ['duration',/\b(?:\d+\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\s+(?:of\s+)?(?:relevant\s+|professional\s+|practical\s+|laboratory\s+|work\s+)?(?:experience|berufserfahrung|de experiencia|experiencia)|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
- ['qualification',/\b(?:bachelor|master degree|masterabschluss|phd|doctorate|doctorado|hochschulabschluss|universitatsabschluss|grado universitario|titulacion universitaria)\b/,{es:'Titulación universitaria solicitada',en:'Requested university qualification',de:'Geforderter Hochschulabschluss'}],
+ ['duration',/\b(?:(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|un|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|ein(?:s|e|en)?|zwei|drei|vier|funf|sechs|sieben|acht|neun|zehn)\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\s+(?:of\s+)?(?:relevant\s+|professional\s+|practical\s+|laboratory\s+|work\s+)?(?:experience|berufserfahrung|de experiencia|experiencia)|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
+ ['qualification',/\b(?:bachelor|master degree|masterabschluss|phd|ph d|doctorate|doctoral degree|doctorado|promotion|doktorgrad|hochschulabschluss|universitatsabschluss|grado universitario|titulacion universitaria)\b/,{es:'Titulación universitaria solicitada',en:'Requested university qualification',de:'Geforderter Hochschulabschluss'}],
  ['availability',/\b(?:shift work|night shifts?|weekend shifts?|schichtdienst|schichtarbeit|nachtschicht|turnos rotativos|turno nocturno|turnos de noche|fines de semana)\b/,{es:'Disponibilidad de horarios y turnos',en:'Schedule and shift availability',de:'Verfügbarkeit für Arbeitszeiten und Schichten'}],
  ['language',/\b(?:fluent|native speaker|business fluent|verhandlungssicher|fliessend|muttersprache|nivel nativo|fluidez|[abc][12])\b/,{es:'Nivel lingüístico solicitado',en:'Requested language proficiency',de:'Gefordertes Sprachniveau'}]
  ];
@@ -18,14 +18,14 @@ export function assessment(data,result,offer){
   // Acceptance of curricular placements is a condition the documented placements satisfy,
   // not a separate unknown requirement.
   if(/\b(?:se aceptaran practicas curriculares|se aceptan practicas curriculares|curricular placements (?:are )?accepted|internships (?:are )?accepted|praktika werden anerkannt)\b/.test(n)&&matches.some(h=>h.status==='direct'&&h.kind!=='field'))continue;
-  const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='qualification'&&allowsVocational(passage))&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch(?:kenntnisse)?)\b.{0,55}\bb2\b/.test(n)&&!/\b(?:[ac][12]|fluent|fliessend|fluidez|native|verhandlungssicher)\b/.test(n)));
+  const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='qualification'&&allowsVocational(passage))&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch(?:kenntnisse)?)\b/.test(n)&&/\b(?:a[12]|b[12])\b/.test(n)&&!/\b(?:german|aleman|deutsch\w*|c[12]|fluent|fliessend|fluidez|native|verhandlungssicher|certificate|certificado|zertifikat)\b/.test(n)));
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
   if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n||s.length>=12&&n.startsWith(s)))unknown.push({passage,priority,status:'unknown'});
  }
  const direct=matches.filter(x=>x.status==='direct'&&x.kind!=='field'),partial=matches.filter(x=>x.status==='partial'&&x.kind!=='field'),field=matches.filter(x=>x.kind==='field');
  const unique=rows=>[...new Map(rows.map(x=>[(x.id||'')+'|'+normalize(x.passage||''),x])).values()];
  const checks=unique([...gaps,...unknown.filter(x=>!(x.id==='qualification'&&gaps.some(g=>g.id==='degree'&&normalize(g.passage)===normalize(x.passage))))]);
- const administrative=new Set(['safeguarding','licence','availability','language','german-language','mtl']);
+ const administrative=new Set(['safeguarding','licence','availability','mtl']);
  const essential=checks.filter(x=>x.priority==='required'&&!administrative.has(x.id));
  const experienceFacts=(result.factIds||[]).filter(x=>['teaching','inventory','administration','handover'].includes(x));
  const supportingFacts=(result.factIds||[]).filter(x=>!experienceFacts.includes(x));
@@ -34,8 +34,8 @@ export function assessment(data,result,offer){
  // Recruitment conditions are listed separately, not used as negative character claims.
  // A mandatory doctorate cannot be compensated by incidental technical matches.
  // Do not infer exclusion for an explicitly offered vocational/equivalent alternative.
- const doctoral=unknown.filter(x=>x.id==='qualification'&&x.priority==='required'&&/\b(?:phd|doctorate|doctorado|promotion|doktorgrad)\b/.test(normalize(x.passage))&&!/\b(?:or|oder|o)\s+(?:equivalent|comparable|gleichwertig\w*|vergleichbar\w*|experiencia equivalente|titulacion equivalente|formacion profesional|fp|berufsausbildung)\b/.test(normalize(x.passage)));
- const coreDutyGap=checks.some(x=>x.priority==='duty'&&['gmp','lal','bioburden','laboratory-it','validation'].includes(x.id));
+ const doctoral=unknown.filter(x=>x.id==='qualification'&&x.priority==='required'&&!allowsVocational(x.passage)&&/\b(?:phd|ph d|doctorate|doctoral degree|doctorado|promotion|doktorgrad)\b/.test(normalize(x.passage))&&!/\b(?:or|oder|o)\s+(?:equivalent|comparable|gleichwertig\w*|vergleichbar\w*|experiencia equivalente|titulacion equivalente|formacion profesional|fp|berufsausbildung)\b/.test(normalize(x.passage)));
+ const coreDutyGap=checks.some(x=>x.priority==='duty'&&['gmp','lal','bioburden','laboratory-it','validation','crispr','maldi-tof'].includes(x.id));
  let verdict='fitInsufficient';
  if(doctoral.length)verdict='fitLow';
  else if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
@@ -117,6 +117,34 @@ export function detailedAssessment(data,result,fit,offer,review,analyse,facts){
  if(open.length)examples.push(open[0]);
  return {rows,excluded,examples,practical,training,open,semanticCount:rows.filter(x=>x.semantic).length,verdict:fit.verdict};
 }
+// Public rating distinguishes strength of evidenced fit from the existing
+// compatibility family. This is ordinal, not a hiring probability or a skill-count score.
+export function rateAssessment(data,result,fit,offer,analyse,facts,detail){
+ if(fit.verdict!=='fitPossible')return fit.verdict;
+ const report=detail||detailedAssessment(data,result,fit,offer,null,analyse,facts);
+ const relevant=report.rows.filter(row=>['required','duty'].includes(row.priority));
+ // Accepted curricular placements describe how evidence is evaluated, not a new credential.
+ const acceptance=row=>/\b(?:se aceptaran practicas curriculares|se aceptan practicas curriculares|curricular placements (?:are )?accepted|internships (?:are )?accepted|praktika werden anerkannt)\b/.test(normalize(row.passage))&&fit.direct.length>0;
+ const required=relevant.filter(row=>row.priority==='required'&&!acceptance(row));
+ const duties=relevant.filter(row=>row.priority==='duty');
+ const covered=row=>['practice','training'].includes(row.state)&&!row.conditions.length;
+ const explicitPractice=row=>row.proofs.some(p=>p.key.startsWith('skill:')&&p.level==='practice'&&p.relation==='explicit');
+ // A mandatory unresolved entry condition is not offset by a large match list.
+ if(fit.checks.some(c=>c.priority==='required')||required.some(row=>!covered(row)))return 'fitReview';
+ // Training cannot be upgraded into prior hands-on experience merely by wording.
+ // Broad descriptions and transferable work alone are not evidence of high technical fit.
+ const core=duties.length?duties:required;
+ const distinctPractice=new Set(core.flatMap(row=>row.proofs.filter(p=>p.key.startsWith('skill:')&&p.level==='practice'&&p.relation==='explicit').map(p=>p.id)));
+ const practical=core.filter(explicitPractice);
+ const strong=core.length>0&&core.every(covered)&&practical.length>core.length/2&&distinctPractice.size>1;
+ if(!strong)return 'fitPossible';
+ const qualification=required.some(row=>row.proofs.some(p=>p.key==='fact:qualification'||p.key==='fact:clinicalQualification'));
+ // The top tier needs a described job, positive qualification evidence, and
+ // coverage across its substantive duties, not merely a list of matching methods.
+ if(duties.length&&qualification&&required.every(covered)&&duties.every(covered)&&!fit.checks.some(c=>c.priority==='duty'))return 'fitVeryHigh';
+ return 'fitHigh';
+}
+
 // Compact narrative blocks, explicitly separating context from actual practice.
 export function summarySections(data,result,fit,lang,facts){
  const sk=id=>data.skills.find(s=>s.id===id),unique=a=>[...new Set(a.filter(Boolean))],names=hits=>unique(hits.map(h=>sk(h.id)?.locales[lang].name));
@@ -132,25 +160,27 @@ export function summarySections(data,result,fit,lang,facts){
  for(const h of fit.direct){const s=sk(h.id);if(!s)continue;if(!groups.has(s.source))groups.set(s.source,[]);groups.get(s.source).push(h);}
  const relevance=rows=>rows.reduce((sum,h)=>sum+(scope.has(h.id)?3:1)+(h.priority==='required'||h.priority==='duty'?1:0),0);
  const sourceCards=[];
- const practical=[...groups].sort((a,b)=>relevance(b[1])-relevance(a[1])).slice(0,2).flatMap(([source,rows])=>{
-  const ordered=rows.sort((a,b)=>Number(scope.has(b.id))-Number(scope.has(a.id))||Number(b.priority==='required'||b.priority==='duty')-Number(a.priority==='required'||a.priority==='duty'));
-  const emphasis=result.route==='research'?['cd4-cd14','hacat','rna-extraction','elisa','ihc','if','western-blot']:result.route==='clinical'?['human-samples','ihc','if']:[],first=ordered.filter(x=>emphasis.includes(x.id)).sort((a,b)=>emphasis.indexOf(a.id)-emphasis.indexOf(b.id));
-  const merged=uniqueBy([...first,...ordered],x=>x.id),chosen=merged.slice(0,7);
+ // A fit report is not a CV selection: keep every matched competency visible.
+ const priorityOrder={required:4,duty:3,unspecified:2,preferred:1};
+ const compare=(a,b)=>(priorityOrder[b.priority]||0)-(priorityOrder[a.priority]||0)||Number(b.kind==='direct')-Number(a.kind==='direct')||Number(scope.has(b.id))-Number(scope.has(a.id))||b.score-a.score;
+ const practical=[...groups].sort((a,b)=>relevance(b[1])-relevance(a[1])).flatMap(([source,rows])=>{
+  const chosen=uniqueBy([...rows].sort(compare),x=>x.id);
   const examples=source==='La Princesa'&&result.route==='research'?chosen.slice(0,2):chosen.slice(0,1);
-  sourceCards.push({source,items:chosen.map(h=>{const v=sk(h.id).locales[lang];return {name:v.name,detail:examples.includes(h)?v.detail:''};})});
+  sourceCards.push({source,items:chosen.map(h=>{const v=sk(h.id).locales[lang];return {id:h.id,name:v.name,detail:examples.includes(h)?v.detail:'',kind:h.kind,priority:h.priority};})});
   return [words.practiceLine(source,names(chosen)),...examples.map(h=>{const v=sk(h.id).locales[lang];return v.name+': '+v.detail;})];
  });
  // Experience facts add information not already present in the technical groups.
- const experienceNotes=fit.experienceFacts.filter(id=>id!=='administration'||!groups.has('Celignis')).slice(0,1).map(id=>facts[id][lang]);
+ const experienceNotes=fit.experienceFacts.map(id=>facts[id][lang]);
  practical.push(...experienceNotes);
  if(practical.length)sections.push({kind:'practice',title:words.practice,paragraphs:practical,cards:sourceCards,notes:experienceNotes});
- const academic=names(fit.partial).slice(0,5);
+ const academic=names([...fit.partial].sort(compare));
  const extra=fit.supportingFacts.filter(id=>['english','safety','digital'].includes(id)).map(id=>facts[id][lang]);
  if(academic.length||extra.length)sections.push({kind:'training',title:words.training,paragraphs:[...(academic.length?[academic.join(', ')+'.']:[]),...extra],items:academic,notes:extra});
- if(fit.field.length)sections.push({title:words.field,paragraphs:[words.fieldLine(names(fit.field).slice(0,4))]});
- const mandatory=unique(fit.checks.filter(x=>x.priority!=='preferred').map(x=>x.label?.[lang])),preferred=unique(fit.checks.filter(x=>x.priority==='preferred').map(x=>x.label?.[lang]));
- if(mandatory.length||fit.essential.some(x=>!x.label))sections.push({title:words.conditions,paragraphs:[...(mandatory.length?[words.conditionsLine(mandatory.slice(0,4))]:[]),...(fit.essential.some(x=>!x.label)?[words.other]:[])]});
- if(preferred.length)sections.push({kind:'optional',title:words.optional,paragraphs:[words.optionalLine(preferred.slice(0,5))],items:preferred.slice(0,5)});
+ if(fit.field.length)sections.push({title:words.field,paragraphs:[words.fieldLine(names(fit.field))]});
+ const checkName=x=>x.label?.[lang]||x.passage;
+ const mandatory=unique(fit.checks.filter(x=>x.priority!=='preferred').map(checkName)),preferred=unique(fit.checks.filter(x=>x.priority==='preferred').map(checkName));
+ if(mandatory.length)sections.push({kind:'conditions',title:words.conditions,paragraphs:[words.conditionsLine(mandatory)],items:mandatory});
+ if(preferred.length)sections.push({kind:'optional',title:words.optional,paragraphs:[words.optionalLine(preferred)],items:preferred});
  return sections;
 }
 
