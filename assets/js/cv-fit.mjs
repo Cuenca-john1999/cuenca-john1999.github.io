@@ -5,8 +5,8 @@ export function assessment(data,result,offer){
  const gaps=(result.gaps||[]).map(hit=>({...hit,status:'gap'}));
  const seen=[...(result.coveredPassages||[]),...[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>hit.passage||'')].map(normalize).filter(Boolean);
  const constraints=[
- ['duration',/\b(?:\d+\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\s+(?:of\s+)?(?:relevant\s+|professional\s+|practical\s+|laboratory\s+|work\s+)?(?:experience|berufserfahrung|de experiencia|experiencia)|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
- ['qualification',/\b(?:bachelor|master degree|masterabschluss|phd|doctorate|doctorado|hochschulabschluss|universitatsabschluss|grado universitario|titulacion universitaria)\b/,{es:'Titulación universitaria solicitada',en:'Requested university qualification',de:'Geforderter Hochschulabschluss'}],
+ ['duration',/\b(?:(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|un|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|ein(?:s|e|en)?|zwei|drei|vier|funf|sechs|sieben|acht|neun|zehn)\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\s+(?:of\s+)?(?:relevant\s+|professional\s+|practical\s+|laboratory\s+|work\s+)?(?:experience|berufserfahrung|de experiencia|experiencia)|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
+ ['qualification',/\b(?:bachelor|master degree|masterabschluss|phd|ph d|doctorate|doctoral degree|doctorado|promotion|doktorgrad|hochschulabschluss|universitatsabschluss|grado universitario|titulacion universitaria)\b/,{es:'Titulación universitaria solicitada',en:'Requested university qualification',de:'Geforderter Hochschulabschluss'}],
  ['availability',/\b(?:shift work|night shifts?|weekend shifts?|schichtdienst|schichtarbeit|nachtschicht|turnos rotativos|turno nocturno|turnos de noche|fines de semana)\b/,{es:'Disponibilidad de horarios y turnos',en:'Schedule and shift availability',de:'Verfügbarkeit für Arbeitszeiten und Schichten'}],
  ['language',/\b(?:fluent|native speaker|business fluent|verhandlungssicher|fliessend|muttersprache|nivel nativo|fluidez|[abc][12])\b/,{es:'Nivel lingüístico solicitado',en:'Requested language proficiency',de:'Gefordertes Sprachniveau'}]
  ];
@@ -18,14 +18,14 @@ export function assessment(data,result,offer){
   // Acceptance of curricular placements is a condition the documented placements satisfy,
   // not a separate unknown requirement.
   if(/\b(?:se aceptaran practicas curriculares|se aceptan practicas curriculares|curricular placements (?:are )?accepted|internships (?:are )?accepted|praktika werden anerkannt)\b/.test(n)&&matches.some(h=>h.status==='direct'&&h.kind!=='field'))continue;
-  const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='qualification'&&allowsVocational(passage))&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch(?:kenntnisse)?)\b.{0,55}\bb2\b/.test(n)&&!/\b(?:[ac][12]|fluent|fliessend|fluidez|native|verhandlungssicher)\b/.test(n)));
+  const specific=constraints.filter(([id,pattern])=>pattern.test(n)&&!(id==='qualification'&&allowsVocational(passage))&&!(id==='language'&&result.factIds?.includes('english')&&/\b(?:english|ingles|englisch(?:kenntnisse)?)\b/.test(n)&&/\b(?:a[12]|b[12])\b/.test(n)&&!/\b(?:german|aleman|deutsch\w*|c[12]|fluent|fliessend|fluidez|native|verhandlungssicher|certificate|certificado|zertifikat)\b/.test(n)));
   for(const [id,,label] of specific)unknown.push({id,label,passage,priority,status:'unknown'});
   if(!specific.length&&['required','preferred','duty'].includes(priority)&&!seen.some(s=>s===n||s.length>=12&&n.startsWith(s)))unknown.push({passage,priority,status:'unknown'});
  }
  const direct=matches.filter(x=>x.status==='direct'&&x.kind!=='field'),partial=matches.filter(x=>x.status==='partial'&&x.kind!=='field'),field=matches.filter(x=>x.kind==='field');
  const unique=rows=>[...new Map(rows.map(x=>[(x.id||'')+'|'+normalize(x.passage||''),x])).values()];
  const checks=unique([...gaps,...unknown.filter(x=>!(x.id==='qualification'&&gaps.some(g=>g.id==='degree'&&normalize(g.passage)===normalize(x.passage))))]);
- const administrative=new Set(['safeguarding','licence','availability','language','german-language','mtl']);
+ const administrative=new Set(['safeguarding','licence','availability','mtl']);
  const essential=checks.filter(x=>x.priority==='required'&&!administrative.has(x.id));
  const experienceFacts=(result.factIds||[]).filter(x=>['teaching','inventory','administration','handover'].includes(x));
  const supportingFacts=(result.factIds||[]).filter(x=>!experienceFacts.includes(x));
@@ -34,8 +34,8 @@ export function assessment(data,result,offer){
  // Recruitment conditions are listed separately, not used as negative character claims.
  // A mandatory doctorate cannot be compensated by incidental technical matches.
  // Do not infer exclusion for an explicitly offered vocational/equivalent alternative.
- const doctoral=unknown.filter(x=>x.id==='qualification'&&x.priority==='required'&&/\b(?:phd|doctorate|doctorado|promotion|doktorgrad)\b/.test(normalize(x.passage))&&!/\b(?:or|oder|o)\s+(?:equivalent|comparable|gleichwertig\w*|vergleichbar\w*|experiencia equivalente|titulacion equivalente|formacion profesional|fp|berufsausbildung)\b/.test(normalize(x.passage)));
- const coreDutyGap=checks.some(x=>x.priority==='duty'&&['gmp','lal','bioburden','laboratory-it','validation'].includes(x.id));
+ const doctoral=unknown.filter(x=>x.id==='qualification'&&x.priority==='required'&&!allowsVocational(x.passage)&&/\b(?:phd|ph d|doctorate|doctoral degree|doctorado|promotion|doktorgrad)\b/.test(normalize(x.passage))&&!/\b(?:or|oder|o)\s+(?:equivalent|comparable|gleichwertig\w*|vergleichbar\w*|experiencia equivalente|titulacion equivalente|formacion profesional|fp|berufsausbildung)\b/.test(normalize(x.passage)));
+ const coreDutyGap=checks.some(x=>x.priority==='duty'&&['gmp','lal','bioburden','laboratory-it','validation','crispr','maldi-tof'].includes(x.id));
  let verdict='fitInsufficient';
  if(doctoral.length)verdict='fitLow';
  else if(result.clinical?.medical&&supportingFacts.includes('clinicalQualification'))verdict='fitReview';
