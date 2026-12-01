@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=49fc7bd339bd';
-import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=3bd2eb59e9d7';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=747fa931d187';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.
 export const MAX_SKILLS=12;
