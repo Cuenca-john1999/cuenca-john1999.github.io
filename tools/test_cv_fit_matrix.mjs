@@ -83,7 +83,8 @@ export function cases(){
  ['en-employer-description','Our research group uses PCR and ELISA. We are hiring an accountant.\nRequired qualifications:\nAccounting certification.',{blockedSkills:['pcr','elisa'],verdictNot:'fitPossible'}],
  ['en-benefit-training','ELISA required. Full training in HPLC will be provided.',{blockedGaps:['hplc'],verdict:'fitPossible'}],
  ['en-qualification-not-role','Research technician\nRequired qualifications:\nClinical laboratory qualification\nELISA',{route:'research',verdict:'fitPossible'}],
- ['de-qualification-not-role','Technische Assistenz in der Forschung\nZwingende Voraussetzungen:\nAbgeschlossene Ausbildung als MTLA\nELISA',{route:'research',verdict:'fitPossible'}],
+ // A research title is not clinical practice, but MTLA-only entry qualification still needs acceptance/recognition.
+ ['de-qualification-not-role','Technische Assistenz in der Forschung\nZwingende Voraussetzungen:\nAbgeschlossene Ausbildung als MTLA\nELISA',{route:'research',verdict:'fitReview',checks:['mtl']}],
  ['en-alternative-method','ELISA or GMP experience required.',{verdict:'fitPossible'}],
  ['es-alternative-method','ELISA o experiencia GMP obligatoria.',{verdict:'fitPossible'}],
  ['en-pcr-qpcr-two','PCR and qPCR required.',{skills:{pcr:'required'},gaps:{qpcr:'required'},verdict:'fitReview'}],
