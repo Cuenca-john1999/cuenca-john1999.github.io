@@ -56,7 +56,7 @@ function renderAnalysis(){
     const cards=el('div',undefined,'cv-fit-source-grid');
     for(const card of section.cards){const article=el('article',undefined,'cv-fit-source');article.append(el('h5',card.source));
      const items=el('ul',undefined,'cv-fit-evidence-list');
-     for(const item of card.items){const li=el('li');li.append(el('strong',item.name));if(item.detail)li.append(el('p',item.detail));items.append(li);}
+     for(const item of card.items){const li=el('li');li.append(el('strong',item.name));if(item.kind==='related'||item.priority==='preferred'){const label=[item.kind==='related'?({es:'Competencia relacionada',en:'Related skill',de:'Verwandte Kompetenz'})[lang]:'',item.priority==='preferred'?m.priorities.preferred:''].filter(Boolean).join(' · ');li.append(el('span',label,'cv-fit-item-meta'));}if(item.detail)li.append(el('p',item.detail));items.append(li);}
      article.append(items);cards.append(article);
     }
     if(cards.childElementCount)part.append(cards);for(const note of section.notes||[])part.append(el('p',note,'cv-fit-context-note'));

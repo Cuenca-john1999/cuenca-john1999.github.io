@@ -61,3 +61,27 @@ for(const x of realistic){const r=analyse(data,x.offer),v=assessment(data,r,x.of
 const first=realistic[0],rFirst=analyse(data,first.offer),fFirst=assessment(data,rFirst,first.offer);assert(!rFirst.clinical.medical);assert(fFirst.supportingFacts.includes('clinicalQualification'));assert.equal(fFirst.essential.length,0);assert(rFirst.matches.some(h=>h.id==='hacat'));assert(rFirst.matches.some(h=>h.id==='human-samples'));const second=realistic[1],rSecond=analyse(data,second.offer),fSecond=assessment(data,rSecond,second.offer);assert(fSecond.gaps.some(g=>g.id==='gmp'&&g.priority==='duty'));assert(fSecond.unknown.some(h=>h.id==='duration'&&h.priority==='preferred'));assert(assessment(data,analyse(data,realistic[2].offer),realistic[2].offer).doctoral.length);console.log('Three realistic Spanish vacancy regressions passed');
 
 assert.equal(fFirst.checks.length,0);assert(!rFirst.matches.some(h=>h.id==='culture-media-preparation'));assert.equal(fSecond.essential.length,0);assert(rSecond.context.some(h=>h.id==='microbiology-training'));assert(rSecond.matches.some(h=>h.id==='culture-media-preparation'));console.log('Repeated requirements and cell-specific media context verified');
+
+ // Overview must preserve ALL matching evidence, not the recommended CV subset.
+ function assertCompleteOverview(r,f,lang){
+  const sections=summarySections(data,r,f,lang,facts);
+  const practice=sections.find(s=>s.kind==='practice');
+  assert.deepEqual((practice?.cards||[]).flatMap(c=>c.items.map(x=>x.id)).sort(),f.direct.map(x=>x.id).sort());
+  const name=h=>data.skills.find(s=>s.id===h.id).locales[lang].name;
+  assert.deepEqual((sections.find(s=>s.kind==='training')?.items||[]).sort(),[...new Set(f.partial.map(name))].sort());
+  for(const h of f.field)assert(sections.some(s=>s.paragraphs.some(p=>p.includes(name(h)))),h.id+' missing field skill');
+  for(const [kind,hits] of [['conditions',f.checks.filter(x=>x.priority!=='preferred')],['optional',f.checks.filter(x=>x.priority==='preferred')]]){
+   assert.deepEqual((sections.find(s=>s.kind===kind)?.items||[]).sort(),[...new Set(hits.map(x=>x.label?.[lang]||x.passage).filter(Boolean))].sort());
+  }
+ }
+ for(const c of [...realistic.map(x=>x.offer),...adversarial.map(x=>x.text),pathologyOffer]){
+  const r=analyse(data,c),f=assessment(data,r,c);
+  for(const lang of ['es','en','de'])assertCompleteOverview(r,f,lang);
+ }
+ // Stress test independently of recogniser: every catalogue item and source must survive presentation.
+ const allHits=data.skills.map(s=>({id:s.id,priority:'required',kind:'direct',score:1,passage:s.locales.es.name}));
+ const allResult={route:'research',matches:allHits,gaps:[],factIds:[],context:[],notRequired:[],clinical:{}};
+ const allFit=assessment(data,allResult,'');
+ for(const lang of ['es','en','de'])assertCompleteOverview(allResult,allFit,lang);
+ console.log('Complete overview coverage, including the entire catalogue in three locales, verified');
+ 
