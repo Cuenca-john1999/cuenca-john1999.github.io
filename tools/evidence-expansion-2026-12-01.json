@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-01",
+  "previousSkills": 125,
+  "currentSkills": 128,
+  "newSkills": [
+    "reaction-yield",
+    "molecular-lab-layout",
+    "scientific-literature"
+  ],
+  "scope": "Original references and academic reports re-opened. P5/P6 guides located; completed personal records remain pending. Celignis reference reviewed through readable English reproduction; signed original remains authoritative.",
+  "checks": {
+    "catalogue": 2109,
+    "pdf": [
+      {
+        "l": "es",
+        "route": "general",
+        "skills": 40,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "clinical",
+        "skills": 41,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "research",
+        "skills": 34,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "pharma",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "analytical",
+        "skills": 37,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "food",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "environment",
+        "skills": 35,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "quality",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "es",
+        "route": "school",
+        "skills": 34,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "general",
+        "skills": 40,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "clinical",
+        "skills": 41,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "research",
+        "skills": 34,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "pharma",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "analytical",
+        "skills": 37,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "food",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "environment",
+        "skills": 35,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "quality",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "en",
+        "route": "school",
+        "skills": 34,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "general",
+        "skills": 40,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "clinical",
+        "skills": 41,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "research",
+        "skills": 34,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "pharma",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "analytical",
+        "skills": 37,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "food",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "environment",
+        "skills": 35,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "quality",
+        "skills": 33,
+        "pages": 2
+      },
+      {
+        "l": "de",
+        "route": "school",
+        "skills": 34,
+        "pages": 2
+      },
+      {
+        "lang": "es",
+        "format": "classic",
+        "skills": 128,
+        "pages": 7
+      },
+      {
+        "lang": "es",
+        "format": "extended",
+        "skills": 128,
+        "pages": 15
+      },
+      {
+        "lang": "en",
+        "format": "classic",
+        "skills": 128,
+        "pages": 7
+      },
+      {
+        "lang": "en",
+        "format": "extended",
+        "skills": 128,
+        "pages": 15
+      },
+      {
+        "lang": "de",
+        "format": "classic",
+        "skills": 128,
+        "pages": 7
+      },
+      {
+        "lang": "de",
+        "format": "extended",
+        "skills": 128,
+        "pages": 15
+      }
+    ]
+  },
+  "limits": "Repository module execution and text integrity only; full browser/CI verification remains separate."
+}
