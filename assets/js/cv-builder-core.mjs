@@ -1,5 +1,5 @@
 import {buildDossiers} from './cv-pdf-engine.mjs?v=49fc7bd339bd';
-import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest} from './cv-context.mjs?v=58188b90f795';
+import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=3bd2eb59e9d7';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.
 export const MAX_SKILLS=12;
@@ -83,7 +83,7 @@ export const gaps=[
 const norm=s=>String(s).replace(/ß/g,"ss").normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function contains(text,term){const q=norm(term);return q.length>=2&&(' '+text+' ').includes(' '+q+' ');}
 export function analyse(data,offer){
- const context=interpret(offer),matches=new Map(),allowed=new Set(data.skills.map(s=>s.id)),notRequired=[...context.notRequired];
+ const context=interpret(offer),matches=new Map(),allowed=new Set(data.skills.map(s=>s.id)),notRequired=[...context.notRequired],coveredPassages=new Set();
  // Split comma-separated requirements for term-level modality; preserve full clauses for task interpretation.
  const chunks=requirementRows(offer).map(({passage,priority})=>({text:norm(passage),passage:passage.slice(0,400),priority}));
  const weight={required:4,duty:3,preferred:1,unspecified:2,'not-required':0};
@@ -92,8 +92,9 @@ export function analyse(data,offer){
    return rows;
  };
  for(const s of data.skills){
-   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/.test(row.text));
+   const terms=[...(aliases[s.id]||[]),...(s.aliases||[]),...['es','en','de'].map(l=>s.locales[l].name)],rows=termHits(terms).filter(row=>s.id!=='culture-media-preparation'||!cellMediaContext(row.text)).filter(row=>s.id!=='hacat'||! /\b(?:primary cell cultures?|primar\w* zellkultur\w*|primarzellkultur\w*|cultivos? celulares? primarios?)\b/.test(row.text)).filter(row=>s.id!=='pcr'||!/\b(?:q\s*pcr|rt\s*(?:q\s*)?pcr|real time pcr|echtzeit pcr|quantitative pcr|quantitative real time pcr|quantitative echtzeit pcr|pcr en tiempo real|pcr cuantitativa|pcr\s+(?:ss[op]|multiplex|anidada|nested|in situ)|(?:multiplex|nested|in situ|reverse transcription)\s+pcr|pcr transcriptasa inversa)\b/.test(row.text));
    if(!rows.length)continue;
+   for(const row of rows)coveredPassages.add(row.passage);
    const best=strongest(rows);if(best.priority==='not-required'){notRequired.push({id:s.id,label:Object.fromEntries(['es','en','de'].map(l=>[l,s.locales[l].name])),priority:best.priority,passage:best.passage});continue;}
    const found=[...new Set(rows.filter(x=>x.priority!=='not-required').map(x=>x.term))];
    matches.set(s.id,{id:s.id,terms:found,score:8+Math.min(found.length,3)+weight[best.priority],priority:best.priority,kind:'direct',reasons:[],passage:best.passage});
@@ -107,8 +108,8 @@ export function analyse(data,offer){
  const ranked=[...matches.values()].sort((a,b)=>b.score-a.score||Number(b.kind==='direct')-Number(a.kind==='direct')||a.id.localeCompare(b.id));
  const text=norm(chunks.filter(x=>x.priority!=='not-required').map(x=>x.passage).join(' ')),roleHints={analytical:/\b(?:instrumentelle analytik|analytische chemie|analysengerat\w*|analytical chemistry|instrumental analysis|analisis fisicoquimic\w*|ensayos fisicoquimic\w*|quimica analitica)\b/,food:/\b(?:food laboratory|food microbiology|lebensmittelmikrobiologie|industria alimentaria|microbiologia alimentaria)\b/,environment:/\b(?:biomass analysis|biomasseanalytik|analisis de biomasa)\b/,clinical:/\b(?:klinische chemie|clinical diagnostics|diagnostico clinico)\b/};
  const routeScores=Object.entries(data.routes).map(([id,r])=>[id,ranked.filter(x=>r.skills.includes(x.id)).reduce((n,x)=>n+x.score,0)+(roleHints[id]?.test(text)?24:0)]).sort((a,b)=>b[1]-a[1]);
- const gapHits=[];for(const g of gaps){const rows=termHits(g.terms).filter(row=>!(g.id==='mtl'&&context.clinical.researchAlternative&&/\b(?:mtla|mtl)\b/.test(row.text)&&!/\b(?:anerkennung|berufserlaubnis|clinical registration|professional registration)\b/.test(row.text)));if(!rows.length)continue;const best=strongest(rows),item={...g,priority:best.priority,passage:best.passage};if(best.priority==='not-required')notRequired.push(item);else gapHits.push(item);}
- return {matches:ranked,gaps:[...gapHits,...context.gaps],notRequired,route:context.school?'school':context.clinical.medical?'clinical':context.clinical.researchAlternative||context.clinical.researchRole?'research':context.clinical.pharmaRole?'pharma':routeScores[0]?.[1]>0?routeScores[0][0]:'general',context:context.hits,clinical:context.clinical,factIds:context.factIds};
+ const gapHits=[];for(const g of gaps){const rows=termHits(g.terms).filter(row=>!(g.id==='mtl'&&context.clinical.researchAlternative&&/\b(?:mtla|mtl)\b/.test(row.text)&&!/\b(?:anerkennung|berufserlaubnis|clinical registration|professional registration)\b/.test(row.text)));if(!rows.length)continue;for(const row of rows)coveredPassages.add(row.passage);const best=strongest(rows),item={...g,priority:best.priority,passage:best.passage};if(best.priority==='not-required')notRequired.push(item);else gapHits.push(item);}
+ return {coveredPassages:[...coveredPassages],matches:ranked,gaps:[...gapHits,...context.gaps],notRequired,route:context.school?'school':context.clinical.medical?'clinical':context.clinical.researchAlternative||context.clinical.researchRole?'research':context.clinical.pharmaRole?'pharma':routeScores[0]?.[1]>0?routeScores[0][0]:'general',context:context.hits,clinical:context.clinical,factIds:context.factIds};
 }
 // CV selection is a separate, deterministic policy; it does not change fit verdicts.
 const evidenceLevel=s=>s.locales.es.level;

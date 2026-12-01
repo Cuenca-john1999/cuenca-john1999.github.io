@@ -1,4 +1,4 @@
-import {MODEL,rankEvidence,splitQueries} from './cv-semantic.mjs?v=615978b9ceb8';
+import {MODEL,rankEvidence,splitQueries} from './cv-semantic.mjs?v=be2e4473ffdb';
 let pipelinePromise,indexCache=null,busy=false;
 const notify=(type,payload={})=>self.postMessage({type,...payload});
 async function getModel(){

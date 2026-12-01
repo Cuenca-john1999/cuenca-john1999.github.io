@@ -1,9 +1,9 @@
-import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=58188b90f795';
+import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=3bd2eb59e9d7';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
  const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
  const gaps=(result.gaps||[]).map(hit=>({...hit,status:'gap'}));
- const seen=[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>normalize(hit.passage||'')).filter(Boolean);
+ const seen=[...(result.coveredPassages||[]),...[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>hit.passage||'')].map(normalize).filter(Boolean);
  const constraints=[
  ['duration',/\b(?:\d+\s*(?:\+\s*)?(?:years?|jahre?n?|anos?)\s+(?:of\s+)?(?:relevant\s+|professional\s+|practical\s+|laboratory\s+|work\s+)?(?:experience|berufserfahrung|de experiencia|experiencia)|(?:years?|jahre?n?|anos?)\s+(?:of experience|berufserfahrung|de experiencia))\b/, {es:'Duración y tipo de experiencia solicitada',en:'Requested duration and type of experience',de:'Geforderte Dauer und Art der Berufserfahrung'}],
  ['qualification',/\b(?:bachelor|master degree|masterabschluss|phd|doctorate|doctorado|hochschulabschluss|universitatsabschluss|grado universitario|titulacion universitaria)\b/,{es:'Titulación universitaria solicitada',en:'Requested university qualification',de:'Geforderter Hochschulabschluss'}],

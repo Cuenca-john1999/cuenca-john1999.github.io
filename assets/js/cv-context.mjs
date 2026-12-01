@@ -489,6 +489,10 @@ rules.push(
  ["quality-safety-general",["Seguridad y calidad de laboratorio","Laboratory safety and quality","Qualität und Sicherheit im Labor"],["qualitats und sicherheitsstandards im labor|sicherheitsstandards im labor|laboratory safety and quality standards|normas de calidad y seguridad de laboratorio"],["academic-sops"],"safety"],
  ["animal-handling-related",["Manejo de animales de experimentación","Laboratory animal handling","Umgang mit Versuchstieren"],["umgang mit versuchstieren|handling of laboratory animals|manejo de animales de experimentacion"],["animal-procedures","animal-functions"],null]
 );
+// An explicit general practical-training requirement is related to documented
+// academic exercises, not a claim of professional microbiology experience.
+rules.push(["microbiology-training",["Formación práctica en microbiología","Practical microbiology training","Praktische Ausbildung in Mikrobiologie"],["practical (?:training|coursework) in microbiology","formacion practica en microbiologia","praktische ausbildung in mikrobiologie"],["microbial-enumeration","membrane-filtration","microbial-staining"],null]);
+export const cellMediaContext=n=>/\b(?:pases celulares|cell passaging|passagieren|cultivos? celulares? adherentes?|cultivos? de celulas humanas|mammalian cells?|human cell lines?|hacat|criopreservacion celular|cell cryopreservation)\b/.test(n)&&!/\b(?:microbiolog\w*|bacteri\w*|autoclave|autoklav\w*)\b/.test(n);
 const alerts=[
   [
     "safeguarding",
@@ -612,7 +616,7 @@ export function strongest(items){return items.slice().sort((a,b)=>rank[b.priorit
 export function interpret(offer){
  const rows=requirementRows(offer),chunks=rows.map(x=>x.passage),hits=[],gaps=[],notRequired=[];
  for(const [id,labels,patterns,skills=[],fact=null] of [...rules,...alerts]){
-   const found=rows.filter(({passage:s})=>patterns.some(p=>new RegExp('\\b(?:'+p+')\\b','i').test(normalize(s)))&&!(id==='cultures'&&/\b(?:mammalian|keratinocyte\w*|human cell\w*|celulas de mamifero|saugerzellen)\b/.test(normalize(s))&&!/\b(?:culture media|microbial|bacterial|medios de cultivo|nahrmedien)\b/.test(normalize(s)))).map(({passage:s,priority})=>({passage:s.slice(0,400),priority}));
+   const found=rows.filter(({passage:s})=>patterns.some(p=>new RegExp('\\b(?:'+p+')\\b','i').test(normalize(s)))&&!(id==='cultures'&&cellMediaContext(normalize(s)))&&!(id==='cultures'&&/\b(?:mammalian|keratinocyte\w*|human cell\w*|celulas de mamifero|saugerzellen)\b/.test(normalize(s))&&!/\b(?:culture media|microbial|bacterial|medios de cultivo|nahrmedien)\b/.test(normalize(s)))).map(({passage:s,priority})=>({passage:s.slice(0,400),priority}));
    if(!found.length)continue;
    const best=strongest(found),item={id,label:locale(labels),...best,skills,fact};
    if(best.priority==='not-required'){notRequired.push(item);continue;}
