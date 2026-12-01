@@ -581,7 +581,7 @@ export function requirementRows(offer){
  for(const raw of passages(String(offer).slice(0,60000))){
   let text=raw,n=normalize(raw);
   const colon=raw.indexOf(':'),header=headings.find(([,pattern])=>pattern.test(n)||colon>=0&&pattern.test(normalize(raw.slice(0,colon))));
-  if(header){section=header[0];if(colon<0||!raw.slice(colon+1).trim())continue;text=raw.slice(colon+1).trim();n=normalize(text);}
+  if(header){section=header[0];if(colon<0||!normalize(raw.slice(colon+1)))continue;text=raw.slice(colon+1).trim();n=normalize(text);}
   if(section==='benefits'||section==='application'||/^(?:apply now|starten sie durch|wir freuen uns auf ihre|we look forward to|bewerben sie sich|envia tu|presenta tu candidatura|solicita ahora)\b/.test(n))continue;
   if(/^(?:our (?:research group|laboratory|lab|company) (?:uses|employs|works with)|nuestro (?:grupo de investigacion|laboratorio) (?:utiliza|emplea|trabaja con)|unser(?:e)? (?:forschungsgruppe|labor) (?:nutzt|verwendet|arbeitet mit))\b/.test(n)&&modality(text)==='unspecified')continue;
   if(/^(?:we offer|our company offers|our offer includes|wir bieten|was wir bieten|ofrecemos|te ofrecemos)\b/.test(n)&&modality(text)==='unspecified')continue;

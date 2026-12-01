@@ -85,3 +85,9 @@ assert.equal(fFirst.checks.length,0);assert(!rFirst.matches.some(h=>h.id==='cult
  for(const lang of ['es','en','de'])assertCompleteOverview(allResult,allFit,lang);
  console.log('Complete overview coverage, including the entire catalogue in three locales, verified');
  
+// Exact pasted Markdown headings must not introduce empty requirements.
+const markdownOffer=first.offer.replace(/^(Funciones|Requisitos obligatorios|Requisitos valorables):$/gm,'**$1:**\n');
+const markdownResult=analyse(data,markdownOffer),markdownFit=assessment(data,markdownResult,markdownOffer);
+assert.equal(markdownFit.verdict,'fitPossible');assert.equal(markdownFit.checks.length,0);
+assert.equal(markdownFit.direct.length,fFirst.direct.length);assert.equal(markdownFit.partial.length,fFirst.partial.length);
+for(const lang of ['es','en','de'])assertCompleteOverview(markdownResult,markdownFit,lang);
