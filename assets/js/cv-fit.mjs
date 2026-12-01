@@ -117,6 +117,34 @@ export function detailedAssessment(data,result,fit,offer,review,analyse,facts){
  if(open.length)examples.push(open[0]);
  return {rows,excluded,examples,practical,training,open,semanticCount:rows.filter(x=>x.semantic).length,verdict:fit.verdict};
 }
+// Public rating distinguishes strength of evidenced fit from the existing
+// compatibility family. This is ordinal, not a hiring probability or a skill-count score.
+export function rateAssessment(data,result,fit,offer,analyse,facts,detail){
+ if(fit.verdict!=='fitPossible')return fit.verdict;
+ const report=detail||detailedAssessment(data,result,fit,offer,null,analyse,facts);
+ const relevant=report.rows.filter(row=>['required','duty'].includes(row.priority));
+ // Accepted curricular placements describe how evidence is evaluated, not a new credential.
+ const acceptance=row=>/\b(?:se aceptaran practicas curriculares|se aceptan practicas curriculares|curricular placements (?:are )?accepted|internships (?:are )?accepted|praktika werden anerkannt)\b/.test(normalize(row.passage))&&fit.direct.length>0;
+ const required=relevant.filter(row=>row.priority==='required'&&!acceptance(row));
+ const duties=relevant.filter(row=>row.priority==='duty');
+ const covered=row=>['practice','training'].includes(row.state)&&!row.conditions.length;
+ const explicitPractice=row=>row.proofs.some(p=>p.key.startsWith('skill:')&&p.level==='practice'&&p.relation==='explicit');
+ // A mandatory unresolved entry condition is not offset by a large match list.
+ if(fit.checks.some(c=>c.priority==='required')||required.some(row=>!covered(row)))return 'fitReview';
+ // Training cannot be upgraded into prior hands-on experience merely by wording.
+ // Broad descriptions and transferable work alone are not evidence of high technical fit.
+ const core=duties.length?duties:required;
+ const distinctPractice=new Set(core.flatMap(row=>row.proofs.filter(p=>p.key.startsWith('skill:')&&p.level==='practice'&&p.relation==='explicit').map(p=>p.id)));
+ const practical=core.filter(explicitPractice);
+ const strong=core.length>0&&core.every(covered)&&practical.length>core.length/2&&distinctPractice.size>1;
+ if(!strong)return 'fitPossible';
+ const qualification=required.some(row=>row.proofs.some(p=>p.key==='fact:qualification'||p.key==='fact:clinicalQualification'));
+ // The top tier needs a described job, positive qualification evidence, and
+ // coverage across its substantive duties, not merely a list of matching methods.
+ if(duties.length&&qualification&&required.every(covered)&&duties.every(covered)&&!fit.checks.some(c=>c.priority==='duty'))return 'fitVeryHigh';
+ return 'fitHigh';
+}
+
 // Compact narrative blocks, explicitly separating context from actual practice.
 export function summarySections(data,result,fit,lang,facts){
  const sk=id=>data.skills.find(s=>s.id===id),unique=a=>[...new Set(a.filter(Boolean))],names=hits=>unique(hits.map(h=>sk(h.id)?.locales[lang].name));

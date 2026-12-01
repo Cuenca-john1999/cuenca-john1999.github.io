@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {analyse,facts} from '../assets/js/cv-builder-core.mjs';
-import {assessment,explainAssessment,summarySections,detailedAssessment,localTranslation,translationChunks} from '../assets/js/cv-fit.mjs';
+import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation,translationChunks} from '../assets/js/cv-fit.mjs';
 const data=JSON.parse(readFileSync(new URL('../data/market/common-evidence.json',import.meta.url),'utf8'));
 const offer='PCR required. Haematology required. GMP required. A driving licence is mandatory. PCR and 5 years of experience required.';
 const result=assessment(data,analyse(data,offer),offer);
@@ -91,3 +91,27 @@ const markdownResult=analyse(data,markdownOffer),markdownFit=assessment(data,mar
 assert.equal(markdownFit.verdict,'fitPossible');assert.equal(markdownFit.checks.length,0);
 assert.equal(markdownFit.direct.length,fFirst.direct.length);assert.equal(markdownFit.partial.length,fFirst.partial.length);
 for(const lang of ['es','en','de'])assertCompleteOverview(markdownResult,markdownFit,lang);
+
+// Ordinal fit rating: independent of the number of displayed or CV-selected skills.
+const rate=offer=>{const r=analyse(data,offer),f=assessment(data,r,offer);return rateAssessment(data,r,f,offer,analyse,facts);};
+assert.equal(rate(first.offer),'fitVeryHigh');
+assert.equal(rate(second.offer),'fitReview');
+assert.equal(rate(realistic[2].offer),'fitLow');
+assert.equal(rate(markdownOffer),'fitVeryHigh');
+for(const [offer,expected] of [
+ ['PCR required.','fitPossible'],
+ ['PCR required. ELISA required.','fitHigh'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nRequired qualifications:\nClinical laboratory qualification','fitVeryHigh'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nRequired qualifications:\nClinical laboratory qualification\nDesirable:\nHPLC','fitVeryHigh'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nRequired qualifications:\nClinical laboratory qualification\nGerman B2','fitReview'],
+ ['Haematology required.','fitPartialVerdict'],
+ ['ELISA required. PhD required.','fitLow'],
+ ['Welcome to our company.','fitInsufficient'],
+ ['PCR required. Enhanced DBS check required.','fitReview'],
+ ['Research technician\nResponsibilities:\nPCR\nELISA\nMALDI-TOF','fitReview'],
+ ['PCR required. PCR required. PCR required.','fitPossible'],
+ ['PCR required. ELISA preferred.','fitPossible'],
+ ['PCR erforderlich. ELISA erforderlich.','fitHigh'],
+ ['PCR obligatorio. ELISA obligatorio.','fitHigh']
+])assert.equal(rate(offer),expected,offer);
+console.log('Seven distinct public fit ratings and mandatory-condition regressions verified');

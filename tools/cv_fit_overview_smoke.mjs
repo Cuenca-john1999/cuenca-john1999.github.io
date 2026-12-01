@@ -13,7 +13,7 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   const page=await browser.newPage({viewport:{width,height:900}});try{
    await page.goto(base+'cv-builder/?lang='+lang);await page.locator('#cv-offer').fill(offer);await page.locator('#cv-analyse').click();
    const overview=page.locator('#cv-analysis-results .cv-fit-overview').first();await overview.waitFor({state:'visible'});
-   assert.equal(await overview.getAttribute('data-verdict'),'fitPossible');
+   assert.equal(await overview.getAttribute('data-verdict'),'fitVeryHigh');
    const names=await overview.locator('[data-kind="practice"] .cv-fit-evidence-list li strong').allTextContents();
    const training=await overview.locator('[data-kind="training"] .cv-fit-evidence-list li').allTextContents();
    const name=h=>data.skills.find(s=>s.id===h.id).locales[lang].name;
