@@ -635,7 +635,7 @@ def check_shared_evidence() -> None:
         fail("shared evidence IDs are not unique and complete")
     for lang, path in (("en","index.html"),("es","es/index.html"),("de","de/index.html")):
         source = (ROOT / path).read_text(encoding="utf-8")
-        if 'id="recruitment-hub"' not in source or source.count("data-application-package") != 0 or source.count("data-public-cv=") != 9:
+        if 'id="recruitment-hub"' not in source or source.count("data-application-package") != 0 or source.count("data-public-cv=") != (10 if lang == "es" else 9):
             fail(f"recruitment hub missing in {lang}")
         found = re.findall(r'data-skill-key="([^"]+)"', source)
         if set(found) != keys or len(found) != len(keys):
