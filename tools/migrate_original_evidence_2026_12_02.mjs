@@ -583,7 +583,7 @@ const auditEntries=[
       "Elektrolyt- und Blutgasanalytik (Ausbildung)"
     ],
     [
-      "Fundamentos de determinación de electrolitos mediante electrodos selectivos de iones (ISE), equilibrio ácido-base, pH, pCO₂ y pO₂.",
+      "Fundamentos de determinación de electrolitos mediante electrodos selectivos de iones (ISE), equilibrio ácido-base, pH, pCO2 y pO2.",
       "Principles of electrolyte measurement using ion-selective electrodes (ISE), acid–base balance, pH, pCO2 and pO2.",
       "Grundlagen der Elektrolytbestimmung mit ionenselektiven Elektroden (ISE), Säure-Basen-Haushalt, pH, pCO2 und pO2."
     ],
