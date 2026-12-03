@@ -948,3 +948,22 @@ if(!tests.includes(auditTestsTag)){
  write(testPath,tests);
 }
 console.log('Extended source audit: '+auditEntries.length+' detailed entries; total '+data.skills.length);
+
+
+ // Preserve the two-page reference layout, with an additional spacing-only
+ // fallback for longer localized preset inventories. Never shrink glyphs,
+ // discard skills, or lower the existing footer clearance guard.
+ const enginePath='assets/js/cv-pdf-engine.mjs';
+ let engineSource=read(enginePath);
+ const enginePatches=[
+ ["for(const mode of custom?[0,1,2]:[1])","for(const mode of custom?.preset?[0,1,2,3]:custom?[0,1,2]:[1])"],
+ ["mode===2?11.2:12","mode>=2?11.2:12"],
+ ["y=p(second,layout.certBodies[i],y,L+8,8.9)-5","y=p(second,layout.certBodies[i],y,L+8,8.9)-(mode===3?2:5)"],
+ ['y=p(second,items.join(" · "),y,L+4,9)-4','y=p(second,items.join(" · "),y,L+4,9)-(mode===3?2:4)']
+ ];
+ for(const [before,after] of enginePatches){if(engineSource.includes(after))continue;assert(engineSource.includes(before),'PDF layout patch anchor missing');engineSource=engineSource.replace(before,after);}
+ if(!engineSource.includes('y-=mode===3?3:7;')){
+  const educationGap=/y-=7;(\s*}\s*y=heading\(second,layout\.cert,y\);)/;
+  assert(educationGap.test(engineSource));engineSource=engineSource.replace(educationGap,'y-=mode===3?3:7;$1');
+ }
+ write(enginePath,engineSource);
