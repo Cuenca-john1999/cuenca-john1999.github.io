@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2905 >>
+<< /Length 2916 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -28,8 +28,8 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Laboratorio cl\355nico y
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (1 / 1) Tj ET
 BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 669.00 Tm (Perfil profesional) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 649.00 Tm (Formaci\363n sanitaria orientada a laboratorios hospitalarios, privados y servicios de diagn\363stico, con) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 633.40 Tm (pr\341cticas acad\351micas de procesamiento de muestras, microscop\355a y an\341lisis cl\355nico.) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 649.00 Tm (Competencias de laboratorio orientadas a centros hospitalarios, privados y servicios de diagn\363stico,) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 633.40 Tm (con formaci\363n sanitaria y pr\341ctica en procesamiento de muestras, microscop\355a y an\341lisis cl\355nico.) Tj ET
 BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 596.80 Tm (Competencias destacadas) Tj ET
 0.12 0.36 0.58 rg 46 575.8 4 4 re f
 BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 576.80 Tm (Hematolog\355a, frotis sangu\355neo y an\341lisis de orina) Tj ET
@@ -62,5 +62,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3406
+3417
 %%EOF
