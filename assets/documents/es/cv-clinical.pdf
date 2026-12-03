@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 5194 >>
+<< /Length 5284 >>
 stream
 BT /F2 18.2 Tf 0 0 0 rg 1 0 0 1 227.72 792.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 10.4 Tf 0 0 0 rg 1 0 0 1 166.02 773.00 Tm (T\351cnico Superior en Laboratorio Cl\355nico y Biom\351dico) Tj ET
@@ -48,7 +48,7 @@ BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 44.00 492.80 Tm (Pr\341cticas FCT - Inmunolog\355
 BT /F1 8.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 479.57 492.80 Tm (03/2025 - 06/2025) Tj ET
 0 0 0 rg 54 482.7999999999997 2.4 2.4 re f
 BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 480.80 Tm (Procesamiento de suero, sangre perif\351rica y Buffy Coat; centrifugaci\363n de muestras biol\363gicas y procesamiento) Tj ET
-BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 467.70 Tm (de \363rganos linfoides murinos.) Tj ET
+BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 467.70 Tm (de \363rganos linfoides murinos. Estudios con c\351lulas primarias murinas.) Tj ET
 0 0 0 rg 54 453.8999999999997 2.4 2.4 re f
 BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 451.90 Tm (Cultivo celular adherente HaCaT: t\351cnica est\351ril, preparaci\363n de medios, pases y congelaci\363n. Preparaci\363n de) Tj ET
 BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 438.80 Tm (PBMC a partir de sangre y aislamiento de poblaciones CD4/CD14.) Tj ET
@@ -64,7 +64,7 @@ BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 360.10 Tm (Trabajo conforme a PNT y buenas 
 BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 347.00 Tm (procedimientos. Documentaci\363n t\351cnica y registros de trazabilidad.) Tj ET
 0 0 0 rg 54 333.1999999999996 2.4 2.4 re f
 BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 331.20 Tm (An\341lisis de biomasa y residuos: humedad, cenizas, materia vol\341til, CHNOS, TGA y fusibilidad de cenizas; apoyo a) Tj ET
-BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 318.10 Tm (trabajos para clientes y proyectos SteamBioAfrica y BIO4Africa.) Tj ET
+BT /F1 9.6 Tf 0 0 0 rg 1 0 0 1 62.00 318.10 Tm (trabajos para clientes y proyectos SteamBioAfrica y BIO4Africa. Matrices: biocarb\363n, digestatos y residuos.) Tj ET
 0.72 0.72 0.72 rg 44 43 507 0.5 re f
 BT /F1 8 Tf 0.32 0.32 0.32 rg 1 0 0 1 535.43 29.00 Tm (1 / 2) Tj ET
 BT /F1 7.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 220.11 29.00 Tm (Jhon M. Cuenca \267 cuenca-john1999.github.io) Tj ET
@@ -596,10 +596,10 @@ xref
 0000000218 00000 n 
 0000000320 00000 n 
 0000000456 00000 n 
-0000005701 00000 n 
-0000005837 00000 n 
+0000005791 00000 n 
+0000005927 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-28226
+28316
 %%EOF

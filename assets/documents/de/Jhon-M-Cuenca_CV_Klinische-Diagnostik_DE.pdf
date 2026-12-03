@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 4897 >>
+<< /Length 5048 >>
 stream
 BT /F2 18.2 Tf 0 0 0 rg 1 0 0 1 227.72 792.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 10.4 Tf 0 0 0 rg 1 0 0 1 164.29 773.00 Tm (Laborfachkraft | Klinisch-biomedizinische Ausbildung) Tj ET
@@ -48,7 +48,7 @@ BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 44.00 515.00 Tm (FCT-Praktikum - Immunologie & Mo
 BT /F1 8.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 479.57 515.00 Tm (03/2025 - 06/2025) Tj ET
 0 0 0 rg 54 505 2.4 2.4 re f
 BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 503.00 Tm (Verarbeitung von Serum, peripherem Blut und Buffy Coat; Zentrifugation biologischer Proben und Verarbeitung muriner) Tj ET
-BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 491.00 Tm (lymphatischer Organe.) Tj ET
+BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 491.00 Tm (lymphatischer Organe. Untersuchungen mit prim\344ren Mauszellen.) Tj ET
 0 0 0 rg 54 479 2.4 2.4 re f
 BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 477.00 Tm (Adh\344rente HaCaT-Zellkultur: sterile Arbeitsweise, Medienvorbereitung, Passagieren und Einfrieren. PBMC-Aufbereitung) Tj ET
 BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 465.00 Tm (aus Blut und CD4/CD14-Isolierung.) Tj ET
@@ -64,7 +64,8 @@ BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 394.00 Tm (Arbeit nach SOPs und guter Labor
 BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 382.00 Tm (Dokumentation und R\374ckverfolgbarkeitsaufzeichnungen.) Tj ET
 0 0 0 rg 54 370 2.4 2.4 re f
 BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 368.00 Tm (Biomasse- und Abfallanalytik: Feuchte, Asche, fl\374chtige Bestandteile, CHNOS, TGA und Ascheschmelzen;) Tj ET
-BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 356.00 Tm (Unterst\374tzung von Kundenanalysen und Projekten SteamBioAfrica und BIO4Africa.) Tj ET
+BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 356.00 Tm (Unterst\374tzung von Kundenanalysen und Projekten SteamBioAfrica und BIO4Africa. Matrices: Pflanzenkohle, G\344rreste) Tj ET
+BT /F1 9.1 Tf 0 0 0 rg 1 0 0 1 62.00 344.00 Tm (und Abf\344lle.) Tj ET
 0.72 0.72 0.72 rg 44 43 507 0.5 re f
 BT /F1 8 Tf 0.32 0.32 0.32 rg 1 0 0 1 535.43 29.00 Tm (1 / 2) Tj ET
 BT /F1 7.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 220.11 29.00 Tm (Jhon M. Cuenca \267 cuenca-john1999.github.io) Tj ET
@@ -599,10 +600,10 @@ xref
 0000000218 00000 n 
 0000000320 00000 n 
 0000000456 00000 n 
-0000005404 00000 n 
-0000005540 00000 n 
+0000005555 00000 n 
+0000005691 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27779
+27930
 %%EOF

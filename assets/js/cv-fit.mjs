@@ -1,7 +1,8 @@
 import {requirementRows,normalize,allowsVocational} from './cv-context.mjs?v=7b75f610a65d';
 export function assessment(data,result,offer){
  const levels=new Map(data.skills.map(s=>[s.id,s.locales.es.level]));
- const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'?'direct':'partial'}));
+ const contextualEvidence=new Set(data.skills.filter(s=>s.review?.matchScope==='related').map(s=>s.id));
+ const matches=(result.matches||[]).map(hit=>({...hit,status:levels.get(hit.id)==='Prácticas de laboratorio'&&!contextualEvidence.has(hit.id)?'direct':'partial'}));
  const gaps=(result.gaps||[]).map(hit=>({...hit,status:'gap'}));
  const seen=[...(result.coveredPassages||[]),...[...matches,...gaps,...(result.context||[]),...(result.notRequired||[])].map(hit=>hit.passage||'')].map(normalize).filter(Boolean);
  const constraints=[
@@ -96,7 +97,7 @@ export function detailedAssessment(data,result,fit,offer,review,analyse,facts){
   const semanticRows=(review?.reviewed||[]).filter(h=>samePassage(h.passage,passage));
   // For short strings require literal equality; unrelated passages cannot confirm a skill.
   const semanticKeys=new Set(semanticRows.flatMap(x=>[...x.supported,...x.possible]));
-  const proofs=uniqueBy([...matching.map(h=>({key:'skill:'+h.id,id:h.id,relation:h.kind==='direct'?'explicit':'context',level:catalogue.get(h.id)?.locales.es.level==='Prácticas de laboratorio'?'practice':'training',semantic:semanticKeys.has('skill:'+h.id)})),...localFacts.map(id=>({key:'fact:'+id,id,relation:'context',level:['teaching','inventory','administration','handover'].includes(id)?'practice':'fact',semantic:semanticKeys.has('fact:'+id)}))],x=>x.key);
+  const proofs=uniqueBy([...matching.map(h=>({key:'skill:'+h.id,id:h.id,relation:h.kind==='direct'?'explicit':'context',level:catalogue.get(h.id)?.locales.es.level==='Prácticas de laboratorio'&&catalogue.get(h.id)?.review?.matchScope!=='related'?'practice':'training',semantic:semanticKeys.has('skill:'+h.id)})),...localFacts.map(id=>({key:'fact:'+id,id,relation:'context',level:['teaching','inventory','administration','handover'].includes(id)?'practice':'fact',semantic:semanticKeys.has('fact:'+id)}))],x=>x.key);
   // Unverified semantic links are only visible in the full trace and never
   // convert an explicit unsupported method into an established match.
   const proofSet=new Set(proofs.map(x=>x.key));

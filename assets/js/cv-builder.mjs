@@ -1,7 +1,7 @@
-import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=53eb139a8810';
+import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=88a733b053e5';
 import {reviewCV,checkCVPDF} from './cv-quality.mjs?v=1fb599442fba';
-import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=cd8aff4461a0';
-import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=b3b7bd8f5408';
+import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=60d6565c6c06';
+import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=eb911dbaff96';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=208f95e68320';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
