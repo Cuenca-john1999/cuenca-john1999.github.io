@@ -71,7 +71,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 21762 >>
+<< /Length 21808 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 225.32 789.00 Tm (ADDITIONAL EXPERIENCE) Tj ET
@@ -131,7 +131,7 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 324.90 Tm (Microbial enumeration and CFU \267
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 311.80 Tm (bacterial morphology \267 Solutions and serial dilutions \267 Light microscopy \267 Antibiogram \267 Microbial isolation and presumptive) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 298.70 Tm (identification \267 Solution preparation \267 Micropipettes and routine maintenance \267 pH measurement and calibration \267 Volumetric) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 285.60 Tm (measurement \267 Weighing and mass measurement \267 Safety and emergency equipment \267 Laboratory water quality \267 Culture) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 272.50 Tm (media preparation and autoclaving) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 272.50 Tm (media preparation and autoclaving \267 Environmental microbiological monitoring) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 255.40 Tm (Laboratory placement) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 242.30 Tm (GLP and SOPs \267 Internal statistical quality control \267 Traceability and Thermal Excel \267 Technical documentation \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 229.20 Tm (Instrumentation and maintenance \267 Research laboratory materials and inventory \267 HaCaT cell culture \267 ELISA \267 PCR \267 Human) Tj ET
@@ -600,5 +600,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27011
+27057
 %%EOF

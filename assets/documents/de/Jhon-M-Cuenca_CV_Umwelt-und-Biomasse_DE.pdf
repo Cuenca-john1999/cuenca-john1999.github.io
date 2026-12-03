@@ -76,7 +76,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 21764 >>
+<< /Length 21883 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 211.64 789.00 Tm (WEITERE BERUFSERFAHRUNG) Tj ET
@@ -141,15 +141,16 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 255.40 Tm (Bodenprobenahme und Charakterisier
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 242.30 Tm (Homogenisierung \267 Zufallsstichproben und Stichprobengr\366\337e \267 Keimzahlbestimmung und KBE \267 Mikrobiologische F\344rbungen \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 229.20 Tm (UV/Vis-Spektrophotometrie \267 Infrarotspektroskopie \267 HCl-/NaOH-Titration \267 Konduktometrie und Potentiometrie \267 Tr\374bung und) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 216.10 Tm (Nitrat \267 pH-Messung und Kalibrierung \267 W\344gen und Massenmessung \267 Erstellung von Labor-SOPs \267 Gaserzeugung und) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 203.00 Tm (Volumenmessung \267 K\344ltemischungen und Temperatur\374berwachung) Tj ET
-BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 185.90 Tm (Berufsausbildung) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 172.80 Tm (Chemikaliensicherheit und Laborabfallmanagement \267 Statistische Ergebniskontrolle \(Ausbildung\) \267 Laborversorgung und) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 159.70 Tm (Hilfssysteme \(Ausbildung\)) Tj ET
-BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 187.05 139.60 Tm (SPRACHEN UND DIGITALE KENNTNISSE) Tj ET
-0.67 0.67 0.67 rg 44 142.5999999999996 132.0512 0.55 re f
-0.67 0.67 0.67 rg 418.9488 142.5999999999996 132.0512 0.55 re f
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 118.60 Tm (Spanisch Muttersprache | Englisch B2 | Deutsch A2, Zertifizierung in Vorbereitung. Microsoft Office, Google Workspace und) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 105.50 Tm (wissenschaftliche Datenbanken.) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 203.00 Tm (Volumenmessung \267 K\344ltemischungen und Temperatur\374berwachung \267 Bodenmikrobiologie \267 Mikrobiologisches) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 189.90 Tm (Umgebungsmonitoring) Tj ET
+BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 172.80 Tm (Berufsausbildung) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 159.70 Tm (Chemikaliensicherheit und Laborabfallmanagement \267 Statistische Ergebniskontrolle \(Ausbildung\) \267 Laborversorgung und) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 146.60 Tm (Hilfssysteme \(Ausbildung\)) Tj ET
+BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 187.05 126.50 Tm (SPRACHEN UND DIGITALE KENNTNISSE) Tj ET
+0.67 0.67 0.67 rg 44 129.4999999999996 132.0512 0.55 re f
+0.67 0.67 0.67 rg 418.9488 129.4999999999996 132.0512 0.55 re f
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 105.50 Tm (Spanisch Muttersprache | Englisch B2 | Deutsch A2, Zertifizierung in Vorbereitung. Microsoft Office, Google Workspace und) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 92.40 Tm (wissenschaftliche Datenbanken.) Tj ET
 0.72 0.72 0.72 rg 93 43 458 0.5 re f
 BT /F1 8 Tf 0.32 0.32 0.32 rg 1 0 0 1 535.43 29.00 Tm (2 / 2) Tj ET
 BT /F1 7.8 Tf 0.32 0.32 0.32 rg 1 0 0 1 220.11 29.00 Tm (Jhon M. Cuenca \267 cuenca-john1999.github.io) Tj ET
@@ -604,5 +605,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27510
+27629
 %%EOF

@@ -2229,13 +2229,24 @@
       },
       "review": {
         "basis": [
-          "UT7 Aplicación de técnicas microbiológicas, material docente con placas RODAC y técnicas de muestreo; registro de práctica previamente incorporado pendiente de reapertura",
-          "Guion TBMB P5 Toma de muestras, reabierto: sedimentación, RODAC, hisopos; guion sin registro individual cumplimentado"
+          "Guion original TBMB P5, apartados 4.1–4.3: sedimentación, placas RODAC, hisopos, incubación y recuentos.",
+          "Ejecución de la práctica confirmada por el titular; informes cumplimentados entregados al profesorado."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-12-01",
-        "verification": "previous-entry-pending-source-reopen"
-      }
+        "reviewed": "2026-12-03",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "RODAC",
+        "settle plates",
+        "placas de sedimentacion",
+        "Sedimentationsplatten",
+        "contact plates",
+        "Abklatschplatten",
+        "surface swabbing",
+        "muestreo de superficies",
+        "Oberflächenproben"
+      ]
     },
     {
       "id": "microbial-enumeration",
@@ -2376,11 +2387,11 @@
       },
       "review": {
         "basis": [
-          "UT5 Medios de cultivo; carta original La Princesa acredita preparación de medios de cultivo en su propio contexto, no la práctica concreta del IES; informe académico anterior pendiente de reapertura",
-          "Guion TBMB P4 reabierto, apartado 3.3 tubos inclinados; ejecución de tubos inclinados confirmada por el titular en conversación"
+          "Guion original TBMB P4, apartados 3.1–3.4: medios deshidratados, autoclave, placas, tubos inclinados y medios líquidos.",
+          "Ejecución de la práctica confirmada por el titular; cuadernos entregados al profesorado."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-03",
         "verification": "academic-protocol-plus-confirmed-scope"
       },
       "aliases": [
@@ -2390,7 +2401,9 @@
         "schragagar",
         "liquid culture media",
         "medios liquidos",
-        "flussigmedien"
+        "flussigmedien",
+        "Schrägagar",
+        "Flüssigmedien"
       ]
     },
     {
@@ -2518,13 +2531,22 @@
       "topic": "micro",
       "review": {
         "basis": [
-          "UT7 Aplicación de técnicas microbiológicas y P08 Muestreo de Suelos respaldan el contexto curricular y el muestreo, no sustituyen el informe previo de microbiología de suelos",
-          "Guion TBMB P6 Microorganismos del suelo, reabierto: diluciones, siembra, UFC/g y Gram; guion sin registro individual cumplimentado"
+          "Guion original TBMB P6, apartados 4–5: diluciones seriadas, siembra en superficie, aislamiento, recuento UFC/g y tinción de Gram.",
+          "Ejecución de la práctica confirmada por el titular; informes cumplimentados entregados al profesorado."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-12-01",
-        "verification": "previous-entry-pending-source-reopen"
-      }
+        "reviewed": "2026-12-03",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "soil microbiology",
+        "microbiologia de suelos",
+        "Bodenmikrobiologie",
+        "soil microbial enumeration",
+        "recuento microbiologico de suelo",
+        "Keimzahlbestimmung im Boden",
+        "soil microbial isolation"
+      ]
     },
     {
       "id": "microscope-care",

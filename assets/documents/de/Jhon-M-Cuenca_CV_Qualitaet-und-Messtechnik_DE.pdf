@@ -72,7 +72,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 22118 >>
+<< /Length 22161 >>
 stream
 BT /F2 10.7 Tf 0 0 0 rg 1 0 0 1 215.47 797.00 Tm (WEITERE BERUFSERFAHRUNG) Tj ET
 0.67 0.67 0.67 rg 44 800 160.46845000000002 0.55 re f
@@ -135,7 +135,7 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 315.00 Tm (Erstellung von Labor-SOPs \267 The
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 303.00 Tm (Volumenmessung \267 W\344gen und Massenmessung \267 Sicherheits- und Notfalleinrichtungen \267 UV/Vis-Spektrophotometrie \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 291.00 Tm (HCl-/NaOH-Titration \267 Herstellung von L\366sungen \267 Konduktometrie und Potentiometrie \267 Grundlegende Mikroskoppflege \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 279.00 Tm (Probenverkleinerung und Homogenisierung \267 Zufallsstichproben und Stichprobengr\366\337e \267 Laborwasserqualit\344t \267 L\366sungen und) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 267.00 Tm (serielle Verd\374nnungen \267 Analyse von Mehrschichtverpackungen) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 267.00 Tm (serielle Verd\374nnungen \267 Analyse von Mehrschichtverpackungen \267 Mikrobiologisches Umgebungsmonitoring) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 251.00 Tm (Berufsausbildung) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 239.00 Tm (Chemikaliensicherheit und Laborabfallmanagement \267 Statistische Ergebniskontrolle \(Ausbildung\) \267 Qualit\344tssysteme und) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 227.00 Tm (LIMS \(Ausbildung\) \267 Lagerung, Kennzeichnung und Verteilung \(Ausbildung\) \267 Elektromechanische Instandhaltung) Tj ET
@@ -603,5 +603,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27428
+27471
 %%EOF
