@@ -11,9 +11,26 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
  for(const [lang,path] of [['es','es/'],['en',''],['de','de/']]){
   // Public CVs live in the document centre after the home layout split.
   await page.goto(base+path+'documents/',{waitUntil:'domcontentloaded'});
-  const publicCards=page.locator('[data-public-cv]');assert.equal(await publicCards.count(),9);
-  for(const card of await publicCards.all()){const preview=card.locator('[data-cv-preview]'),download=card.locator('[data-cv-download]');assert.equal(await preview.getAttribute('target'),'_blank');assert.equal(await preview.getAttribute('download'),null);assert.equal(await preview.getAttribute('href'),await download.getAttribute('href'));assert.match(await download.getAttribute('download'),/^Jhon-M-Cuenca_CV_.*\.pdf$/);}
-  const url=await publicCards.first().locator('[data-cv-preview]').evaluate(a=>a.href);const response=await page.request.get(url);assert(response.ok());assert.equal((await response.body()).subarray(0,8).toString(),'%PDF-1.4');
+  const publicCards=page.locator('[data-public-cv]');
+  const models=JSON.parse(await readFile(new URL('../data/market/cv-public-models.json',import.meta.url),'utf8'));
+  const roles=Object.keys(models);
+  const expectedRoles=lang==='es'?['master',...roles]:roles;
+  assert.equal(await publicCards.count(),expectedRoles.length);
+  assert.deepEqual(await publicCards.evaluateAll(cards=>cards.map(card=>card.getAttribute('data-public-cv'))),expectedRoles);
+  for(const card of await publicCards.all()){
+   const role=await card.getAttribute('data-public-cv');
+   const filename=role==='master'?'Jhon-M-Cuenca_CV_Maestro_ES.pdf':models[role][lang].filename;
+   const preview=card.locator('[data-cv-preview]'),download=card.locator('[data-cv-download]');
+   assert.equal(await preview.getAttribute('target'),'_blank');
+   assert.equal(await preview.getAttribute('download'),null);
+   assert.equal(await preview.getAttribute('href'),await download.getAttribute('href'));
+   assert.equal(await download.getAttribute('download'),filename);
+   const url=await preview.evaluate(a=>a.href);
+   assert.equal(new URL(url).pathname,'/assets/documents/'+(lang==='es'?'reviewed/':'')+lang+'/'+filename);
+   const response=await page.request.get(url);assert(response.ok(),url);
+   const header=(await response.body()).subarray(0,8).toString();
+   if(lang==='es')assert.match(header,/^%PDF-1\.[0-7]$|^%PDF-2\.0$/);else assert.equal(header,'%PDF-1.4');
+  }
   await page.goto(base+path,{waitUntil:'domcontentloaded'});await page.locator('#cv-download-pdf').waitFor({state:'attached'});await page.locator('#home-cv').waitFor({state:'attached'});assert.equal(await page.locator('#home-cv').getAttribute('open'),null);
   assert.equal(await page.locator('#cv-builder').count(),1);assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-builder').getAttribute('lang'),lang);
   assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedPreset);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
