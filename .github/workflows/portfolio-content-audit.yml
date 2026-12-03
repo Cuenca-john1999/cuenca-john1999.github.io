@@ -1,0 +1,170 @@
+name: Portfolio content audit (validated)
+
+on:
+  push:
+    branches: [main_working]
+    paths:
+      - 'tools/expand_professional_dossiers_2026_12_04.mjs'
+      - '.github/workflows/portfolio-content-audit.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: portfolio-content-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    timeout-minutes: 30
+    runs-on: ubuntu-24.04 # Playwright 1.58.2 supports this runner; ubuntu-latest moved to 26.04.
+    steps:
+      - uses: actions/checkout@v6
+      - name: Apply content audit in isolated checkout
+        run: |
+          node tools/expand_professional_dossiers_2026_12_04.mjs
+          python3 tools/refresh_migration_asset_versions.py
+          python3 tools/generate_localized_pages.py
+          node tools/generate_market_dossiers.mjs
+          # PDF cross-reference records contain format-required trailing spaces.
+          # Generated PDFs are independently checked for consistency, privacy and rendering.
+          git diff --check -- . ':(exclude,glob)**/*.pdf'
+      - name: Verify content and translations
+        run: python3 tools/verify_portfolio_integrity.py
+      - name: Verify Workbench evidence provenance
+        run: python3 tools/verify_workbench_evidence.py
+      - name: Verify Workbench data/UI separation
+        run: python3 tools/verify_workbench_split.py
+      - name: Verify localized SEO pages
+        run: python3 tools/generate_localized_pages.py --check
+      - name: Install PDF privacy checker
+        run: python3 -m pip install 'pypdf==6.15.0'
+      - name: Verify generated dossier consistency
+        run: node tools/generate_market_dossiers.mjs --check
+      - name: Verify dossier coverage
+        run: node tools/test_professional_dossiers.mjs
+      - name: Verify CV Builder
+        timeout-minutes: 5
+        run: |
+          node --check assets/js/cv-builder.mjs
+          node tools/test_cv_builder.mjs
+      - name: Verify application PDF generation
+        timeout-minutes: 5
+        run: node tools/test_cv_application.mjs
+      - name: Verify PDF permutation and corruption tests
+        timeout-minutes: 5
+        run: node tools/test_cv_pdf_integrity.mjs
+      - name: Verify fit assessment and catalogue
+        timeout-minutes: 5
+        run: |
+          node tools/test_cv_fit.mjs
+          node tools/test_cv_fit_matrix.mjs
+          node tools/test_cv_fit_catalogue.mjs
+      - name: Verify semantic and reasoning engines
+        timeout-minutes: 5
+        run: |
+          node --check assets/js/cv-semantic-worker.mjs
+          node tools/test_cv_semantic.mjs
+          node --check assets/js/cv-reasoning-worker.mjs
+          node --check tools/cv-reasoning-lab.mjs
+          node tools/test_cv_reasoning.mjs
+      - name: Verify public PDF privacy
+        run: python3 tools/verify_public_pdfs.py
+      - name: Install independent PDF rendering and QR verification
+        run: python3 -m pip install --retries 3 'pymupdf==1.26.7' 'opencv-python-headless==4.13.0.92' 'numpy==2.3.5'
+      - name: Render market PDF dossiers
+        run: |
+          mkdir -p test-output
+          node tools/render_custom_cv_samples.mjs
+          python3 tools/verify_public_pdfs.py --include-generated
+          python3 tools/verify_cv_rendering.py
+      - name: Verify Google Search Console file
+        run: |
+          set -euo pipefail
+          expected='daa88f47c44fd0d0820b6012296a54cdc650f5bc6c49c6adacd96e8eb9cd836d  google0d3f7f1b6c14262e.html'
+          actual="$(sha256sum google0d3f7f1b6c14262e.html)"
+          test "$actual" = "$expected"
+      - name: Verify JavaScript syntax
+        run: |
+          node --check assets/js/language.js
+          node --check assets/js/spain-market.js
+          node --check assets/js/germany-market.js
+          node --check assets/js/market-catalogue.js
+          node --check assets/js/application-package.js
+          node --check assets/js/app.js
+          node --check workbench/js/workbench-data.js
+          node --check workbench/js/workbench.js
+          node --check assets/js/auxiliary-pages.js
+
+      - name: Install browser test dependencies
+        timeout-minutes: 10
+        id: browser_deps
+        if: ${{ success() }}
+        run: |
+          npm install --no-save --no-package-lock playwright@1.58.2 @axe-core/playwright@4.11.1
+          npx playwright install --with-deps chromium webkit
+      - name: Browser smoke tests (desktop and mobile)
+        timeout-minutes: 10
+        if: ${{ success() && steps.browser_deps.outcome == 'success' }}
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/portfolio-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/browser_smoke.mjs
+          node tools/cv_fit_overview_smoke.mjs
+          node tools/cv_builder_smoke.mjs
+          node tools/test_cv_cva_template.mjs
+          node tools/cv_reasoning_smoke.mjs
+          node tools/cv_semantic_live.mjs
+          node tools/cv_semantic_benchmark.mjs
+          node tools/explorer_accessibility.mjs
+      - name: Upload visual checks
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-browser-checks
+          path: |
+            test-output/*.png
+            test-output/custom-cv-*.pdf
+            test-output/application-pdf-manifest.json
+            test-output/cv-semantic-benchmark.json
+            test-output/cv-semantic-summary.json
+            test-output/accessibility.json
+          if-no-files-found: ignore
+
+  apply:
+    timeout-minutes: 10
+    needs: verify
+    if: ${{ github.ref == 'refs/heads/main_working' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+      - name: Reproduce verified change and commit to the same branch
+        env:
+          EXPECTED_HEAD: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git fetch origin main_working
+          test "$(git rev-parse origin/main_working)" = "$EXPECTED_HEAD"
+          node tools/expand_professional_dossiers_2026_12_04.mjs
+          python3 tools/refresh_migration_asset_versions.py
+          python3 tools/generate_localized_pages.py
+          node tools/generate_market_dossiers.mjs
+          python3 tools/verify_portfolio_integrity.py
+          node tools/test_cv_fit_catalogue.mjs
+          node tools/test_professional_dossiers.mjs
+          # PDF cross-reference records contain format-required trailing spaces.
+          # Generated PDFs are independently checked for consistency, privacy and rendering.
+          git diff --check -- . ':(exclude,glob)**/*.pdf'
+          git add -u
+          if git diff --cached --quiet; then echo 'Already migrated'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish expanded professional dossiers and multilingual content audit'
+          git push origin HEAD:refs/heads/main_working
