@@ -183,10 +183,10 @@ export function buildDossiers(read, custom=null){
  }
  for(const [role,ids] of (custom?[[custom.role,custom.ids]]:Object.entries(cv.selections))){
    let lastError;
-   for(const mode of custom?[0,1,2]:[1]){try{
+   for(const mode of custom?.preset?[0,1,2,3]:custom?[0,1,2]:[1]){try{
    const compact=mode>0, v=custom?(mode===2&&custom.compactVariant?custom.compactVariant:custom.variant):cvLocale.variants[role];
    const first=canvas(),second=canvas(),black="0 0 0",grey="0.32 0.32 0.32",polished=!!custom&&!compact;
-   const bodySize=polished?9.6:9.1,leading=polished?13.1:mode===2?11.2:12;
+   const bodySize=polished?9.6:9.1,leading=polished?13.1:mode>=2?11.2:12;
    const center=(c,s,y,z,b=false,color=black)=>c.text(s,(595-width(s,z,b))/2,y,z,b,color);
    const right=(c,s,y,z=8.8)=>c.text(s,R-width(s,z),y,z,false,custom?grey:black);
    const p=(c,s,y,x=L+4,z=bodySize,b=false)=>c.para(s,x,y,z,R-x,leading,b,black);
@@ -235,16 +235,16 @@ export function buildDossiers(read, custom=null){
      y=p(second,layout.formal,y,L+8,8.9)-2;
      if(i===0&&(role==="general"||role==="research"))y=bullet(second,cvLocale.project,y);
      if(i===1&&role==="general"&&cvLocale.distinction)y=bullet(second,cvLocale.distinction,y);
-     y-=7;
+     y-=mode===3?3:7;
    }
    y=heading(second,layout.cert,y);
    const certOrder=role==="research"?[1,2,0,3]:role==="clinical"?[0,2,1,3]:[2,3,0,1];
-   for(const i of certOrder){second.text(layout.certNames[i],L,y,9.2,true,black);right(second,["2025","2023 / 2024","2023","2018 - 2020"][i],y);y-=12;y=p(second,layout.certBodies[i],y,L+8,8.9)-5}
+   for(const i of certOrder){second.text(layout.certNames[i],L,y,9.2,true,black);right(second,["2025","2023 / 2024","2023","2018 - 2020"][i],y);y-=12;y=p(second,layout.certBodies[i],y,L+8,8.9)-(mode===3?2:5)}
    y-=5;y=heading(second,layout.skills,y);
    const selected=(custom?.inventoryIds||ids).map(id=>{const s=data.skills.find(s=>s.id===id);if(!s)throw Error("Unknown skill "+id);return s;});
    const grouped=new Map();
    for(const s of selected){const item=s.locales[lang],key=cvLevel(s);if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item.name);}
-   for(const [label,items] of grouped){y=p(second,label,y,L+4,9.2,true);y=p(second,items.join(" · "),y,L+4,9)-4}
+   for(const [label,items] of grouped){y=p(second,label,y,L+4,9.2,true);y=p(second,items.join(" · "),y,L+4,9)-(mode===3?2:4)}
    if(custom?.inventoryIds){y-=3;y=heading(second,({es:"IDIOMAS Y HERRAMIENTAS DIGITALES",en:"LANGUAGES AND DIGITAL TOOLS",de:"SPRACHEN UND DIGITALE KENNTNISSE"})[lang],y);}
    y=p(second,cvLocale.languages,y,L+4,9)-4;
    if(y<49)throw Error("CV page 2 overflow "+lang+" "+role+" "+y);

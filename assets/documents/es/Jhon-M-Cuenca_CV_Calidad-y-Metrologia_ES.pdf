@@ -73,7 +73,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 22244 >>
+<< /Length 22282 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 226.87 789.00 Tm (EXPERIENCIA ADICIONAL) Tj ET
@@ -133,7 +133,7 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 292.10 Tm (calibraci\363n de pH \267 Medici\3
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 279.00 Tm (Espectrofotometr\355a UV-Vis \267 Valoraciones HCl/NaOH \267 Preparaci\363n de disoluciones \267 Conductimetr\355a y potenciometr\355a \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 265.90 Tm (Mantenimiento b\341sico del microscopio \267 Reducci\363n y homogeneizaci\363n de muestras \267 Muestreo aleatorio y tama\361o de) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 252.80 Tm (muestra \267 Calidad del agua de laboratorio \267 Disoluciones y diluciones seriadas \267 An\341lisis de materiales de envases multicapa \267) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 239.70 Tm (Monitorizaci\363n microbiol\363gica ambiental) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 239.70 Tm (Monitorizaci\363n microbiol\363gica ambiental \267 Valoraci\363n potenciom\351trica) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 222.60 Tm (Formaci\363n reglada) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 209.50 Tm (Seguridad qu\355mica y gesti\363n de residuos \267 Control estad\355stico de resultados \(formaci\363n\) \267 Sistemas de calidad y LIMS) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 196.40 Tm (\(formaci\363n\) \267 Almacenamiento, etiquetado y distribuci\363n \(formaci\363n\) \267 Mantenimiento electromec\341nico \(formaci\363n\) \267) Tj ET
@@ -600,5 +600,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27914
+27952
 %%EOF

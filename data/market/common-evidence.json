@@ -105,7 +105,7 @@
           "level": "Formación reglada",
           "name": "Microbiología clínica",
           "context": "Diagnóstico clínico · CEAC FP Oficial",
-          "detail": "Formación en microbiología clínica: cultivo, recuento, identificación de microorganismos, sensibilidad antimicrobiana y seguridad biológica.",
+          "detail": "Formación en microbiología clínica: cultivo, recuento, identificación microbiana, pruebas bioquímicas, fundamentos de sistemas automatizados y MALDI-TOF, sensibilidad antimicrobiana y seguridad biológica.",
           "link": "#education",
           "order": 2
         },
@@ -114,7 +114,7 @@
           "level": "Berufsausbildung",
           "name": "Klinische Mikrobiologie",
           "context": "Klinische Diagnostik · CEAC FP Oficial",
-          "detail": "Ausbildung in klinischer Mikrobiologie: Kultur, Keimzahlbestimmung, Erregeridentifizierung, Empfindlichkeitsprüfung und biologische Sicherheit.",
+          "detail": "Ausbildung in klinischer Mikrobiologie: Kultur, Keimzahlbestimmung, Erregeridentifizierung, biochemische Tests, Grundlagen automatisierter Systeme und MALDI-TOF, Empfindlichkeitsprüfung und Biosicherheit.",
           "link": "#education",
           "order": 39
         },
@@ -123,7 +123,7 @@
           "level": "Vocational qualification",
           "name": "Clinical microbiology",
           "context": "Clinical diagnostics · CEAC FP Oficial",
-          "detail": "Clinical microbiology coursework covering culture, enumeration, microbial identification, antimicrobial susceptibility and biosafety.",
+          "detail": "Clinical microbiology coursework: culture, enumeration, microbial identification, biochemical tests, principles of automated systems and MALDI-TOF, antimicrobial susceptibility and biosafety.",
           "link": "#education",
           "order": 2
         }
@@ -131,12 +131,14 @@
       "topic": "micro",
       "review": {
         "basis": [
-          "Certificación académica FPGS; Europass; Resumen Microbiología temas 1-3 y 3-4"
+          "Certificación académica FPGS; Europass; Resumen Microbiología temas 1-3 y 3-4",
+          "Microbiología, resúmenes temas 1–3, 3–4 y 5–7 reabiertos."
         ],
         "scope": "Formación reglada",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "curriculum-only"
-      }
+      },
+      "aliases": []
     },
     {
       "id": "immunodiagnostics",
@@ -430,12 +432,14 @@
       },
       "review": {
         "basis": [
-          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto"
+          "Carta de recomendación de La Princesa, julio 2025; certificado FCT original como contexto",
+          "Informe académico TGL P6, electroforesis en gel de agarosa, reabierto; realización de prácticas confirmada por el titular."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "reference-supported-participation"
-      }
+      },
+      "aliases": []
     },
     {
       "id": "genotyping",
@@ -993,10 +997,11 @@
       "topic": "training",
       "review": {
         "basis": [
-          "Diploma original Dynamimed y programa académico, revisados visualmente"
+          "Diploma original Dynamimed y programa académico, revisados visualmente",
+          "Diez temas del curso Dynamimed reabiertos: legislación, ética, biología, identificación, dolor, eutanasia, administración, anestesia y principios de cirugía."
         ],
         "scope": "Curso con prácticas supervisadas",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "course-certificate"
       },
       "aliases": [
@@ -1721,7 +1726,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Documentación técnica",
           "context": "Calidad y documentación · Celignis",
-          "detail": "Guías de trabajo, fichas de datos, instrucciones y resolución de incidencias.",
+          "detail": "Documentación operativa de análisis: guías de trabajo, fichas de datos, preparación de lotes, registro y etiquetado de muestras e instrucciones de resolución de incidencias.",
           "link": "workbench/#entry-celignis",
           "order": 36
         },
@@ -1730,7 +1735,7 @@
           "level": "Laborpraktikum",
           "name": "Technische Dokumentation",
           "context": "Qualität und Dokumentation · Celignis",
-          "detail": "Leitfäden, Datenblätter, Arbeitsanweisungen und Fehlersuche.",
+          "detail": "Operative Analysendokumentation: Arbeitsleitfäden, Datenblätter, Chargenvorbereitung, Probenregistrierung und Kennzeichnung sowie Anweisungen zur Fehlerbehebung.",
           "link": "workbench/#entry-celignis",
           "order": 30
         },
@@ -1739,7 +1744,7 @@
           "level": "Laboratory placement",
           "name": "Technical documentation",
           "context": "Quality and documentation · Celignis",
-          "detail": "Operational guides, data sheets, work instructions and troubleshooting.",
+          "detail": "Operational analytical documentation: work guides, data sheets, batch preparation, sample registration and labelling, and troubleshooting instructions.",
           "link": "workbench/#entry-celignis",
           "order": 36
         }
@@ -1747,12 +1752,14 @@
       "topic": "quality",
       "review": {
         "basis": [
-          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual",
+          "Documentación Celignis reabierta: hojas térmicas, DQO y amonio; guías de análisis, inicio de lotes y resolución de incidencias de Thermal Excel."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "placement-notes-or-protocol-context"
-      }
+      },
+      "aliases": []
     },
     {
       "id": "traceability",
@@ -1911,7 +1918,7 @@
           "level": "Práctica académica",
           "name": "Conductimetría y potenciometría",
           "context": "Química analítica · IES Virgen de la Paloma",
-          "detail": "Prácticas académicas fisicoquímicas.",
+          "detail": "Medición de conductividad y valoración conductimétrica; tratamiento de curvas experimentales en prácticas fisicoquímicas.",
           "link": "#education",
           "order": 40
         },
@@ -1920,7 +1927,7 @@
           "level": "Ausbildungspraktische Übung",
           "name": "Konduktometrie und Potentiometrie",
           "context": "Analytische Chemie · IES Virgen de la Paloma",
-          "detail": "Physikochemische Ausbildungsübungen.",
+          "detail": "Leitfähigkeitsmessung und konduktometrische Titration; Auswertung experimenteller Kurven in physikochemischen Übungen.",
           "link": "#education",
           "order": 34
         },
@@ -1929,7 +1936,7 @@
           "level": "Academic practical training",
           "name": "Conductimetry and potentiometry",
           "context": "Analytical chemistry · IES Virgen de la Paloma",
-          "detail": "Vocational physicochemical exercises.",
+          "detail": "Conductivity measurement and conductometric titration; evaluation of experimental curves in physicochemical practicals.",
           "link": "#education",
           "order": 40
         }
@@ -1937,12 +1944,18 @@
       "topic": "instrumental",
       "review": {
         "basis": [
-          "Informe práctica Medida de conductividad; Informe práctica valoración conductimétrica; Informe práctica valoración potenciométrica"
+          "Informe práctica Medida de conductividad; Informe práctica valoración conductimétrica; Informe práctica valoración potenciométrica",
+          "Informes personales de conductimetría y valoración conductimétrica, reabiertos."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "academic-report"
-      }
+      },
+      "aliases": [
+        "conductometric titration",
+        "valoracion conductimetrica",
+        "konduktometrische titration"
+      ]
     },
     {
       "id": "turbidity",
@@ -1953,27 +1966,27 @@
         "es": {
           "area": "analitico",
           "level": "Práctica académica",
-          "name": "Turbidez y nitratos",
+          "name": "Medición de turbidez",
           "context": "Química analítica · IES Virgen de la Paloma",
-          "detail": "Prácticas académicas de análisis.",
+          "detail": "Medición académica de turbidez con patrones NTU y evaluación de resultados; la determinación de nitratos por UV-Vis se recoge por separado.",
           "link": "#education",
           "order": 41
         },
         "de": {
           "area": "analytik",
           "level": "Ausbildungspraktische Übung",
-          "name": "Trübung und Nitrat",
+          "name": "Trübungsmessung",
           "context": "Analytische Chemie · IES Virgen de la Paloma",
-          "detail": "Ausbildungspraktische Analytik.",
+          "detail": "Ausbildungspraktische Trübungsmessung mit NTU-Standards und Ergebnisauswertung; UV-Vis-Nitratbestimmung separat erfasst.",
           "link": "#education",
           "order": 35
         },
         "en": {
           "area": "analytical",
           "level": "Academic practical training",
-          "name": "Turbidity and nitrates",
+          "name": "Turbidity measurement",
           "context": "Analytical chemistry · IES Virgen de la Paloma",
-          "detail": "Practical academic analysis.",
+          "detail": "Academic turbidity measurement with NTU standards and results evaluation; UV-Vis nitrate determination is listed separately.",
           "link": "#education",
           "order": 41
         }
@@ -1981,12 +1994,19 @@
       "topic": "instrumental",
       "review": {
         "basis": [
-          "Informe práctica turbidez, tablas de mediciones y patrones NTU"
+          "Informe práctica turbidez, tablas de mediciones y patrones NTU",
+          "Informe práctica turbidez y distinción documental frente al informe práctica 12 de nitratos."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "academic-report"
-      }
+      },
+      "aliases": [
+        "turbidimeter",
+        "turbidimetro",
+        "trübungsmessung",
+        "NTU"
+      ]
     },
     {
       "id": "solutions",
@@ -2417,7 +2437,7 @@
           "level": "Práctica académica",
           "name": "Análisis microbiológico de alimentos",
           "context": "Microbiología · IES Virgen de la Paloma",
-          "detail": "Práctica de análisis de alimentos con recuento en placa, diluciones, observación de mohos y evaluación de resultados en grupo.",
+          "detail": "Práctica de microbiología alimentaria: homogeneización con Stomacher, diluciones seriadas, recuento en placa de aerobios mesófilos, enterobacterias, mohos y levaduras, y evaluación de resultados en grupo.",
           "link": "#education",
           "order": 50
         },
@@ -2426,7 +2446,7 @@
           "level": "Academic practical training",
           "name": "Food microbiology",
           "context": "Microbiology · IES Virgen de la Paloma",
-          "detail": "Food microbiology practical covering plate counts, dilutions, mould observations and group evaluation of results.",
+          "detail": "Food microbiology practical: Stomacher homogenisation, serial dilutions, plate counts of mesophilic aerobes, enterobacteria, moulds and yeasts, and group evaluation of results.",
           "link": "#education",
           "order": 50
         },
@@ -2435,7 +2455,7 @@
           "level": "Ausbildungspraktische Übung",
           "name": "Lebensmittelmikrobiologie",
           "context": "Mikrobiologie · IES Virgen de la Paloma",
-          "detail": "Praktische Lebensmitteluntersuchung mit Plattenauszählung, Verdünnungen, Schimmelpilzbeobachtung und gemeinsamer Ergebnisauswertung.",
+          "detail": "Lebensmittelmikrobiologische Übung: Stomacher-Homogenisierung, Verdünnungsreihen, Plattenzählung mesophiler Aerobier, Enterobakterien, Schimmelpilze und Hefen sowie gemeinsame Ergebnisauswertung.",
           "link": "#education",
           "order": 50
         }
@@ -2443,12 +2463,20 @@
       "topic": "micro",
       "review": {
         "basis": [
-          "TBMB P9 versión de trabajo con tablas de resultados de mesa; PDF alternativo atribuido a otra estudiante no utilizado como evidencia individual"
+          "TBMB P9 versión de trabajo con tablas de resultados de mesa; PDF alternativo atribuido a otra estudiante no utilizado como evidencia individual",
+          "TBMB P9, versión de trabajo reabierta; realización de las prácticas académicas confirmada por el titular."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-11-30",
-        "verification": "group-work-context"
-      }
+        "reviewed": "2026-12-03",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "Stomacher",
+        "mesophilic aerobic count",
+        "recuento de aerobios mesofilos",
+        "mould and yeast count",
+        "recuento de mohos y levaduras"
+      ]
     },
     {
       "id": "microbial-isolation-identification",
@@ -2461,7 +2489,7 @@
           "level": "Práctica académica",
           "name": "Aislamiento e identificación presuntiva",
           "context": "Microbiología · IES Virgen de la Paloma",
-          "detail": "Práctica grupal con resiembras por agotamiento, medios diferenciales y lectura de pruebas bioquímicas, incluida una galería API 20 E.",
+          "detail": "Práctica académica grupal de resiembra por agotamiento, medios diferenciales, prueba de oxidasa, medio Kligler y lectura de pruebas bioquímicas con API 20 E.",
           "link": "#education",
           "order": 51
         },
@@ -2470,7 +2498,7 @@
           "level": "Academic practical training",
           "name": "Microbial isolation and presumptive identification",
           "context": "Microbiology · IES Virgen de la Paloma",
-          "detail": "Group practical using streak subculture, differential media and interpretation of biochemical tests, including an API 20 E strip.",
+          "detail": "Group academic practical in streak subculture, differential media, oxidase testing, Kligler medium and interpretation of API 20 E biochemical tests.",
           "link": "#education",
           "order": 51
         },
@@ -2479,7 +2507,7 @@
           "level": "Ausbildungspraktische Übung",
           "name": "Keimisolierung und präsumtive Identifizierung",
           "context": "Mikrobiologie · IES Virgen de la Paloma",
-          "detail": "Gruppenpraktikum mit Ausstrich zur Vereinzelung, Differenzialmedien und Auswertung biochemischer Tests, darunter API 20 E.",
+          "detail": "Ausbildungsübung in der Gruppe zu Vereinzelungsausstrich, Differenzialmedien, Oxidasetest, Kligler-Medium und Auswertung biochemischer API-20-E-Tests.",
           "link": "#education",
           "order": 51
         }
@@ -2487,12 +2515,22 @@
       "topic": "micro",
       "review": {
         "basis": [
-          "TBMB P9 versión de trabajo con resultados de resiembra y tira API20E; participación individual por método no determinada"
+          "TBMB P9 versión de trabajo con resultados de resiembra y tira API20E; participación individual por método no determinada",
+          "TBMB P9, versión de trabajo reabierta; participación en las prácticas académicas confirmada por el titular."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-11-30",
-        "verification": "group-work-context"
-      }
+        "reviewed": "2026-12-03",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "API20E",
+        "API 20E",
+        "oxidase test",
+        "prueba de oxidasa",
+        "oxidasetest",
+        "Kligler medium",
+        "medio Kligler"
+      ]
     },
     {
       "id": "soil-microbiology",
@@ -3507,12 +3545,14 @@
       },
       "review": {
         "basis": [
-          "PNT Estufa de secado, coautoría identificada; PNT Micropipeta, contexto docente"
+          "PNT Estufa de secado, coautoría identificada; PNT Micropipeta, contexto docente",
+          "PNT estufa de secado y PNT micropipeta reabiertos; documentos de mantenimiento y registros académicos."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-03",
         "verification": "academic-authorship"
-      }
+      },
+      "aliases": []
     },
     {
       "id": "emergency-equipment",
@@ -6866,10 +6906,11 @@
       ],
       "review": {
         "basis": [
-          "Informes individuales QA P10 Ley de Lavoisier y QA P12 Rendimiento de una reacción química, reabiertos"
+          "Informes individuales QA P10 Ley de Lavoisier y QA P12 Rendimiento de una reacción química, reabiertos",
+          "Informes QA P10 (ley de Lavoisier) y P12 (rendimiento de reacción), reabiertos."
         ],
         "scope": "Práctica académica",
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-03",
         "verification": "academic-report"
       }
     },
@@ -7534,6 +7575,800 @@
         "verification": "portfolio-described",
         "matchScope": "related"
       }
+    },
+    {
+      "id": "flow-cytometry-theory",
+      "area": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Citometría de flujo e inmunofenotipado (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Fundamentos de citometría de flujo: dispersión FSC/SSC, fluorocromos, análisis de poblaciones, selección de subpoblaciones (gating) y principios de separación celular FACS.",
+          "link": "#education",
+          "order": 138
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Durchflusszytometrie und Immunphänotypisierung (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Ausbildung zu Durchflusszytometrie: FSC/SSC-Streulicht, Fluorochrome, Populationsanalyse, Gating und Grundlagen der FACS-Zellsortierung.",
+          "link": "#education",
+          "order": 138
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Flow cytometry and immunophenotyping (coursework)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Coursework in flow cytometry: FSC/SSC scatter, fluorochromes, population analysis, gating and FACS cell-sorting principles.",
+          "link": "#education",
+          "order": 138
+        }
+      },
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Inmunología, resumen temas 5–6; Hematología, temas 1–2; formación reglada FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-12-03",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "flow cytometry",
+        "citometria de flujo",
+        "durchflusszytometrie",
+        "FACS",
+        "immunophenotyping",
+        "inmunofenotipado",
+        "immunphänotypisierung",
+        "flow cytometry gating"
+      ]
+    },
+    {
+      "id": "antigen-antibody-assays-theory",
+      "area": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Reacciones antígeno-anticuerpo (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Fundamentos de aglutinación directa e indirecta, hemaglutinación, titulación de anticuerpos y métodos de precipitación e inmunodifusión.",
+          "link": "#education",
+          "order": 139
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Antigen-Antikörper-Reaktionen (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Grundlagen der direkten und indirekten Agglutination, Hämagglutination, Antikörpertitration, Präzipitation und Immundiffusion.",
+          "link": "#education",
+          "order": 139
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Antigen–antibody assays (coursework)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Principles of direct and indirect agglutination, haemagglutination, antibody titration, precipitation and immunodiffusion methods.",
+          "link": "#education",
+          "order": 139
+        }
+      },
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Inmunología, resumen temas 1–2; formación reglada FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-12-03",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "antigen antibody assays",
+        "aglutinacion directa",
+        "direct agglutination",
+        "hemagglutination",
+        "haemagglutination",
+        "hemaglutinacion",
+        "hämagglutination",
+        "inmunodifusion",
+        "immunodiffusion",
+        "immundiffusion",
+        "antibody titration"
+      ]
+    },
+    {
+      "id": "immune-function-assays-theory",
+      "area": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Evaluación funcional del sistema inmunitario (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Fundamentos de estudios de inmunidad celular y humoral, separación de linfocitos por gradiente de densidad, proliferación, fagocitosis y función del complemento.",
+          "link": "#education",
+          "order": 140
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Immunfunktionstests (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Grundlagen zellulärer und humoraler Immunfunktionstests, Dichtegradiententrennung von Lymphozyten, Proliferation, Phagozytose und Komplementfunktion.",
+          "link": "#education",
+          "order": 140
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Immune function assays (coursework)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Principles of cellular and humoral immune function testing, density-gradient lymphocyte separation, proliferation, phagocytosis and complement function.",
+          "link": "#education",
+          "order": 140
+        }
+      },
+      "topic": "molecular",
+      "review": {
+        "basis": [
+          "Inmunología, resumen temas 5–6; formación reglada FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-12-03",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "immune function assays",
+        "immune function testing",
+        "estudios de inmunidad celular",
+        "inmunidad humoral",
+        "immunfunktionstests",
+        "complement function",
+        "funcion del complemento",
+        "lymphocyte proliferation assay"
+      ]
+    },
+    {
+      "id": "clinical-optical-methods-theory",
+      "area": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Métodos ópticos de bioquímica clínica (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Fundamentos de fluorimetría, quimioluminiscencia, nefelometría, turbidimetría y fotometría de llama en el contexto de la bioquímica clínica.",
+          "link": "#education",
+          "order": 141
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Optische Methoden der klinischen Chemie (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Grundlagen von Fluorimetrie, Chemilumineszenz, Nephelometrie, Turbidimetrie und Flammenphotometrie in der klinischen Chemie.",
+          "link": "#education",
+          "order": 141
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Optical methods in clinical chemistry (coursework)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Principles of fluorimetry, chemiluminescence, nephelometry, turbidimetry and flame photometry in clinical chemistry.",
+          "link": "#education",
+          "order": 141
+        }
+      },
+      "topic": "clinical",
+      "review": {
+        "basis": [
+          "Bioquímica, resumen temas 1–2; formación reglada FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-12-03",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "fluorimetry",
+        "fluorimetria",
+        "fluorimetrie",
+        "chemiluminescence",
+        "quimioluminiscencia",
+        "chemilumineszenz",
+        "nephelometry",
+        "nefelometria",
+        "nephelometrie",
+        "flame photometry",
+        "fotometria de llama",
+        "flammenphotometrie"
+      ]
+    },
+    {
+      "id": "clinical-electrolytes-blood-gas-theory",
+      "area": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Electrolitos y gasometría (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Fundamentos de determinación de electrolitos mediante electrodos selectivos de iones (ISE), equilibrio ácido-base, pH, pCO2 y pO2.",
+          "link": "#education",
+          "order": 142
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Elektrolyt- und Blutgasanalytik (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Grundlagen der Elektrolytbestimmung mit ionenselektiven Elektroden (ISE), Säure-Basen-Haushalt, pH, pCO2 und pO2.",
+          "link": "#education",
+          "order": 142
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Electrolytes and blood gas analysis (coursework)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Principles of electrolyte measurement using ion-selective electrodes (ISE), acid–base balance, pH, pCO2 and pO2.",
+          "link": "#education",
+          "order": 142
+        }
+      },
+      "topic": "clinical",
+      "review": {
+        "basis": [
+          "Bioquímica, resumen temas 7–8; formación reglada FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-12-03",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "blood gas analysis",
+        "gasometria",
+        "blutgasanalytik",
+        "ion selective electrodes",
+        "electrodos selectivos de iones",
+        "ionenselektive elektroden"
+      ]
+    },
+    {
+      "id": "clinical-enzymology-theory",
+      "area": "clinical",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "clinico",
+          "level": "Formación reglada",
+          "name": "Enzimología clínica (formación)",
+          "context": "Diagnóstico clínico · CEAC FP Oficial",
+          "detail": "Fundamentos de actividad enzimática y de la utilidad analítica de enzimas y metabolitos en bioquímica clínica.",
+          "link": "#education",
+          "order": 143
+        },
+        "de": {
+          "area": "klinik",
+          "level": "Berufsausbildung",
+          "name": "Klinische Enzymologie (Ausbildung)",
+          "context": "Klinische Diagnostik · CEAC FP Oficial",
+          "detail": "Grundlagen der Enzymaktivität und der analytischen Bedeutung von Enzymen und Metaboliten in der klinischen Chemie.",
+          "link": "#education",
+          "order": 143
+        },
+        "en": {
+          "area": "clinical",
+          "level": "Vocational qualification",
+          "name": "Clinical enzymology (coursework)",
+          "context": "Clinical diagnostics · CEAC FP Oficial",
+          "detail": "Principles of enzyme activity and the analytical use of enzymes and metabolites in clinical chemistry.",
+          "link": "#education",
+          "order": 143
+        }
+      },
+      "topic": "clinical",
+      "review": {
+        "basis": [
+          "Bioquímica, resumen temas 3–4; formación reglada FPGS"
+        ],
+        "scope": "Formación reglada",
+        "reviewed": "2026-12-03",
+        "verification": "curriculum-only"
+      },
+      "aliases": [
+        "clinical enzymology",
+        "enzimologia clinica",
+        "klinische enzymologie",
+        "enzyme activity assays",
+        "actividad enzimatica",
+        "enzymaktivität"
+      ]
+    },
+    {
+      "id": "potentiometric-titration",
+      "area": "analytical",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Valoración potenciométrica",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Determinación académica de ácido fosfórico mediante valoración con pH-metro, curvas de pH y análisis de puntos de equivalencia.",
+          "link": "#education",
+          "order": 144
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Potentiometrische Titration",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Ausbildungspraktische Phosphorsäurebestimmung mittels pH-Meter-Titration, pH-Kurven und Äquivalenzpunktauswertung.",
+          "link": "#education",
+          "order": 144
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Potentiometric titration",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Academic determination of phosphoric acid using pH-meter titration, pH curves and equivalence-point analysis.",
+          "link": "#education",
+          "order": 144
+        }
+      },
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Informe personal de valoración potenciométrica, práctica 10: ácido fosfórico en bebida de cola"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-03",
+        "verification": "academic-report"
+      },
+      "aliases": [
+        "potentiometric titration",
+        "valoracion potenciometrica",
+        "potentiometrische titration",
+        "phosphoric acid determination",
+        "determinacion de acido fosforico"
+      ]
+    },
+    {
+      "id": "nitrate-uvvis",
+      "area": "analytical",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Determinación de nitratos por UV-Vis",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Preparación de patrones y muestras, medición espectrofotométrica UV de nitratos, recta de calibración y corrección por dilución.",
+          "link": "#education",
+          "order": 145
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "UV-Vis nitrate determination",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Preparation of standards and samples, UV spectrophotometric nitrate measurement, calibration curves and dilution correction.",
+          "link": "#education",
+          "order": 145
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "UV-Vis-Nitratbestimmung",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Herstellung von Standards und Proben, UV-spektrofotometrische Nitratmessung, Kalibriergerade und Verdünnungskorrektur.",
+          "link": "#education",
+          "order": 145
+        }
+      },
+      "topic": "instrumental",
+      "review": {
+        "basis": [
+          "Informe personal práctica 12, determinación espectrofotométrica de nitratos, patrones y absorbancias"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-03",
+        "verification": "academic-report"
+      },
+      "aliases": [
+        "nitrate determination",
+        "nitrate analysis",
+        "determinacion de nitratos",
+        "analisis de nitratos",
+        "nitratbestimmung",
+        "nitratanalyse"
+      ]
+    },
+    {
+      "id": "research-proposal-design",
+      "area": "analytical",
+      "topic": "quality",
+      "source": "CEAC FP Oficial",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Formulación de propuestas científicas",
+          "context": "Propuesta académica · CEAC FP Oficial",
+          "detail": "Formulación de una propuesta conceptual académica sobre quitosano y microplásticos: hipótesis, selección de métodos de caracterización y planteamiento de ensayos de adsorción y biocompatibilidad.",
+          "link": "#education",
+          "order": 146
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Scientific proposal development",
+          "context": "Academic proposal · CEAC FP Oficial",
+          "detail": "Academic conceptual proposal on chitosan and microplastics: hypothesis framing, selection of characterization methods and planning of adsorption and biocompatibility studies.",
+          "link": "#education",
+          "order": 146
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Entwicklung wissenschaftlicher Projektvorschläge",
+          "context": "Akademischer Projektvorschlag · CEAC FP Oficial",
+          "detail": "Akademischer Konzeptvorschlag zu Chitosan und Mikroplastik: Hypothesenformulierung, Auswahl von Charakterisierungsmethoden und Planung von Adsorptions- und Biokompatibilitätsstudien.",
+          "link": "#education",
+          "order": 146
+        }
+      },
+      "aliases": [
+        "scientific proposal development",
+        "conceptual research proposal",
+        "propuesta cientifica conceptual",
+        "formulacion de propuestas cientificas",
+        "wissenschaftlicher projektvorschlag",
+        "hypothesis framing"
+      ],
+      "review": {
+        "basis": [
+          "Quitosano_AETEL 2025 v3; confirmación del titular de que fue una propuesta académica no ejecutada"
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-03",
+        "verification": "academic-protocol-plus-confirmed-scope",
+        "matchScope": "related"
+      }
+    },
+    {
+      "id": "animal-welfare-ethics-training",
+      "area": "research",
+      "source": "Dynamimed",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación complementaria",
+          "name": "Bienestar animal, ética y 3R",
+          "context": "Experimentación animal · Dynamimed",
+          "detail": "Formación en marco normativo de experimentación animal, principios de reemplazo, reducción y refinamiento, reconocimiento del dolor, sufrimiento y angustia.",
+          "link": "#education",
+          "order": 147
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Weiterbildungskurs",
+          "name": "Tierwohl, Ethik und 3R",
+          "context": "Versuchstierkunde · Dynamimed",
+          "detail": "Schulung zu Rechtsgrundlagen der Versuchstierkunde, Replacement, Reduction und Refinement sowie Erkennen von Schmerz, Leiden und Angst.",
+          "link": "#education",
+          "order": 147
+        },
+        "en": {
+          "area": "research",
+          "level": "Additional training course",
+          "name": "Animal welfare, ethics and the 3Rs",
+          "context": "Animal experimentation · Dynamimed",
+          "detail": "Coursework in animal research legislation, replacement, reduction and refinement, and recognition of pain, suffering and distress.",
+          "link": "#education",
+          "order": 147
+        }
+      },
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Dynamimed, diploma A+B+C; temas 1, 2 y 5: legislación, ética, 3R y reconocimiento del dolor"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-12-03",
+        "verification": "course-certificate"
+      },
+      "aliases": [
+        "animal research ethics",
+        "animal welfare",
+        "bienestar animal",
+        "tierwohl",
+        "3Rs",
+        "3R principles",
+        "recognition of animal pain"
+      ]
+    },
+    {
+      "id": "animal-husbandry-identification-training",
+      "area": "research",
+      "source": "Dynamimed",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación complementaria",
+          "name": "Cuidado e identificación de animales de laboratorio",
+          "context": "Experimentación animal · Dynamimed",
+          "detail": "Formación en biología de especies de laboratorio, comportamiento, cuidados, alojamiento, manejo y principios de identificación y marcaje.",
+          "link": "#education",
+          "order": 148
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Weiterbildungskurs",
+          "name": "Versuchstierpflege und Tieridentifikation",
+          "context": "Versuchstierkunde · Dynamimed",
+          "detail": "Schulung zu Biologie, Verhalten, Pflege, Haltung, Handling und Kennzeichnungsgrundlagen von Versuchstieren.",
+          "link": "#education",
+          "order": 148
+        },
+        "en": {
+          "area": "research",
+          "level": "Additional training course",
+          "name": "Laboratory animal care and identification",
+          "context": "Animal experimentation · Dynamimed",
+          "detail": "Coursework in laboratory animal biology, behaviour, care, housing, handling and identification principles.",
+          "link": "#education",
+          "order": 148
+        }
+      },
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Dynamimed, diploma A+B+C; temas 3 y 4: biología y métodos de marcaje e identificación"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-12-03",
+        "verification": "course-certificate"
+      },
+      "aliases": [
+        "laboratory animal care",
+        "animal husbandry",
+        "animal identification",
+        "cuidado de animales de laboratorio",
+        "identificacion de animales de laboratorio",
+        "versuchstierpflege",
+        "tierkennzeichnung"
+      ]
+    },
+    {
+      "id": "animal-dosing-sampling-training",
+      "area": "research",
+      "source": "Dynamimed",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación complementaria",
+          "name": "Administración de sustancias y muestreo animal (formación)",
+          "context": "Experimentación animal · Dynamimed",
+          "detail": "Formación en principios de inmovilización, administración de sustancias y obtención de muestras apropiadas a cada especie en procedimientos menores.",
+          "link": "#education",
+          "order": 149
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Weiterbildungskurs",
+          "name": "Applikation und Probenentnahme bei Versuchstieren (Ausbildung)",
+          "context": "Versuchstierkunde · Dynamimed",
+          "detail": "Schulung zu Fixierungsgrundlagen, Substanzapplikation und artspezifischer Probenentnahme bei kleineren Eingriffen.",
+          "link": "#education",
+          "order": 149
+        },
+        "en": {
+          "area": "research",
+          "level": "Additional training course",
+          "name": "Animal dosing and sampling (coursework)",
+          "context": "Animal experimentation · Dynamimed",
+          "detail": "Coursework in restraint principles, administration of substances and species-appropriate sampling in minor procedures.",
+          "link": "#education",
+          "order": 149
+        }
+      },
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Dynamimed, diploma A+B+C; tema 7: administración de sustancias y obtención de muestras"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-12-03",
+        "verification": "course-certificate"
+      },
+      "aliases": [
+        "animal dosing",
+        "animal sampling procedures",
+        "administracion de sustancias en animales",
+        "muestreo animal",
+        "substanzenapplikation",
+        "probenentnahme bei versuchstieren"
+      ]
+    },
+    {
+      "id": "animal-euthanasia-training",
+      "area": "research",
+      "source": "Dynamimed",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación complementaria",
+          "name": "Métodos humanitarios de eutanasia (formación)",
+          "context": "Experimentación animal · Dynamimed",
+          "detail": "Formación en principios de eutanasia, selección de métodos según especie y consideración de su repercusión sobre el bienestar y los resultados científicos.",
+          "link": "#education",
+          "order": 150
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Weiterbildungskurs",
+          "name": "Humane Euthanasiemethoden (Ausbildung)",
+          "context": "Versuchstierkunde · Dynamimed",
+          "detail": "Schulung zu Euthanasiegrundlagen, artspezifischer Methodenauswahl und Auswirkungen auf Tierwohl und wissenschaftliche Ergebnisse.",
+          "link": "#education",
+          "order": 150
+        },
+        "en": {
+          "area": "research",
+          "level": "Additional training course",
+          "name": "Humane euthanasia methods (coursework)",
+          "context": "Animal experimentation · Dynamimed",
+          "detail": "Coursework in euthanasia principles, species-appropriate method selection and effects on welfare and scientific outcomes.",
+          "link": "#education",
+          "order": 150
+        }
+      },
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Dynamimed, diploma A+B+C; tema 6: eutanasia y métodos humanitarios de sacrificio"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-12-03",
+        "verification": "course-certificate"
+      },
+      "aliases": [
+        "humane euthanasia",
+        "animal euthanasia",
+        "eutanasia animal",
+        "metodos humanitarios de eutanasia",
+        "euthanasie von versuchstieren"
+      ]
+    },
+    {
+      "id": "animal-anaesthesia-training",
+      "area": "research",
+      "source": "Dynamimed",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación complementaria",
+          "name": "Anestesia y analgesia animal (formación)",
+          "context": "Experimentación animal · Dynamimed",
+          "detail": "Formación en sedación, anestesia local y general, analgesia, evaluación preanestésica y monitorización durante procedimientos menores o prolongados.",
+          "link": "#education",
+          "order": 151
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Weiterbildungskurs",
+          "name": "Anästhesie und Analgesie bei Versuchstieren (Ausbildung)",
+          "context": "Versuchstierkunde · Dynamimed",
+          "detail": "Schulung zu Sedierung, Lokal- und Allgemeinanästhesie, Analgesie, präanästhetischer Beurteilung und Überwachung bei kurzen oder längeren Eingriffen.",
+          "link": "#education",
+          "order": 151
+        },
+        "en": {
+          "area": "research",
+          "level": "Additional training course",
+          "name": "Animal anaesthesia and analgesia (coursework)",
+          "context": "Animal experimentation · Dynamimed",
+          "detail": "Coursework in sedation, local and general anaesthesia, analgesia, pre-anaesthetic assessment and monitoring during minor or prolonged procedures.",
+          "link": "#education",
+          "order": 151
+        }
+      },
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Dynamimed, diploma A+B+C; temas 8 y 9: anestesia menor y avanzada"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-12-03",
+        "verification": "course-certificate"
+      },
+      "aliases": [
+        "animal anaesthesia",
+        "animal anesthesia",
+        "anestesia animal",
+        "animal analgesia",
+        "anästhesie bei versuchstieren",
+        "analgesia animal"
+      ]
+    },
+    {
+      "id": "animal-surgical-principles-training",
+      "area": "research",
+      "source": "Dynamimed",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "investigacion",
+          "level": "Formación complementaria",
+          "name": "Principios de cirugía experimental (formación)",
+          "context": "Experimentación animal · Dynamimed",
+          "detail": "Formación en preparación preoperatoria, técnica aséptica, instrumental, principios de intervención, complicaciones, cuidados posoperatorios y monitorización.",
+          "link": "#education",
+          "order": 152
+        },
+        "de": {
+          "area": "forschung",
+          "level": "Weiterbildungskurs",
+          "name": "Grundlagen experimenteller Chirurgie (Ausbildung)",
+          "context": "Versuchstierkunde · Dynamimed",
+          "detail": "Schulung zu präoperativer Vorbereitung, aseptischer Technik, Instrumenten, Operationsgrundlagen, Komplikationen, Nachsorge und Überwachung.",
+          "link": "#education",
+          "order": 152
+        },
+        "en": {
+          "area": "research",
+          "level": "Additional training course",
+          "name": "Experimental surgery principles (coursework)",
+          "context": "Animal experimentation · Dynamimed",
+          "detail": "Coursework in preoperative preparation, aseptic technique, instruments, surgical principles, complications, postoperative care and monitoring.",
+          "link": "#education",
+          "order": 152
+        }
+      },
+      "topic": "training",
+      "review": {
+        "basis": [
+          "Dynamimed, diploma A+B+C; tema 10: principios de cirugía"
+        ],
+        "scope": "Formación complementaria",
+        "reviewed": "2026-12-03",
+        "verification": "course-certificate"
+      },
+      "aliases": [
+        "experimental surgery principles",
+        "principios de cirugia experimental",
+        "grundlagen experimenteller chirurgie",
+        "postoperative animal care"
+      ]
     }
   ],
   "topics": {
@@ -7621,7 +8456,13 @@
         "general-pathophysiology",
         "healthcare-management-training",
         "molecular-lab-layout",
-        "scientific-literature"
+        "scientific-literature",
+        "flow-cytometry-theory",
+        "antigen-antibody-assays-theory",
+        "immune-function-assays-theory",
+        "clinical-optical-methods-theory",
+        "clinical-electrolytes-blood-gas-theory",
+        "clinical-enzymology-theory"
       ]
     },
     "research": {
@@ -7662,7 +8503,17 @@
         "murine-primary-cell-studies",
         "inflammation-autoimmunity-research",
         "scientific-protocols-databases",
-        "scientific-web-communication"
+        "scientific-web-communication",
+        "flow-cytometry-theory",
+        "antigen-antibody-assays-theory",
+        "immune-function-assays-theory",
+        "research-proposal-design",
+        "animal-welfare-ethics-training",
+        "animal-husbandry-identification-training",
+        "animal-dosing-sampling-training",
+        "animal-euthanasia-training",
+        "animal-anaesthesia-training",
+        "animal-surgical-principles-training"
       ]
     },
     "pharma": {
@@ -7705,7 +8556,8 @@
         "titratable-acidity",
         "wet-gluten",
         "academic-bacterial-staining",
-        "packaging-materials-analysis"
+        "packaging-materials-analysis",
+        "potentiometric-titration"
       ]
     },
     "analytical": {
@@ -7750,7 +8602,10 @@
         "scada-hmi-training",
         "collaborative-robotics-training",
         "biomass-matrices",
-        "laboratory-handover-training"
+        "laboratory-handover-training",
+        "clinical-optical-methods-theory",
+        "potentiometric-titration",
+        "nitrate-uvvis"
       ]
     },
     "environment": {
@@ -7777,7 +8632,8 @@
         "sample-fusion",
         "random-sampling",
         "granulometry",
-        "biomass-matrices"
+        "biomass-matrices",
+        "nitrate-uvvis"
       ]
     },
     "quality": {
@@ -7820,7 +8676,8 @@
         "industrial-communications-training",
         "scada-hmi-training",
         "collaborative-robotics-training",
-        "laboratory-handover-training"
+        "laboratory-handover-training",
+        "potentiometric-titration"
       ]
     }
   },

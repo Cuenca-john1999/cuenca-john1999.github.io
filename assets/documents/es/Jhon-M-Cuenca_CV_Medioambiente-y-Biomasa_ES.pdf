@@ -73,7 +73,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 21761 >>
+<< /Length 21810 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 226.87 789.00 Tm (EXPERIENCIA ADICIONAL) Tj ET
@@ -132,9 +132,9 @@ BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 305.20 Tm (Pr\341ctica acad\351mica) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 292.10 Tm (Muestreo de suelos y caracterizaci\363n \267 Calidad del agua de laboratorio \267 Filtraci\363n de membrana \267 Reducci\363n y) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 279.00 Tm (homogeneizaci\363n de muestras \267 Muestreo aleatorio y tama\361o de muestra \267 Recuento microbiol\363gico y UFC \267 Tinciones) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 265.90 Tm (microbiol\363gicas \267 Espectrofotometr\355a UV-Vis \267 Espectroscop\355a infrarroja \267 Valoraciones HCl/NaOH \267 Conductimetr\355a y) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 252.80 Tm (potenciometr\355a \267 Turbidez y nitratos \267 Medici\363n y calibraci\363n de pH \267 Pesaje y medida de masas \267 Elaboraci\363n de PNT de) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 252.80 Tm (potenciometr\355a \267 Medici\363n de turbidez \267 Medici\363n y calibraci\363n de pH \267 Pesaje y medida de masas \267 Elaboraci\363n de PNT de) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 239.70 Tm (laboratorio \267 Producci\363n y medida de gases \267 Mezclas frigor\355ficas y control t\351rmico \267 Microbiolog\355a de suelos \267 Monitorizaci\363n) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 226.60 Tm (microbiol\363gica ambiental) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 226.60 Tm (microbiol\363gica ambiental \267 Determinaci\363n de nitratos por UV-Vis) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 209.50 Tm (Formaci\363n reglada) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 196.40 Tm (Seguridad qu\355mica y gesti\363n de residuos \267 Control estad\355stico de resultados \(formaci\363n\) \267 Instalaciones y servicios auxiliares) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 183.30 Tm (\(formaci\363n\)) Tj ET
@@ -597,5 +597,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27506
+27555
 %%EOF

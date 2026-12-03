@@ -76,7 +76,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 21883 >>
+<< /Length 21909 >>
 stream
 BT /F2 9.2 Tf 0.32 0.32 0.32 rg 1 0 0 1 262.23 813.00 Tm (Jhon M. Cuenca) Tj ET
 BT /F2 11.2 Tf 0 0 0 rg 1 0 0 1 211.64 789.00 Tm (WEITERE BERUFSERFAHRUNG) Tj ET
@@ -139,10 +139,10 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 285.60 Tm (Abfallmatrices \267 Einarbeitung n
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 268.50 Tm (Ausbildungspraktische \334bung) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 255.40 Tm (Bodenprobenahme und Charakterisierung \267 Laborwasserqualit\344t \267 Membranfiltration \267 Probenverkleinerung und) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 242.30 Tm (Homogenisierung \267 Zufallsstichproben und Stichprobengr\366\337e \267 Keimzahlbestimmung und KBE \267 Mikrobiologische F\344rbungen \267) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 229.20 Tm (UV/Vis-Spektrophotometrie \267 Infrarotspektroskopie \267 HCl-/NaOH-Titration \267 Konduktometrie und Potentiometrie \267 Tr\374bung und) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 216.10 Tm (Nitrat \267 pH-Messung und Kalibrierung \267 W\344gen und Massenmessung \267 Erstellung von Labor-SOPs \267 Gaserzeugung und) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 203.00 Tm (Volumenmessung \267 K\344ltemischungen und Temperatur\374berwachung \267 Bodenmikrobiologie \267 Mikrobiologisches) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 189.90 Tm (Umgebungsmonitoring) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 229.20 Tm (UV/Vis-Spektrophotometrie \267 Infrarotspektroskopie \267 HCl-/NaOH-Titration \267 Konduktometrie und Potentiometrie \267) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 216.10 Tm (Tr\374bungsmessung \267 pH-Messung und Kalibrierung \267 W\344gen und Massenmessung \267 Erstellung von Labor-SOPs \267) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 203.00 Tm (Gaserzeugung und Volumenmessung \267 K\344ltemischungen und Temperatur\374berwachung \267 Bodenmikrobiologie \267) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 189.90 Tm (Mikrobiologisches Umgebungsmonitoring \267 UV-Vis-Nitratbestimmung) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 172.80 Tm (Berufsausbildung) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 159.70 Tm (Chemikaliensicherheit und Laborabfallmanagement \267 Statistische Ergebniskontrolle \(Ausbildung\) \267 Laborversorgung und) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 146.60 Tm (Hilfssysteme \(Ausbildung\)) Tj ET
@@ -605,5 +605,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27629
+27655
 %%EOF

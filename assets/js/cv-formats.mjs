@@ -1,6 +1,6 @@
 // Presentation formats are independent of vacancy matching and the selected evidence.
 // The AEI option prepares a Spanish CVA; PDF output is explicitly a review draft.
-import {generate,generateExtended} from './cv-builder-core.mjs?v=040a1f5ac935';
+import {generate,generateExtended} from './cv-builder-core.mjs?v=4e6e42853d48';
 export const DEFAULT_CV_FORMAT='classic';
 const formats=Object.freeze({
  classic:Object.freeze({id:'classic',enabled:true,labels:Object.freeze({es:'CV habitual',en:'Standard CV',de:'Standard-Lebenslauf'}),suffix:'',render:generate}),

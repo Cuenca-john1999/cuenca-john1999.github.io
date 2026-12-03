@@ -72,7 +72,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 21980 >>
+<< /Length 22010 >>
 stream
 BT /F2 10.7 Tf 0 0 0 rg 1 0 0 1 228.54 797.00 Tm (ADDITIONAL EXPERIENCE) Tj ET
 0.67 0.67 0.67 rg 44 800 173.5385 0.55 re f
@@ -135,7 +135,7 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 315.00 Tm (Laboratory SOP writing \267 Thermo
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 303.00 Tm (\267 Volumetric measurement \267 Weighing and mass measurement \267 Safety and emergency equipment \267 UV-Vis) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 291.00 Tm (spectrophotometry \267 HCl/NaOH titrations \267 Solution preparation \267 Conductimetry and potentiometry \267 First-line microscope care) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 279.00 Tm (\267 Sample reduction and homogenisation \267 Random sampling and sample size \267 Laboratory water quality \267 Solutions and serial) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 267.00 Tm (dilutions \267 Multilayer packaging materials analysis \267 Environmental microbiological monitoring) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 267.00 Tm (dilutions \267 Multilayer packaging materials analysis \267 Environmental microbiological monitoring \267 Potentiometric titration) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 251.00 Tm (Vocational qualification) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 239.00 Tm (Chemical safety and laboratory waste management \267 Statistical result quality control \(training\) \267 Quality systems and LIMS) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 227.00 Tm (\(training\) \267 Storage, labelling and distribution \(training\) \267 Electromechanical maintenance \(training\) \267 Materials characterisation) Tj ET
@@ -602,5 +602,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-27223
+27253
 %%EOF
