@@ -22,7 +22,9 @@ jobs:
           python3 tools/refresh_migration_asset_versions.py
           python3 tools/generate_localized_pages.py
           node tools/generate_market_dossiers.mjs
-          git diff --check
+          # PDF cross-reference records contain format-required trailing spaces.
+          # Generated PDFs are independently checked for consistency, privacy and rendering.
+          git diff --check -- . ':(exclude,glob)**/*.pdf'
       - name: Verify content and translations
         run: python3 tools/verify_portfolio_integrity.py
       - name: Verify Workbench evidence provenance
@@ -135,7 +137,9 @@ jobs:
           node tools/generate_market_dossiers.mjs
           python3 tools/verify_portfolio_integrity.py
           node tools/test_cv_fit_catalogue.mjs
-          git diff --check
+          # PDF cross-reference records contain format-required trailing spaces.
+          # Generated PDFs are independently checked for consistency, privacy and rendering.
+          git diff --check -- . ':(exclude,glob)**/*.pdf'
           git add -u
           if git diff --cached --quiet; then echo 'Already migrated'; exit 0; fi
           git config user.name 'github-actions[bot]'
