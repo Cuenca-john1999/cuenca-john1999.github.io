@@ -57,7 +57,7 @@ def hub(lang):
     e = lambda s: html.escape(s, quote=False)
     a = html.escape
     root = ("" if lang == "en" else "../") + "assets/documents/"
-    cv = root + ("reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" if lang == "es" else f"Jhon_M_Cuenca_CV_{lang.upper()}.pdf")
+    cv = root + ({"es":"reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf","en":"reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf"}.get(lang, f"Jhon_M_Cuenca_CV_{lang.upper()}.pdf"))
     links = [cv,"#education","#"+t["skills"],"#"+t["docs"],"#contact"]
     t["cards"].append(LIB["labels"][lang]["library"])
     links.append("workbench/#scientific-library")
@@ -71,12 +71,14 @@ def hub(lang):
     models = json.loads((ROOT / "data/market/cv-public-models.json").read_text(encoding="utf-8"))
     preview = {"es":"Ver PDF","en":"View PDF","de":"PDF ansehen"}[lang]
     download = {"es":"Descargar PDF","en":"Download PDF","de":"PDF herunterladen"}[lang]
-    # Reviewed Spanish public CVs are curated PDFs, separate from generated presets.
+    # Reviewed Spanish and international public CVs are curated PDFs, separate from generated presets.
+    if lang == "en":
+        cv_cards.append(f'                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>Master CV</h3><p>Complete professional profile · 5 pages</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="{root}reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="{root}reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" download="Jhon-M-Cuenca_CV_Master_EN.pdf" data-cv-download>Download PDF</a></div></article>')
     if lang == "es":
         cv_cards.append(f'                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>CV maestro</h3><p>Perfil profesional completo · 5 páginas</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="{root}reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="{root}reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" download="Jhon-M-Cuenca_CV_Maestro_ES.pdf" data-cv-download>Descargar PDF</a></div></article>')
     for role, model in models.items():
         item = model[lang]
-        url = root + ("reviewed/" if lang == "es" else "") + lang + "/" + item["filename"]
+        url = root + ("reviewed/" if lang in ("es", "en") else "") + lang + "/" + item["filename"]
         cv_cards.append(f'                    <article class="market-card" data-public-cv="{a(role)}"><h3>{e(item["label"])}</h3><div class="market-actions"><a class="document-link" href="{a(url)}" target="_blank" rel="noopener noreferrer" data-cv-preview>{e(preview)}</a><a class="document-link" href="{a(url)}" download="{a(item["filename"])}" data-cv-download>{e(download)}</a></div></article>')
     cv_cards = "\n".join(cv_cards)
     builder = json.loads((ROOT / "data/market/cv-builder-ui.json").read_text(encoding="utf-8"))[lang]

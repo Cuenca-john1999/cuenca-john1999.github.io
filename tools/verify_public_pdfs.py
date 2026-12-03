@@ -119,21 +119,22 @@ def main() -> None:
             if re.search(r"\b(?:nota final|horas de prácticas|Abschlussnote|Praktikumsstunden|final grade|placement hours)\b|\b(?:9[.,]25|8[.,]69)\s*/\s*10\b|\b(?:370|380)\s*(?:h\b|hours\b|horas\b|std\b|stunden\b)", combined, re.I):
                 block(path.name, "excluded academic detail in public market dossier")
 
-    reviewed = DOCUMENTS / "reviewed" / "es"
     models = json.loads((ROOT / "data/market/cv-public-models.json").read_text(encoding="utf-8"))
-    expected = {model["es"]["filename"]: 2 for model in models.values()}
-    expected["Jhon-M-Cuenca_CV_Maestro_ES.pdf"] = 5
-    if {p.name for p in reviewed.glob("*.pdf")} != set(expected):
-        block("reviewed/es", "missing or unexpected reviewed CV")
-    for filename, count in expected.items():
-        path = reviewed / filename
-        if path.is_file():
-            try:
-                reader = PdfReader(str(path))
-                if len(reader.pages) != count or any(not (p.extract_text() or "").strip() for p in reader.pages):
-                    block(filename, "incorrect reviewed CV page count or missing selectable text")
-            except Exception as exc:
-                block(filename, f"unreadable reviewed CV ({type(exc).__name__})")
+    for lang, master in (("es", "Jhon-M-Cuenca_CV_Maestro_ES.pdf"), ("en", "Jhon-M-Cuenca_CV_Master_EN.pdf")):
+        reviewed = DOCUMENTS / "reviewed" / lang
+        expected = {model[lang]["filename"]: 2 for model in models.values()}
+        expected[master] = 5
+        if {p.name for p in reviewed.glob("*.pdf")} != set(expected):
+            block(f"reviewed/{lang}", "missing or unexpected reviewed CV")
+        for filename, count in expected.items():
+            path = reviewed / filename
+            if path.is_file():
+                try:
+                    reader = PdfReader(str(path))
+                    if len(reader.pages) != count or any(not (p.extract_text() or "").strip() for p in reader.pages):
+                        block(filename, "incorrect reviewed CV page count or missing selectable text")
+                except Exception as exc:
+                    block(filename, f"unreadable reviewed CV ({type(exc).__name__})")
 
     check_known_compatibility_aliases(hashes)
 
