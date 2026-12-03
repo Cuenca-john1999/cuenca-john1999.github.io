@@ -7,6 +7,25 @@ const data=read('common-evidence.json'),cv=read('cv.json'),real=JSON.parse(readF
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const byId=new Map(data.skills.map(s=>[s.id,s]));
 const defensive=/no capacitación individual|no acredita por sí solo|not individual authorisation|keine individuelle Sachkundeanerkennung|sin atribuir|without claiming|ohne behauptete|ohne Methodenvalidierung|no de validación diagnóstica|rather than diagnostic validation|ohne diagnostische Befundvalidierung|Curso con prácticas supervisadas|Course with supervised practice|Kurs mit beaufsichtigter Praxis/i;
+// A coprime stride visits each index exactly once, for any catalogue size.
+// The explicit bound prevents a faulty fixture from hanging CI.
+function permutationSample(items,start,count,preferredStride,skipStart=false){
+ const n=items.length;
+ if(!Number.isInteger(count)||count<0||count>n-(skipStart?1:0))throw Error('Invalid permutation sample size');
+ if(!count)return [];
+ const gcd=(a,b)=>{while(b){[a,b]=[b,a%b]}return a;};
+ let stride=preferredStride;while(gcd(stride,n)!==1)stride++;
+ const out=[];for(let j=skipStart?1:0;j<n&&out.length<count;j++)out.push(items[(start+j*stride)%n]);
+ if(out.length!==count||new Set(out).size!==count)throw Error('Incomplete permutation sample');
+ return out;
+}
+for(const n of [37,74,111,138,148,153,158,185]){
+ const items=Array.from({length:n},(_,i)=>i);
+ for(const count of [1,Math.floor(n/2),n]){
+  const ids=permutationSample(items,n-1,count,37);
+  assert.equal(ids.length,count);assert.equal(new Set(ids).size,count);
+ }
+}
 let cases=0;
 function run(lang,route,ids,format='classic'){
  const model=composeApplication(data,cv,lang,route,ids,'',format),pdf=format==='extended'?generateExtended(data,cv,model):generate(data,cv,model);
@@ -48,7 +67,7 @@ for(const lang of ['es','en','de']){
   assert.deepEqual(preset.inventoryIds,ids);run(lang,route,ids,'extended');
  }
  // Deterministic stress combinations across institutions and levels.
- let seed=20261201;for(let i=0;i<24;i++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const n=1+seed%data.skills.length,ids=[];for(let j=0;j<data.skills.length&&ids.length<n;j++){const id=all[(j*37+seed)%all.length];if(!ids.includes(id))ids.push(id);}run(lang,'research',ids);}
+ let seed=20261201;for(let i=0;i<24;i++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const n=1+seed%data.skills.length,ids=permutationSample(all,seed%all.length,n,37);assert.equal(ids.length,n);run(lang,'research',ids);}
 }
 assert.deepEqual(recommendApplicationSkills(data,analyse(data,'')),[]);
 assert.throws(()=>composeApplication(data,cv,'es','general',[]));assert.throws(()=>composeApplication(data,cv,'es','general',['fake-id']));

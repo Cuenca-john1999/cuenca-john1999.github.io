@@ -6,6 +6,27 @@ const read=p=>JSON.parse(readFileSync(new URL('../data/market/'+p,import.meta.ur
 const data=read('common-evidence.json'),cv=read('cv.json'),all=data.skills.map(s=>s.id);
 const entries=model=>[...model.placementRows.flat(),...model.academicGroups.flatMap(g=>g.rows)];
 const esc=s=>String(s).replace(/[–—]/g,'-').replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\u00a0/g,' ').split('').map(c=>c.charCodeAt(0)>126?'\\'+c.charCodeAt(0).toString(8).padStart(3,'0'):'\\()'.includes(c)?'\\'+c:c).join('');
+// A coprime stride visits each index exactly once, for any catalogue size.
+// The explicit bound prevents a faulty fixture from hanging CI.
+function permutationSample(items,start,count,preferredStride,skipStart=false){
+ const n=items.length;
+ if(!Number.isInteger(count)||count<0||count>n-(skipStart?1:0))throw Error('Invalid permutation sample size');
+ if(!count)return [];
+ const gcd=(a,b)=>{while(b){[a,b]=[b,a%b]}return a;};
+ let stride=preferredStride;while(gcd(stride,n)!==1)stride++;
+ const out=[];for(let j=skipStart?1:0;j<n&&out.length<count;j++)out.push(items[(start+j*stride)%n]);
+ if(out.length!==count||new Set(out).size!==count)throw Error('Incomplete permutation sample');
+ return out;
+}
+// Regression: the former fixed stride 17 produced only nine distinct indices
+// at catalogue size 153; testing sizes divisible by 17 catches the hang.
+for(const n of [16,17,34,136,138,153,158,170,187,255,340]){
+ const items=Array.from({length:n},(_,i)=>i);
+ for(let start=0;start<n;start++){
+  const ids=permutationSample(items,start,15,17,true);
+  assert.equal(ids.length,15);assert.equal(new Set(ids).size,15);assert(!ids.includes(start));
+ }
+}
 let positives=0,negatives=0;
 function audit(model,pdf,format){
  return checkCVPDF(data,model.ids,model.lang,pdf,format,{requireBody:true,expectedEntries:entries(model)});
@@ -30,7 +51,7 @@ for(const lang of ['es','en','de']){
  // A distinct skill is placed beyond the old 12-item boundary in every test.
  // Both renderers must include it exactly once in the main body, with its detail.
  for(const [i,target] of all.entries()){
-  const ids=[];for(let j=1;ids.length<15;j++){const id=all[(i+j*17)%all.length];if(id!==target&&!ids.includes(id))ids.push(id);}
+  const ids=permutationSample(all,i,Math.min(15,all.length-1),17,true);
   ids.push(target);
   for(const format of ['classic','extended'])make(lang,ids,format);
  }

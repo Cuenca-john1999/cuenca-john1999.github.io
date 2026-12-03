@@ -8,11 +8,16 @@ on:
       - '.github/workflows/original-evidence-migration.yml'
   workflow_dispatch:
 
+concurrency:
+  group: original-evidence-migration-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
 jobs:
   verify:
+    timeout-minutes: 30
     runs-on: ubuntu-24.04 # Playwright 1.58.2 supports this runner; ubuntu-latest moved to 26.04.
     steps:
       - uses: actions/checkout@v6
@@ -38,14 +43,25 @@ jobs:
       - name: Verify generated dossier consistency
         run: node tools/generate_market_dossiers.mjs --check
       - name: Verify CV Builder
+        timeout-minutes: 5
         run: |
           node --check assets/js/cv-builder.mjs
           node tools/test_cv_builder.mjs
-          node tools/test_cv_application.mjs
-          node tools/test_cv_pdf_integrity.mjs
+      - name: Verify application PDF generation
+        timeout-minutes: 5
+        run: node tools/test_cv_application.mjs
+      - name: Verify PDF permutation and corruption tests
+        timeout-minutes: 5
+        run: node tools/test_cv_pdf_integrity.mjs
+      - name: Verify fit assessment and catalogue
+        timeout-minutes: 5
+        run: |
           node tools/test_cv_fit.mjs
           node tools/test_cv_fit_matrix.mjs
           node tools/test_cv_fit_catalogue.mjs
+      - name: Verify semantic and reasoning engines
+        timeout-minutes: 5
+        run: |
           node --check assets/js/cv-semantic-worker.mjs
           node tools/test_cv_semantic.mjs
           node --check assets/js/cv-reasoning-worker.mjs
@@ -80,12 +96,14 @@ jobs:
           node --check assets/js/auxiliary-pages.js
 
       - name: Install browser test dependencies
+        timeout-minutes: 10
         id: browser_deps
         if: ${{ success() }}
         run: |
           npm install --no-save --no-package-lock playwright@1.58.2 @axe-core/playwright@4.11.1
           npx playwright install --with-deps chromium webkit
       - name: Browser smoke tests (desktop and mobile)
+        timeout-minutes: 10
         if: ${{ success() && steps.browser_deps.outcome == 'success' }}
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/portfolio-server.log 2>&1 &
@@ -115,6 +133,7 @@ jobs:
           if-no-files-found: ignore
 
   apply:
+    timeout-minutes: 10
     needs: verify
     if: ${{ github.ref == 'refs/heads/main_working' }}
     runs-on: ubuntu-24.04
