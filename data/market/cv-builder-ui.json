@@ -42,7 +42,14 @@
     "loadError": "No se pudo cargar el catálogo.",
     "profile": "Perfil profesional",
     "placements": "Prácticas externas",
-    "academic": "Formación y prácticas académicas",
+    "academic": "Competencias técnicas y conocimientos especializados",
+    "evidenceLabels": {
+      "Prácticas de laboratorio": "Experiencia práctica de laboratorio",
+      "Práctica académica": "Competencia técnica práctica (FP)",
+      "Formación reglada": "Conocimiento técnico especializado (FP)",
+      "Curso con prácticas supervisadas": "Formación práctica especializada (curso)",
+      "Formación complementaria": "Formación especializada"
+    },
     "skills": "Competencias seleccionadas",
     "hero": "Evaluar encaje con una oferta",
     "step1": "1. Elige un perfil",

@@ -474,7 +474,7 @@ def check_localized_static_fallbacks() -> None:
         "es/index.html": (
             "Laboratorio clínico, biomédico<br>y analítico",
             "Un perfil de laboratorio definido por la precisión",
-            "Jhon_M_Cuenca_CV_ES.pdf",
+            "reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf",
             "bacteriophage-therapy-final-project_ES.pdf",
             "Perfil de laboratorio clínico y biomédico con experiencia práctica",
             'data-current-market="es"',

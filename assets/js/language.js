@@ -27,7 +27,7 @@
 const Language = (() => {
     const STORAGE_KEY = 'portfolio-language';
     const URL_LANGUAGE_PARAM = 'lang';
-    const TRANSLATION_VERSION = '20261125-editorial-review';
+    const TRANSLATION_VERSION = '20261203-competency-presentation';
     const DEFAULT_LANGUAGE = 'en';
     const AVAILABLE_LANGUAGES = ['en', 'de', 'es'];
     const LOCALIZED_LANGUAGE = document.documentElement.dataset.localizedLanguage?.slice(0, 2).toLowerCase() || null;
@@ -36,7 +36,7 @@ const Language = (() => {
     const CV_BY_LANGUAGE = {
         en: 'assets/documents/Jhon_M_Cuenca_CV_EN.pdf',
         de: 'assets/documents/Jhon_M_Cuenca_CV_DE.pdf',
-        es: 'assets/documents/Jhon_M_Cuenca_CV_ES.pdf'
+        es: 'assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf'
     };
     const FINAL_PROJECT_BY_LANGUAGE = {
         en: 'assets/documents/bacteriophage-therapy-final-project_EN.pdf',

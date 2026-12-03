@@ -12,7 +12,7 @@
     const count = section.querySelector('[data-market-count]');
     const empty = section.querySelector('[data-market-empty]');
     const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-    const entries = Array.from(section.querySelectorAll('[data-market-skill]'), node => ({node, text:normalize(node.textContent)}));
+    const entries = Array.from(section.querySelectorAll('[data-market-skill]'), node => ({node, text:normalize(node.textContent+' '+node.dataset.level)}));
     function render() {
         const words = normalize(search.value).split(/\s+/).filter(Boolean);
         let visible = 0;

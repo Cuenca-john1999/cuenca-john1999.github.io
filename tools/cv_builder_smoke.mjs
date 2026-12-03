@@ -33,6 +33,9 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   }
   await page.goto(base+path,{waitUntil:'domcontentloaded'});await page.locator('#cv-download-pdf').waitFor({state:'attached'});await page.locator('#home-cv').waitFor({state:'attached'});assert.equal(await page.locator('#home-cv').getAttribute('open'),null);
   assert.equal(await page.locator('#cv-builder').count(),1);assert.equal(await page.locator('#cv-language').count(),0);assert.equal(await page.locator('#cv-builder').getAttribute('lang'),lang);
+  if(lang==='es'){
+   assert.ok((await page.locator('#cv-skill-list .cv-choice small').allTextContents()).some(v=>v.includes('Competencia técnica práctica (FP)')||v.includes('Conocimiento técnico especializado (FP)')));
+  }
   assert.equal(await page.locator('#cv-builder [data-skill-id]:checked').count(),expectedPreset);assert.equal(await page.locator('#cv-download-pdf').isEnabled(),true);
   assert.equal(await page.locator('#cv-advanced').count(),1);assert.equal(await page.locator('#cv-extra').count(),0);
   await page.locator('.opening-actions a[href="#cv-builder"]').click();await page.locator('#cv-builder').scrollIntoViewIfNeeded();

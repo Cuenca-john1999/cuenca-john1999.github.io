@@ -218,7 +218,7 @@
     },
     "additional": {
       "badge": "3 credenciales documentadas",
-      "title": "Certificaciones y formación complementaria",
+      "title": "Certificaciones y formación especializada",
       "body": "Funciones A+B+C en Experimentación Animal (Orden ECC/566/2015) · curso con prácticas presenciales. A: cuidado de animales; B: eutanasia; C: realización de procedimientos. El programa formal incluye bienestar animal y 3R, reconocimiento del dolor, sufrimiento y angustia, métodos humanitarios de sacrificio, procedimientos mínimamente invasivos, anestesia para procedimientos menores, anestesia avanzada para procedimientos quirúrgicos o prolongados y principios de cirugía. Durante las prácticas del curso realicé personalmente manejo de animales, inyecciones, anestesia, procedimientos quirúrgicos para la obtención de muestras/tejidos y obtención/extracción de muestras animales. También participé en procedimientos que incluían eutanasia durante el curso. Gestión de Centros Sanitarios · 100 h · 2025. Prevención de Riesgos Laborales de nivel básico · 2023.",
       "animal": {
         "meta": "Dynamimed · Orden ECC/566/2015 · Diploma expedido en 2024",
@@ -283,8 +283,8 @@
       "organization": "Trazabilidad de muestras · inventario · organización de laboratorio"
     },
     "academic": {
-      "title": "Prácticas académicas y formación técnica",
-      "description": "Competencias adquiridas durante la formación profesional, cursos certificados y proyectos académicos.",
+      "title": "Competencias técnicas y conocimientos especializados",
+      "description": "Competencias técnicas prácticas y conocimientos especializados adquiridos durante la formación profesional, cursos certificados y proyectos académicos.",
       "microbiology": "Microbiología clínica y ambiental · placas RODAC · medios y autoclave · aislamiento, UFC, tinciones y filtración",
       "virology": "Virología · revisión bibliográfica sobre bacteriofagoterapia",
       "animalModels": "Curso de Experimentación Animal · Funciones A+B+C · formación práctica · cuidado, eutanasia, procedimientos, anestesia y principios quirúrgicos"

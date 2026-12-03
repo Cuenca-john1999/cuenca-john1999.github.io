@@ -59,6 +59,17 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 assert.ok(Math.max(...controlHeights)-Math.min(...controlHeights)<2,'Filter controls must have a consistent height');
                 assert.equal(await page.locator('[data-market-skill]').count(),expectedSkills);
                 assert.equal(await page.locator('[data-market-count]').textContent(), ({en:`${expectedSkills} of ${expectedSkills} skills`,es:`${expectedSkills} de ${expectedSkills} competencias`,de:`${expectedSkills} von ${expectedSkills} Fachkompetenzen`})[lang]);
+                if(lang==='es'){
+                    const labels=JSON.parse(await readFile(new URL('../data/market/cv-builder-ui.json',import.meta.url),'utf8')).es.evidenceLabels;
+                    for(const [level,label] of Object.entries(labels)){
+                        const option=page.locator('[data-market-level] option').filter({hasText:label});
+                        assert.equal(await option.getAttribute('value'),level);
+                        await page.locator('[data-market-level]').selectOption(level);
+                        assert.equal(await page.locator('[data-market-skill]:not([hidden])').count(),catalogue.skills.filter(s=>s.locales.es.level===level).length);
+                        assert.ok((await page.locator('[data-market-skill]:not([hidden]) .market-evidence').allTextContents()).every(value=>value===label));
+                    }
+                    await page.locator('[data-market-reset]').click();
+                }
                 await page.locator('[data-market-route]').selectOption('pharma');
                 assert.equal(await page.locator('[data-market-skill]:not([hidden])').count(),catalogue.routes.pharma.skills.length);
                 await page.locator('[data-market-reset]').click();
