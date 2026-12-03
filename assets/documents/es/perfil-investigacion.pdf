@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] /Count 8 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 3034 >>
+<< /Length 3423 >>
 stream
 0.09 0.17 0.27 rg 0 825 595 17 re f
 BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
@@ -26,42 +26,544 @@ BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (Investigaci\363n biom\35
 0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
 0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
 BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
-BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (1 / 1) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (1 / 8) Tj ET
 BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 669.00 Tm (Perfil profesional) Tj ET
 BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 649.00 Tm (Experiencia pr\341ctica durante las FCT en inmunolog\355a y biolog\355a molecular, con procesamiento de) Tj ET
 BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 633.40 Tm (muestras humanas y animales y participaci\363n en flujos experimentales.) Tj ET
 BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 596.80 Tm (Competencias destacadas) Tj ET
 0.12 0.36 0.58 rg 46 575.8 4 4 re f
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 576.80 Tm (Extracci\363n de ARN, PCR y electroforesis) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 576.80 Tm (Extracci\363n de ARN, purificaci\363n de ADN, PCR, electroforesis y genotipado murino) Tj ET
 0.12 0.36 0.58 rg 46 555.1999999999999 4 4 re f
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 556.20 Tm (Cultivo celular, ELISA y aislamiento CD4/CD14) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 556.20 Tm (Cultivo HaCaT, cultivos estimulados con citocinas, PBMC y aislamiento CD4/CD14) Tj ET
 0.12 0.36 0.58 rg 46 534.5999999999999 4 4 re f
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 535.60 Tm (Preparaci\363n de Western blot y t\351cnicas de tinci\363n) Tj ET
-BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 499.00 Tm (Titulaciones oficiales) Tj ET
-BT /F2 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 479.00 Tm (T\351cnico Superior en Laboratorio Cl\355nico y Biom\351dico) Tj ET
-BT /F1 10.3 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 463.50 Tm (CEAC FP Oficial | 2023-2025) Tj ET
-BT /F2 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 439.50 Tm (T\351cnico en Operaciones de Laboratorio) Tj ET
-BT /F1 10.3 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 424.00 Tm (IES Virgen de la Paloma | 2021-2023) Tj ET
-BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 390.00 Tm (Contexto profesional) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 370.00 Tm (Pr\341cticas FCT en inmunolog\355a y biolog\355a molecular en La Princesa; formaci\363n complementaria en) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 354.40 Tm (experimentaci\363n animal.) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 333.80 Tm (El curso A+B+C acredita la formaci\363n; la capacitaci\363n individual se rige por el procedimiento) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 318.20 Tm (administrativo correspondiente.) Tj ET
-BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 281.60 Tm (Documentaci\363n complementaria) Tj ET
-BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 261.60 Tm (CV, suplementos Europass, cat\341logo t\351cnico y referencias profesionales disponibles en el portafolio.) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 535.60 Tm (ELISA, preparaci\363n de Western blot, inmunohistoqu\355mica e inmunofluorescencia) Tj ET
+0.12 0.36 0.58 rg 46 513.9999999999999 4 4 re f
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 515.00 Tm (Muestras humanas y murinas; contexto de estudios con c\351lulas primarias de rat\363n; protocolos e) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 59.00 499.40 Tm (inventario) Tj ET
+BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 462.80 Tm (Titulaciones oficiales) Tj ET
+BT /F2 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 442.80 Tm (T\351cnico Superior en Laboratorio Cl\355nico y Biom\351dico) Tj ET
+BT /F1 10.3 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 427.30 Tm (CEAC FP Oficial | 2023-2025) Tj ET
+BT /F2 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 403.30 Tm (T\351cnico en Operaciones de Laboratorio) Tj ET
+BT /F1 10.3 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 387.80 Tm (IES Virgen de la Paloma | 2021-2023) Tj ET
+BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 353.80 Tm (Contexto profesional) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 333.80 Tm (Pr\341cticas FCT en inmunolog\355a y biolog\355a molecular en La Princesa; formaci\363n complementaria en) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 318.20 Tm (experimentaci\363n animal.) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 297.60 Tm (El curso A+B+C acredita la formaci\363n; la capacitaci\363n individual se rige por el procedimiento) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 282.00 Tm (administrativo correspondiente.) Tj ET
+BT /F2 12.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 245.40 Tm (Documentaci\363n complementaria) Tj ET
+BT /F1 11.2 Tf 0.12 0.19 0.27 rg 1 0 0 1 44.00 225.40 Tm (CV, suplementos Europass, cat\341logo t\351cnico y referencias profesionales disponibles en el portafolio.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 7372 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (2 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Pr\341cticas de laboratorio) Tj ET
+BT /F1 10.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 642.00 Tm (M\351todos y t\351cnicas agrupados por \341rea, con el contexto en el que adquir\355 cada competencia.) Tj ET
+0.09 0.17 0.27 rg 44 610.8 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 617.80 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 617.80 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 568.6999999999999 507 37.1 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 594.80 Tm (Extracci\363n de ARN) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 581.30 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 594.80 Tm (Preparaci\363n de \341cidos nucleicos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 568.6999999999999 m 551 568.6999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 557.70 Tm (PCR) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 544.20 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 557.70 Tm (Trabajo pr\341ctico con reacci\363n en cadena de la polimerasa.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 531.5999999999999 m 551 531.5999999999999 l S
+0.95 0.97 0.99 rg 44 439.3999999999999 507 92.19999999999999 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 520.60 Tm (Electroforesis) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 507.10 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 520.60 Tm (Separaci\363n de \341cidos nucleicos en La Princesa; pr\341ctica grupal) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 507.40 Tm (en CEAC con gel de agarosa, marcador de tama\361o, ADN) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 494.20 Tm (gen\363mico y productos de PCR, visualizaci\363n e interpretaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 481.00 Tm (bandas. Gel de agarosa, cubeta, fuente, marcador de tama\361o y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 467.80 Tm (visualizaci\363n de geles. El informe grupal distingue bandas visibles) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 454.60 Tm (en amplicones y ausencia de bandas en ADN gen\363mico.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 439.3999999999999 m 551 439.3999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 428.40 Tm (Genotipado de ratones transg\351nicos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 414.90 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 428.40 Tm (Participaci\363n en genotipado de ratones transg\351nicos a partir de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 415.20 Tm (purificaci\363n de ADN y flujos de an\341lisis molecular.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 399.99999999999994 m 551 399.99999999999994 l S
+0.95 0.97 0.99 rg 44 360.59999999999997 507 39.4 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 389.00 Tm (Western blot) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 375.50 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 389.00 Tm (Preparaci\363n de geles, montaje de transferencia a membrana y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 375.80 Tm (bloqueo en flujos de Western blot.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 360.59999999999997 m 551 360.59999999999997 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 349.60 Tm (Cultivo celular HaCaT) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 336.10 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 349.60 Tm (Cultivo adherente HaCaT, t\351cnica est\351ril, preparaci\363n de medios,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 336.40 Tm (pases y congelaci\363n durante las pr\341cticas.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 321.2 m 551 321.2 l S
+0.95 0.97 0.99 rg 44 284.09999999999997 507 37.1 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 310.20 Tm (Cultivos estimulados por citocinas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 296.70 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 310.20 Tm (Participaci\363n en procedimientos de cultivo celular.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 284.09999999999997 m 551 284.09999999999997 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 273.10 Tm (Procesamiento de muestras) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 260.60 Tm (humanas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 247.10 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 273.10 Tm (Suero, sangre perif\351rica y manejo de Buffy Coat.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 234.49999999999997 m 551 234.49999999999997 l S
+0.95 0.97 0.99 rg 44 155.49999999999997 507 79 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 223.50 Tm (Aislamiento CD4/CD14) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 210.00 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 223.50 Tm (Preparaci\363n de PBMC a partir de muestras de sangre y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 210.30 Tm (aislamiento de poblaciones CD4/CD14 durante las pr\341cticas.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 197.10 Tm (Preparaci\363n de PBMC y separaci\363n de poblaciones CD4/CD14.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 183.90 Tm (Pr\341cticas de investigaci\363n; no implica diagn\363stico cl\355nico) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 170.70 Tm (aut\363nomo.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 155.49999999999997 m 551 155.49999999999997 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 144.50 Tm (Muestras animales y tejidos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 131.00 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 144.50 Tm (Procesamiento de muestras y \363rganos linfoides murinos;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 131.30 Tm (obtenci\363n supervisada.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 116.09999999999997 m 551 116.09999999999997 l S
+0.95 0.97 0.99 rg 44 78.99999999999997 507 37.1 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 105.10 Tm (ELISA) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 91.60 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 105.10 Tm (Trabajo pr\341ctico con ensayos inmunol\363gicos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 78.99999999999997 m 551 78.99999999999997 l S
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6524 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (3 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Pr\341cticas de laboratorio) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 592.9 507 37.1 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Inmunohistoqu\355mica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Participaci\363n en tinciones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 592.9 m 551 592.9 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 581.90 Tm (Inmunofluorescencia) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 568.40 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 581.90 Tm (Participaci\363n en tinciones.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 555.8 m 551 555.8 l S
+0.95 0.97 0.99 rg 44 476.79999999999995 507 79 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 544.80 Tm (Centrifugaci\363n de muestras) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 532.30 Tm (biol\363gicas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 518.80 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.80 Tm (Uso de centr\355fugas en los flujos de preparaci\363n y procesamiento) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 531.60 Tm (de muestras biol\363gicas durante las pr\341cticas de inmunolog\355a.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 518.40 Tm (Centrifugaci\363n en flujos de procesamiento de muestras y cultivo.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 505.20 Tm (La referencia acredita participaci\363n durante las pr\341cticas, no) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 492.00 Tm (autonom\355a ni habilitaci\363n cl\355nica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 476.79999999999995 m 551 476.79999999999995 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 465.80 Tm (Gesti\363n de material e inventario de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 453.30 Tm (investigaci\363n) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 439.80 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 465.80 Tm (Participaci\363n en gesti\363n de material, esterilizaci\363n, pedidos,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 452.60 Tm (almacenamiento de muestras e inventarios. Familiarizaci\363n con el) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 439.40 Tm (dise\361o de protocolos y bases de datos cient\355ficas durante las) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 426.20 Tm (pr\341cticas. Organizaci\363n de materiales, pedidos, almacenamiento) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 413.00 Tm (y registros de inventario. La referencia acredita participaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 399.80 Tm (durante las pr\341cticas, no autonom\355a ni habilitaci\363n cl\355nica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 384.59999999999997 m 551 384.59999999999997 l S
+0.95 0.97 0.99 rg 44 334.99999999999994 507 49.6 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 373.60 Tm (Estudios con c\351lulas primarias) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 361.10 Tm (murinas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 347.60 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 373.60 Tm (Participaci\363n en el entorno de estudios con c\351lulas primarias de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 360.40 Tm (rat\363n documentado en el informe FCT de La Princesa.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 334.99999999999994 m 551 334.99999999999994 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 324.00 Tm (Investigaci\363n de inflamaci\363n y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 311.50 Tm (autoinmunidad) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 298.00 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 324.00 Tm (Contexto de investigaci\363n de las pr\341cticas: mecanismos celulares,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 310.80 Tm (moleculares y fisiopatol\363gicos de enfermedades inflamatorias y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 297.60 Tm (autoinmunes, Servicio de Inmunolog\355a de La Princesa.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 282.4 m 551 282.4 l S
+0.95 0.97 0.99 rg 44 232.79999999999998 507 49.6 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 271.40 Tm (Protocolos y bases de datos) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 258.90 Tm (cient\355ficas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 245.40 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 271.40 Tm (Familiarizaci\363n con el dise\361o de protocolos y bases de datos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 258.20 Tm (cient\355ficas durante las pr\341cticas de La Princesa.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 232.79999999999998 m 551 232.79999999999998 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 221.80 Tm (Comunicaci\363n cient\355fica digital) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 208.30 Tm (Pr\341cticas de laboratorio | La Princesa) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 221.80 Tm (Desarrollo de una web cient\355fica biling\374e para el grupo de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 208.60 Tm (investigaci\363n de La Princesa, descrito en el CV del portafolio.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 193.39999999999998 m 551 193.39999999999998 l S
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2357 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (4 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Curso con pr\341cticas supervisadas) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 582.3 507 47.7 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Funciones A+B+C) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Curso con pr\341cticas supervisadas |) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 594.90 Tm (Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Curso de experimentaci\363n animal sobre cuidado, eutanasia y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (realizaci\363n de procedimientos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 582.3 m 551 582.3 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 571.30 Tm (Manejo, anestesia y procedimientos) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 557.80 Tm (Curso con pr\341cticas supervisadas |) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 547.20 Tm (Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 571.30 Tm (Curso con pr\341cticas presenciales cuyo programa incluye) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 558.10 Tm (bienestar y 3R, reconocimiento de dolor y sufrimiento, cuidado,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 544.90 Tm (manejo, eutanasia, procedimientos m\355nimamente invasivos,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 531.70 Tm (anestesia y principios de cirug\355a.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 516.5 m 551 516.5 l S
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 7744 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (5 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Formaci\363n reglada) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 537.8 507 92.19999999999999 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Autoinmunidad e hipersensibilidad) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Formaci\363n en autoanticuerpos, ANA, anti-ADN, factor reumatoide,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (inmunofluorescencia indirecta, inmunoensayos y fundamentos del) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (estudio de hipersensibilidad. Inmunodiagn\363stico y fisiopatolog\355a) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 579.40 Tm (inmunitaria; el diploma incluye estudios de hipersensibilidad.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.20 Tm (Contenido formativo documentado; no acredita manejo aut\363nomo) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.00 Tm (de equipos, ejecuci\363n cl\355nica ni habilitaci\363n profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 537.8 m 551 537.8 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 526.80 Tm (Histocompatibilidad y tipificaci\363n) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 514.30 Tm (HLA \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 500.80 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 526.80 Tm (Formaci\363n en sistema HLA, compatibilidad para trasplantes,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 513.60 Tm (anticuerpos anti-HLA y fundamentos de tipificaci\363n molecular,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 500.40 Tm (PCR-SSO y Luminex. Inmunolog\355a, unidad 7: t\351cnicas de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 487.20 Tm (histocompatibilidad. Contenido formativo documentado; no) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 474.00 Tm (acredita manejo aut\363nomo de equipos, ejecuci\363n cl\355nica ni) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 460.80 Tm (habilitaci\363n profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 445.59999999999997 m 551 445.59999999999997 l S
+0.95 0.97 0.99 rg 44 340.2 507 105.39999999999999 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 434.60 Tm (Virolog\355a cl\355nica \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 421.10 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 434.60 Tm (Formaci\363n en estructura, clasificaci\363n y replicaci\363n viral, y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 421.40 Tm (fundamentos de identificaci\363n por m\351todos celulares,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 408.20 Tm (inmunol\363gicos y moleculares. Microbiolog\355a cl\355nica, unidad 9;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 395.00 Tm (proyecto acad\351mico bibliogr\341fico de bacteriofagoterapia como) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 381.80 Tm (contexto adicional. Contenido formativo documentado; no acredita) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 368.60 Tm (manejo aut\363nomo de equipos, ejecuci\363n cl\355nica ni habilitaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 355.40 Tm (profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 340.2 m 551 340.2 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 329.20 Tm (Hibridaci\363n de \341cidos nucleicos) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 316.70 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 303.20 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 329.20 Tm (Formaci\363n en hibridaci\363n con sondas, Dot, Southern y Northern) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 316.00 Tm (blot, microarrays, FISH y CISH; fundamentos de detecci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 302.80 Tm (alteraciones cromos\363micas. Biolog\355a Molecular y Citogen\351tica,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 289.60 Tm (unidad 6: hibridaci\363n en soporte s\363lido, l\355quido e in situ. Contenido) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 276.40 Tm (formativo documentado; no acredita manejo aut\363nomo de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 263.20 Tm (equipos, ejecuci\363n cl\355nica ni habilitaci\363n profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 248 m 551 248 l S
+0.95 0.97 0.99 rg 44 155.8 507 92.19999999999999 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 237.00 Tm (Clonaci\363n molecular \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 223.50 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 237.00 Tm (Formaci\363n en ADN recombinante, vectores, c\351lulas) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 223.80 Tm (hospedadoras, construcci\363n de vectores y selecci\363n de clones.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 210.60 Tm (Biolog\355a Molecular y Citogen\351tica, unidad 7A: etapas y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 197.40 Tm (aplicaciones de la clonaci\363n. Contenido formativo documentado;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 184.20 Tm (no acredita manejo aut\363nomo de equipos, ejecuci\363n cl\355nica ni) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 171.00 Tm (habilitaci\363n profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 155.8 m 551 155.8 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 144.80 Tm (Secuenciaci\363n de \341cidos nucleicos) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 132.30 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 118.80 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 144.80 Tm (Formaci\363n en fundamentos de secuenciaci\363n, m\351todo de Sanger) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 131.60 Tm (y estrategias de secuenciaci\363n a gran escala. Biolog\355a Molecular) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 118.40 Tm (y Citogen\351tica, unidad 7B; sin atribuir operaci\363n de plataformas) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 105.20 Tm (de secuenciaci\363n. Contenido formativo documentado; no acredita) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 92.00 Tm (manejo aut\363nomo de equipos, ejecuci\363n cl\355nica ni habilitaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 78.80 Tm (profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 63.60000000000002 m 551 63.60000000000002 l S
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 8027 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (6 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Formaci\363n reglada) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 537.8 507 92.19999999999999 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Variantes de PCR y qPCR) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Formaci\363n en fundamentos de PCR convencional, multiplex,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (anidada, RT-PCR y PCR cuantitativa en tiempo real; ciclo umbral) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (y cin\351tica de amplificaci\363n. Biolog\355a Molecular y Citogen\351tica,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 579.40 Tm (resumen tema 5. La PCR pr\341ctica se documenta por separado.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.20 Tm (Conocimiento curricular; no acredita uso pr\341ctico de qPCR,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.00 Tm (RT-qPCR ni otras variantes instrumentales.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 537.8 m 551 537.8 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 526.80 Tm (Modalidades de microscop\355a) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 514.30 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 500.80 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 526.80 Tm (Formaci\363n en fundamentos de campo oscuro, contraste de fases,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 513.60 Tm (DIC, fluorescencia, confocal y microscop\355a electr\363nica;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 500.40 Tm (digitalizaci\363n de im\341genes. T\351cnicas Generales de Laboratorio,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 487.20 Tm (unidad 6; la microscop\355a \363ptica pr\341ctica figura separadamente.) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 474.00 Tm (Contenido formativo documentado; no acredita manejo aut\363nomo) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 460.80 Tm (de equipos, ejecuci\363n cl\355nica ni habilitaci\363n profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 445.59999999999997 m 551 445.59999999999997 l S
+0.95 0.97 0.99 rg 44 340.2 507 105.39999999999999 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 434.60 Tm (Biobancos y transporte de muestras) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 422.10 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 408.60 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 434.60 Tm (Formaci\363n en conservaci\363n, criopreservaci\363n, almacenamiento,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 421.40 Tm (codificaci\363n, transporte de muestras, trazabilidad y fundamentos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 408.20 Tm (de biobancos y requisitos \351tico-legales. Gesti\363n de Muestras) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 395.00 Tm (Biol\363gicas, temas 5-6: transporte y conservaci\363n. Formaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 381.80 Tm (curricular; no acredita empleo en biobanco, certificaci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 368.60 Tm (transporte de mercanc\355as peligrosas ni autorizaci\363n para toma) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 355.40 Tm (invasiva de muestras.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 340.2 m 551 340.2 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 329.20 Tm (Fisiopatolog\355a general) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 315.70 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 329.20 Tm (Formaci\363n en estructura del organismo, mecanismos de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 316.00 Tm (enfermedad, trastornos inmunitarios, infecciones, neoplasias y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 302.80 Tm (alteraciones cardiovasculares, respiratorias, urinarias, digestivas y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 289.60 Tm (endocrinometab\363licas. M\363dulo oficial de Fisiopatolog\355a General;) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 276.40 Tm (res\372menes de los sistemas y patolog\355as estudiados. Contenido) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 263.20 Tm (formativo documentado; no acredita manejo aut\363nomo de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 250.00 Tm (equipos, ejecuci\363n cl\355nica ni habilitaci\363n profesional.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 234.8 m 551 234.8 l S
+0.95 0.97 0.99 rg 44 182.20000000000002 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 223.80 Tm (Citometr\355a de flujo e) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 211.30 Tm (inmunofenotipado \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 197.80 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 223.80 Tm (Fundamentos de citometr\355a de flujo: dispersi\363n FSC/SSC,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 210.60 Tm (fluorocromos, an\341lisis de poblaciones, selecci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 197.40 Tm (subpoblaciones \(gating\) y principios de separaci\363n celular FACS.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 182.20000000000002 m 551 182.20000000000002 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 171.20 Tm (Reacciones ant\355geno-anticuerpo) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 158.70 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 145.20 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 171.20 Tm (Fundamentos de aglutinaci\363n directa e indirecta, hemaglutinaci\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 158.00 Tm (titulaci\363n de anticuerpos y m\351todos de precipitaci\363n e) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 144.80 Tm (inmunodifusi\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 129.60000000000002 m 551 129.60000000000002 l S
+0.95 0.97 0.99 rg 44 77.00000000000003 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 118.60 Tm (Evaluaci\363n funcional del sistema) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 106.10 Tm (inmunitario \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 92.60 Tm (Formaci\363n reglada | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 118.60 Tm (Fundamentos de estudios de inmunidad celular y humoral,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 105.40 Tm (separaci\363n de linfocitos por gradiente de densidad, proliferaci\363n,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 92.20 Tm (fagocitosis y funci\363n del complemento.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 77.00000000000003 m 551 77.00000000000003 l S
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 3350 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (7 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Pr\341ctica acad\351mica) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Dise\361o conceptual de laboratorio) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 606.50 Tm (molecular) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 593.00 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Proyecto acad\351mico de planos y memoria descriptiva para) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (recepci\363n, almac\351n, preparaci\363n de muestras, zonas pre-PCR y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (post-PCR, citogen\351tica, descontaminaci\363n y residuos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Revisi\363n bibliogr\341fica y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 553.90 Tm (comunicaci\363n cient\355fica) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 540.40 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Proyecto final de bacteriofagoterapia en coautor\355a: revisi\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (bibliogr\341fica, estructuraci\363n del contenido cient\355fico y preparaci\363n) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 540.00 Tm (de la defensa acad\351mica.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 524.8 m 551 524.8 l S
+0.95 0.97 0.99 rg 44 458.99999999999994 507 65.8 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 513.80 Tm (Formulaci\363n de propuestas) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 501.30 Tm (cient\355ficas) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 487.80 Tm (Pr\341ctica acad\351mica | CEAC FP Oficial) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 513.80 Tm (Formulaci\363n de una propuesta conceptual acad\351mica sobre) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 500.60 Tm (quitosano y micropl\341sticos: hip\363tesis, selecci\363n de m\351todos de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 487.40 Tm (caracterizaci\363n y planteamiento de ensayos de adsorci\363n y) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 474.20 Tm (biocompatibilidad.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 458.99999999999994 m 551 458.99999999999994 l S
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 5376 >>
+stream
+0.09 0.17 0.27 rg 0 825 595 17 re f
+BT /F2 11.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 798.00 Tm (JHON M. CUENCA) Tj ET
+BT /F2 9.2 Tf 0.29 0.36 0.44 rg 1 0 0 1 421.68 798.00 Tm (PORTAFOLIO PROFESIONAL) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 787 m 551 787 l S
+BT /F2 9.4 Tf 0.12 0.36 0.58 rg 1 0 0 1 44.00 765.00 Tm (ESPA\321A  /  DOSIER T\311CNICO) Tj ET
+BT /F2 24 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 733.00 Tm (DOSIER T\311CNICO) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 693 m 551 693 l S
+0.82 0.86 0.90 RG 0.6 w 44 49 m 551 49 l S
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 44.00 31.00 Tm (cuenca-john1999.github.io/es/) Tj ET
+BT /F1 9 Tf 0.29 0.36 0.44 rg 1 0 0 1 533.49 31.00 Tm (8 / 8) Tj ET
+BT /F2 14.5 Tf 0.09 0.17 0.27 rg 1 0 0 1 44.00 669.00 Tm (Formaci\363n complementaria) Tj ET
+0.09 0.17 0.27 rg 44 635 507 22 re f
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 51.00 642.00 Tm (T\351cnica y contexto) Tj ET
+BT /F2 9.3 Tf 1 1 1 rg 1 0 0 1 238.00 642.00 Tm (Aplicaci\363n o formaci\363n) Tj ET
+0.95 0.97 0.99 rg 44 577.4 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 619.00 Tm (Bienestar animal, \351tica y 3R) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 605.50 Tm (Formaci\363n complementaria | Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 619.00 Tm (Formaci\363n en marco normativo de experimentaci\363n animal,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 605.80 Tm (principios de reemplazo, reducci\363n y refinamiento, reconocimiento) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 592.60 Tm (del dolor, sufrimiento y angustia.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 577.4 m 551 577.4 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 566.40 Tm (Cuidado e identificaci\363n de) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 553.90 Tm (animales de laboratorio) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 540.40 Tm (Formaci\363n complementaria | Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 566.40 Tm (Formaci\363n en biolog\355a de especies de laboratorio,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 553.20 Tm (comportamiento, cuidados, alojamiento, manejo y principios de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 540.00 Tm (identificaci\363n y marcaje.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 524.8 m 551 524.8 l S
+0.95 0.97 0.99 rg 44 472.19999999999993 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 513.80 Tm (Administraci\363n de sustancias y) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 501.30 Tm (muestreo animal \(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 487.80 Tm (Formaci\363n complementaria | Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 513.80 Tm (Formaci\363n en principios de inmovilizaci\363n, administraci\363n de) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 500.60 Tm (sustancias y obtenci\363n de muestras apropiadas a cada especie) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 487.40 Tm (en procedimientos menores.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 472.19999999999993 m 551 472.19999999999993 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 461.20 Tm (M\351todos humanitarios de eutanasia) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 448.70 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 435.20 Tm (Formaci\363n complementaria | Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 461.20 Tm (Formaci\363n en principios de eutanasia, selecci\363n de m\351todos) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 448.00 Tm (seg\372n especie y consideraci\363n de su repercusi\363n sobre el) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 434.80 Tm (bienestar y los resultados cient\355ficos.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 419.5999999999999 m 551 419.5999999999999 l S
+0.95 0.97 0.99 rg 44 366.9999999999999 507 52.599999999999994 re f
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 408.60 Tm (Anestesia y analgesia animal) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 396.10 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 382.60 Tm (Formaci\363n complementaria | Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 408.60 Tm (Formaci\363n en sedaci\363n, anestesia local y general, analgesia,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 395.40 Tm (evaluaci\363n preanest\351sica y monitorizaci\363n durante) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 382.20 Tm (procedimientos menores o prolongados.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 366.9999999999999 m 551 366.9999999999999 l S
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 356.00 Tm (Principios de cirug\355a experimental) Tj ET
+BT /F2 10.1 Tf 0.12 0.19 0.27 rg 1 0 0 1 51.00 343.50 Tm (\(formaci\363n\)) Tj ET
+BT /F1 8.7 Tf 0.29 0.36 0.44 rg 1 0 0 1 51.00 330.00 Tm (Formaci\363n complementaria | Dynamimed) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 356.00 Tm (Formaci\363n en preparaci\363n preoperatoria, t\351cnica as\351ptica,) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 342.80 Tm (instrumental, principios de intervenci\363n, complicaciones, cuidados) Tj ET
+BT /F1 10.3 Tf 0.12 0.19 0.27 rg 1 0 0 1 238.00 329.60 Tm (posoperatorios y monitorizaci\363n.) Tj ET
+0.82 0.86 0.90 RG 0.6 w 44 314.39999999999986 m 551 314.39999999999986 l S
 endstream
 endobj
 xref
-0 7
+0 21
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000212 00000 n 
-0000000314 00000 n 
-0000000450 00000 n 
+0000000162 00000 n 
+0000000259 00000 n 
+0000000361 00000 n 
+0000000497 00000 n 
+0000003971 00000 n 
+0000004107 00000 n 
+0000011530 00000 n 
+0000011667 00000 n 
+0000018243 00000 n 
+0000018381 00000 n 
+0000020790 00000 n 
+0000020928 00000 n 
+0000028724 00000 n 
+0000028862 00000 n 
+0000036941 00000 n 
+0000037079 00000 n 
+0000040481 00000 n 
+0000040619 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 21 /Root 1 0 R >>
 startxref
-3535
+46047
 %%EOF

@@ -1,6 +1,6 @@
-import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=4e6e42853d48';
+import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=d2276eeac89f';
 import {reviewCV,checkCVPDF} from './cv-quality.mjs?v=1fb599442fba';
-import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=9656b4736575';
+import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=42eba216124e';
 import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=eb911dbaff96';
 import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=208f95e68320';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);

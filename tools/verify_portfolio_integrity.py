@@ -283,8 +283,8 @@ def check_required_content() -> None:
     for marker in education_markers:
         if marker not in index:
             fail(f"education evolution marker missing from index.html: {marker}")
-    if index.count('class="credential-card"') != 3:
-        fail("education credentials must remain split into exactly three visible credential cards")
+    if index.count('class="credential-card"') != 4:
+        fail("education credentials must remain split into exactly four visible credential cards")
 
     workbench_milestone_markers = (
         'groups.milestonesItem3',

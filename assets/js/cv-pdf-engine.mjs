@@ -21,58 +21,65 @@ export function buildDossiers(read, custom=null){
  const out={};
  for(const lang of ["es","en","de"]){if(custom&&lang!==custom.lang)continue;const t=cfg[lang];
  if(!custom){const r=recruit[lang],names={research:r.names[0],analytical:r.names[1],clinical:r.names[2]},html=read("data/market/"+t.file+"-sections.html");const cards=[...html.matchAll(/<article class="market-card"[^>]*>([\s\S]*?)<\/article>/g)].map(m=>m[1]).filter(s=>s.includes("<ul>")&&s.includes(".pdf"));
- for(const field of ["clinical","research","analytical"]){const name=names[field],card=cards.find(s=>s.includes("/"+name+".pdf"));if(!card)throw Error("Missing card "+name);const title=plain(card.match(/<h3>(.*?)<\/h3>/s)[1]),body=plain(card.match(/<\/h3>\s*<p>(.*?)<\/p>/s)[1]),bullets=[...card.matchAll(/<li>(.*?)<\/li>/gs)].map(m=>plain(m[1]));const c=canvas();let y=header(c,lang,title,t.market+"  /  "+t.dossier,1,1);
- const heading=label=>{c.text(label,L,y,12.4,true,C.blue);y-=20};
- const section=(label,paras,bullet=false)=>{heading(label);for(const p of paras){if(bullet){c.rect(L+2,y-1,4,4,C.blue);y=c.para(p,L+15,y,11.2,M-15,15.6)-5}else y=c.para(p,L,y,11.2,M,15.6)-5}y-=16};
- section(t.profile,[body]);section(t.skills,bullets,true);heading(t.qual);
- for(const [q,school] of [["Técnico Superior en Laboratorio Clínico y Biomédico","CEAC FP Oficial | 2023-2025"],["Técnico en Operaciones de Laboratorio","IES Virgen de la Paloma | 2021-2023"]]){y=c.para(q,L,y,11.2,M,15.5,true);y=c.para(school,L,y,10.3,M,14,false,C.muted)-10}y-=10;
- let extra=[t.contexts[field]];if(lang==="en")extra.push("English B2 | German A2 (certification in preparation) | Native Spanish");if(lang==="de")extra.push("Deutsch A2 (Zertifizierung in Vorbereitung) | Englisch B2 | Spanisch Muttersprache","Raum Bonn/Köln und Berlin; deutschlandweit umzugsbereit.");if(field==="research")extra.push(t.animal);section(t.context,extra);section(t.support,[t.supportText]);if(y<58)throw Error("Profile too long "+lang+" "+field+" "+y);out[`assets/documents/${lang}/${name}.pdf`]=pdf([c.raw()]);
- }
 
  const groups=["clinical","research","analytical"].map(field=>({field,rows:data.skills.filter(s=>s.area===field).sort((a,b)=>a.locales[lang].order-b.locales[lang].order)}));
  const col=238,detailW=R-col-8;
  const nameZ=10.1,metaZ=8.7,detailZ=10.3,nh=12.5,mh=10.6,dh=13.2,pad=11;
  const noteFor=field=>field==="research"?t.animal:field==="clinical"?t.legal:null;
- function measureRow(s){
-   const v=s.locales[lang],n=wrap(v.name,nameZ,179,true),m=wrap(v.level+" | "+s.source,metaZ,179),d=wrap(v.detail,detailZ,detailW);
+ function measureRow(s,full=false){
+   const v=s.locales[lang],n=wrap(v.name,nameZ,179,true),m=wrap(v.level+" | "+s.source,metaZ,179),d=wrap(v.detail+(full&&s.expanded?.[lang]?" "+s.expanded[lang].join(" "):""),detailZ,detailW);
    return {s,n,m,d,h:Math.max(n.length*nh+m.length*mh+1,d.length*dh)+pad+2};
  }
- function startCataloguePage(field,first,page,total){
-   const c=canvas();let y=header(c,lang,t.catalogue,t.market+"  /  "+t.dossier,page,total);
-   y=c.para(t.areas[field],L,y,14.5,M,18,true,C.navy)-9;
+ function startCataloguePage(field,first,page,total,title=t.catalogue,label=null){
+   const c=canvas();let y=header(c,lang,title,t.market+"  /  "+t.dossier,page,total);
+   y=c.para(label||t.areas[field],L,y,14.5,M,18,true,C.navy)-9;
    if(first)y=c.para(t.catalogIntro,L,y,10.2,M,13.2,false,C.muted)-11;
    c.rect(L,y-7,M,22,C.navy);c.text(t.columns[0],L+7,y,9.3,true,C.white);c.text(t.columns[1],col,y,9.3,true,C.white);
    return {c,y:y-12};
  }
- const batches=[];
- for(const group of groups){
-   const rows=group.rows.map(measureRow);if(!rows.length)continue;
-   const note=noteFor(group.field),bottom=note?Math.max(62,57+15+wrap(note,9.1,M).length*12):62;
+
+ function paginate(groups,title=t.catalogue,notes=true,full=false){
+  const batches=[];
+  for(const group of groups){
+   const rows=group.rows.map(s=>measureRow(s,full));if(!rows.length)continue;
+   const note=notes?noteFor(group.field):null,bottom=note?Math.max(62,57+15+wrap(note,9.1,M).length*12):62;
    let offset=0;
    while(offset<rows.length){
-     let {y}=startCataloguePage(group.field,batches.length===0,1,1),start=offset;
-     while(offset<rows.length&&y-rows[offset].h>=bottom){y-=rows[offset].h;offset++;}
-     if(offset===start)throw Error("Catalogue row too tall: "+lang+" "+rows[offset].s.id);
-     batches.push({field:group.field,rows:rows.slice(start,offset),note:offset===rows.length?note:null});
+    let {y}=startCataloguePage(group.field,batches.length===0,1,1,title,group.label),start=offset;
+    while(offset<rows.length&&y-rows[offset].h>=bottom){y-=rows[offset].h;offset++;}
+    if(offset===start)throw Error("Dossier row too tall: "+lang+" "+rows[offset].s.id);
+    batches.push({field:group.field,label:group.label,rows:rows.slice(start,offset),note:offset===rows.length?note:null});
    }
+  }
+  return batches;
  }
- const pages=[];
- for(const [i,batch] of batches.entries()){
-   let {c,y}=startCataloguePage(batch.field,i===0,i+1,batches.length);
+ function renderBatches(batches,title=t.catalogue,offset=0){
+  const pages=[];
+  for(const [i,batch] of batches.entries()){
+   let {c,y}=startCataloguePage(batch.field,i===0,i+1+offset,batches.length+offset,title,batch.label);
    for(const [j,row] of batch.rows.entries()){
-     const {s,n,m,d,h}=row;if(y-h<62)throw Error("Catalogue overflow "+lang+" "+s.id);
-     if(j%2===0)c.rect(L,y-h,M,h,C.pale);
-     let yy=y-11;for(const line of n){c.text(line,L+7,yy,nameZ,true);yy-=nh}
-     yy-=1;for(const line of m){c.text(line,L+7,yy,metaZ,false,C.muted);yy-=mh}
-     yy=y-11;for(const line of d){c.text(line,col,yy,detailZ);yy-=dh}
-     c.rule(L,y-h,M);y-=h;
+    const {s,n,m,d,h}=row;if(y-h<62)throw Error("Dossier overflow "+lang+" "+s.id);
+    if(j%2===0)c.rect(L,y-h,M,h,C.pale);
+    let yy=y-11;for(const line of n){c.text(line,L+7,yy,nameZ,true);yy-=nh}
+    yy-=1;for(const line of m){c.text(line,L+7,yy,metaZ,false,C.muted);yy-=mh}
+    yy=y-11;for(const line of d){c.text(line,col,yy,detailZ);yy-=dh}
+    c.rule(L,y-h,M);y-=h;
    }
    if(batch.note){y-=15;y=c.para(batch.note,L,y,9.1,M,12,false,C.muted);if(y<57)throw Error("Note overflow "+lang+" "+y)}
    pages.push(c.raw());
+  }
+  return pages;
  }
- out[`assets/documents/${lang}/${r.names[3]}.pdf`]=pdf(pages);
+ for(const field of ["clinical","research","analytical"]){const name=names[field],card=cards.find(s=>s.includes("/"+name+".pdf"));if(!card)throw Error("Missing card "+name);const title=plain(card.match(/<h3>(.*?)<\/h3>/s)[1]),body=plain(card.match(/<\/h3>\s*<p>(.*?)<\/p>/s)[1]),bullets=[...card.matchAll(/<li>(.*?)<\/li>/gs)].map(m=>plain(m[1]));const selected=data.skills.filter(s=>s.area===field||data.routes[field]?.skills.includes(s.id)||(field==="research"&&["research-proposal-design","scientific-literature","molecular-lab-layout"].includes(s.id)));const levelGroups=new Map();for(const s of selected){const level=s.locales[lang].level;if(!levelGroups.has(level))levelGroups.set(level,[]);levelGroups.get(level).push(s);}const detailGroups=[...levelGroups].map(([label,rows])=>({field,label,rows:rows.sort((a,b)=>a.locales[lang].order-b.locales[lang].order)}));const detailBatches=paginate(detailGroups,t.dossier,false,true);const c=canvas();let y=header(c,lang,title,t.market+"  /  "+t.dossier,1,1+detailBatches.length);
+ const heading=label=>{c.text(label,L,y,12.4,true,C.blue);y-=20};
+ const section=(label,paras,bullet=false)=>{heading(label);for(const p of paras){if(bullet){c.rect(L+2,y-1,4,4,C.blue);y=c.para(p,L+15,y,11.2,M-15,15.6)-5}else y=c.para(p,L,y,11.2,M,15.6)-5}y-=16};
+ section(t.profile,[body]);section(t.skills,bullets,true);heading(t.qual);
+ for(const [q,school] of [["Técnico Superior en Laboratorio Clínico y Biomédico","CEAC FP Oficial | 2023-2025"],["Técnico en Operaciones de Laboratorio","IES Virgen de la Paloma | 2021-2023"]]){y=c.para(q,L,y,11.2,M,15.5,true);y=c.para(school,L,y,10.3,M,14,false,C.muted)-10}y-=10;
+ let extra=[t.contexts[field]];if(lang==="en")extra.push("English B2 | German A2 (certification in preparation) | Native Spanish");if(lang==="de")extra.push("Deutsch A2 (Zertifizierung in Vorbereitung) | Englisch B2 | Spanisch Muttersprache","Raum Bonn/Köln und Berlin; deutschlandweit umzugsbereit.");if(field==="research")extra.push(t.animal);section(t.context,extra);section(t.support,[t.supportText]);if(y<58)throw Error("Profile too long "+lang+" "+field+" "+y);out[`assets/documents/${lang}/${name}.pdf`]=pdf([c.raw(),...renderBatches(detailBatches,t.dossier,1)]);
  }
 
+ const batches=paginate(groups);out[`assets/documents/${lang}/${r.names[3]}.pdf`]=pdf(renderBatches(batches));
+ }
 
  // An extended CV is a single PDF: the established two-page profile plus
  // a paginated, explicitly evidence-labelled inventory of EVERY selected skill.

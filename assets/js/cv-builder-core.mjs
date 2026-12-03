@@ -1,4 +1,4 @@
-import {buildDossiers} from './cv-pdf-engine.mjs?v=644aafed5037';
+import {buildDossiers} from './cv-pdf-engine.mjs?v=5e414c686099';
 import {interpret,focusRoutes,facts,clauses,requirementRows,modality,strongest,cellMediaContext} from './cv-context.mjs?v=7b75f610a65d';
 export {focusRoutes,facts};
 // Recommended compact selection, NOT a catalogue or export limit.

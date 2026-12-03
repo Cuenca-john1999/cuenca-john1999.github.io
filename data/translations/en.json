@@ -90,7 +90,7 @@
       "body": "Completed Spanish vocational qualifications: Técnico Superior en Laboratorio Clínico y Biomédico and Técnico en Operaciones de Laboratorio. The English descriptions explain the content of my Spanish qualifications.",
       "pointClinical": "Técnico Superior en Laboratorio Clínico y Biomédico · CEAC FP Oficial · 2025",
       "pointOperations": "Técnico en Operaciones de Laboratorio · IES Virgen de la Paloma · 2023",
-      "pointAdditional": "Certifications: Animal Experimentation A+B+C · Healthcare Centre Management · Basic Risk Prevention"
+      "pointAdditional": "Certifications: Animal Experimentation A+B+C · Healthcare Centre Management · Basic Risk Prevention · Automation and Robotics"
     },
     "skills": {
       "kicker": "Skills",
@@ -168,7 +168,7 @@
       "context": "Madrid, Spain · FCT Internship",
       "summary": "PCR · RNA extraction · Electrophoresis · ELISA · Western blot preparation · HaCaT cell culture · CD4/CD14 isolation",
       "fullTechnicalCta": "View full technical experience →",
-      "body": "Cell culture and HaCaT handling; medium preparation, passaging and freezing; CD4/CD14 isolation; RNA extraction, PCR and electrophoresis; ELISA; Western blot gel preparation, transfer and blocking; human and murine sample processing; protocol work; and laboratory material and inventory organisation. During supervised animal-sample procedures, I personally performed murine sample collection/extraction and subsequent sample handling.",
+      "body": "Cell culture and HaCaT handling; medium preparation, passaging and freezing; CD4/CD14 isolation; RNA extraction, PCR and electrophoresis; ELISA; Western blot gel preparation, transfer and blocking; human and murine sample processing; protocol work; and laboratory material and inventory organisation. During supervised animal-sample procedures, I personally performed murine sample collection/extraction and subsequent sample handling. Placement work also covered PBMC preparation, transgenic-mouse genotyping, immunohistochemistry and immunofluorescence. The FCT report documents the inflammation/autoimmunity research setting and studies with primary mouse cells. Laboratory organisation included material, sample storage, protocols, databases and a bilingual scientific website.",
       "role": "Biomedical laboratory trainee with progressive responsibility in cell culture workflows, molecular biology support, immunology techniques and animal-sample extraction procedures. During supervised animal-sample procedures, I personally performed murine sample collection/extraction and subsequent handling.",
       "reference": "Dr. Danay Cibrián Vera, Principal Investigator at Hospital Universitario de La Princesa, highlights responsibility, laboratory commitment, teamwork and active participation in molecular, immunology and sample-processing techniques."
     },
@@ -178,7 +178,7 @@
       "context": "Limerick, Ireland · Erasmus+ · 03/2023-05/2023",
       "summary": "CHNOS · COD · NIR/VISION · GLP/SOP workflows · Operational documentation · Troubleshooting",
       "fullTechnicalCta": "View full technical experience →",
-      "body": "Moisture, ash, volatile matter, CHNOS elemental analysis, FOS/TAC, ICP, COD, ammonia, NIR/VISION, vacuum filtration and ash melting; GLP-based work to SOPs and creation of operational documentation in Ireland.",
+      "body": "Moisture, ash, volatile matter, CHNOS elemental analysis, FOS/TAC, ICP, COD, ammonia, NIR/VISION, vacuum filtration and ash melting; GLP-based work to SOPs and creation of operational documentation in Ireland. Additional methods included fixed carbon, TGA and BMP/biogas. Instrumentation included Elementar vario MACRO cube, TGA Q500, CARBOLITE furnaces, BMP units, water baths and BIOGAS 5000. Matrices included biochar, bio-oils, fats, molasses, digestate, glycerin, seaweed and agricultural/industrial waste; customer and EU project work included SteamBioAfrica and BIO4Africa.",
       "role": "Analytical laboratory trainee with progressive responsibility for volatile matter analysis, technical documentation, work to SOPs and training or knowledge transfer for incoming students or staff.",
       "documentation": "Created operational guides, data sheets, work instructions and troubleshooting documentation covering analytical methods, NIR/VISION, analysis start-up, database updates, batches, sample registration, labelling, Thermal Excel and result traceability.",
       "reference": "Cristobal Fernandez Belmonte M.Sc., Lab Manager at Celignis Biomass Analysis Laboratory, highlights GLP standards, technical precision, equipment operation and troubleshooting, statistical QC self-checks, deadline reliability, teamwork and intern handover training."
@@ -217,9 +217,9 @@
       "placement": "FCT / Erasmus+ placement at Celignis Biomass Analysis Laboratory, Limerick, Ireland, from 20 March to 31 May 2023. The placement work and responsibilities are documented separately in Experience and Workbench."
     },
     "additional": {
-      "badge": "3 documented credentials",
+      "badge": "4 documented credentials",
       "title": "Certifications & Additional Training",
-      "body": "Animal Experimentation - Functions A+B+C (Order ECC/566/2015) · course with practical training. A: care of animals; B: euthanasia of animals; C: performance of procedures. The formal programme covers animal welfare and the 3Rs, recognition of pain, suffering and distress, humane killing methods, minimally invasive procedures, anaesthesia for minor procedures, advanced anaesthesia for surgical or prolonged procedures, and principles of surgery. During the practical component of the course, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in procedures involving euthanasia during the course. Healthcare Centre Management · 100 h · 2025. Basic Level Occupational Risk Prevention · 2023.",
+      "body": "Animal Experimentation - Functions A+B+C (Order ECC/566/2015) · course with practical training. A: care of animals; B: euthanasia of animals; C: performance of procedures. The formal programme covers animal welfare and the 3Rs, recognition of pain, suffering and distress, humane killing methods, minimally invasive procedures, anaesthesia for minor procedures, advanced anaesthesia for surgical or prolonged procedures, and principles of surgery. During the practical component of the course, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in procedures involving euthanasia during the course. Healthcare Centre Management · 100 h · 2025. Basic Level Occupational Risk Prevention · 2023. Additional non-regulated training, with Universal Robots mention: Siemens S7-1200/S7-1500 PLCs, GRAFCET, industrial communications (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, sensors and collaborative robotics with PolyScope, maintenance, safety and scripting.",
       "animal": {
         "meta": "Spanish Order ECC/566/2015 · Course diploma 2024",
         "title": "Animal Experimentation course · Functions A+B+C",
@@ -238,6 +238,11 @@
         "meta": "2023",
         "title": "Basic Level Occupational Risk Prevention",
         "body": "Certificate linked to the Formación y Orientación Laboral module of the Laboratory Operations qualification. It states that the training covers responsibilities equivalent to basic-level occupational risk prevention activities under Royal Decree 39/1997."
+      },
+      "automation": {
+        "meta": "Instituto Tecnológico MasterD · 2018-2020",
+        "title": "Automation and Robotics",
+        "body": "Additional non-regulated training, with Universal Robots mention: Siemens S7-1200/S7-1500 PLCs, GRAFCET, industrial communications (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, sensors and collaborative robotics with PolyScope, maintenance, safety and scripting."
       }
     }
   },
@@ -287,7 +292,12 @@
       "description": "Skills developed through vocational training, certified courses and academic projects.",
       "microbiology": "Clinical microbiology",
       "virology": "Virology · Bacteriophage literature review",
-      "animalModels": "Animal Experimentation course · Functions A+B+C · practical training · care, euthanasia, procedures, anaesthesia and surgical principles"
+      "animalModels": "Animal Experimentation course · Functions A+B+C · practical training · care, euthanasia, procedures, anaesthesia and surgical principles",
+      "clinicalPractical": "Academic practical work: capillary blood sampling, blood smears, urinalysis, cytology and microscopy",
+      "analyticalPractical": "Academic practical work: UV-Vis, IR, Bradford, Soxhlet, titrations, gravimetry and electroanalytical methods",
+      "metrologyPractical": "Academic practical work: sampling, material testing, metrology, equipment maintenance, SOPs and safety",
+      "clinicalCoursework": "Formal coursework: haematology, clinical chemistry, immunodiagnostics, flow cytometry, molecular biology and quality systems",
+      "automation": "Additional training: PLCs, industrial networks, SCADA/HMI and collaborative robotics"
     }
   },
   "projectCards": {
@@ -424,8 +434,8 @@
     "trackingTitle": "Analytics and profiling",
     "trackingBody": "This portfolio does not use advertising trackers, behavioural profiling or analytics services.",
     "localAnalysisTitle": "Local CV analysis and browser storage",
-        "localAnalysisBody": "The CV builder processes vacancy text in the browser. Its code does not send vacancy descriptions to an inference service or save them to persistent storage. Optional semantic analysis downloads model and runtime assets from Hugging Face and jsDelivr; these requests can expose normal connection metadata, such as IP address. The browser may cache these assets and the vectors of public professional evidence in IndexedDB. You can remove the vacancy text using the clear button or by reloading the page. To remove cached assets and vectors, clear this site's data in your browser settings. Avoid pasting confidential information, especially personal data about other people. Where supported, the browser's on-device language detection and translation may download additional language assets. The original vacancy remains the basis of the assessment; machine translations can contain errors.",
-        "updated": "Last updated: 28 November 2026"
+    "localAnalysisBody": "The CV builder processes vacancy text in the browser. Its code does not send vacancy descriptions to an inference service or save them to persistent storage. Optional semantic analysis downloads model and runtime assets from Hugging Face and jsDelivr; these requests can expose normal connection metadata, such as IP address. The browser may cache these assets and the vectors of public professional evidence in IndexedDB. You can remove the vacancy text using the clear button or by reloading the page. To remove cached assets and vectors, clear this site's data in your browser settings. Avoid pasting confidential information, especially personal data about other people. Where supported, the browser's on-device language detection and translation may download additional language assets. The original vacancy remains the basis of the assessment; machine translations can contain errors.",
+    "updated": "Last updated: 28 November 2026"
   },
   "notFoundPage": {
     "kicker": "404",
