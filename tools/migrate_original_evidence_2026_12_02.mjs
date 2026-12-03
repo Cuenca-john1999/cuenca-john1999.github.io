@@ -392,3 +392,54 @@ if(!tests.includes(tag))tests+='\n'+tag+'\n'+
 'console.log("Original-document expansion: "+documentExpansion.length+" skills; localized and alias regressions passed");\n';
 write(testPath,tests);
 console.log('Added '+added+' documented skills; total '+data.skills.length);
+
+
+// Candidate-confirmed completed academic practicals, December 2026
+// The original worksheets specify the tasks; the candidate confirms execution.
+// Filled-in sheets were retained by instructors. Preserve the academic level and
+// distinguish candidate confirmation from independently inspected results.
+const confirmedPracticals = {
+ 'culture-media-preparation': {
+  basis:['Guion original TBMB P4, apartados 3.1–3.4: medios deshidratados, autoclave, placas, tubos inclinados y medios líquidos.','Ejecución de la práctica confirmada por el titular; cuadernos entregados al profesorado.'],
+  aliases:['agar slants','agar slant','tubos inclinados','Schrägagar','liquid culture media','medios liquidos','Flüssigmedien']
+ },
+ 'microbial-environmental-sampling': {
+  basis:['Guion original TBMB P5, apartados 4.1–4.3: sedimentación, placas RODAC, hisopos, incubación y recuentos.','Ejecución de la práctica confirmada por el titular; informes cumplimentados entregados al profesorado.'],
+  aliases:['RODAC','settle plates','placas de sedimentacion','Sedimentationsplatten','contact plates','Abklatschplatten','surface swabbing','muestreo de superficies','Oberflächenproben']
+ },
+ 'soil-microbiology': {
+  basis:['Guion original TBMB P6, apartados 4–5: diluciones seriadas, siembra en superficie, aislamiento, recuento UFC/g y tinción de Gram.','Ejecución de la práctica confirmada por el titular; informes cumplimentados entregados al profesorado.'],
+  aliases:['soil microbiology','microbiologia de suelos','Bodenmikrobiologie','soil microbial enumeration','recuento microbiologico de suelo','Keimzahlbestimmung im Boden','soil microbial isolation']
+ }
+};
+for (const [id, evidence] of Object.entries(confirmedPracticals)) {
+ const skill=existing.get(id);
+ assert(skill && skill.locales.es.level==='Práctica académica');
+ skill.review={...skill.review,basis:evidence.basis,scope:'Práctica académica',verification:'academic-protocol-plus-confirmed-scope',reviewed:'2026-12-03'};
+ appendAliases(id,evidence.aliases);
+}
+write(dataPath,JSON.stringify(data,null,2)+'\n');
+// Both formerly excluded skills must be included in relevant specialist CVs.
+for(const [route,ids] of Object.entries({pharma:['microbial-environmental-sampling'],environment:['soil-microbiology','microbial-environmental-sampling'],food:['microbial-environmental-sampling'],quality:['microbial-environmental-sampling']})){
+ extra[route]=[...new Set([...(extra[route]||'').split(' ').filter(Boolean),...ids])].join(' ');
+}
+const extraStart=core.indexOf('const presetExtra=')+'const presetExtra='.length;
+const extraEnd=core.indexOf(';\nexport function presetInventoryIds',extraStart);
+assert(extraStart>='const presetExtra='.length&&extraEnd>extraStart);
+core=core.slice(0,extraStart)+JSON.stringify(extra)+core.slice(extraEnd);
+write(corePath,core);
+const builderTestPath='tools/test_cv_builder.mjs';
+let builderTests=read(builderTestPath);
+const oldGuard="assert(!env.variant.academic.join(' ').includes('RODAC'),'Pending source details stay outside the recruitment CV')";
+const newGuard="assert(env.variant.academic.join(' ').includes('RODAC'),'Confirmed academic practical details must appear in the recruitment CV')";
+assert(builderTests.includes(oldGuard)||builderTests.includes(newGuard));
+builderTests=builderTests.replace(oldGuard,newGuard);
+write(builderTestPath,builderTests);
+const confirmedTestTag='// Candidate-confirmed academic practical regressions';
+if(!tests.includes(confirmedTestTag)){
+ tests+='\n'+confirmedTestTag+'\n'+
+ 'for(const [id,route] of [["culture-media-preparation","pharma"],["microbial-environmental-sampling","pharma"],["soil-microbiology","environment"]]){const skill=data.skills.find(s=>s.id===id);if(skill?.review?.verification!=="academic-protocol-plus-confirmed-scope"||skill.locales.es.level!=="Práctica académica")throw Error("Confirmed academic provenance missing: "+id);if(!presetInventoryIds(data,route).includes(id))throw Error("Confirmed academic skill omitted: "+id);for(const lang of ["es","en","de"]){const offer=({es:"Requisitos obligatorios",en:"Required qualifications",de:"Zwingende Voraussetzungen"})[lang]+":\\n"+skill.locales[lang].name;const result=analyse(data,offer),fit=assessment(data,result,offer);if(!result.matches.some(h=>h.id===id)||!fit.partial.some(h=>h.id===id)||fit.direct.some(h=>h.id===id))throw Error("Incorrect academic match scope: "+lang+"/"+id);}}\n'+
+ 'console.log("Confirmed P4/P5/P6 provenance, specialist inventories and multilingual scope verified");\n';
+ write(testPath,tests);
+}
+console.log('Confirmed academic practicals P4/P5/P6: evidence and CV eligibility updated');
