@@ -259,3 +259,85 @@ const transform=(read,write)=>{
 };
 transform(p=>readFileSync(p,'utf8'),(p,s)=>writeFileSync(p,s));
 console.log('Added six academic skills and expanded existing technical descriptions.');
+
+
+// Multilingual content consistency audit, 2026-12-04.
+const readAudit=p=>readFileSync(p,'utf8'),writeAudit=(p,s)=>writeFileSync(p,s);
+const auditData=JSON.parse(readAudit('data/market/common-evidence.json'));
+const groups={
+ 'practical.molecular':'rna-extraction pcr electrophoresis genotyping',
+ 'practical.cellCulture':'hacat cytokine-culture',
+ 'practical.immunology':'cd4-cd14 elisa western-blot ihc if',
+ 'practical.analytical':'moisture-ash volatile-matter fixed-carbon chnos tga ash-melting bmp fos-tac icp cod ammonium nir vacuum-filtration',
+ 'practical.quality':'glp-sop internal-qc technical-documentation instrumentation',
+ 'practical.organization':'human-samples animal-samples research-centrifugation traceability research-lab-organisation laboratory-handover-training',
+ 'academic.microbiology':'culture-media-preparation microbial-environmental-sampling microbial-enumeration microbial-staining microbial-isolation-identification membrane-filtration food-microbiology soil-microbiology antibiogram',
+ 'academic.analyticalPractical':'uv-vis-spectrophotometry nitrate-uvvis ir-spectroscopy bradford-protein lipid-extraction titration redox-complexometric-titration conductimetry potentiometric-titration gravimetry turbidity refractometry ph-measurement',
+ 'academic.metrologyPractical':'acceptance-sampling random-sampling sample-reduction dimensional-metrology hydrostatic-balance-calibration thermal-conductivity-materials polymer-identification materials-testing granulometry laboratory-glass-fabrication academic-sops emergency-equipment',
+ 'academic.clinicalCoursework':'haematology haemostasis-coagulation-theory transfusion-theory biochemistry immunodiagnostics flow-cytometry-theory cytogenetics clinical-microbiology clinical-mycology-theory clinical-parasitology-theory clinical-virology-theory quality-systems-lims-theory'
+};
+let auditHTML=readAudit('index.html');
+const escAudit=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function setAuditText(key,value){
+ const re=new RegExp('(<([a-z][a-z0-9]*)[^>]*\\sdata-i18n="'+key.replaceAll('.','\\.')+'"[^>]*>)[\\s\\S]*?(</\\2>)','gi');
+ let n=0;auditHTML=auditHTML.replace(re,(_,open,tag,close)=>{n++;return open+escAudit(value)+close;});
+ if(!n)throw Error('Missing translation anchor '+key);
+}
+for(const lang of ['en','es','de']){
+ const p='data/translations/'+lang+'.json',t=JSON.parse(readAudit(p));
+ for(const [key,ids] of Object.entries(groups)){
+  const [a,b]=key.split('.');
+  const prefix=a==='academic'?(b==='clinicalCoursework'?{en:'Formal coursework: ',es:'Formación reglada: ',de:'Berufsausbildung: '}[lang]:{en:'Academic practical work: ',es:'Prácticas académicas: ',de:'Ausbildungspraktische Übungen: '}[lang]):'';
+  const names=ids.split(' ').map(id=>{const s=auditData.skills.find(s=>s.id===id);if(!s)throw Error('Missing overview skill '+id);return s.locales[lang].name;});
+  let value=prefix+names.join(' · ');
+  // Preserve the most useful detail from the earlier short summary.
+  if(b==='immunology')value+=' · '+({en:'PBMC preparation; Western blot gel preparation, transfer and blocking',es:'Preparación de PBMC; preparación de geles, transferencia y bloqueo para Western blot',de:'PBMC-Aufbereitung; Western-Blot-Gelherstellung, Transfer und Blocking'})[lang];
+  if(b==='microbiology')value+=' · '+({en:'RODAC contact plates, sedimentation, swabs, agar slants and API 20 E',es:'Placas RODAC, sedimentación, hisopos, tubos inclinados y API 20 E',de:'RODAC-Abklatschplatten, Sedimentation, Abstriche, Schrägagar und API 20 E'})[lang];
+  t.skillsEvidence[a][b]=value;if(lang==='en')setAuditText('skillsEvidence.'+key,value);
+ }
+ const context={en:'Madrid, Spain · FCT Internship · 03/2025–06/2025',es:'Madrid, España · FCT · 03/2025–06/2025',de:'Madrid, Spanien · FCT-Praktikum · 03/2025–06/2025'}[lang];
+ t.experienceCards.immunology.context=context;
+ if(lang==='en'){
+  setAuditText('experienceCards.immunology.context',context);
+  t.hero.availability='Available for international opportunities · Open to international relocation.';
+  t.snapshot.location.label='Geographic availability';t.snapshot.location.value='International opportunities';t.snapshot.availability.value='Open to international relocation';
+  for(const [key,v] of [['hero.availability',t.hero.availability],['snapshot.location.label',t.snapshot.location.label],['snapshot.location.value',t.snapshot.location.value],['snapshot.availability.value',t.snapshot.availability.value]])setAuditText(key,v);
+ }
+ writeAudit(p,JSON.stringify(t,null,2)+'\n');
+}
+writeAudit('index.html',auditHTML);
+const cvAuditPath='data/market/cv.json',cvAudit=JSON.parse(readAudit(cvAuditPath));
+cvAudit.en.mobility='Available for international opportunities. Open to international relocation. Contact through the portfolio.';
+writeAudit(cvAuditPath,JSON.stringify(cvAudit,null,2)+'\n');
+const sp='assets/js/cv-semantic.mjs';let ss=readAudit(sp);
+if(!ss.includes('export const MAX_EVIDENCE_ENTRIES'))ss=ss.replace('export const THRESHOLD=', 'export const MAX_EVIDENCE_ENTRIES=3000;\nexport function validEvidenceIndex(entries){return Array.isArray(entries)&&entries.length>=1&&entries.length<=MAX_EVIDENCE_ENTRIES&&entries.every(e=>e&&typeof e.key==="string"&&typeof e.text==="string"&&e.text.length<=2000);}\nexport const THRESHOLD=');
+writeAudit(sp,ss);
+const wp='assets/js/cv-semantic-worker.mjs';let sw=readAudit(wp);
+if(!sw.includes('validEvidenceIndex')){
+ const old="!Array.isArray(entries)||entries.length<1||entries.length>500||entries.some(e=>typeof e.key!=='string'||typeof e.text!=='string'||e.text.length>2000)";
+ if(!sw.includes(old))throw Error('Worker validation anchor missing');
+ sw=sw.replace('MODEL,rankEvidence,splitQueries','MODEL,rankEvidence,splitQueries,validEvidenceIndex').replace(old,'!validEvidenceIndex(entries)');
+}
+writeAudit(wp,sw);
+const stp='tools/test_cv_semantic.mjs';let st=readAudit(stp);
+if(!st.includes('// Multilingual index capacity regression')){
+ st=st.replace('semanticAssessment,MODEL}','semanticAssessment,MODEL,validEvidenceIndex,MAX_EVIDENCE_ENTRIES}');
+ st+='\n// Multilingual index capacity regression\nassert(validEvidenceIndex(entries),"Current public catalogue must be accepted by worker");\nassert(validEvidenceIndex(Array.from({length:504},(_,i)=>({key:"skill:"+i,text:"test evidence"}))));\nassert(validEvidenceIndex(Array.from({length:MAX_EVIDENCE_ENTRIES},(_,i)=>({key:"skill:"+i,text:"test evidence"}))));\nassert(!validEvidenceIndex(Array(MAX_EVIDENCE_ENTRIES+1).fill({key:"k",text:"x"})));\nassert(!validEvidenceIndex([{key:"test",text:"x".repeat(2001)}]));\nassert(!validEvidenceIndex([]));\nconsole.log("Multilingual semantic index accepted: "+entries.length+" entries");\n';
+}
+writeAudit(stp,st);
+const ep='assets/js/cv-pdf-engine.mjs';let e=readAudit(ep);
+if(!e.includes('const batches=paginate(groups,t.catalogue,true,true)')){
+ if(!e.includes('const batches=paginate(groups);'))throw Error('Catalogue pagination anchor missing');
+ e=e.replace('const batches=paginate(groups);','const batches=paginate(groups,t.catalogue,true,true);');
+}
+e=e.replace('const detailBatches=paginate(detailGroups,t.dossier,false,true)','const detailBatches=paginate(detailGroups,title,false,true)').replace('renderBatches(detailBatches,t.dossier,1)','renderBatches(detailBatches,title,1)');
+writeAudit(ep,e);
+const tp='tools/test_professional_dossiers.mjs';let dt=readAudit(tp);
+if(!dt.includes('// Full evidence catalogue regression')){
+ dt=dt.replace('covered.add(s.id);','for(const detail of s.expanded?.[lang]||[])assert(txt.includes(norm(detail)),path+" missing expanded evidence "+s.id);covered.add(s.id);');
+ const anchor=" assert.equal(covered.size,data.skills.length,lang+' incomplete coverage');";
+ if(!dt.includes(anchor))throw Error('Dossier coverage test anchor missing');
+ dt=dt.replace(anchor,anchor+'\n // Full evidence catalogue regression\n const cataloguePath="assets/documents/"+lang+"/"+rec[lang].names[3]+".pdf",catalogue=pdfs[cataloguePath],catalogueText=norm(extractCVText(catalogue));\n assert.equal(read(cataloguePath),catalogue,cataloguePath+" stale");\n for(const s of data.skills){assert(catalogueText.includes(norm(s.locales[lang].name)),cataloguePath+" missing "+s.id);assert(catalogueText.includes(norm(s.locales[lang].detail)),cataloguePath+" missing detail "+s.id);for(const detail of s.expanded?.[lang]||[])assert(catalogueText.includes(norm(detail)),cataloguePath+" missing expanded evidence "+s.id);}\n');
+}
+writeAudit(tp,dt);
+console.log('Multilingual overview, international mobility, full evidence catalogue and semantic index capacity updated');
