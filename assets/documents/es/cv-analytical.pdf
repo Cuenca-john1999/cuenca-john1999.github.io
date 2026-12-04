@@ -74,7 +74,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 22277 >>
+<< /Length 22360 >>
 stream
 BT /F2 10.7 Tf 0 0 0 rg 1 0 0 1 230.03 797.00 Tm (EXPERIENCIA ADICIONAL) Tj ET
 0.67 0.67 0.67 rg 44 800 175.0258 0.55 re f
@@ -135,7 +135,7 @@ BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 312.00 Tm (mantenimiento b\341sico \267 Medic
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 300.00 Tm (PNT de laboratorio \267 Ensayos mec\341nicos y metalogr\341ficos \267 Corrosi\363n electroqu\355mica \267 Cin\351tica qu\355mica experimental \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 288.00 Tm (Disgregaci\363n de muestras por fusi\363n \267 Tensi\363n superficial por estalagmometr\355a \267 Descomposici\363n t\351rmica y estequiometr\355a \267) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 276.00 Tm (Estequiometr\355a y rendimiento de reacciones \267 An\341lisis granulom\351trico por tamizado \267 Valoraci\363n potenciom\351trica \267) Tj ET
-BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 264.00 Tm (Determinaci\363n de nitratos por UV-Vis) Tj ET
+BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 264.00 Tm (Determinaci\363n de nitratos por UV-Vis \267 Conductividad t\351rmica de materiales \267 Identificaci\363n de pol\355meros) Tj ET
 BT /F2 9.2 Tf 0 0 0 rg 1 0 0 1 48.00 248.00 Tm (Formaci\363n reglada) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 236.00 Tm (Cromatograf\355a instrumental \(formaci\363n\) \267 Control estad\355stico de resultados \(formaci\363n\) \267 M\351todos \363pticos de bioqu\355mica) Tj ET
 BT /F1 9 Tf 0 0 0 rg 1 0 0 1 48.00 224.00 Tm (cl\355nica \(formaci\363n\)) Tj ET
@@ -601,5 +601,5 @@ xref
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-28011
+28094
 %%EOF

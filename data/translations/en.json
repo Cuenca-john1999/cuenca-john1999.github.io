@@ -61,7 +61,7 @@
   "hero": {
     "title": "Clinical, biomedical<br>&amp; analytical laboratory profile",
     "philosophy": "Two official Spanish vocational qualifications · Biomedical research and biomass analysis placements.",
-    "availability": "Available internationally · Bonn–Cologne region, Berlin and Madrid · Open to relocation.",
+    "availability": "Available for international opportunities · Open to international relocation.",
     "cvCta": "Download international CV",
     "contactCta": "Contact",
     "projectsCta": "Explore projects",
@@ -137,8 +137,8 @@
   "snapshot": {
     "kicker": "Recruiter Snapshot · 20-second profile",
     "location": {
-      "label": "Current location",
-      "value": "Bonn–Cologne region, Germany"
+      "label": "Geographic availability",
+      "value": "International opportunities"
     },
     "roles": {
       "label": "Target roles",
@@ -150,7 +150,7 @@
     },
     "availability": {
       "label": "Availability & mobility",
-      "value": "Bonn–Cologne region · Berlin · Madrid · Open to international relocation"
+      "value": "Open to international relocation"
     },
     "recognition": {
       "label": "Professional recognition",
@@ -165,7 +165,7 @@
     "immunology": {
       "title": "Immunology & Molecular Biology",
       "institution": "Fundación para la Investigación Biomédica del Hospital Universitario de La Princesa",
-      "context": "Madrid, Spain · FCT Internship",
+      "context": "Madrid, Spain · FCT Internship · 03/2025–06/2025",
       "summary": "PCR · RNA extraction · Electrophoresis · ELISA · Western blot preparation · HaCaT cell culture · CD4/CD14 isolation",
       "fullTechnicalCta": "View full technical experience →",
       "body": "Cell culture and HaCaT handling; medium preparation, passaging and freezing; CD4/CD14 isolation; RNA extraction, PCR and electrophoresis; ELISA; Western blot gel preparation, transfer and blocking; human and murine sample processing; protocol work; and laboratory material and inventory organisation. During supervised animal-sample procedures, I personally performed murine sample collection/extraction and subsequent sample handling. Placement work also covered PBMC preparation, transgenic-mouse genotyping, immunohistochemistry and immunofluorescence. The FCT report documents the inflammation/autoimmunity research setting and studies with primary mouse cells. Laboratory organisation included material, sample storage, protocols, databases and a bilingual scientific website.",
@@ -280,23 +280,23 @@
     "practical": {
       "title": "Documented practical laboratory experience",
       "description": "Used during the La Princesa and Celignis laboratory placements. Full context, scope and supporting evidence are documented in Experience and Workbench.",
-      "molecular": "PCR · RNA extraction · Electrophoresis",
-      "cellCulture": "Cell culture · HaCaT · Media preparation",
-      "immunology": "ELISA · Western blot gel preparation, transfer & blocking · CD4/CD14 isolation",
-      "analytical": "CHNOS · FOS/TAC · ICP · COD · NIR/VISION",
-      "quality": "GLP routines · Work to SOPs · Operational documentation",
-      "organization": "Sample traceability · Inventory · Laboratory organization"
+      "molecular": "RNA extraction · PCR · Electrophoresis · Transgenic mouse genotyping",
+      "cellCulture": "HaCaT cell culture · Cytokine-stimulated cell culture",
+      "immunology": "CD4/CD14 isolation · ELISA · Western blot · Immunohistochemistry · Immunofluorescence · PBMC preparation; Western blot gel preparation, transfer and blocking",
+      "analytical": "Moisture and ash · Volatile matter · Fixed carbon · CHNOS · TGA · Ash melting · BMP and biogas · FOS/TAC · ICP · COD (CSB/DQO) · Ammonium · NIR/VISION · Vacuum filtration",
+      "quality": "GLP and SOPs · Internal statistical quality control · Technical documentation · Instrumentation and maintenance",
+      "organization": "Human sample processing · Animal samples and tissues · Centrifugation of biological samples · Traceability and Thermal Excel · Research laboratory materials and inventory · Training incoming laboratory interns"
     },
     "academic": {
       "title": "Academic training & technical knowledge",
       "description": "Skills developed through vocational training, certified courses and academic projects.",
-      "microbiology": "Clinical microbiology",
+      "microbiology": "Academic practical work: Culture media preparation and autoclaving · Environmental microbiological monitoring · Microbial enumeration and CFU · Microbial staining · Microbial isolation and presumptive identification · Membrane filtration · Food microbiology · Soil microbiology · Antibiogram · RODAC contact plates, sedimentation, swabs, agar slants and API 20 E",
       "virology": "Virology · Bacteriophage literature review",
       "animalModels": "Animal Experimentation course · Functions A+B+C · practical training · care, euthanasia, procedures, anaesthesia and surgical principles",
       "clinicalPractical": "Academic practical work: capillary blood sampling, blood smears, urinalysis, cytology and microscopy",
-      "analyticalPractical": "Academic practical work: UV-Vis, IR, Bradford, Soxhlet, titrations, gravimetry and electroanalytical methods",
-      "metrologyPractical": "Academic practical work: sampling, material testing, metrology, equipment maintenance, SOPs and safety",
-      "clinicalCoursework": "Formal coursework: haematology, clinical chemistry, immunodiagnostics, flow cytometry, molecular biology and quality systems",
+      "analyticalPractical": "Academic practical work: UV–Vis spectrophotometry · UV-Vis nitrate determination · Infrared spectroscopy · Bradford protein assay · Lipid extraction and analysis · HCl/NaOH titrations · Redox and complexometric titrations · Conductimetry and potentiometry · Potentiometric titration · Gravimetric analysis · Turbidity measurement · Refractometry · pH measurement and calibration",
+      "metrologyPractical": "Academic practical work: Acceptance sampling by attributes · Random sampling and sample size · Sample reduction and homogenisation · Dimensional metrology · Hydrostatic balance calibration · Thermal conductivity of materials · Polymer identification · Mechanical and metallographic testing · Particle-size analysis by sieving · Basic glass rod fabrication · Laboratory SOP writing · Safety and emergency equipment",
+      "clinicalCoursework": "Formal coursework: Haematology · Haemostasis and coagulation (training) · Immunohaematology and transfusion (training) · Biochemical analysis · Immunodiagnostics · Flow cytometry and immunophenotyping (coursework) · Molecular biology and cytogenetics · Clinical microbiology · Clinical mycology (training) · Clinical parasitology (training) · Clinical virology (training) · Quality systems and LIMS (training)",
       "automation": "Additional training: PLCs, industrial networks, SCADA/HMI and collaborative robotics"
     }
   },

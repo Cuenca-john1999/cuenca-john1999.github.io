@@ -165,7 +165,7 @@
     "immunology": {
       "title": "Inmunología y Biología Molecular",
       "institution": "Fundación para la Investigación Biomédica del Hospital Universitario de La Princesa",
-      "context": "Madrid, España · FCT",
+      "context": "Madrid, España · FCT · 03/2025–06/2025",
       "summary": "PCR · extracción de ARN · electroforesis · ELISA · preparación de Western blot · cultivo HaCaT · aislamiento CD4/CD14",
       "fullTechnicalCta": "Ver experiencia técnica completa →",
       "body": "Cultivo celular y manejo de HaCaT; preparación de medios, pases y congelación; aislamiento CD4/CD14; extracción de ARN, PCR y electroforesis; ELISA; preparación de geles de Western blot, transferencia y bloqueo; procesamiento de muestras humanas y murinas; trabajo con protocolos; y organización de material e inventario de laboratorio. Durante procedimientos supervisados con muestras animales, realicé personalmente la obtención/extracción de muestras murinas y su posterior manejo. Las prácticas también incluyeron preparación de PBMC, genotipado de ratones transgénicos, inmunohistoquímica e inmunofluorescencia. El informe FCT documenta el contexto de investigación en inflamación y autoinmunidad y los estudios con células primarias de ratón. La organización incluyó material, almacenamiento de muestras, protocolos, bases de datos y una web científica bilingüe.",
@@ -280,23 +280,23 @@
     "practical": {
       "title": "Experiencia práctica de laboratorio documentada",
       "description": "Aplicadas durante las prácticas de laboratorio en La Princesa y Celignis. El contexto, alcance y evidencias se documentan en Experiencia y Workbench.",
-      "molecular": "PCR · extracción de ARN · electroforesis",
-      "cellCulture": "Cultivo celular · HaCaT · preparación de medios",
-      "immunology": "ELISA · preparación de geles de Western blot, transferencia y bloqueo · aislamiento CD4/CD14",
-      "analytical": "CHNOS · FOS/TAC · ICP · DQO · NIR/VISION",
-      "quality": "Rutinas GLP · trabajo conforme a SOP · documentación operativa",
-      "organization": "Trazabilidad de muestras · inventario · organización de laboratorio"
+      "molecular": "Extracción de ARN · PCR · Electroforesis · Genotipado de ratones transgénicos",
+      "cellCulture": "Cultivo celular HaCaT · Cultivos estimulados por citocinas",
+      "immunology": "Aislamiento CD4/CD14 · ELISA · Western blot · Inmunohistoquímica · Inmunofluorescencia · Preparación de PBMC; preparación de geles, transferencia y bloqueo para Western blot",
+      "analytical": "Humedad y cenizas · Materia volátil · Carbono fijo · CHNOS · TGA · Fusión de cenizas · BMP y biogás · FOS/TAC · ICP · DQO · Amonio · NIR/VISION · Filtración al vacío",
+      "quality": "GLP y PNT (SOP) · Control estadístico interno · Documentación técnica · Instrumentación y mantenimiento",
+      "organization": "Procesamiento de muestras humanas · Muestras animales y tejidos · Centrifugación de muestras biológicas · Trazabilidad y Thermal Excel · Gestión de material e inventario de investigación · Formación de nuevos practicantes"
     },
     "academic": {
       "title": "Competencias técnicas y conocimientos especializados",
       "description": "Competencias técnicas prácticas y conocimientos especializados adquiridos durante la formación profesional, cursos certificados y proyectos académicos.",
-      "microbiology": "Microbiología clínica y ambiental · placas RODAC · medios y autoclave · aislamiento, UFC, tinciones y filtración",
+      "microbiology": "Prácticas académicas: Preparación de medios y autoclave · Monitorización microbiológica ambiental · Recuento microbiológico y UFC · Tinciones microbiológicas · Aislamiento e identificación presuntiva · Filtración de membrana · Análisis microbiológico de alimentos · Microbiología de suelos · Antibiograma · Placas RODAC, sedimentación, hisopos, tubos inclinados y API 20 E",
       "virology": "Virología · revisión bibliográfica sobre bacteriofagoterapia",
       "animalModels": "Curso de Experimentación Animal · Funciones A+B+C · formación práctica · cuidado, eutanasia, procedimientos, anestesia y principios quirúrgicos",
       "clinicalPractical": "Prácticas académicas: punción capilar, frotis, análisis de orina, citología y microscopía",
-      "analyticalPractical": "Prácticas académicas: UV-Vis, IR, Bradford, Soxhlet, valoraciones, gravimetría y métodos electroanalíticos",
-      "metrologyPractical": "Prácticas académicas: muestreo, ensayos de materiales, metrología, mantenimiento, PNT y seguridad",
-      "clinicalCoursework": "Formación reglada: hematología, bioquímica clínica, inmunodiagnóstico, citometría de flujo, biología molecular y sistemas de calidad",
+      "analyticalPractical": "Prácticas académicas: Espectrofotometría UV-Vis · Determinación de nitratos por UV-Vis · Espectroscopía infrarroja · Cuantificación de proteínas por Bradford · Extracción y análisis de lípidos · Valoraciones HCl/NaOH · Valoraciones redox y complexométricas · Conductimetría y potenciometría · Valoración potenciométrica · Gravimetría · Medición de turbidez · Refractometría · Medición y calibración de pH",
+      "metrologyPractical": "Prácticas académicas: Muestreo de aceptación por atributos · Muestreo aleatorio y tamaño de muestra · Reducción y homogeneización de muestras · Metrología dimensional · Calibración de balanza hidrostática · Conductividad térmica de materiales · Identificación de polímeros · Ensayos mecánicos y metalográficos · Análisis granulométrico por tamizado · Fabricación básica de varillas de vidrio · Elaboración de PNT de laboratorio · Equipos de seguridad y emergencia",
+      "clinicalCoursework": "Formación reglada: Hematología · Hemostasia y coagulación (formación) · Inmunohematología y transfusión (formación) · Análisis bioquímico · Inmunodiagnóstico · Citometría de flujo e inmunofenotipado (formación) · Biología molecular y citogenética · Microbiología clínica · Micología clínica (formación) · Parasitología clínica (formación) · Virología clínica (formación) · Sistemas de calidad y LIMS (formación)",
       "automation": "Formación complementaria: PLC, redes industriales, SCADA/HMI y robótica colaborativa"
     }
   },

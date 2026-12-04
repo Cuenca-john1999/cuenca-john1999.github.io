@@ -1,6 +1,8 @@
 // Pure retrieval logic. Scores are ranking signals, never probabilities of competence.
 import {clauses,modality,focusRoutes,normalize} from './cv-context.mjs?v=7b75f610a65d';
 export const MODEL={id:'Xenova/multilingual-e5-small',revision:'761b726dd34fb83930e26aab4e9ac3899aa1fa78',dtype:'int8',dimensions:384};
+export const MAX_EVIDENCE_ENTRIES=3000;
+export function validEvidenceIndex(entries){return Array.isArray(entries)&&entries.length>=1&&entries.length<=MAX_EVIDENCE_ENTRIES&&entries.every(e=>e&&typeof e.key==="string"&&typeof e.text==="string"&&e.text.length<=2000);}
 export const THRESHOLD=.79; // provisional, to be calibrated on independent vacancies
 export function evidenceIndex(data,facts){
  const entries=[];

@@ -1,8 +1,8 @@
-import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=d2276eeac89f';
+import {analyse,composeApplication,composePreset,presetInventoryIds,recommendApplicationSkills,MAX_SKILLS,focusRoutes,facts} from './cv-builder-core.mjs?v=5f8f05c1e9d0';
 import {reviewCV,checkCVPDF} from './cv-quality.mjs?v=1fb599442fba';
-import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=42eba216124e';
+import {DEFAULT_CV_FORMAT,availableCVFormats,getCVFormat,formatSelectorLabel,formatDescription,formatQRNote,renderCVFormat,cvFormatFilename} from './cv-formats.mjs?v=88ab9d91cca3';
 import {assessment,rateAssessment,explainAssessment,summarySections,detailedAssessment,localTranslation} from './cv-fit.mjs?v=eb911dbaff96';
-import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=208f95e68320';
+import {evidenceIndex,validateSuggestions,semanticAssessment} from './cv-semantic.mjs?v=44ca8c3aac06';
 const root=new URL('../../',import.meta.url),mount=document.querySelector('[data-cv-builder]'),$=id=>mount?.querySelector('#'+id);
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
 const fetchJSON=async path=>{const r=await fetch(new URL(path+'?v=evidence-presentation-20261203',root));if(!r.ok)throw Error('Load');return r.json();};
@@ -164,7 +164,7 @@ function runSemantic(){
  if(!state.analysis)runAnalysis();else cancelSemantic();
  semantic.offer=offer;semantic.rows=[];semantic.review=null;semantic.busy=true;semantic.status=t().semanticLoading;renderSemantic();
  try{
-  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=49d499483b52',import.meta.url),{type:'module'});
+  if(!semanticWorker)semanticWorker=new Worker(new URL('./cv-semantic-worker.mjs?v=256cce120a5a',import.meta.url),{type:'module'});
   const worker=semanticWorker;
   function fail(){if(worker!==semanticWorker)return;worker.terminate();semanticWorker=null;clearTimeout(semanticTimer);semantic.busy=false;semantic.status=t().semanticError;renderSemantic();}
   worker.onerror=fail;worker.onmessageerror=fail;

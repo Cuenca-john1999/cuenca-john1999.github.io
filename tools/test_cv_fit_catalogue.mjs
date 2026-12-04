@@ -153,3 +153,8 @@ for(const id of ["food-microbiology","microbial-isolation-identification"]){cons
 if(!analyse(data,"Required qualifications:\nMALDI-TOF experience").gaps.some(g=>g.id==="maldi-tof"))throw Error("MALDI-TOF curricular knowledge must not remove practical gap");
 if(!analyse(data,"Required qualifications:\nAnimal experimentation licence").gaps.some(g=>g.id==="animal-authorisation"))throw Error("Course must not imply animal authorisation");
 console.log("Extended source audit: "+auditedEntries.length+" localized skills, scope and inventory regressions passed");
+
+// Additional practical source audit 2026-12-04
+const extraPracticals=[{"id":"acceptance-sampling","inventories":["quality"]},{"id":"dimensional-metrology","inventories":["quality"]},{"id":"hydrostatic-balance-calibration","inventories":["quality"]},{"id":"thermal-conductivity-materials","inventories":["analytical"]},{"id":"polymer-identification","inventories":["analytical"]},{"id":"laboratory-glass-fabrication","inventories":["school"]}];
+for(const {id,inventories} of extraPracticals){const s=data.skills.find(s=>s.id===id);if(!s||s.locales.es.level!=="Práctica académica")throw Error("Missing academic skill "+id);for(const route of inventories)if(!presetInventoryIds(data,route).includes(id))throw Error("Missing inventory "+id);for(const lang of ["es","en","de"]){const offer=({es:"Requisitos obligatorios",en:"Required qualifications",de:"Zwingende Voraussetzungen"})[lang]+":\n"+s.locales[lang].name;const result=analyse(data,offer),fit=assessment(data,result,offer);if(!result.matches.some(h=>h.id===id)||!fit.partial.some(h=>h.id===id)||fit.direct.some(h=>h.id===id))throw Error("Invalid practical scope "+lang+"/"+id);}}
+console.log("Six additional practical skills verified in all locales.");

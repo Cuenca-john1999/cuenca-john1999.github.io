@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {evidenceIndex,splitQueries,rankVectors,rankEvidence,validateSuggestions,semanticAssessment,MODEL} from '../assets/js/cv-semantic.mjs';
+import {evidenceIndex,splitQueries,rankVectors,rankEvidence,validateSuggestions,semanticAssessment,MODEL,validEvidenceIndex,MAX_EVIDENCE_ENTRIES} from '../assets/js/cv-semantic.mjs';
 import {facts,analyse} from '../assets/js/cv-builder-core.mjs';
 const data=JSON.parse(readFileSync(new URL('../data/market/common-evidence.json',import.meta.url),'utf8'));
 const entries=evidenceIndex(data,facts);
@@ -32,3 +32,12 @@ const review=semanticAssessment([{passage:'PCR is essential.',candidates:[{key:'
 const noMatch=semanticAssessment([{passage:'Unknown task.',candidates:[{key:'skill:pcr',score:.97}]}],data,facts,analyse(data,'Unknown task.'),'Unknown task.');assert.equal(noMatch.kind,'potential');assert.equal(noMatch.supported.length,0);
 assert.equal(splitQueries('We offer:\nPCR training\nELISA courses').length,0);
 const by=rankEvidence([{key:'skill:pcr',lang:'en'},{key:'skill:elisa',lang:'en'}],[[1,0],[0,1]],['PCR','ELISA'],[[1,0],[0,1]]);assert.equal(by.byPassage.length,2);assert.equal(by.byPassage[1].candidates[0].key,'skill:elisa');
+
+// Multilingual index capacity regression
+assert(validEvidenceIndex(entries),"Current public catalogue must be accepted by worker");
+assert(validEvidenceIndex(Array.from({length:504},(_,i)=>({key:"skill:"+i,text:"test evidence"}))));
+assert(validEvidenceIndex(Array.from({length:MAX_EVIDENCE_ENTRIES},(_,i)=>({key:"skill:"+i,text:"test evidence"}))));
+assert(!validEvidenceIndex(Array(MAX_EVIDENCE_ENTRIES+1).fill({key:"k",text:"x"})));
+assert(!validEvidenceIndex([{key:"test",text:"x".repeat(2001)}]));
+assert(!validEvidenceIndex([]));
+console.log("Multilingual semantic index accepted: "+entries.length+" entries");

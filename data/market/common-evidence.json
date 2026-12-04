@@ -506,7 +506,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Western blot",
           "context": "Biología molecular · La Princesa",
-          "detail": "Preparación de geles, montaje de transferencia a membrana y bloqueo en flujos de Western blot.",
+          "detail": "Preparación de geles, montaje de transferencia a membrana y bloqueo en flujos de Western blot. El protocolo documenta geles de acrilamida de separación y concentración, tampones, SDS cuando corresponde, montaje de transferencia a membrana de PVDF o celulosa y bloqueo con BSA.",
           "link": "workbench/#entry-laprincesa",
           "order": 10
         },
@@ -515,7 +515,7 @@
           "level": "Laborpraktikum",
           "name": "Western Blot",
           "context": "Molekularbiologie · La Princesa",
-          "detail": "Gelherstellung, Aufbau des Membrantransfers und Blocking im Western-Blot-Ablauf.",
+          "detail": "Gelherstellung, Aufbau des Membrantransfers und Blocking im Western-Blot-Ablauf. Das Protokoll dokumentiert Acrylamid-Trenn- und Sammelgele, Puffer, gegebenenfalls SDS, Transferaufbau mit PVDF- oder Zellulosemembran und BSA-Blocking.",
           "link": "workbench/#entry-laprincesa",
           "order": 4
         },
@@ -524,7 +524,7 @@
           "level": "Laboratory placement",
           "name": "Western blot",
           "context": "Molecular biology · La Princesa",
-          "detail": "Gel casting, membrane transfer setup and blocking in Western blot workflows.",
+          "detail": "Gel casting, membrane transfer setup and blocking in Western blot workflows. The protocol documents acrylamide resolving and stacking gels, buffers, SDS where applicable, membrane transfer setup with PVDF or cellulose and BSA blocking.",
           "link": "workbench/#entry-laprincesa",
           "order": 10
         }
@@ -532,10 +532,11 @@
       "topic": "molecular",
       "review": {
         "basis": [
-          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia",
+          "Protocolo Western Blot P1-P3 reabierto."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-04",
         "verification": "placement-context-plus-confirmed-scope"
       }
     },
@@ -550,7 +551,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Cultivo celular HaCaT",
           "context": "Cultivo y muestras · La Princesa",
-          "detail": "Cultivo adherente HaCaT, técnica estéril, preparación de medios, pases y congelación durante las prácticas.",
+          "detail": "Cultivo adherente HaCaT, técnica estéril, preparación de medios, pases y congelación durante las prácticas. El protocolo de trabajo documenta preparación de DMEM suplementado, lavado con PBS, desprendimiento con tripsina-EDTA, centrifugación, resuspensión y criopreservación con DMSO/SFB.",
           "link": "workbench/#entry-laprincesa",
           "order": 11
         },
@@ -559,7 +560,7 @@
           "level": "Laborpraktikum",
           "name": "HaCaT-Zellkultur",
           "context": "Zellkultur und Proben · La Princesa",
-          "detail": "Adhärente HaCaT-Kultur, sterile Technik, Medienherstellung, Passagieren und Einfrieren im Praktikum.",
+          "detail": "Adhärente HaCaT-Kultur, sterile Technik, Medienherstellung, Passagieren und Einfrieren im Praktikum. Das Arbeitsprotokoll dokumentiert supplementiertes DMEM, PBS-Wäsche, Ablösen mit Trypsin-EDTA, Zentrifugation, Resuspension und Kryokonservierung mit DMSO/FKS.",
           "link": "workbench/#entry-laprincesa",
           "order": 5
         },
@@ -568,7 +569,7 @@
           "level": "Laboratory placement",
           "name": "HaCaT cell culture",
           "context": "Cell culture and samples · La Princesa",
-          "detail": "Adherent HaCaT culture, sterile technique, media preparation, passaging and freezing during the placement.",
+          "detail": "Adherent HaCaT culture, sterile technique, media preparation, passaging and freezing during the placement. The working protocol documents supplemented DMEM preparation, PBS washing, trypsin-EDTA detachment, centrifugation, resuspension and DMSO/FBS cryopreservation.",
           "link": "workbench/#entry-laprincesa",
           "order": 11
         }
@@ -577,10 +578,11 @@
       "review": {
         "basis": [
           "Carta de La Princesa: cultivo de líneas adherentes; contexto de prácticas previamente confirmado. El protocolo HaCaT contiene instrucciones de descongelación, sin acreditación separada de su ejecución.",
-          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia"
+          "Certificado FCT y carta de recomendación acreditan el contexto; la técnica o el alcance concreto procede de la descripción previamente confirmada y/o documentación de trabajo, no de una mención individual inequívoca en la referencia",
+          "Protocolo HaCaT original reabierto, fases de cultivo, pase y congelación."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-04",
         "verification": "placement-context-plus-confirmed-scope"
       },
       "aliases": [
@@ -1036,7 +1038,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Humedad y cenizas",
           "context": "Química analítica · Celignis",
-          "detail": "Análisis de biomasa y residuos.",
+          "detail": "Análisis de biomasa y residuos. La documentación operativa recoge pesaje de crisoles y muestras, secado, calcinación, enfriamiento en desecador, pesadas y expresión del resultado según base húmeda o seca.",
           "link": "workbench/#entry-celignis",
           "order": 21
         },
@@ -1045,7 +1047,7 @@
           "level": "Laborpraktikum",
           "name": "Feuchte und Asche",
           "context": "Analytische Chemie · Celignis",
-          "detail": "Analyse von Biomasse- und Abfallproben.",
+          "detail": "Analyse von Biomasse- und Abfallproben. Die Arbeitsdokumentation umfasst Tiegel- und Probenwägung, Trocknung, Veraschung, Exsikkatorkühlung, Rückwägung und Angabe auf Feucht- oder Trockenbasis.",
           "link": "workbench/#entry-celignis",
           "order": 15
         },
@@ -1054,7 +1056,7 @@
           "level": "Laboratory placement",
           "name": "Moisture and ash",
           "context": "Analytical chemistry · Celignis",
-          "detail": "Biomass and residue analysis.",
+          "detail": "Biomass and residue analysis. Operational documentation covers crucible and sample weighing, drying, ashing, desiccator cooling, reweighing and wet- or dry-basis reporting.",
           "link": "workbench/#entry-celignis",
           "order": 21
         }
@@ -1062,10 +1064,11 @@
       "topic": "biomass",
       "review": {
         "basis": [
-          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023",
+          "Celignis, guía Moisture and Ash Analysis reabierta."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-04",
         "verification": "original-reference"
       }
     },
@@ -1080,7 +1083,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Materia volátil",
           "context": "Química analítica · Celignis",
-          "detail": "Responsabilidad progresiva sobre el flujo analítico de materia volátil y formación de los practicantes de relevo.",
+          "detail": "Responsabilidad progresiva sobre el flujo analítico de materia volátil y formación de los practicantes de relevo. La guía incluye preparación y limpieza de crisoles, réplicas, horno CARBOLITE, pesadas, desecación y registro de resultados en Thermal Excel.",
           "link": "workbench/#entry-celignis",
           "order": 22
         },
@@ -1089,7 +1092,7 @@
           "level": "Laborpraktikum",
           "name": "Flüchtige Bestandteile",
           "context": "Analytische Chemie · Celignis",
-          "detail": "Zunehmende Verantwortung für die Analytik flüchtiger Bestandteile und Einarbeitung nachfolgender Praktikanten.",
+          "detail": "Zunehmende Verantwortung für die Analytik flüchtiger Bestandteile und Einarbeitung nachfolgender Praktikanten. Der Leitfaden umfasst Tiegelvorbereitung und -reinigung, Wiederholungsmessungen, CARBOLITE-Ofen, Wägungen, Exsikkatorkühlung und Ergebniserfassung in Thermal Excel.",
           "link": "workbench/#entry-celignis",
           "order": 16
         },
@@ -1098,7 +1101,7 @@
           "level": "Laboratory placement",
           "name": "Volatile matter",
           "context": "Analytical chemistry · Celignis",
-          "detail": "Progressive responsibility for the volatile matter analytical workflow and training of incoming replacement interns.",
+          "detail": "Progressive responsibility for the volatile matter analytical workflow and training of incoming replacement interns. The guide covers crucible preparation and cleaning, replicates, CARBOLITE furnace, weighing, desiccator cooling and result recording in Thermal Excel.",
           "link": "workbench/#entry-celignis",
           "order": 22
         }
@@ -1107,10 +1110,11 @@
       "review": {
         "basis": [
           "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023",
-          "Carta Celignis de 27 abril 2025: reproducción textual inglesa reabierta, formación y supervisión de practicantes de relevo"
+          "Carta Celignis de 27 abril 2025: reproducción textual inglesa reabierta, formación y supervisión de practicantes de relevo",
+          "Celignis, guía Volatile Matter Analysis reabierta."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-04",
         "verification": "original-reference"
       }
     },
@@ -1261,7 +1265,7 @@
           "level": "Prácticas de laboratorio",
           "name": "Fusión de cenizas",
           "context": "Química analítica · Celignis",
-          "detail": "Ensayos de fusibilidad de cenizas con horno Carbolite Gero CAF G5 BIO.",
+          "detail": "Ensayos de fusibilidad de cenizas con horno Carbolite Gero CAF G5 BIO. La guía técnica describe preparación de probetas de ceniza, seguimiento del ensayo y temperaturas características de contracción, deformación, hemisferio y fluidez.",
           "link": "workbench/#entry-celignis",
           "order": 26
         },
@@ -1270,7 +1274,7 @@
           "level": "Laborpraktikum",
           "name": "Ascheschmelzverhalten",
           "context": "Analytische Chemie · Celignis",
-          "detail": "Ascheschmelzprüfungen mit dem Carbolite Gero CAF G5 BIO.",
+          "detail": "Ascheschmelzprüfungen mit dem Carbolite Gero CAF G5 BIO. Der technische Leitfaden beschreibt Ascheprobenpräparation, Prüfungsüberwachung und charakteristische Schrumpfungs-, Verformungs-, Halbkugel- und Fließtemperaturen.",
           "link": "workbench/#entry-celignis",
           "order": 20
         },
@@ -1279,7 +1283,7 @@
           "level": "Laboratory placement",
           "name": "Ash melting",
           "context": "Analytical chemistry · Celignis",
-          "detail": "Ash fusibility testing with the Carbolite Gero CAF G5 BIO furnace.",
+          "detail": "Ash fusibility testing with the Carbolite Gero CAF G5 BIO furnace. The technical guide describes ash specimen preparation, test monitoring and characteristic shrinkage, deformation, hemisphere and flow temperatures.",
           "link": "workbench/#entry-celignis",
           "order": 26
         }
@@ -1287,10 +1291,11 @@
       "topic": "biomass",
       "review": {
         "basis": [
-          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023"
+          "Carta original Celignis, 27 abril 2025; certificado Erasmus+ original, 20 marzo-31 mayo 2023",
+          "Celignis, guía Ash Melting Analysis reabierta."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-04",
         "verification": "original-reference"
       }
     },
@@ -1535,7 +1540,7 @@
           "level": "Prácticas de laboratorio",
           "name": "NIR/VISION",
           "context": "Química analítica · Celignis",
-          "detail": "Espectroscopía de infrarrojo cercano y documentación de flujo.",
+          "detail": "Espectroscopía de infrarrojo cercano y documentación de flujo. La guía VISION recoge lectura de referencia y muestra, preparación homogénea, registro de espectros e identificación de muestras.",
           "link": "workbench/#entry-celignis",
           "order": 32
         },
@@ -1544,7 +1549,7 @@
           "level": "Laborpraktikum",
           "name": "NIR/VISION",
           "context": "Analytische Chemie · Celignis",
-          "detail": "Nahinfrarotspektroskopie und Arbeitsablaufdokumentation.",
+          "detail": "Nahinfrarotspektroskopie und Arbeitsablaufdokumentation. Der VISION-Leitfaden umfasst Referenz- und Probenscans, homogene Vorbereitung, Spektrenerfassung und Probenidentifikation.",
           "link": "workbench/#entry-celignis",
           "order": 26
         },
@@ -1553,7 +1558,7 @@
           "level": "Laboratory placement",
           "name": "NIR/VISION",
           "context": "Analytical chemistry · Celignis",
-          "detail": "Near-infrared spectroscopy and workflow documentation.",
+          "detail": "Near-infrared spectroscopy and workflow documentation. The VISION guide covers reference and sample scans, homogeneous preparation, spectrum recording and sample identification.",
           "link": "workbench/#entry-celignis",
           "order": 32
         }
@@ -1561,10 +1566,11 @@
       "topic": "instrumental",
       "review": {
         "basis": [
-          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual"
+          "Notas de prácticas y documentación operativa de Celignis; la carta original respalda el contexto analítico, no cada método individual",
+          "Celignis, guía NIR/VISION reabierta."
         ],
         "scope": "Prácticas de laboratorio",
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-04",
         "verification": "placement-notes-or-protocol-context"
       }
     },
@@ -8369,6 +8375,313 @@
         "grundlagen experimenteller chirurgie",
         "postoperative animal care"
       ]
+    },
+    {
+      "id": "acceptance-sampling",
+      "area": "analytical",
+      "topic": "quality",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Muestreo de aceptación por atributos",
+          "context": "Operaciones unitarias · IES Virgen de la Paloma",
+          "detail": "Simulación académica de aceptación o rechazo de lotes mediante planes de muestreo simple y doble por atributos y tablas UNE 66020.",
+          "link": "#education",
+          "order": 153
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Acceptance sampling by attributes",
+          "context": "Laboratory unit operations · IES Virgen de la Paloma",
+          "detail": "Academic simulation of lot acceptance or rejection using single and double attribute sampling plans and UNE 66020 tables.",
+          "link": "#education",
+          "order": 153
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Annahmestichprobenprüfung nach Attributen",
+          "context": "Grundoperationen im Labor · IES Virgen de la Paloma",
+          "detail": "Ausbildungsübung zur Annahme oder Ablehnung von Losen mit einfachen und doppelten attributiven Stichprobenplänen und UNE-66020-Tabellen.",
+          "link": "#education",
+          "order": 153
+        }
+      },
+      "aliases": [
+        "acceptance sampling",
+        "attribute sampling",
+        "muestreo de aceptacion",
+        "muestreo por atributos",
+        "annahmestichproben",
+        "attributive stichproben"
+      ],
+      "review": {
+        "basis": [
+          "Muestreo y Operaciones Unitarias, P07 Muestreo de Aceptación; guion original y realización confirmada por el titular."
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-04",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      }
+    },
+    {
+      "id": "dimensional-metrology",
+      "area": "analytical",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Metrología dimensional",
+          "context": "Ensayos de materiales · IES Virgen de la Paloma",
+          "detail": "Prácticas de medida dimensional con calibre y micrómetro, lectura de escalas, resolución y registro de resultados.",
+          "link": "#education",
+          "order": 154
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Dimensional metrology",
+          "context": "Materials testing · IES Virgen de la Paloma",
+          "detail": "Academic dimensional measurement exercises with vernier calipers and micrometers, scale reading, resolution and result recording.",
+          "link": "#education",
+          "order": 154
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Dimensionelle Messtechnik",
+          "context": "Werkstoffprüfung · IES Virgen de la Paloma",
+          "detail": "Ausbildungsübungen zur Maßprüfung mit Messschieber und Mikrometer, Skalenablesung, Auflösung und Ergebnisprotokollierung.",
+          "link": "#education",
+          "order": 154
+        }
+      },
+      "topic": "metrology",
+      "review": {
+        "basis": [
+          "Pruebas Fisicoquímicas, guiones de prácticas bloque I, medidas de longitud con calibre y micrómetro; realización confirmada."
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-04",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "dimensional metrology",
+        "vernier caliper",
+        "metrologia dimensional",
+        "pie de rey",
+        "dimensionelle messtechnik",
+        "messschieber"
+      ]
+    },
+    {
+      "id": "hydrostatic-balance-calibration",
+      "area": "analytical",
+      "topic": "metrology",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Calibración de balanza hidrostática",
+          "context": "Química analítica · IES Virgen de la Paloma",
+          "detail": "Prácticas de ajuste de cero, calibración y determinación de densidad de sólidos mediante balanza hidrostática.",
+          "link": "#education",
+          "order": 155
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Hydrostatic balance calibration",
+          "context": "Analytical chemistry · IES Virgen de la Paloma",
+          "detail": "Academic zero adjustment, calibration and solid density determination using a hydrostatic balance.",
+          "link": "#education",
+          "order": 155
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Kalibrierung hydrostatischer Waagen",
+          "context": "Analytische Chemie · IES Virgen de la Paloma",
+          "detail": "Ausbildungsübungen zur Nullpunkteinstellung, Kalibrierung und Festkörperdichtebestimmung mit hydrostatischer Waage.",
+          "link": "#education",
+          "order": 155
+        }
+      },
+      "aliases": [
+        "hydrostatic balance",
+        "hydrostatic balance calibration",
+        "balanza hidrostatica",
+        "hydrostatische waage"
+      ],
+      "review": {
+        "basis": [
+          "Pruebas Fisicoquímicas, guiones bloque I, P1 Calibrado de Balanza Hidrostática y determinación de densidad; realización confirmada."
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-04",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      }
+    },
+    {
+      "id": "thermal-conductivity-materials",
+      "area": "analytical",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Conductividad térmica de materiales",
+          "context": "Ensayos de materiales · IES Virgen de la Paloma",
+          "detail": "Comparación experimental de transmisión de calor en aluminio, latón y acero, y comportamiento aislante de materiales mediante tiempos y registros de temperatura.",
+          "link": "#education",
+          "order": 156
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Thermal conductivity of materials",
+          "context": "Materials testing · IES Virgen de la Paloma",
+          "detail": "Comparative experimental work on heat transfer in aluminium, brass and steel, and insulating behaviour using time and temperature records.",
+          "link": "#education",
+          "order": 156
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Wärmeleitfähigkeit von Werkstoffen",
+          "context": "Werkstoffprüfung · IES Virgen de la Paloma",
+          "detail": "Vergleichende Versuche zur Wärmeübertragung in Aluminium, Messing und Stahl sowie zum Isolationsverhalten anhand von Zeit- und Temperaturmessungen.",
+          "link": "#education",
+          "order": 156
+        }
+      },
+      "topic": "materials",
+      "review": {
+        "basis": [
+          "Informe personal de Ensayo de Materiales P04, 10/10/2022, tablas y conclusiones de tres experiencias."
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-04",
+        "verification": "academic-report"
+      },
+      "aliases": [
+        "thermal conductivity",
+        "heat transfer materials",
+        "conductividad termica",
+        "warmeleitfahigkeit"
+      ]
+    },
+    {
+      "id": "polymer-identification",
+      "area": "analytical",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Identificación de polímeros",
+          "context": "Ensayos de materiales · IES Virgen de la Paloma",
+          "detail": "Práctica académica de identificación y comparación de plásticos mediante propiedades físicas, densidad, flotación, flexión y dureza.",
+          "link": "#education",
+          "order": 157
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Polymer identification",
+          "context": "Materials testing · IES Virgen de la Paloma",
+          "detail": "Academic identification and comparison of plastics using physical properties, density, flotation, bending and hardness tests.",
+          "link": "#education",
+          "order": 157
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Kunststoffidentifikation",
+          "context": "Werkstoffprüfung · IES Virgen de la Paloma",
+          "detail": "Ausbildungspraktische Identifikation und Vergleich von Kunststoffen anhand physikalischer Eigenschaften, Dichte, Schwimmverhalten, Biegung und Härte.",
+          "link": "#education",
+          "order": 157
+        }
+      },
+      "topic": "materials",
+      "review": {
+        "basis": [
+          "Ensayo de Materiales, guion Identificación de plásticos; realización confirmada por el titular."
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-04",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "polymer identification",
+        "plastics identification",
+        "identificacion de polimeros",
+        "identificacion de plasticos",
+        "kunststoffidentifikation"
+      ]
+    },
+    {
+      "id": "laboratory-glass-fabrication",
+      "area": "analytical",
+      "source": "IES Virgen de la Paloma",
+      "link": "#education",
+      "locales": {
+        "es": {
+          "area": "analitico",
+          "level": "Práctica académica",
+          "name": "Fabricación básica de varillas de vidrio",
+          "context": "Ensayos de materiales · IES Virgen de la Paloma",
+          "detail": "Práctica académica de marcado, corte y acabado de varillas de vidrio borosilicatado con lima y mechero, aplicando medidas de seguridad.",
+          "link": "#education",
+          "order": 158
+        },
+        "en": {
+          "area": "analytical",
+          "level": "Academic practical training",
+          "name": "Basic glass rod fabrication",
+          "context": "Materials testing · IES Virgen de la Paloma",
+          "detail": "Academic marking, cutting and finishing of borosilicate glass stirring rods using a file and burner, with safety precautions.",
+          "link": "#education",
+          "order": 158
+        },
+        "de": {
+          "area": "analytik",
+          "level": "Ausbildungspraktische Übung",
+          "name": "Einfache Herstellung von Glasstäben",
+          "context": "Werkstoffprüfung · IES Virgen de la Paloma",
+          "detail": "Ausbildungsübung zum Markieren, Trennen und Glätten von Borosilikatglasstäben mit Feile und Brenner unter Sicherheitsmaßnahmen.",
+          "link": "#education",
+          "order": 158
+        }
+      },
+      "topic": "materials",
+      "review": {
+        "basis": [
+          "PME_P2_Varillas de vidrio.doc, práctica 7 Fabricación de varillas de vidrio, guion original reabierto con antiword; realización confirmada."
+        ],
+        "scope": "Práctica académica",
+        "reviewed": "2026-12-04",
+        "verification": "academic-protocol-plus-confirmed-scope"
+      },
+      "aliases": [
+        "glass rod fabrication",
+        "glassworking",
+        "fabricacion de varillas de vidrio",
+        "trabajo con vidrio",
+        "glasstabherstellung",
+        "glasbearbeitung"
+      ]
     }
   ],
   "topics": {
@@ -8605,7 +8918,13 @@
         "laboratory-handover-training",
         "clinical-optical-methods-theory",
         "potentiometric-titration",
-        "nitrate-uvvis"
+        "nitrate-uvvis",
+        "acceptance-sampling",
+        "dimensional-metrology",
+        "hydrostatic-balance-calibration",
+        "thermal-conductivity-materials",
+        "polymer-identification",
+        "laboratory-glass-fabrication"
       ]
     },
     "environment": {
@@ -8677,7 +8996,13 @@
         "scada-hmi-training",
         "collaborative-robotics-training",
         "laboratory-handover-training",
-        "potentiometric-titration"
+        "potentiometric-titration",
+        "acceptance-sampling",
+        "dimensional-metrology",
+        "hydrostatic-balance-calibration",
+        "thermal-conductivity-materials",
+        "polymer-identification",
+        "laboratory-glass-fabrication"
       ]
     }
   },

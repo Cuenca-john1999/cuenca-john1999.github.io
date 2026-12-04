@@ -1,4 +1,4 @@
-import {MODEL,rankEvidence,splitQueries} from './cv-semantic.mjs?v=208f95e68320';
+import {MODEL,rankEvidence,splitQueries,validEvidenceIndex} from './cv-semantic.mjs?v=44ca8c3aac06';
 let pipelinePromise,indexCache=null,busy=false;
 const notify=(type,payload={})=>self.postMessage({type,...payload});
 async function getModel(){
@@ -35,7 +35,7 @@ async function store(key,vectors){
 self.onmessage=async({data:m})=>{
  if(m?.type!=='analyse'||busy)return;busy=true;
  try{
-  const entries=m.entries;if(!Array.isArray(entries)||entries.length<1||entries.length>500||entries.some(e=>typeof e.key!=='string'||typeof e.text!=='string'||e.text.length>2000))throw Error('Invalid evidence index');
+  const entries=m.entries;if(!validEvidenceIndex(entries))throw Error('Invalid evidence index');
   const queries=splitQueries(m.offer);if(!queries.length){notify('result',{rows:[],byPassage:[],passages:0});return;}
   const started=performance.now();notify('loading');const model=await getModel();const modelMs=performance.now()-started;
   const key=JSON.stringify(entries),indexStarted=performance.now();let indexSource='memory';

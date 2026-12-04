@@ -13,9 +13,14 @@ for(const lang of ['es','en','de']){
   assert.equal(read(path),pdf,path+' stale');
   assert(Number(pdf.match(/\/Count (\d+)/)[1])>1,path+' only an overview');
   const selected=data.skills.filter(s=>s.area===field||data.routes[field]?.skills.includes(s.id)||(field==='research'&&['research-proposal-design','scientific-literature','molecular-lab-layout'].includes(s.id)));
-  for(const s of selected){assert(txt.includes(norm(s.locales[lang].name)),path+' missing '+s.id);assert(txt.includes(norm(s.locales[lang].detail)),path+' missing detail '+s.id);covered.add(s.id);}
+  for(const s of selected){assert(txt.includes(norm(s.locales[lang].name)),path+' missing '+s.id);assert(txt.includes(norm(s.locales[lang].detail)),path+' missing detail '+s.id);for(const detail of s.expanded?.[lang]||[])assert(txt.includes(norm(detail)),path+" missing expanded evidence "+s.id);covered.add(s.id);}
  }
  assert.equal(covered.size,data.skills.length,lang+' incomplete coverage');
+ // Full evidence catalogue regression
+ const cataloguePath="assets/documents/"+lang+"/"+rec[lang].names[3]+".pdf",catalogue=pdfs[cataloguePath],catalogueText=norm(extractCVText(catalogue));
+ assert.equal(read(cataloguePath),catalogue,cataloguePath+" stale");
+ for(const s of data.skills){assert(catalogueText.includes(norm(s.locales[lang].name)),cataloguePath+" missing "+s.id);assert(catalogueText.includes(norm(s.locales[lang].detail)),cataloguePath+" missing detail "+s.id);for(const detail of s.expanded?.[lang]||[])assert(catalogueText.includes(norm(detail)),cataloguePath+" missing expanded evidence "+s.id);}
+
  const t=JSON.parse(read('data/translations/'+lang+'.json'));
  assert(t.educationCards.additional.automation.title);
  assert(t.skillsEvidence.academic.analyticalPractical);
