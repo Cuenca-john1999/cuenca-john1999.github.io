@@ -1,0 +1,435 @@
+{
+  "date": "2026-11-30",
+  "baselineSkills": 81,
+  "skillsAfter": 97,
+  "newSkills": [
+    {
+      "id": "titratable-acidity",
+      "evidence": [
+        "Química Aplicada: informes QA 17 (acidez de leche) y 19 (acidez de vinagre), con series experimentales"
+      ]
+    },
+    {
+      "id": "wet-gluten",
+      "evidence": [
+        "Química Aplicada: informe QA 08 (determinación del gluten de una harina), con datos de masa"
+      ]
+    },
+    {
+      "id": "chemical-kinetics",
+      "evidence": [
+        "Química Aplicada: informe QA 15 (cinética química), tablas de tiempos y temperaturas"
+      ]
+    },
+    {
+      "id": "sample-fusion",
+      "evidence": [
+        "Muestreo y Operaciones Unitarias: informe P18 (disgregación del sulfato de bario), procedimiento, masas y conclusiones"
+      ]
+    },
+    {
+      "id": "surface-tension",
+      "evidence": [
+        "Pruebas Fisicoquímicas: informe P13, recuentos de gotas y temperaturas"
+      ]
+    },
+    {
+      "id": "density-pycnometry",
+      "evidence": [
+        "Pruebas Fisicoquímicas: informe P13, masas de picnómetro vacío y con líquidos"
+      ]
+    },
+    {
+      "id": "random-sampling",
+      "evidence": [
+        "Muestreo y Operaciones Unitarias: informe P06 (determinación del tamaño de muestra)"
+      ]
+    },
+    {
+      "id": "cooling-mixtures",
+      "evidence": [
+        "Servicios Auxiliares: informe P06 (mezclas frigoríficas), resultados y gráficos"
+      ]
+    },
+    {
+      "id": "thermal-decomposition",
+      "evidence": [
+        "Química Aplicada: informe QA 11 (reacción de descomposición térmica), datos de masa y cálculos"
+      ]
+    },
+    {
+      "id": "histological-slide-microscopy",
+      "evidence": [
+        "Técnicas Generales de Laboratorio: informe P08 (observaciones al microscopio), tabla de preparaciones y conclusiones"
+      ]
+    },
+    {
+      "id": "academic-bacterial-staining",
+      "evidence": [
+        "Técnicas Generales de Laboratorio: informe P09 (tinción y observación de bacterias al microscopio)"
+      ]
+    },
+    {
+      "id": "academic-serial-dilution",
+      "evidence": [
+        "Técnicas Generales de Laboratorio: informe P03 (disoluciones y diluciones)"
+      ]
+    },
+    {
+      "id": "research-centrifugation",
+      "evidence": [
+        "Carta de recomendación de La Princesa (julio 2025): uso de centrífugas; protocolo de cultivo como contexto"
+      ]
+    },
+    {
+      "id": "research-lab-organisation",
+      "evidence": [
+        "Carta de recomendación de La Princesa (julio 2025): gestión de materiales y familiarización con protocolos y bases científicas"
+      ]
+    },
+    {
+      "id": "automation-robotics-training",
+      "evidence": [
+        "Diploma de Automatización y Robótica con temario de robótica colaborativa (enero 2020)"
+      ]
+    },
+    {
+      "id": "laboratory-safety-organisation",
+      "evidence": [
+        "Suplemento Europass de Operaciones de Laboratorio, módulo Seguridad y Organización; informes de Química Aplicada y Servicios Auxiliares"
+      ]
+    }
+  ],
+  "updatedSkills": [
+    "gravimetry",
+    "chnos",
+    "genotyping",
+    "hacat",
+    "traceability",
+    "ammonium",
+    "sample-management"
+  ],
+  "status": "extended-documentary-audit-incomplete-file-by-file",
+  "limits": [
+    "Class handouts and protocol possession are not proof of performance; no new publication, grant, clinical authorisation, animal authorisation or autonomous responsibility is inferred.",
+    "All new academic skills are training evidence, not professional experience. The recommendation-supported placement additions remain placement evidence.",
+    "Confidential procedures, third-party details, grades, practice-hour totals and private identifiers are excluded.",
+    "A protocol instruction is not independent proof of personal execution: HaCaT thawing is not listed as a separately verified practical skill.",
+    "The two largest uploaded ZIP archives could not be extracted in this session. Drive and alternate PDF rendering provided original-document verification, but no claim of complete file-by-file coverage is made."
+  ],
+  "workbenchCases": [
+    {
+      "id": "gravimetry-consistency",
+      "source": "Informe de práctica P07 · IES Virgen de la Paloma"
+    },
+    {
+      "id": "kinetics-comparison",
+      "source": "Informe de práctica QA 15 · IES Virgen de la Paloma"
+    }
+  ],
+  "validation": {
+    "termAliasesChecked": 105,
+    "existingVacancyRegressions": 13,
+    "classicCVRenderCases": 54,
+    "scope": "Direct checks using repository modules; browser and full CI status tracked separately.",
+    "retainedTermAliases": 104
+  },
+  "followup": {
+    "date": "2026-11-30",
+    "baseline": 97,
+    "skillsAfter": 125,
+    "additions": [
+      {
+        "id": "haematology-instrument-theory",
+        "evidence": [
+          "Certificación académica FPGS; Europass, Técnicas de Análisis Hematológico; resúmenes de Hematología temas 1-4"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "haemostasis-coagulation-theory",
+        "evidence": [
+          "Certificación académica FPGS; suplemento Europass, análisis hematológico; FPG tema 6"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "transfusion-theory",
+        "evidence": [
+          "Suplemento Europass FPGS, análisis hematológico; Inmunología temas 1-2, pruebas de Coombs"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-body-fluids-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Bioquímica temas 5-6"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "special-clinical-chemistry-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Bioquímica temas 7-8"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "autoimmunity-allergy-theory",
+        "evidence": [
+          "Certificación FPGS; Europass, Técnicas de Inmunodiagnóstico; Inmunología tema 3; FPG tema 3"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "hla-typing-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Inmunología tema 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-mycology-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Microbiología temas 5-7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-parasitology-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Microbiología temas 8-9"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "clinical-virology-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; Microbiología temas 8-9; proyecto final de bacteriofagoterapia"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "nucleic-acid-hybridisation-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; BMC resumen tema 6"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "cloning-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; BMC resumen tema 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "sequencing-theory",
+        "evidence": [
+          "Suplemento Europass FPGS; BMC resumen tema 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "pcr-variants-theory",
+        "evidence": [
+          "BMC resumen tema 5; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "chromatography-theory",
+        "evidence": [
+          "TGL resumen tema 4; Bioquímica temas 1-2"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "advanced-microscopy-theory",
+        "evidence": [
+          "TGL resumen tema 6; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "quality-statistics-theory",
+        "evidence": [
+          "TGL resumen tema 7; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "quality-systems-lims-theory",
+        "evidence": [
+          "TGL resumen tema 5; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "biobank-transport-theory",
+        "evidence": [
+          "GMB resúmenes temas 5 y 6; suplemento Europass FPGS"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "general-pathophysiology",
+        "evidence": [
+          "Certificación académica FPGS; suplemento Europass; FPG resúmenes temas 1, 3, 5, 6 y 7"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "lab-storage-theory",
+        "evidence": [
+          "Certificación académica FPGM; Europass; ADL resumen UT4-5; práctica 05 reactivos químicos"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "lab-auxiliary-services-theory",
+        "evidence": [
+          "Certificación académica FPGM; Europass; SAL resumen UT4-5"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "electromechanical-theory",
+        "evidence": [
+          "Certificación académica FPGM; suplemento Europass FPGM, Principios de Mantenimiento Electromecánico"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "materials-characterisation-theory",
+        "evidence": [
+          "Certificación académica FPGM; Europass; resumen global Ensayo de Materiales; cuestiones prácticas 1-2"
+        ],
+        "level": "Formación reglada"
+      },
+      {
+        "id": "granulometry",
+        "evidence": [
+          "Muestreo y Operaciones Unitarias: gráficos de análisis granulométrico, datos de práctica 19"
+        ],
+        "level": "Práctica académica"
+      },
+      {
+        "id": "packaging-materials-analysis",
+        "evidence": [
+          "Almacenamiento y Distribución en el Laboratorio: práctica Tetrabrik, datos experimentales y conclusiones"
+        ],
+        "level": "Práctica académica"
+      },
+      {
+        "id": "occupational-risk-training",
+        "evidence": [
+          "Certificado original de PRL básico, revisado visualmente"
+        ],
+        "level": "Formación complementaria"
+      },
+      {
+        "id": "healthcare-management-training",
+        "evidence": [
+          "Diploma Curso de especialidad en Gestión de centros sanitarios CEAC, texto del original"
+        ],
+        "level": "Formación complementaria"
+      }
+    ],
+    "expandedExisting": [
+      "haematology",
+      "biochemistry",
+      "immunodiagnostics",
+      "cytogenetics",
+      "sample-management",
+      "titration",
+      "redox-complexometric-titration",
+      "bradford-protein",
+      "instrumentation",
+      "internal-qc",
+      "animal-procedures",
+      "automation-robotics-training",
+      "histological-slide-microscopy",
+      "academic-bacterial-staining"
+    ],
+    "originalsVisuallyReviewed": [
+      "FPGS title and academic certification (CEAC)",
+      "FPGM title and academic certification (IES Virgen de la Paloma)",
+      "FCT La Princesa",
+      "Erasmus+ attendance Celignis",
+      "Celignis reference dated 27 April 2025",
+      "Dynamimed A+B+C diploma and syllabus",
+      "Master.D automation and robotics diploma and syllabus",
+      "basic occupational risk prevention certificate"
+    ],
+    "inventory": "433 Drive records and 129 folders located in one traversal; another traversal located 432 records with incomplete folder expansion. Counts are not an exhaustive deduplicated inventory. ZIP extraction unavailable because the local runtime failed and archive-size limits prevented direct reading.",
+    "remaining": [
+      "Course handouts and duplicate formats not individually read; not treated as personal experimental work.",
+      "UNED placement slide deck authorship unverified; excluded.",
+      "No individual animal-experimentation authorisation or foreign professional recognition inferred.",
+      "Primary mouse-cell study context is stated in the FCT original; primary rat-cell scope is not independently substantiated by that original.",
+      "Specific prior records for environmental microbiological sampling, culture media preparation and soil microbiology could not be reopened; current entries retained with explicit pending provenance.",
+      "Food microbiology and API identification are group-context evidence; individual authorship and per-method participation are not independently established.",
+      "Refractometer and micropipette maintenance documentation establishes context, not independent personal performance."
+    ],
+    "provenance": {
+      "entries": 125,
+      "withReview": 125,
+      "reopenedAcademicOrCurricularSources": [
+        "clinical-microbiology",
+        "conductimetry",
+        "turbidity",
+        "solutions",
+        "antibiogram",
+        "microscopy",
+        "membrane-filtration",
+        "microbial-enumeration",
+        "microbial-staining",
+        "food-microbiology",
+        "microbial-isolation-identification",
+        "microscope-care",
+        "urinalysis",
+        "capillary-blood-smear",
+        "uv-vis-spectrophotometry",
+        "lipid-extraction",
+        "soil-sampling",
+        "sample-reduction",
+        "simple-distillation",
+        "materials-testing",
+        "lab-water-quality",
+        "ir-spectroscopy",
+        "thermometer-calibration",
+        "pipette-maintenance",
+        "ph-measurement",
+        "volumetric-measurement",
+        "analytical-weighing",
+        "academic-sops",
+        "emergency-equipment",
+        "crystallisation",
+        "carbohydrate-testing",
+        "refractometry",
+        "electrochemical-corrosion",
+        "gas-volume",
+        "buccal-cytology",
+        "bioelement-identification"
+      ],
+      "pendingSourceReopen": [
+        "microbial-environmental-sampling",
+        "culture-media-preparation",
+        "soil-microbiology"
+      ],
+      "scopeCaveats": [
+        "Food microbiology: a second PDF is attributed to another student and is excluded as individual evidence; working document contains group results but individual authorship not independently verified.",
+        "Microbial identification: API20E and resowing are documented at group level.",
+        "IR: spectrum data do not establish instrument operator.",
+        "Refractometry and micropipette maintenance: protocol context is not an individual performance record."
+      ]
+    },
+    "validation": {
+      "aliasChecks": 307,
+      "baselineRegressionCases": 13,
+      "standardPdfRenders": 63,
+      "notes": "Direct module evaluations passed; GitHub workflow verifies generated pages, CV builder and privacy separately. Specialized PCR and chromatography theory must not override practical gaps."
+    }
+  }
+}

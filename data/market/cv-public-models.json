@@ -1,0 +1,128 @@
+{
+  "general": {
+    "es": {
+      "label": "Perfil general",
+      "filename": "Jhon-M-Cuenca_CV_Perfil-General_ES.pdf"
+    },
+    "en": {
+      "label": "General laboratory profile",
+      "filename": "Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf"
+    },
+    "de": {
+      "label": "Allgemeines Laborprofil",
+      "filename": "Jhon-M-Cuenca_CV_Labor-Allgemein_DE.pdf"
+    }
+  },
+  "clinical": {
+    "es": {
+      "label": "Diagnóstico clínico",
+      "filename": "Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf"
+    },
+    "en": {
+      "label": "Clinical diagnostics",
+      "filename": "Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf"
+    },
+    "de": {
+      "label": "Klinische Diagnostik",
+      "filename": "Jhon-M-Cuenca_CV_Klinische-Diagnostik_DE.pdf"
+    }
+  },
+  "research": {
+    "es": {
+      "label": "Investigación biomédica",
+      "filename": "Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf"
+    },
+    "en": {
+      "label": "Biomedical research",
+      "filename": "Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf"
+    },
+    "de": {
+      "label": "Biomedizinische Forschung",
+      "filename": "Jhon-M-Cuenca_CV_Biomedizinische-Forschung_DE.pdf"
+    }
+  },
+  "pharma": {
+    "es": {
+      "label": "Microbiología y calidad",
+      "filename": "Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf"
+    },
+    "en": {
+      "label": "Microbiology and quality",
+      "filename": "Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf"
+    },
+    "de": {
+      "label": "Mikrobiologie und Qualität",
+      "filename": "Jhon-M-Cuenca_CV_Mikrobiologie-und-Qualitaet_DE.pdf"
+    }
+  },
+  "analytical": {
+    "es": {
+      "label": "Química analítica",
+      "filename": "Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf"
+    },
+    "en": {
+      "label": "Analytical chemistry",
+      "filename": "Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf"
+    },
+    "de": {
+      "label": "Analytische Chemie",
+      "filename": "Jhon-M-Cuenca_CV_Analytische-Chemie_DE.pdf"
+    }
+  },
+  "food": {
+    "es": {
+      "label": "Industria alimentaria",
+      "filename": "Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf"
+    },
+    "en": {
+      "label": "Food laboratories",
+      "filename": "Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf"
+    },
+    "de": {
+      "label": "Lebensmittellabore",
+      "filename": "Jhon-M-Cuenca_CV_Lebensmittellabore_DE.pdf"
+    }
+  },
+  "environment": {
+    "es": {
+      "label": "Medioambiente y biomasa",
+      "filename": "Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf"
+    },
+    "en": {
+      "label": "Environment and biomass",
+      "filename": "Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf"
+    },
+    "de": {
+      "label": "Umwelt und Biomasse",
+      "filename": "Jhon-M-Cuenca_CV_Umwelt-und-Biomasse_DE.pdf"
+    }
+  },
+  "quality": {
+    "es": {
+      "label": "Calidad y metrología",
+      "filename": "Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf"
+    },
+    "en": {
+      "label": "Quality and metrology",
+      "filename": "Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf"
+    },
+    "de": {
+      "label": "Qualität und Messtechnik",
+      "filename": "Jhon-M-Cuenca_CV_Qualitaet-und-Messtechnik_DE.pdf"
+    }
+  },
+  "school": {
+    "es": {
+      "label": "Apoyo a la enseñanza científica",
+      "filename": "Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf"
+    },
+    "en": {
+      "label": "Science education support",
+      "filename": "Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf"
+    },
+    "de": {
+      "label": "Naturwissenschaftlicher Unterricht",
+      "filename": "Jhon-M-Cuenca_CV_Naturwissenschaftlicher-Unterricht_DE.pdf"
+    }
+  }
+}

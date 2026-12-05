@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Experimental local reasoning lab</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:58rem;margin:2rem auto;padding:0 1rem;color:CanvasText;background:Canvas}label{display:block;margin:.8rem 0}textarea,select,button{font:inherit;max-width:100%;box-sizing:border-box}textarea{display:block;width:100%}button{margin:.35rem .5rem .35rem 0;padding:.5rem .75rem}section{border:1px solid GrayText;padding:1rem;margin:1rem 0;border-radius:.5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}small{display:block}blockquote{margin:.6rem 0;border-left:3px solid GrayText;padding-left:.7rem}a{color:LinkText}h1,h2,h3{line-height:1.25}summary{cursor:pointer}</style></head><body>
+<a href="../cv-builder/">Return to the standard evaluator</a><h1>Experimental local reasoning lab</h1>
+<p>Development-only diagnostic interface. The standard evaluator remains the authoritative baseline. The model selects existing evidence anchors, not new qualifications or hiring decisions. Model outputs are unvalidated until checked by the local rules.</p>
+<p>Optional local model execution downloads third-party runtime and model assets from jsDelivr, Hugging Face and MLC/GitHub asset hosts; normal network metadata is visible to those providers. Do not paste confidential vacancies into this experimental page. Vacancy text is held in page/worker memory only by this code; external dependencies have not undergone a network/privacy audit. Models may require several GB of memory and may fail on mobile. No download starts until requested.</p>
+<label>Report language / Idioma / Sprache <select id="language"><option value="es">Español</option><option value="en" selected>English</option><option value="de">Deutsch</option></select></label>
+<label>Model <select id="model"></select></label>
+<label>Load test vacancy <select id="sample"><option value="">Choose a test</option></select></label>
+<label>Vacancy text<textarea id="offer" maxlength="60000" rows="9" autocomplete="off" spellcheck="false"></textarea></label>
+<label><input id="semantic" type="checkbox"> Include existing local E5 semantic retrieval (additional download)</label>
+<button id="baseline">Baseline only</button><button id="run">Run local model</button><button id="benchmark">Benchmark six synthetic offers</button><button id="cancel" disabled>Cancel / clear</button>
+<p id="status" role="status" aria-live="polite"></p><main id="result"></main>
+<script type="module" src="./cv-reasoning-lab.mjs"></script></body></html>

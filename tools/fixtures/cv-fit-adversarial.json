@@ -1,0 +1,1843 @@
+[
+  {
+    "id": "bio-en",
+    "lang": "en",
+    "text": "Research technician. Maintain adherent mammalian cell cultures, extract RNA and perform PCR and ELISA.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:hacat",
+      "skill:rna-extraction",
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:culture-media-preparation"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "bio-de",
+    "lang": "de",
+    "text": "BTA für Forschung: Zellkultur, RNA-Isolierung, PCR und Western Blot.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:hacat",
+      "skill:rna-extraction",
+      "skill:pcr",
+      "skill:western-blot"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "bio-es",
+    "lang": "es",
+    "text": "Técnico de investigación. Aislar células inmunes de sangre. PCR y ELISA.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:cd4-cd14",
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "clinical-de",
+    "lang": "de",
+    "text": "MTLA in der Pathologie. Abgeschlossene Ausbildung oder vergleichbare Qualifikation. Gute Deutschkenntnisse.",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:ihc",
+      "skill:if",
+      "skill:human-samples"
+    ],
+    "gaps": [
+      "mtl"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "clinical-es",
+    "lang": "es",
+    "text": "Técnico Superior en Laboratorio Clínico y Biomédico. Hematología y análisis de orina.",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:haematology",
+      "skill:urinalysis"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "clinical-en",
+    "lang": "en",
+    "text": "Clinical laboratory technician. Medical laboratory qualification. Blood smears and clinical chemistry.",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:capillary-blood-smear",
+      "skill:biochemistry"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "analytical-de",
+    "lang": "de",
+    "text": "CTA: ICP, NIR, Thermogravimetrie und Elementaranalyse.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:icp",
+      "skill:nir",
+      "skill:tga",
+      "skill:chnos"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "analytical-en",
+    "lang": "en",
+    "text": "Laboratory analyst for biomass: moisture, ash content, volatile matter, TGA and CHNOS.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:moisture-ash",
+      "skill:volatile-matter",
+      "skill:tga",
+      "skill:chnos"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "food-es",
+    "lang": "es",
+    "text": "Laboratorio de alimentos: microbiología alimentaria, recuento UFC, preparación de medios.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:food-microbiology",
+      "skill:microbial-enumeration",
+      "skill:culture-media-preparation"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "qc-en",
+    "lang": "en",
+    "text": "Environmental monitoring and colony counting. GMP required. LAL preferred.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:microbial-environmental-sampling",
+      "skill:microbial-enumeration"
+    ],
+    "gaps": [
+      "gmp",
+      "lal"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "required",
+      "lal": "preferred"
+    }
+  },
+  {
+    "id": "qc-de",
+    "lang": "de",
+    "text": "Umgebungsmonitoring, KBE und Nährmedien. GMP wünschenswert.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:microbial-environmental-sampling",
+      "skill:microbial-enumeration",
+      "skill:culture-media-preparation"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "school-es",
+    "lang": "es",
+    "text": "Laboratorio escolar: preparar disoluciones, revisar equipos, gestionar inventario, apoyar docentes.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:solutions",
+      "skill:instrumentation",
+      "fact:inventory",
+      "fact:teaching"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "school-en",
+    "lang": "en",
+    "text": "School science technician. Prepare experiments and maintain equipment. Safeguarding policy.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:solutions",
+      "skill:instrumentation",
+      "fact:teaching"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "excludedGaps": [
+      "safeguarding"
+    ]
+  },
+  {
+    "id": "school-de",
+    "lang": "de",
+    "text": "Schule: Experimente vorbereiten, Geräte warten, Laborbedarf verwalten.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:solutions",
+      "skill:instrumentation",
+      "fact:teaching",
+      "fact:inventory"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "unrelated",
+    "lang": "en",
+    "text": "Senior software engineer. Kubernetes and JavaScript required.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:ihc"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true
+  },
+  {
+    "id": "benefits-en",
+    "lang": "en",
+    "text": "We offer:\nPCR training provided\nELISA training opportunities\nFlexible hours",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "benefits-de",
+    "lang": "de",
+    "text": "Wir bieten Ihnen:\nPCR Schulung\nELISA Weiterbildung\n30 Tage Urlaub",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "negation-en",
+    "lang": "en",
+    "text": "PCR not required, ELISA essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "negation-es",
+    "lang": "es",
+    "text": "No se requiere PCR, pero ELISA es imprescindible.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "negation-de",
+    "lang": "de",
+    "text": "PCR nicht erforderlich, ELISA zwingend.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "mixed-en",
+    "lang": "en",
+    "text": "PCR required, GMP preferred.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "preferred"
+    },
+    "skillPriority": {
+      "pcr": "required"
+    }
+  },
+  {
+    "id": "mixed-de",
+    "lang": "de",
+    "text": "PCR zwingend, GMP von Vorteil.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "gapPriority": {
+      "gmp": "preferred"
+    },
+    "skillPriority": {
+      "pcr": "required"
+    }
+  },
+  {
+    "id": "years",
+    "lang": "en",
+    "text": "PCR required. Minimum 5 years of experience required.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "checkIds": [
+      "duration"
+    ]
+  },
+  {
+    "id": "degree",
+    "lang": "en",
+    "text": "PCR essential. Bachelor's degree required.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "degree"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "language",
+    "lang": "en",
+    "text": "PCR required. English B2 required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "fact:english"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noChecks": true
+  },
+  {
+    "id": "german",
+    "lang": "de",
+    "text": "PCR required. Gute Deutschkenntnisse.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "checkIds": [
+      "german-language"
+    ]
+  },
+  {
+    "id": "exclusive",
+    "lang": "en",
+    "text": "Only candidates with a PhD and HPLC experience will be considered.",
+    "verdict": "fitLow",
+    "expected": [
+      "skill:chromatography-theory"
+    ],
+    "gaps": [
+      "hplc"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "checkIds": [
+      "qualification"
+    ]
+  },
+  {
+    "id": "academic",
+    "lang": "en",
+    "text": "Haematology required. Urinalysis required.",
+    "verdict": "fitPartialVerdict",
+    "expected": [
+      "skill:haematology",
+      "skill:urinalysis"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "unknown",
+    "lang": "en",
+    "text": "Laboratory technician. Must have experience with MALDI-TOF.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true
+  },
+  {
+    "id": "ambiguous",
+    "lang": "en",
+    "text": "School of Medicine research laboratory. PCR and ELISA.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "fact:teaching"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "short",
+    "lang": "en",
+    "text": "Welcome to our company.",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "empty",
+    "lang": "en",
+    "text": "",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "benefit-years",
+    "lang": "en",
+    "text": "We offer:\n30 days holiday\n3 years of fixed-term employment\nPCR training",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "header",
+    "lang": "en",
+    "text": "Required qualifications:\nPCR\nGMP\nDesirable:\nELISA",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "preferred"
+    },
+    "gapPriority": {
+      "gmp": "required"
+    }
+  },
+  {
+    "id": "duplicate",
+    "lang": "en",
+    "text": "PCR required. PCR required. ELISA required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noChecks": true
+  },
+  {
+    "id": "not-required-role",
+    "lang": "en",
+    "text": "MTLA not required. Software developer. JavaScript required.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "fact:clinicalQualification",
+      "skill:ihc"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true,
+    "excludedGaps": [
+      "mtl"
+    ]
+  },
+  {
+    "id": "combined",
+    "lang": "en",
+    "text": "PCR and ELISA required; GMP not required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "excludedGaps": [
+      "gmp"
+    ],
+    "noChecks": true
+  },
+  {
+    "id": "mixed-country",
+    "lang": "es",
+    "text": "Técnico de laboratorio. Zellkultur, PCR, ELISA. German B2 required.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:hacat",
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "language"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy; mandatory German B2 is a separate unresolved entry condition, not a favourable overall verdict",
+    "set": "fit-adversarial"
+  },
+  {
+    "id": "header-de",
+    "lang": "de",
+    "text": "Zwingende Voraussetzungen:\nPCR\nGMP\nWünschenswert:\nELISA\nWir bieten:\nHPLC Weiterbildung",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "preferred"
+    },
+    "gapPriority": {
+      "gmp": "required"
+    },
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "header-es",
+    "lang": "es",
+    "text": "Requisitos obligatorios:\nPCR\nELISA\nRequisitos deseables:\nGMP\nBeneficios:\nCursos de HPLC",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    },
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "nontechnical",
+    "lang": "en",
+    "text": "Office assistant. Microsoft Office. No laboratory work required.",
+    "verdict": "fitInsufficient",
+    "expected": [
+      "fact:digital"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "noSkills": true
+  },
+  {
+    "id": "mandatory-comma",
+    "lang": "en",
+    "text": "PCR, ELISA required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    }
+  },
+  {
+    "id": "benefit-to-duties",
+    "lang": "en",
+    "text": "We offer:\nPCR training\nResponsibilities:\nPerform ELISA and Western blot.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa",
+      "skill:western-blot"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Synthetic adversarial vacancy",
+    "set": "fit-adversarial",
+    "skillPriority": {
+      "elisa": "duty"
+    }
+  },
+  {
+    "id": "and-neg-en",
+    "lang": "en",
+    "text": "PCR is not required and ELISA is essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "and-neg-es",
+    "lang": "es",
+    "text": "No se requiere PCR y ELISA es obligatoria.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "and-neg-de",
+    "lang": "de",
+    "text": "PCR ist nicht erforderlich und ELISA ist zwingend.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "and-mixed",
+    "lang": "en",
+    "text": "PCR required and GMP preferred.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "and-mixed-de",
+    "lang": "de",
+    "text": "PCR zwingend und GMP von Vorteil.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "and-mixed-es",
+    "lang": "es",
+    "text": "PCR obligatorio y GMP deseable.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "shared-neg",
+    "lang": "en",
+    "text": "PCR and ELISA are not required.",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "shared-pos",
+    "lang": "en",
+    "text": "PCR and ELISA are required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    }
+  },
+  {
+    "id": "no-exp",
+    "lang": "en",
+    "text": "No prior PCR experience required. ELISA essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "training-mix",
+    "lang": "en",
+    "text": "PCR is required and GMP training is provided.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "gmp"
+    ]
+  },
+  {
+    "id": "training-mix-de",
+    "lang": "de",
+    "text": "PCR ist erforderlich und HPLC-Schulung wird angeboten.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "training-mix-es",
+    "lang": "es",
+    "text": "PCR obligatorio y formación ofrecida en HPLC.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "hplc"
+    ]
+  },
+  {
+    "id": "inline-required",
+    "lang": "en",
+    "text": "Required qualifications: PCR, ELISA. Desirable: GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "inline-de",
+    "lang": "de",
+    "text": "Zwingende Voraussetzungen: PCR. Wünschenswert: GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "inline-es",
+    "lang": "es",
+    "text": "Requisitos obligatorios: PCR, ELISA. Requisitos deseables: GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [
+      "gmp"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "skillPriority": {
+      "pcr": "required",
+      "elisa": "required"
+    },
+    "gapPriority": {
+      "gmp": "preferred"
+    }
+  },
+  {
+    "id": "alternative",
+    "lang": "en",
+    "text": "Bachelor's degree or vocational laboratory qualification required. PCR essential.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "fact:qualification"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "degree"
+    ],
+    "noChecks": true
+  },
+  {
+    "id": "duration-de",
+    "lang": "de",
+    "text": "PCR erforderlich. Mindestens 3 Jahre Berufserfahrung.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "checkIds": [
+      "duration"
+    ]
+  },
+  {
+    "id": "duration-es",
+    "lang": "es",
+    "text": "PCR imprescindible. Al menos 3 años de experiencia profesional.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "checkIds": [
+      "duration"
+    ]
+  },
+  {
+    "id": "degree-de",
+    "lang": "de",
+    "text": "Abgeschlossenes Studium der Biologie zwingend. PCR erforderlich.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "degree"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "research-no",
+    "lang": "en",
+    "text": "Research technician. Immunohistochemistry desirable. No clinical registration required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:ihc"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "mtl"
+    ],
+    "noChecks": true
+  },
+  {
+    "id": "mtl-benefits",
+    "lang": "en",
+    "text": "We offer:\nMTLA recognition support\nTraining in PCR\nApply now",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:pcr",
+      "fact:clinicalQualification"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true,
+    "noChecks": true
+  },
+  {
+    "id": "mixed-header",
+    "lang": "es",
+    "text": "Requisitos: PCR y ELISA.\nOfrecemos: formación en GMP.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr",
+      "skill:elisa"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "excludedGaps": [
+      "gmp"
+    ]
+  },
+  {
+    "id": "title-only",
+    "lang": "en",
+    "text": "Laboratory technician (chemistry)",
+    "verdict": "fitInsufficient",
+    "expected": [],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true
+  },
+  {
+    "id": "clinical-title",
+    "lang": "de",
+    "text": "Medizinische Technologin für Laboratoriumsmedizin",
+    "verdict": "fitReview",
+    "expected": [
+      "fact:clinicalQualification",
+      "skill:sample-management",
+      "skill:human-samples"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "fake-topic",
+    "lang": "en",
+    "text": "Software engineer for a pathology laboratory. JavaScript and Python required.",
+    "verdict": "fitLow",
+    "expected": [],
+    "gaps": [],
+    "blocked": [
+      "skill:ihc",
+      "fact:clinicalQualification"
+    ],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noSkills": true
+  },
+  {
+    "id": "years-contract",
+    "lang": "en",
+    "text": "Research technician. Fixed-term contract 3 years. PCR required.",
+    "verdict": "fitPossible",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2",
+    "noChecks": true
+  },
+  {
+    "id": "eligibility",
+    "lang": "en",
+    "text": "PCR required. Professional registration mandatory.",
+    "verdict": "fitReview",
+    "expected": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "mtl"
+    ],
+    "blocked": [],
+    "source": "Second synthetic adversarial round",
+    "set": "fit-adversarial-round2"
+  },
+  {
+    "id": "immunology-full",
+    "lang": "de",
+    "text": "# Technische Assistenz (BTA / MTA / MTLA / CTA) (m/w/d) – Experimentelle Immunologie und Molekularbiologie\nBonn | Vollzeit | 39 Stunden/Woche | Befristet auf 24 Monate\nReferenznummer: TEST-2026-087\nFür unsere Forschungsgruppe im Bereich Immunologie und entzündungsbedingter Erkrankungen suchen wir zum nächstmöglichen Zeitpunkt eine engagierte technische Assistenz zur Unterstützung unserer experimentellen Laborarbeiten.\n## Ihre Aufgaben\n- Isolierung mononukleärer Zellen aus humanen Blutproben und Aufbereitung spezifischer Immunzellpopulationen.\n- Kultivierung und regelmäßige Versorgung adhärenter humaner Zelllinien.\n- Durchführung molekularbiologischer Untersuchungen zur Analyse der Genexpression.\n- Isolierung und Aufreinigung von RNA aus biologischen Proben.\n- Quantitative Bestimmung von Zytokinen mittels immunologischer Nachweisverfahren.\n- Untersuchung der Proteinexpression mittels Western Blot.\n- Vorbereitung und Durchführung immunhistochemischer und fluoreszenzbasierter Färbungen.\n- Herstellung von Puffern, Reagenzien und Nährmedien.\n- Dokumentation experimenteller Arbeitsschritte und Sicherstellung der Rückverfolgbarkeit von Proben.\n- Pflege der Laborgeräte sowie Unterstützung bei der Organisation des Laborinventars.\n- Einweisung neuer Mitarbeiter in grundlegende Laborabläufe.\n## Ihr Profil\n- Abgeschlossene Berufsausbildung als BTA, MTA, MTLA, CTA oder eine vergleichbare naturwissenschaftliche beziehungsweise biomedizinische Qualifikation.\n- Praktische Erfahrung mit molekularbiologischen oder immunologischen Methoden.\n- Kenntnisse im Umgang mit humanem Probenmaterial.\n- Verständnis grundlegender Qualitäts- und Sicherheitsstandards im Labor.\n- Englischkenntnisse mindestens auf Niveau B2.\n- Deutschkenntnisse sind von Vorteil, jedoch keine zwingende Voraussetzung.\n- Selbstständige, sorgfältige und strukturierte Arbeitsweise sowie Freude an der Zusammenarbeit in einem internationalen Forschungsteam.\n## Wünschenswerte Zusatzqualifikationen\n- Erfahrung mit Durchflusszytometrie.\n- Kenntnisse in der quantitativen Echtzeit-PCR.\n- Erfahrung mit primären Zellkulturen.\n- Kenntnisse elektronischer Laborinformationssysteme.\n- Erfahrung im Umgang mit Versuchstieren.\nVorkenntnisse in GMP, HPLC oder automatisierter Hochdurchsatzsequenzierung sind nicht erforderlich.\n## Wir bieten Ihnen\n- Vergütung nach TV-L E9a.\n- 30 Tage Jahresurlaub.\n- Flexible Arbeitszeiten.\n- Strukturierte Einarbeitung in experimentelle Methoden.\n- Weiterbildungsmöglichkeiten in Durchflusszytometrie, HPLC und Next-Generation Sequencing.\n- Mitarbeit in einem internationalen und interdisziplinären Forschungsteam.\n- Möglichkeit einer Vertragsverlängerung.\nWir freuen uns auf Ihre Bewerbung mit Lebenslauf, Ausbildungsnachweisen und relevantem Qualifikationsnachweis.",
+    "expected": [
+      "skill:cd4-cd14",
+      "skill:hacat",
+      "skill:rna-extraction",
+      "skill:elisa",
+      "skill:ihc",
+      "skill:if",
+      "skill:western-blot"
+    ],
+    "blocked": [],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [
+      "gmp",
+      "hplc",
+      "mtl"
+    ],
+    "gapPriority": {
+      "qpcr": "preferred"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "route": "research",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "neg-list-de",
+    "lang": "de",
+    "text": "GMP, HPLC oder Sequenzierung sind nicht erforderlich.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "neg-list-en",
+    "lang": "en",
+    "text": "GMP, HPLC and sequencing are not required.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "neg-list-es",
+    "lang": "es",
+    "text": "No se requiere GMP, HPLC ni secuenciación.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "qpcr-de",
+    "lang": "de",
+    "text": "Quantitative Echtzeit-PCR erforderlich.",
+    "expected": [
+      "skill:pcr-variants-theory"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "qpcr-en",
+    "lang": "en",
+    "text": "Real-time PCR required.",
+    "expected": [
+      "skill:pcr-variants-theory"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "qpcr-es",
+    "lang": "es",
+    "text": "PCR en tiempo real imprescindible.",
+    "expected": [
+      "skill:pcr-variants-theory"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "both-pcr",
+    "lang": "en",
+    "text": "PCR required. qPCR preferred.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "qpcr": "preferred"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "research-alt",
+    "lang": "de",
+    "text": "Technische Assistenz BTA / MTLA in Forschung. Western Blot.",
+    "expected": [
+      "skill:western-blot"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "mtl"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "route": "research",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "clinical-reg",
+    "lang": "de",
+    "text": "MTLA Pathologie. Anerkennung erforderlich.",
+    "expected": [
+      "skill:ihc"
+    ],
+    "blocked": [],
+    "gaps": [
+      "mtl"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "mtl": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "route": "clinical",
+    "verdict": "fitReview"
+  },
+  {
+    "id": "research-explicit-reg",
+    "lang": "de",
+    "text": "BTA oder MTLA in Forschung. Berufserlaubnis erforderlich.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [
+      "mtl"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "mtl": "required"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "mononuclear-de",
+    "lang": "de",
+    "text": "Isolierung mononukleärer Zellen aus humanen Blutproben.",
+    "expected": [
+      "skill:cd4-cd14",
+      "skill:human-samples"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "adherent-de",
+    "lang": "de",
+    "text": "Kultivierung adhärenter humaner Zelllinien.",
+    "expected": [
+      "skill:hacat"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "rna-de",
+    "lang": "de",
+    "text": "Isolierung und Aufreinigung von RNA.",
+    "expected": [
+      "skill:rna-extraction"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "cytokines-de",
+    "lang": "de",
+    "text": "Quantitative Bestimmung von Zytokinen mittels immunologischer Nachweisverfahren.",
+    "expected": [
+      "skill:elisa"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "stains-de",
+    "lang": "de",
+    "text": "Vorbereitung immunhistochemischer und fluoreszenzbasierter Färbungen.",
+    "expected": [
+      "skill:ihc",
+      "skill:if"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "desired-heading",
+    "lang": "de",
+    "text": "Wünschenswerte Zusatzqualifikationen\nHPLC\nGMP",
+    "expected": [
+      "skill:chromatography-theory"
+    ],
+    "blocked": [],
+    "gaps": [
+      "hplc",
+      "gmp"
+    ],
+    "excludedGaps": [],
+    "gapPriority": {
+      "hplc": "preferred",
+      "gmp": "preferred"
+    },
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "german-preferred",
+    "lang": "de",
+    "text": "PCR erforderlich. Deutschkenntnisse sind von Vorteil, jedoch keine zwingende Voraussetzung.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "checkPriority": {
+      "german-language": "preferred"
+    },
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "negative-then-positive",
+    "lang": "en",
+    "text": "GMP, HPLC not required, ELISA essential.",
+    "expected": [
+      "skill:elisa"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [
+      "gmp",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "training-not-q",
+    "lang": "en",
+    "text": "We offer:\nReal-time PCR training\nHPLC training",
+    "expected": [],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [],
+    "excludedGaps": [
+      "qpcr",
+      "hplc"
+    ],
+    "gapPriority": {},
+    "source": "Synthetic regression",
+    "set": "fit-adversarial-round3",
+    "verdict": "fitInsufficient"
+  },
+  {
+    "id": "expression-de",
+    "lang": "de",
+    "text": "Durchführung molekularbiologischer Untersuchungen zur Analyse der Genexpression.",
+    "expected": [
+      "skill:rna-extraction",
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "related": [
+      "pcr"
+    ],
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "expression-es",
+    "lang": "es",
+    "text": "Análisis de la expresión génica.",
+    "expected": [
+      "skill:rna-extraction",
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "related": [
+      "pcr"
+    ],
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "buffer-de",
+    "lang": "de",
+    "text": "Herstellung von Puffern, Reagenzien und Nährmedien.",
+    "expected": [
+      "skill:solutions",
+      "skill:culture-media-preparation"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "stock-de",
+    "lang": "de",
+    "text": "Organisation des Laborinventars.",
+    "expected": [
+      "fact:inventory"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "handover-de",
+    "lang": "de",
+    "text": "Einweisung neuer Mitarbeiter in grundlegende Laborabläufe.",
+    "expected": [
+      "fact:handover"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "safety-de",
+    "lang": "de",
+    "text": "Qualitäts- und Sicherheitsstandards im Labor.",
+    "expected": [
+      "fact:safety",
+      "skill:academic-sops"
+    ],
+    "blocked": [],
+    "gaps": [],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "primary-en",
+    "lang": "en",
+    "text": "Primary cell culture experience required.",
+    "expected": [],
+    "blocked": [
+      "skill:hacat"
+    ],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "primary-de",
+    "lang": "de",
+    "text": "Erfahrung mit primären Zellkulturen.",
+    "expected": [],
+    "blocked": [
+      "skill:hacat"
+    ],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "primary-es",
+    "lang": "es",
+    "text": "Experiencia en cultivos celulares primarios imprescindible.",
+    "expected": [],
+    "blocked": [
+      "skill:hacat"
+    ],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitLow"
+  },
+  {
+    "id": "animal-de",
+    "lang": "de",
+    "text": "Erfahrung im Umgang mit Versuchstieren.",
+    "expected": [
+      "skill:animal-procedures",
+      "skill:animal-functions"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-en",
+    "lang": "en",
+    "text": "Handling of laboratory animals required.",
+    "expected": [
+      "skill:animal-procedures",
+      "skill:animal-functions"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-es",
+    "lang": "es",
+    "text": "Manejo de animales de experimentación obligatorio.",
+    "expected": [
+      "skill:animal-procedures",
+      "skill:animal-functions"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-no",
+    "lang": "en",
+    "text": "Handling of laboratory animals not required. PCR essential.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [
+      "skill:animal-procedures"
+    ],
+    "gaps": [],
+    "excludedGaps": [
+      "animal-live"
+    ],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "qpcr-scope",
+    "lang": "en",
+    "text": "Real-time PCR required. RNA isolation preferred.",
+    "expected": [
+      "skill:rna-extraction"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "gaps": [
+      "qpcr"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitReview"
+  },
+  {
+    "id": "mixed-primary",
+    "lang": "en",
+    "text": "HaCaT cell culture required. Primary cell culture preferred.",
+    "expected": [
+      "skill:hacat"
+    ],
+    "blocked": [],
+    "gaps": [
+      "primary-culture"
+    ],
+    "excludedGaps": [],
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "gapPriority": {
+      "primary-culture": "preferred"
+    },
+    "verdict": "fitPossible"
+  },
+  {
+    "id": "animal-experience-not-licence",
+    "lang": "en",
+    "text": "Handling of laboratory animals preferred.",
+    "expected": [
+      "skill:animal-procedures"
+    ],
+    "blocked": [],
+    "gaps": [
+      "animal-live"
+    ],
+    "excludedGaps": [
+      "animal-authorisation"
+    ],
+    "gapPriority": {
+      "animal-live": "preferred"
+    },
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  },
+  {
+    "id": "animal-licence-explicit",
+    "lang": "en",
+    "text": "Animal experimentation licence required.",
+    "expected": [],
+    "blocked": [],
+    "gaps": [
+      "animal-authorisation"
+    ],
+    "excludedGaps": [
+      "animal-live"
+    ],
+    "gapPriority": {
+      "animal-authorisation": "required"
+    },
+    "source": "Synthetic scope regression",
+    "set": "fit-adversarial-round4",
+    "verdict": "fitPartialVerdict"
+  }
+]
