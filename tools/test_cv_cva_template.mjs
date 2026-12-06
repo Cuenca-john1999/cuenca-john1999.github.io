@@ -23,7 +23,7 @@ const bytes=Array.from(Buffer.from(execFileSync('python3',['-c',python],{encodin
 for(const [engine,launcher] of Object.entries({chromium,webkit})){
  const browser=await launcher.launch({headless:true});
  try{
-  const page=await browser.newPage();await page.goto(base+'cv-builder/?lang=es');
+  const page=await browser.newPage();await page.addInitScript(()=>{document.addEventListener('DOMContentLoaded',()=>{document.documentElement.dataset.cvBuilderPreview='true';},{once:true});});await page.goto(base+'cv-builder/?lang=es');
   const output=await page.evaluate(async bytes=>{
    const {fillCVATemplate,fillCVAXml}=await import('/assets/js/cv-cva-docx.mjs');
    const {buildCVA}=await import('/assets/js/cv-cva.mjs');

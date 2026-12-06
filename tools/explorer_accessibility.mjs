@@ -7,6 +7,7 @@ const expectedSkills=JSON.parse(readFileSync(new URL('../data/market/common-evid
 mkdirSync('test-output',{recursive:true});
 const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce',colorScheme:'light'});
 await context.addInitScript(()=>{try{localStorage.setItem('portfolio-theme','light');}catch{}});
+await context.addInitScript(()=>{document.addEventListener('DOMContentLoaded',()=>{document.documentElement.dataset.cvBuilderPreview='true';},{once:true});});
 const pages=['','es/','de/','technical/','documents/','es/technical/','es/documents/','de/technical/','de/documents/','workbench/','es/workbench/','de/workbench/','privacy.html?lang=en','privacy.html?lang=es','privacy.html?lang=de','cv-builder/?lang=en','cv-builder/?lang=es','cv-builder/?lang=de'];
 async function settled(page){await page.evaluate(async()=>{await document.fonts.ready;await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));});}
 async function audit(page,path,theme,scope='page'){await settled(page);let axe=new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']);if(scope==='expanded-cv')axe=axe.include('[data-cv-builder]');const result=await axe.analyze();report.push({path,theme,scope,violations:result.violations.map(v=>({id:v.id,impact:v.impact,targets:v.nodes.map(n=>n.target)})),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)});}

@@ -13,7 +13,7 @@ const fit=assessment(data,analyse(data,offer),offer);
 for(const [engine,launcher] of Object.entries({chromium,webkit})){
  const browser=await launcher.launch({headless:true});try{
  for(const width of [1440,390])for(const lang of ['es','en','de']){
-  const page=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));try{
+  const page=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});await page.addInitScript(()=>{document.addEventListener('DOMContentLoaded',()=>{document.documentElement.dataset.cvBuilderPreview='true';},{once:true});});const errors=[];page.on('pageerror',e=>errors.push(e.message));try{
    await page.goto(base+'cv-builder/?lang='+lang);await page.locator('#cv-offer').fill(offer);await page.locator('#cv-analyse').click();
    const overview=page.locator('#cv-analysis-results .cv-fit-overview').first();await overview.waitFor({state:'visible'});
    assert.equal(await overview.getAttribute('data-verdict'),'fitVeryHigh');

@@ -7,7 +7,7 @@ const data=JSON.parse(await readFile(new URL('../data/market/common-evidence.jso
 for(const [engine,launcher] of Object.entries({chromium,webkit})){
  const browser=await launcher.launch({headless:true});
  try{for(const width of [1440,390]){
- const page=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const page=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});for(const route of ['', 'es/', 'de/', 'cv-builder/?lang=es']){await page.goto(base+route,{waitUntil:'domcontentloaded'});await page.locator('#cv-builder').waitFor({state:'attached'});assert.equal(await page.locator('#cv-builder').isVisible(),false);assert.equal(await page.locator('a[href="#cv-builder"]').filter({visible:true}).count(),0);assert.equal(await page.locator('#home-cv').filter({visible:true}).count(),0);}await page.addInitScript(()=>{document.addEventListener('DOMContentLoaded',()=>{document.documentElement.dataset.cvBuilderPreview='true';},{once:true});});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  for(const [lang,path] of [['es','es/'],['en',''],['de','de/']]){
   // Public CVs live in the document centre after the home layout split.
   await page.goto(base+path+'documents/',{waitUntil:'domcontentloaded'});

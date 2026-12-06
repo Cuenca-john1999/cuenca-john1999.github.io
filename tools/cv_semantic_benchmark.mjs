@@ -9,7 +9,7 @@ const entries=evidenceIndex(data,facts),browser=await chromium.launch({headless:
 let persistentCache=null;
 const score=(keys,expected)=>({expected:expected.length,found:expected.filter(k=>keys.includes(k)),missing:expected.filter(k=>!keys.includes(k)),other:keys.filter(k=>!expected.includes(k))});
 try{
- const context=await browser.newContext();const page=await context.newPage();await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:8765/')+'cv-builder/?lang=en');
+ const context=await browser.newContext();const page=await context.newPage();await page.addInitScript(()=>{document.addEventListener('DOMContentLoaded',()=>{document.documentElement.dataset.cvBuilderPreview='true';},{once:true});});await page.goto((process.env.PORTFOLIO_URL||'http://127.0.0.1:8765/')+'cv-builder/?lang=en');
  await page.evaluate(()=>{window.benchWorker=new Worker(new URL('../assets/js/cv-semantic-worker.mjs?v=256cce120a5a',location.href),{type:'module'});});
  const request=(offer)=>page.evaluate(({entries,offer})=>new Promise((resolve,reject)=>{
    const w=window.benchWorker,timer=setTimeout(()=>reject(Error('Benchmark timeout')),300000);
