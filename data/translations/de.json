@@ -59,8 +59,8 @@
     "workbench": "Workbench"
   },
   "hero": {
-    "title": "Klinisch-biomedizinisches<br>Laborprofil",
-    "philosophy": "Engagiert für kontinuierliches Lernen, neue Erkenntnisse und die Unterstützung anderer.",
+    "title": "Klinische, biomedizinische<br>und analytische Laborarbeit",
+    "philosophy": "Zwei spanische Berufsabschlüsse · Praktika in biomedizinischer Forschung und Biomasseanalytik.",
     "availability": "Raum Bonn/Köln · weitere Standortmöglichkeit Berlin · deutschlandweit und international umzugsbereit.",
     "cvCta": "Lebenslauf herunterladen — Deutschland",
     "contactCta": "Kontakt",
@@ -87,10 +87,10 @@
     "education": {
       "kicker": "Ausbildung",
       "title": "Zwei offizielle spanische Berufsabschlüsse: Gesundheitswesen und Chemie.",
-      "body": "Abgeschlossene spanische Berufsausbildung im klinisch-biomedizinischen Labor sowie im Laborbetrieb. Die deutschen Bezeichnungen sind beschreibende Übersetzungen und keine Gleichwertigkeitsfeststellung.",
+      "body": "Abgeschlossene spanische Berufsausbildung im klinisch-biomedizinischen Labor sowie im Laborbetrieb. Die deutschen Bezeichnungen dienen der Einordnung meiner spanischen Abschlüsse.",
       "pointClinical": "Técnico Superior en Laboratorio Clínico y Biomédico · CEAC FP Oficial · 2025",
       "pointOperations": "Técnico en Operaciones de Laboratorio · IES Virgen de la Paloma · 2023",
-      "pointAdditional": "Zertifikate: Tierexperimentelle Funktionen A+B+C · Management von Gesundheitseinrichtungen · Grundkenntnisse im Arbeitsschutz"
+      "pointAdditional": "Zertifikate: Tierexperimentelle Funktionen A+B+C · Management von Gesundheitseinrichtungen · Grundkenntnisse im Arbeitsschutz · Automatisierung und Robotik"
     },
     "skills": {
       "kicker": "Kompetenzen",
@@ -131,7 +131,7 @@
     "looking": {
       "kicker": "Gesuchte Bereiche",
       "title": "Technische Assistenz, Forschungslabore und analytische Laborpositionen in Deutschland.",
-      "body": "Besonders interessieren mich Universitäten, Universitätskliniken in der Forschungsunterstützung, Forschungsinstitute, Biotechnologie und analytische Labore. BTA-/CTA- oder Laborantenstellen sind Suchbegriffe und keine beanspruchten deutschen Berufsabschlüsse. Bei klinischen Stellen sind die rechtlichen Voraussetzungen und die geforderten Deutschkenntnisse zu beachten."
+      "body": "Besonders interessieren mich Universitäten, Universitätskliniken in der Forschungsunterstützung, Forschungsinstitute, Biotechnologie und analytische Labore. Auch technische Stellen mit BTA-/CTA-Profil oder Laborantenstellen kommen je nach Anforderungsprofil infrage. Bei klinischen Stellen sind die rechtlichen Voraussetzungen und die geforderten Deutschkenntnisse zu beachten."
     }
   },
   "snapshot": {
@@ -165,10 +165,10 @@
     "immunology": {
       "title": "Immunologie und Molekularbiologie",
       "institution": "Fundación para la Investigación Biomédica del Hospital Universitario de La Princesa",
-      "context": "Madrid, Spanien · FCT-Praktikum",
+      "context": "Madrid, Spanien · FCT-Praktikum · 03/2025–06/2025",
       "summary": "PCR · RNA-Extraktion · Elektrophorese · ELISA · Western-Blot-Vorbereitung · HaCaT-Zellkultur · CD4/CD14-Isolierung",
       "fullTechnicalCta": "Technische Erfahrung vollständig ansehen →",
-      "body": "Zellkultur und HaCaT-Handling; Medienvorbereitung, Passagieren und Einfrieren; CD4/CD14-Isolierung; RNA-Extraktion, PCR und Elektrophorese; ELISA; Western-Blot-Gelherstellung, Transfer und Blocking; Verarbeitung humaner und muriner Proben; Protokollarbeit sowie Organisation von Labormaterial und Bestand. Bei beaufsichtigten Verfahren mit Tierproben führte ich die Gewinnung/Entnahme muriner Proben persönlich durch und übernahm anschließend deren Handhabung.",
+      "body": "Zellkultur und HaCaT-Handling; Medienvorbereitung, Passagieren und Einfrieren; CD4/CD14-Isolierung; RNA-Extraktion, PCR und Elektrophorese; ELISA; Western-Blot-Gelherstellung, Transfer und Blocking; Verarbeitung humaner und muriner Proben; Protokollarbeit sowie Organisation von Labormaterial und Bestand. Bei beaufsichtigten Verfahren mit Tierproben führte ich die Gewinnung/Entnahme muriner Proben persönlich durch und übernahm anschließend deren Handhabung. Das Praktikum umfasste auch PBMC-Aufbereitung, Genotypisierung transgener Mäuse, Immunhistochemie und Immunfluoreszenz. Der FCT-Bericht dokumentiert die Entzündungs- und Autoimmunitätsforschung sowie Studien mit primären Mauszellen. Zur Labororganisation gehörten Material, Probenlagerung, Protokolle, Datenbanken und eine zweisprachige wissenschaftliche Website.",
       "role": "Praktikant im biomedizinischen Labor mit wachsender Verantwortung in Zellkulturabläufen, molekularbiologischer Unterstützung, immunologischen Techniken und Verfahren mit Tierproben. Bei beaufsichtigten Verfahren mit Tierproben führte ich die Gewinnung/Entnahme muriner Proben persönlich durch und übernahm anschließend deren Handhabung.",
       "reference": "Dr. Danay Cibrián Vera, Principal Investigator am Hospital Universitario de La Princesa, hebt Verantwortung, Laborengagement, Teamarbeit und aktive Mitwirkung an molekularbiologischen, immunologischen und probenbezogenen Techniken hervor."
     },
@@ -178,7 +178,7 @@
       "context": "Limerick, Irland · Erasmus+ · 03/2023-05/2023",
       "summary": "CHNOS · CSB · NIR/VISION · GLP-/SOP-Workflows · operative Dokumentation · Fehleranalyse",
       "fullTechnicalCta": "Technische Erfahrung vollständig ansehen →",
-      "body": "Feuchte, Asche, flüchtige Bestandteile, CHNOS-Elementaranalyse, FOS/TAC, ICP, CSB, Ammonium, NIR/VISION, Vakuumfiltration und Ascheschmelze; GLP-orientierte Arbeit nach SOPs sowie Erstellung operativer Dokumentation in Irland.",
+      "body": "Feuchte, Asche, flüchtige Bestandteile, CHNOS-Elementaranalyse, FOS/TAC, ICP, CSB, Ammonium, NIR/VISION, Vakuumfiltration und Ascheschmelze; GLP-orientierte Arbeit nach SOPs sowie Erstellung operativer Dokumentation in Irland. Weitere Methoden waren Fixkohlenstoff, TGA und BMP/Biogas. Geräte: Elementar vario MACRO cube, TGA Q500, CARBOLITE-Öfen, BMP-Einheiten, Wasserbäder und BIOGAS 5000. Matrizes: Pflanzenkohle, Bioöle, Fette, Melasse, Gärreste, Glycerin, Meeresalgen und landwirtschaftliche/industrielle Abfälle. Analysen für Kunden und EU-Projekte SteamBioAfrica und BIO4Africa.",
       "role": "Praktikant im analytischen Labor mit wachsender Verantwortung für die Analyse flüchtiger Bestandteile, technische Dokumentation, Arbeit nach SOPs sowie Einarbeitung und Wissenstransfer für neue Studierende oder Mitarbeitende.",
       "documentation": "Erstellung operativer Leitfäden, Datenblätter, Arbeitsanweisungen und Fehlerbehebungsdokumentation zu Analyseverfahren, NIR/VISION, Analysestarts, Datenbankaktualisierungen, Chargen, Probenregistrierung, Kennzeichnung, Thermal Excel und Ergebnisrückverfolgbarkeit.",
       "reference": "Cristobal Fernandez Belmonte M.Sc., Lab Manager bei Celignis Biomass Analysis Laboratory, hebt GLP-Standards, technische Präzision, Gerätebedienung und Fehleranalyse, Selbstkontrolle durch statistische QC, Termintreue, Teamarbeit und Einarbeitung beim Praktikumsübergang hervor."
@@ -210,26 +210,24 @@
       "practiceCta": "Erasmus+ / Praktikum: Celignis Biomass Analysis Laboratory · Limerick, Irland →",
       "body": "Técnico en Operaciones de Laboratorio, IES Virgen de la Paloma, 2021–2023. Beschreibende deutsche Übersetzung: Berufsabschluss im Laborbetrieb. Ausbildungsinhalte: angewandte Chemie, chemische Analytik, physikochemische Prüfungen, Probenahme, Mikrobiologie und Biochemie, Materialprüfung, Laborsicherheit und -organisation.",
       "recognition": "Diplom für hervorragende Leistungen im zweiten Ausbildungsjahr des Bildungsgangs Técnico en Operaciones de Laboratorio.",
-      "results10": "Laborhilfsdienste · Technisches Englisch",
-      "results9": "Angewandte Chemie · Physikochemische Prüfungen · Sicherheit und Organisation im Labor · Chemische Analysen · Materialprüfung",
-      "evidenceIntro": "Die für dieses Portfolio bereitgestellten Ausbildungsunterlagen dokumentieren praktische Ausbildungsarbeit anhand von Laborberichten, PNT-/SOP-ähnlichen Dokumenten, Berechnungen und Projektmaterialien. Sie werden als Ausbildungsnachweise und nicht als Berufserfahrung aus externen Praktika dargestellt.",
+      "evidenceIntro": "Die für dieses Portfolio bereitgestellten Ausbildungsunterlagen dokumentieren praktische Ausbildungsarbeit anhand von Laborberichten, PNT-/SOP-ähnlichen Dokumenten, Berechnungen und Projektmaterialien. Sie veranschaulichen meine praktischen Kenntnisse aus der Berufsausbildung.",
       "evidenceDocumentation": "Labordokumentation & Geräte: PNTs für pH-Meter und Trockenschrank, Mikropipetten-Dokumentation, Thermometerkalibrierung, Inventar- und Wartungsunterlagen sowie Berichte zu Massen-/Volumenmessung und Probenahme.",
       "evidenceAnalytical": "Analytische Chemie & physikochemische Arbeit: Herstellung von Lösungen, HCl-/NaOH-Titrationen, Säurebestimmung, Reaktionsausbeute, Konduktometrie, Potentiometrie, Trübung, Nitrat- und Proteinbestimmungen sowie physikochemische Messungen.",
       "evidenceMicrobiology": "Mikrobiologie & Materialien: Mikroskopie, Herstellung von Kulturmedien, Wasseranalyse mittels Membranfiltration, Antibiogramm, Kunststoff-/Materialidentifikation und Arbeiten zum Thema Korrosion.",
       "placement": "FCT- / Erasmus+-Praktikum bei Celignis Biomass Analysis Laboratory in Limerick, Irland, vom 20. März bis 31. Mai 2023. Tätigkeiten und Verantwortlichkeiten des Praktikums sind separat unter Erfahrung und in der Workbench dokumentiert."
     },
     "additional": {
-      "badge": "3 dokumentierte Nachweise",
+      "badge": "4 dokumentierte Nachweise",
       "title": "Zertifikate & Zusatzqualifikationen",
-      "body": "Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit beaufsichtigter Praxis. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im beaufsichtigten Praxisteil führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Ich war außerdem an beaufsichtigten Verfahren beteiligt, die eine Euthanasie einschlossen; dies wird nicht als eigenständige Durchführung dargestellt. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023.",
+      "body": "Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit praktischer Ausbildung. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im Praxisteil des Kurses führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich im Kurs an Verfahren mit, die eine Euthanasie einschlossen. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023. Nicht reglementierte Zusatzschulung mit Universal-Robots-Vermerk: Siemens S7-1200/S7-1500 SPS, GRAFCET, industrielle Kommunikation (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, Sensoren und kollaborative Robotik mit PolyScope, Wartung, Sicherheit und Scripting.",
       "animal": {
         "meta": "Dynamimed · spanischer Erlass ECC/566/2015 · Diplom 2024",
         "title": "Kurs Versuchstierkunde · Funktionen A+B+C",
-        "scope": "Kurs zu den spanischen Funktionen A (Tierpflege), B (Tötung/Euthanasie) und C (Durchführung von Verfahren). Das Kursdiplom belegt den Abschluss des Kurses, nicht eine individuelle deutsche Sachkundeanerkennung oder selbstständige Durchführungserlaubnis.",
+        "scope": "Kursdiplom in Versuchstierkunde: spanische Funktionen A (Tierpflege), B (Euthanasie) und C (Durchführung von Verfahren) gemäß dem Ausbildungsprogramm des Erlasses ECC/566/2015.",
         "programWelfare": "Tierwohl & 3R · Erkennen von Schmerz, Leiden und Angst · tierschutzgerechte Tötungsmethoden",
         "programProcedures": "Minimalinvasive Verfahren · Anästhesie bei kleineren Eingriffen · fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren",
         "programSurgery": "Grundlagen der Chirurgie",
-        "practice": "Im beaufsichtigten Praxisteil führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Ich war außerdem an beaufsichtigten Verfahren beteiligt, die eine Euthanasie einschlossen; dies wird nicht als eigenständige Durchführung dargestellt."
+        "practice": "Im Praxisteil des Kurses führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich im Kurs an Verfahren mit, die eine Euthanasie einschlossen."
       },
       "healthcare": {
         "meta": "100 Std. · 2025",
@@ -240,6 +238,11 @@
         "meta": "2023",
         "title": "Grundausbildung im Arbeitsschutz",
         "body": "Zertifikat in Verbindung mit dem Modul Formación y Orientación Laboral der Qualifikation Operaciones de Laboratorio. Laut Zertifikat vermittelt die Ausbildung Kompetenzen für Verantwortlichkeiten, die den Tätigkeiten der Grundstufe der Arbeitsschutzprävention nach dem Königlichen Dekret 39/1997 entsprechen."
+      },
+      "automation": {
+        "meta": "Instituto Tecnológico MasterD · 2018-2020",
+        "title": "Automatisierung und Robotik",
+        "body": "Nicht reglementierte Zusatzschulung mit Universal-Robots-Vermerk: Siemens S7-1200/S7-1500 SPS, GRAFCET, industrielle Kommunikation (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, Sensoren und kollaborative Robotik mit PolyScope, Wartung, Sicherheit und Scripting."
       }
     }
   },
@@ -277,19 +280,24 @@
     "practical": {
       "title": "Dokumentierte praktische Laborerfahrung",
       "description": "Im Rahmen der Laborpraktika bei La Princesa und Celignis angewendet. Kontext, Umfang und Nachweise sind unter Erfahrung und in der Workbench dokumentiert.",
-      "molecular": "PCR · RNA-Extraktion · Elektrophorese",
-      "cellCulture": "Zellkultur · HaCaT · Medienvorbereitung",
-      "immunology": "ELISA · Western-Blot-Gelherstellung, Transfer und Blocking · CD4/CD14-Isolierung",
-      "analytical": "CHNOS · FOS/TAC · ICP · CSB · NIR/VISION",
-      "quality": "GLP-Routinen · Arbeit nach SOPs · operative Dokumentation",
-      "organization": "Probenrückverfolgbarkeit · Inventar · Labororganisation"
+      "molecular": "RNA-Extraktion · PCR · Elektrophorese · Genotypisierung transgener Mäuse",
+      "cellCulture": "HaCaT-Zellkultur · Zytokinstimulierte Zellkultur",
+      "immunology": "CD4/CD14-Isolierung · ELISA · Western Blot · Immunhistochemie · Immunfluoreszenz · PBMC-Aufbereitung; Western-Blot-Gelherstellung, Transfer und Blocking",
+      "analytical": "Feuchte und Asche · Flüchtige Bestandteile · Fixkohlenstoff · CHNOS · TGA · Ascheschmelzverhalten · BMP und Biogas · FOS/TAC · ICP · CSB (COD/DQO) · Ammonium · NIR/VISION · Vakuumfiltration",
+      "quality": "GLP und SOP · Interne statistische Qualitätskontrolle · Technische Dokumentation · Gerätebetrieb und Wartung",
+      "organization": "Aufarbeitung humaner Proben · Tierische Proben und Gewebe · Zentrifugation biologischer Proben · Rückverfolgbarkeit und Thermal Excel · Material- und Bestandsverwaltung im Forschungslabor · Einarbeitung neuer Laborpraktikanten"
     },
     "academic": {
       "title": "Ausbildung & Fachkenntnisse",
-      "description": "Durch Berufsausbildung, zertifizierte Zusatzqualifikationen oder akademische Projekte erworben; nicht als praktische Erfahrung aus den Laborpraktika dargestellt.",
-      "microbiology": "Klinische Mikrobiologie",
+      "description": "Kompetenzen aus der Berufsausbildung, zertifizierten Zusatzkursen und akademischen Projekten.",
+      "microbiology": "Ausbildungspraktische Übungen: Nährmedienherstellung und Autoklavieren · Mikrobiologisches Umgebungsmonitoring · Keimzahlbestimmung und KBE · Mikrobiologische Färbungen · Keimisolierung und präsumtive Identifizierung · Membranfiltration · Lebensmittelmikrobiologie · Bodenmikrobiologie · Antibiogramm · RODAC-Abklatschplatten, Sedimentation, Abstriche, Schrägagar und API 20 E",
       "virology": "Virologie · Literaturarbeit zur Bakteriophagentherapie",
-      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · beaufsichtigte Praxis · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen"
+      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · praktische Ausbildung · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen",
+      "clinicalPractical": "Ausbildungspraktische Übungen: Kapillarblutentnahme, Blutausstriche, Urinanalytik, Zytologie und Mikroskopie",
+      "analyticalPractical": "Ausbildungspraktische Übungen: UV/Vis-Spektrophotometrie · UV-Vis-Nitratbestimmung · Infrarotspektroskopie · Proteinbestimmung nach Bradford · Lipidextraktion und -analytik · HCl-/NaOH-Titration · Redox- und komplexometrische Titrationen · Konduktometrie und Potentiometrie · Potentiometrische Titration · Gravimetrie · Trübungsmessung · Refraktometrie · pH-Messung und Kalibrierung",
+      "metrologyPractical": "Ausbildungspraktische Übungen: Annahmestichprobenprüfung nach Attributen · Zufallsstichproben und Stichprobengröße · Probenverkleinerung und Homogenisierung · Dimensionelle Messtechnik · Kalibrierung hydrostatischer Waagen · Wärmeleitfähigkeit von Werkstoffen · Kunststoffidentifikation · Mechanische und metallografische Prüfungen · Korngrößenanalyse durch Siebung · Einfache Herstellung von Glasstäben · Erstellung von Labor-SOPs · Sicherheits- und Notfalleinrichtungen",
+      "clinicalCoursework": "Berufsausbildung: Hämatologie · Hämostase und Gerinnung (Ausbildung) · Immunhämatologie und Transfusion (Ausbildung) · Biochemische Analytik · Immunodiagnostik · Durchflusszytometrie und Immunphänotypisierung (Ausbildung) · Molekularbiologie und Zytogenetik · Klinische Mikrobiologie · Klinische Mykologie (Ausbildung) · Klinische Parasitologie (Ausbildung) · Klinische Virologie (Ausbildung) · Qualitätssysteme und LIMS (Ausbildung)",
+      "automation": "Zusatzschulung: SPS, industrielle Netzwerke, SCADA/HMI und kollaborative Robotik"
     }
   },
   "projectCards": {
@@ -409,7 +417,7 @@
   "privacyPage": {
     "kicker": "Datenschutz",
     "title": "Datenschutzhinweise für die berufliche Kontaktaufnahme.",
-    "intro": "Diese Seite beschreibt den aktuellen Datenfluss bei Nutzung des Kontaktformulars im Portfolio.",
+    "intro": "Diese Seite beschreibt den Datenfluss bei beruflicher Kontaktaufnahme und lokaler Lebenslaufanalyse.",
     "back": "Zurück zum beruflichen Profil",
     "controllerTitle": "Verantwortlicher",
     "controllerBody": "Jhon M. Cuenca ist für die personenbezogenen Daten verantwortlich, die über das Kontaktformular dieses Portfolios übermittelt werden. Eine Kontaktaufnahme ist über das berufliche Kontaktformular im Portfolio möglich.",
@@ -425,7 +433,9 @@
     "rightsBody": "Soweit die DSGVO anwendbar ist, können insbesondere Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch sowie das Recht auf Beschwerde bei einer zuständigen Datenschutzaufsichtsbehörde bestehen.",
     "trackingTitle": "Analyse und Profiling",
     "trackingBody": "Dieses Portfolio verwendet keine Werbetracker, kein verhaltensbezogenes Profiling und keine Analysedienste.",
-    "updated": "Zuletzt aktualisiert: 8. August 2026"
+    "localAnalysisTitle": "Lokale Lebenslaufanalyse und Browserspeicher",
+    "localAnalysisBody": "Der Lebenslaufgenerator verarbeitet Anzeigentexte im Browser. Sein Code übermittelt die Texte nicht an einen Inferenzdienst und speichert sie nicht dauerhaft. Die optionale semantische Analyse lädt Modell- und Laufzeitdateien von Hugging Face und jsDelivr; dabei können übliche Verbindungsmetadaten wie die IP-Adresse anfallen. Der Browser kann diese Dateien und die Vektoren öffentlich zugänglicher beruflicher Nachweise in IndexedDB zwischenspeichern. Die Anzeigentexte können über die Löschschaltfläche oder durch Neuladen der Seite entfernt werden. Zum Entfernen zwischengespeicherter Dateien und Vektoren löschen Sie die Daten dieser Website in den Browsereinstellungen. Geben Sie keine vertraulichen Informationen ein, insbesondere keine personenbezogenen Daten Dritter. Bei Unterstützung kann die lokale Spracherkennung und Übersetzung des Browsers zusätzliche Sprachdateien herunterladen. Die Originalanzeige bleibt Grundlage des Profilabgleichs; maschinelle Übersetzungen können Fehler enthalten.",
+    "updated": "Zuletzt aktualisiert: 28. November 2026"
   },
   "notFoundPage": {
     "kicker": "404",

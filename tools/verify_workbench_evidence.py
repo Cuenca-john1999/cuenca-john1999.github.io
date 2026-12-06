@@ -48,7 +48,7 @@ def main() -> None:
     require_all(text, visible_role_markers, "La Princesa visible role-progression marker")
 
     english_scope_markers = (
-        "serum, peripheral blood, immune cells, cell lines and primary rat cells",
+        "serum, peripheral blood, immune cells and cell lines; documented FCT context includes studies with primary mouse cells (not independent confirmation of primary-cell culture)",
         "cytokine-stimulated and adherent cell cultures, including HaCaT",
         "sterile technique, media preparation, passaging and freezing",
         "Buffy Coat handling and CD4/CD14 isolation",
@@ -74,7 +74,7 @@ def main() -> None:
     require_all(text, english_scope_markers, "English preserved laboratory-scope marker")
 
     spanish_scope_markers = (
-        "células primarias de rata",
+        "estudios con células primarias de ratón",
         "cultivos celulares estimulados por citocinas y líneas adherentes, incluidas HaCaT",
         "manejo de Buffy Coat y aislamiento CD4/CD14",
         "psoriasis, dermatitis e hidradenitis supurativa",
@@ -91,7 +91,7 @@ def main() -> None:
     require_all(text, spanish_scope_markers, "Spanish preserved laboratory-scope marker")
 
     german_scope_markers = (
-        "primäre Rattenzellen",
+        "Studien mit primären Mauszellen",
         "mit Zytokinen stimulierte und adhärente Zellkulturen einschließlich HaCaT",
         "Buffy-Coat-Verarbeitung und CD4/CD14-Isolierung",
         "Psoriasis, Dermatitis und Hidradenitis suppurativa",

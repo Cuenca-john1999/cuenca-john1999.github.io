@@ -1,0 +1,73 @@
+[
+  {
+    "id": "research-en",
+    "sector": "research",
+    "lang": "en",
+    "offer": "Technical research assistant. Required: RNA extraction. Required: ELISA. Real-time PCR is desirable. HPLC is not required.",
+    "expected": [
+      "skill:rna-extraction",
+      "skill:elisa"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "condition": "qpcr"
+  },
+  {
+    "id": "clinical-de",
+    "sector": "clinical",
+    "lang": "de",
+    "offer": "Medizinischer Technologe (MTLA) in der Pathologie. Anerkennung erforderlich. Immunhistochemie erforderlich. Deutschkenntnisse erforderlich.",
+    "expected": [
+      "skill:ihc"
+    ],
+    "blocked": [],
+    "condition": "mtl"
+  },
+  {
+    "id": "industrial-es",
+    "sector": "analytical",
+    "lang": "es",
+    "offer": "Técnico de análisis de biomasa. Determinación de materia volátil imprescindible. Análisis elemental CHNOS obligatorio. Análisis por ICP obligatorio.",
+    "expected": [
+      "skill:volatile-matter",
+      "skill:chnos",
+      "skill:icp"
+    ],
+    "blocked": []
+  },
+  {
+    "id": "pharma-en",
+    "sector": "pharma",
+    "lang": "en",
+    "offer": "Pharmaceutical QC laboratory. GMP required. HPLC required. PCR required. ELISA preferred.",
+    "expected": [
+      "skill:pcr"
+    ],
+    "blocked": [],
+    "condition": "gmp"
+  },
+  {
+    "id": "clinical-training-es",
+    "sector": "clinical",
+    "lang": "es",
+    "offer": "Hematología obligatoria. PCR en tiempo real imprescindible. No se requiere HPLC.",
+    "expected": [
+      "skill:haematology"
+    ],
+    "blocked": [
+      "skill:pcr"
+    ],
+    "condition": "qpcr"
+  },
+  {
+    "id": "research-animal-de",
+    "sector": "research",
+    "lang": "de",
+    "offer": "RNA-Extraktion erforderlich. Tierexperimentelle Genehmigung erforderlich.",
+    "expected": [
+      "skill:rna-extraction"
+    ],
+    "blocked": []
+  }
+]
