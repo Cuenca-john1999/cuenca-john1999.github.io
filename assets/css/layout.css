@@ -713,7 +713,7 @@ main,
 
 .skills-evidence {
     display: grid;
-    grid-template-columns: minmax(0, 1.55fr) minmax(15rem, 0.75fr);
+    grid-template-columns: minmax(0, 1fr);
     padding: 0;
     overflow: hidden;
 }
@@ -724,11 +724,11 @@ main,
 }
 
 .skills-evidence__group + .skills-evidence__group {
-    border-inline-start: 1px solid rgba(174, 183, 194, 0.14);
+    border-block-start: 1px solid rgba(174, 183, 194, 0.14);
 }
 
 .skills-evidence h3 {
-    max-width: 34rem;
+    max-width: none;
     margin: 0;
     color: var(--color-text);
     font: 650 clamp(1.05rem, 1.5vw, 1.35rem)/1.25 var(--font-family-sans);
@@ -764,12 +764,34 @@ main,
     text-transform: uppercase;
 }
 
+/* Full-width evidence groups, with readable cards instead of long uppercase pills.
+   Auto-fit adapts to both localized text lengths and narrow screens. */
+.skills-evidence ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: clamp(0.75rem, 1.4vw, 1rem);
+    align-items: stretch;
+}
+
+.skills-evidence__group[aria-labelledby="academic-skills-title"] ul {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+}
+
 .skills-evidence li {
+    display: block;
+    min-width: 0;
     max-width: 100%;
-    padding-block: 0.55rem;
-    line-height: 1.25;
+    min-height: 0;
+    padding: clamp(0.95rem, 1.5vw, 1.25rem);
+    border-radius: 0.65rem;
+    border-inline-start: 2px solid rgba(79, 140, 255, 0.55);
+    background-color: var(--color-surface, transparent);
+    color: var(--color-text);
+    font: 500 0.9rem/1.65 var(--font-family-sans);
+    letter-spacing: normal;
+    text-transform: none;
     overflow-wrap: anywhere;
-    text-align: left;
+    text-align: start;
 }
 
 .focus-grid {

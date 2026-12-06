@@ -31,6 +31,21 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await page.screenshot({path:`test-output/${engine}-${viewport.width}-${lang}-selector.png`});
                 await selector.locator('summary').click();
                 await page.locator('.home-compact').waitFor({state:'attached'});
+                // The evidence overview keeps all original groups and uses the full width in every locale.
+                const evidence=page.locator('.skills-evidence');
+                await evidence.scrollIntoViewIfNeeded();
+                const groups=evidence.locator('.skills-evidence__group');
+                assert.equal(await groups.count(),2);
+                assert.equal(await groups.nth(0).locator('li').count(),6);
+                assert.equal(await groups.nth(1).locator('li').count(),8);
+                const [practical,academic]=await groups.evaluateAll(nodes=>nodes.map(node=>{const r=node.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,bottom:r.bottom};}));
+                assert.ok(Math.abs(practical.x-academic.x)<2 && Math.abs(practical.width-academic.width)<2 && academic.y>=practical.bottom-1,'Evidence groups must stack at full width');
+                const cards=await groups.nth(1).locator('li').evaluateAll(nodes=>nodes.map(node=>{const r=node.getBoundingClientRect(),s=getComputedStyle(node);return {x:r.x,y:r.y,width:r.width,transform:s.textTransform,fontSize:parseFloat(s.fontSize),overflow:node.scrollWidth-node.clientWidth};}));
+                assert.ok(cards.every(card=>card.transform==='none' && card.fontSize>=13 && card.overflow<=1),'Evidence cards must use readable type without text overflow');
+                if(viewport.width>=1200)assert.ok(Math.abs(cards[0].y-cards[1].y)<2 && cards[1].x>cards[0].x,'Desktop academic cards must use two columns');
+                if(viewport.width<=400)assert.ok(cards.every(card=>Math.abs(card.x-cards[0].x)<2),'Mobile evidence cards must use one column');
+                await evidence.screenshot({path:`test-output/${engine}-${viewport.width}-${lang}-skills-evidence.png`});
+                await page.evaluate(()=>window.scrollTo(0,0));
                 const skillTotal = page.locator('[data-skill-total]');
                 await skillTotal.waitFor({state:'visible'});
                 assert.equal(await skillTotal.textContent(), String(expectedSkills), `Home catalogue total mismatch (${lang})`);
