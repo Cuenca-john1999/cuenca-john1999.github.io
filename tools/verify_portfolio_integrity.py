@@ -276,6 +276,7 @@ def check_required_content() -> None:
         'laboratory support and technical English',
         'Applied academic evidence',
         'data-education-evidence="credentials"',
+        'ICH Good Clinical Practice (GCP) E6(R3)',
         'Animal Experimentation course · Functions A+B+C',
         'Healthcare Centre Management',
         'Basic Level Occupational Risk Prevention',
@@ -283,8 +284,8 @@ def check_required_content() -> None:
     for marker in education_markers:
         if marker not in index:
             fail(f"education evolution marker missing from index.html: {marker}")
-    if index.count('class="credential-card"') != 4:
-        fail("education credentials must remain split into exactly four visible credential cards")
+    if index.count('class="credential-card"') != 5:
+        fail("education credentials must remain split into exactly five visible credential cards")
 
     workbench_milestone_markers = (
         'groups.milestonesItem3',

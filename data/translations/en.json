@@ -90,7 +90,7 @@
       "body": "Completed Spanish vocational qualifications: Técnico Superior en Laboratorio Clínico y Biomédico and Técnico en Operaciones de Laboratorio. The English descriptions explain the content of my Spanish qualifications.",
       "pointClinical": "Técnico Superior en Laboratorio Clínico y Biomédico · CEAC FP Oficial · 2025",
       "pointOperations": "Técnico en Operaciones de Laboratorio · IES Virgen de la Paloma · 2023",
-      "pointAdditional": "Certifications: Animal Experimentation A+B+C · Healthcare Centre Management · Basic Risk Prevention · Automation and Robotics"
+      "pointAdditional": "Certifications: ICH Good Clinical Practice E6(R3) · Animal Experimentation A+B+C · Healthcare Centre Management · Basic Risk Prevention · Automation and Robotics"
     },
     "skills": {
       "kicker": "Skills",
@@ -217,9 +217,9 @@
       "placement": "FCT / Erasmus+ placement at Celignis Biomass Analysis Laboratory, Limerick, Ireland, from 20 March to 31 May 2023. The placement work and responsibilities are documented separately in Experience and Workbench."
     },
     "additional": {
-      "badge": "4 documented credentials",
+      "badge": "5 documented credentials",
       "title": "Certifications & Additional Training",
-      "body": "Animal Experimentation - Functions A+B+C (Order ECC/566/2015) · course with practical training. A: care of animals; B: euthanasia of animals; C: performance of procedures. The formal programme covers animal welfare and the 3Rs, recognition of pain, suffering and distress, humane killing methods, minimally invasive procedures, anaesthesia for minor procedures, advanced anaesthesia for surgical or prolonged procedures, and principles of surgery. During the practical component of the course, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in procedures involving euthanasia during the course. Healthcare Centre Management · 100 h · 2025. Basic Level Occupational Risk Prevention · 2023. Additional non-regulated training, with Universal Robots mention: Siemens S7-1200/S7-1500 PLCs, GRAFCET, industrial communications (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, sensors and collaborative robotics with PolyScope, maintenance, safety and scripting.",
+      "body": "ICH Good Clinical Practice (GCP) E6(R3) · Global Health Training Centre · The Global Health Network · 5 December 2026 · E-learning. Certified course on the ICH E6(R3) principles, covering research ethics, clinical research roles, study design, initiation, risk-based conduct and study close-out. Certificate available on request. Animal Experimentation - Functions A+B+C (Order ECC/566/2015) · course with practical training. A: care of animals; B: euthanasia of animals; C: performance of procedures. The formal programme covers animal welfare and the 3Rs, recognition of pain, suffering and distress, humane killing methods, minimally invasive procedures, anaesthesia for minor procedures, advanced anaesthesia for surgical or prolonged procedures, and principles of surgery. During the practical component of the course, I personally performed animal handling, injections, anaesthesia, surgical procedures for sample/tissue collection and collection/extraction of animal samples. I also took part in procedures involving euthanasia during the course. Healthcare Centre Management · 100 h · 2025. Basic Level Occupational Risk Prevention · 2023. Additional non-regulated training, with Universal Robots mention: Siemens S7-1200/S7-1500 PLCs, GRAFCET, industrial communications (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, sensors and collaborative robotics with PolyScope, maintenance, safety and scripting.",
       "animal": {
         "meta": "Spanish Order ECC/566/2015 · Course diploma 2024",
         "title": "Animal Experimentation course · Functions A+B+C",
@@ -243,6 +243,12 @@
         "meta": "Instituto Tecnológico MasterD · 2018-2020",
         "title": "Automation and Robotics",
         "body": "Additional non-regulated training, with Universal Robots mention: Siemens S7-1200/S7-1500 PLCs, GRAFCET, industrial communications (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, sensors and collaborative robotics with PolyScope, maintenance, safety and scripting."
+      },
+      "gcp": {
+        "meta": "Global Health Training Centre · The Global Health Network · 5 December 2026 · E-learning",
+        "title": "ICH Good Clinical Practice (GCP) E6(R3)",
+        "body": "Certified course on the ICH E6(R3) principles, covering research ethics, clinical research roles, study design, initiation, risk-based conduct and study close-out. Certificate available on request.",
+        "link": "Official course information"
       }
     }
   },
@@ -297,7 +303,8 @@
       "analyticalPractical": "Academic practical work: UV–Vis spectrophotometry · UV-Vis nitrate determination · Infrared spectroscopy · Bradford protein assay · Lipid extraction and analysis · HCl/NaOH titrations · Redox and complexometric titrations · Conductimetry and potentiometry · Potentiometric titration · Gravimetric analysis · Turbidity measurement · Refractometry · pH measurement and calibration",
       "metrologyPractical": "Academic practical work: Acceptance sampling by attributes · Random sampling and sample size · Sample reduction and homogenisation · Dimensional metrology · Hydrostatic balance calibration · Thermal conductivity of materials · Polymer identification · Mechanical and metallographic testing · Particle-size analysis by sieving · Basic glass rod fabrication · Laboratory SOP writing · Safety and emergency equipment",
       "clinicalCoursework": "Formal coursework: Haematology · Haemostasis and coagulation (training) · Immunohaematology and transfusion (training) · Biochemical analysis · Immunodiagnostics · Flow cytometry and immunophenotyping (coursework) · Molecular biology and cytogenetics · Clinical microbiology · Clinical mycology (training) · Clinical parasitology (training) · Clinical virology (training) · Quality systems and LIMS (training)",
-      "automation": "Additional training: PLCs, industrial networks, SCADA/HMI and collaborative robotics"
+      "automation": "Additional training: PLCs, industrial networks, SCADA/HMI and collaborative robotics",
+      "gcp": "Good Clinical Practice (ICH E6(R3)) · certified training in research ethics and risk management"
     }
   },
   "projectCards": {

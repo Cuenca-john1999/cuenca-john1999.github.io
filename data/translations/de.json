@@ -90,7 +90,7 @@
       "body": "Abgeschlossene spanische Berufsausbildung im klinisch-biomedizinischen Labor sowie im Laborbetrieb. Die deutschen Bezeichnungen dienen der Einordnung meiner spanischen Abschlüsse.",
       "pointClinical": "Técnico Superior en Laboratorio Clínico y Biomédico · CEAC FP Oficial · 2025",
       "pointOperations": "Técnico en Operaciones de Laboratorio · IES Virgen de la Paloma · 2023",
-      "pointAdditional": "Zertifikate: Tierexperimentelle Funktionen A+B+C · Management von Gesundheitseinrichtungen · Grundkenntnisse im Arbeitsschutz · Automatisierung und Robotik"
+      "pointAdditional": "Zertifikate: Gute Klinische Praxis ICH E6(R3) · Tierexperimentelle Funktionen A+B+C · Management von Gesundheitseinrichtungen · Grundkenntnisse im Arbeitsschutz · Automatisierung und Robotik"
     },
     "skills": {
       "kicker": "Kompetenzen",
@@ -217,9 +217,9 @@
       "placement": "FCT- / Erasmus+-Praktikum bei Celignis Biomass Analysis Laboratory in Limerick, Irland, vom 20. März bis 31. Mai 2023. Tätigkeiten und Verantwortlichkeiten des Praktikums sind separat unter Erfahrung und in der Workbench dokumentiert."
     },
     "additional": {
-      "badge": "4 dokumentierte Nachweise",
+      "badge": "5 dokumentierte Nachweise",
       "title": "Zertifikate & Zusatzqualifikationen",
-      "body": "Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit praktischer Ausbildung. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im Praxisteil des Kurses führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich im Kurs an Verfahren mit, die eine Euthanasie einschlossen. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023. Nicht reglementierte Zusatzschulung mit Universal-Robots-Vermerk: Siemens S7-1200/S7-1500 SPS, GRAFCET, industrielle Kommunikation (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, Sensoren und kollaborative Robotik mit PolyScope, Wartung, Sicherheit und Scripting.",
+      "body": "Gute Klinische Praxis (GCP) nach ICH E6(R3) · Global Health Training Centre · The Global Health Network · 5. Dezember 2026 · E-Learning. Zertifizierter Kurs zu den ICH-E6(R3)-Grundsätzen mit Forschungsethik, Rollen in der klinischen Forschung, Studienplanung, Studienbeginn, risikobasierter Durchführung und Studienabschluss. Zertifikat auf Anfrage erhältlich. Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit praktischer Ausbildung. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im Praxisteil des Kurses führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Außerdem wirkte ich im Kurs an Verfahren mit, die eine Euthanasie einschlossen. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023. Nicht reglementierte Zusatzschulung mit Universal-Robots-Vermerk: Siemens S7-1200/S7-1500 SPS, GRAFCET, industrielle Kommunikation (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, Sensoren und kollaborative Robotik mit PolyScope, Wartung, Sicherheit und Scripting.",
       "animal": {
         "meta": "Dynamimed · spanischer Erlass ECC/566/2015 · Diplom 2024",
         "title": "Kurs Versuchstierkunde · Funktionen A+B+C",
@@ -243,6 +243,12 @@
         "meta": "Instituto Tecnológico MasterD · 2018-2020",
         "title": "Automatisierung und Robotik",
         "body": "Nicht reglementierte Zusatzschulung mit Universal-Robots-Vermerk: Siemens S7-1200/S7-1500 SPS, GRAFCET, industrielle Kommunikation (AS-i, CANopen, Modbus, Profibus), SCADA, HMI, Sensoren und kollaborative Robotik mit PolyScope, Wartung, Sicherheit und Scripting."
+      },
+      "gcp": {
+        "meta": "Global Health Training Centre · The Global Health Network · 5. Dezember 2026 · E-Learning",
+        "title": "Gute Klinische Praxis (GCP) nach ICH E6(R3)",
+        "body": "Zertifizierter Kurs zu den ICH-E6(R3)-Grundsätzen mit Forschungsethik, Rollen in der klinischen Forschung, Studienplanung, Studienbeginn, risikobasierter Durchführung und Studienabschluss. Zertifikat auf Anfrage erhältlich.",
+        "link": "Offizielle Kursinformationen"
       }
     }
   },
@@ -297,7 +303,8 @@
       "analyticalPractical": "Ausbildungspraktische Übungen: UV/Vis-Spektrophotometrie · UV-Vis-Nitratbestimmung · Infrarotspektroskopie · Proteinbestimmung nach Bradford · Lipidextraktion und -analytik · HCl-/NaOH-Titration · Redox- und komplexometrische Titrationen · Konduktometrie und Potentiometrie · Potentiometrische Titration · Gravimetrie · Trübungsmessung · Refraktometrie · pH-Messung und Kalibrierung",
       "metrologyPractical": "Ausbildungspraktische Übungen: Annahmestichprobenprüfung nach Attributen · Zufallsstichproben und Stichprobengröße · Probenverkleinerung und Homogenisierung · Dimensionelle Messtechnik · Kalibrierung hydrostatischer Waagen · Wärmeleitfähigkeit von Werkstoffen · Kunststoffidentifikation · Mechanische und metallografische Prüfungen · Korngrößenanalyse durch Siebung · Einfache Herstellung von Glasstäben · Erstellung von Labor-SOPs · Sicherheits- und Notfalleinrichtungen",
       "clinicalCoursework": "Berufsausbildung: Hämatologie · Hämostase und Gerinnung (Ausbildung) · Immunhämatologie und Transfusion (Ausbildung) · Biochemische Analytik · Immunodiagnostik · Durchflusszytometrie und Immunphänotypisierung (Ausbildung) · Molekularbiologie und Zytogenetik · Klinische Mikrobiologie · Klinische Mykologie (Ausbildung) · Klinische Parasitologie (Ausbildung) · Klinische Virologie (Ausbildung) · Qualitätssysteme und LIMS (Ausbildung)",
-      "automation": "Zusatzschulung: SPS, industrielle Netzwerke, SCADA/HMI und kollaborative Robotik"
+      "automation": "Zusatzschulung: SPS, industrielle Netzwerke, SCADA/HMI und kollaborative Robotik",
+      "gcp": "Gute Klinische Praxis (ICH E6(R3)) · zertifizierte Weiterbildung in Forschungsethik und Risikomanagement"
     }
   },
   "projectCards": {
