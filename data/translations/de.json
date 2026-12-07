@@ -90,7 +90,7 @@
       "body": "Abgeschlossene spanische Berufsausbildung im klinisch-biomedizinischen Labor sowie im Laborbetrieb. Die deutschen Bezeichnungen sind beschreibende Übersetzungen und keine Gleichwertigkeitsfeststellung.",
       "pointClinical": "Técnico Superior en Laboratorio Clínico y Biomédico · CEAC FP Oficial · 2025",
       "pointOperations": "Técnico en Operaciones de Laboratorio · IES Virgen de la Paloma · 2023",
-      "pointAdditional": "Zertifikate: Tierexperimentelle Funktionen A+B+C · Management von Gesundheitseinrichtungen · Grundkenntnisse im Arbeitsschutz"
+      "pointAdditional": "Zertifikate: Gute Klinische Praxis ICH E6(R3) · Tierexperimentelle Funktionen A+B+C · Management von Gesundheitseinrichtungen · Grundkenntnisse im Arbeitsschutz"
     },
     "skills": {
       "kicker": "Kompetenzen",
@@ -219,9 +219,9 @@
       "placement": "FCT- / Erasmus+-Praktikum bei Celignis Biomass Analysis Laboratory in Limerick, Irland, vom 20. März bis 31. Mai 2023. Tätigkeiten und Verantwortlichkeiten des Praktikums sind separat unter Erfahrung und in der Workbench dokumentiert."
     },
     "additional": {
-      "badge": "3 dokumentierte Nachweise",
+      "badge": "4 dokumentierte Nachweise",
       "title": "Zertifikate & Zusatzqualifikationen",
-      "body": "Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit beaufsichtigter Praxis. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im beaufsichtigten Praxisteil führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Ich war außerdem an beaufsichtigten Verfahren beteiligt, die eine Euthanasie einschlossen; dies wird nicht als eigenständige Durchführung dargestellt. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023.",
+      "body": "Gute Klinische Praxis (GCP) nach ICH E6(R3) · Global Health Training Centre · 5. Dezember 2026 · E-Learning. Zertifizierter Kurs zur Guten Klinischen Praxis mit Forschungsethik, Rollen in der klinischen Forschung, Studienplanung, Studienbeginn, risikobasierter Durchführung und Studienabschluss. Zertifikat auf Anfrage erhältlich. Versuchstierkunde - Funktionen A+B+C (Erlass ECC/566/2015) · Kurs mit beaufsichtigter Praxis. A: Pflege der Tiere; B: Tötung/Euthanasie der Tiere; C: Durchführung von Verfahren. Das formale Programm umfasst Tierwohl und 3R, das Erkennen von Schmerz, Leiden und Angst, tierschutzgerechte Tötungsmethoden, minimalinvasive Verfahren, Anästhesie bei kleineren Eingriffen, fortgeschrittene Anästhesie bei chirurgischen oder länger dauernden Verfahren sowie Grundlagen der Chirurgie. Im beaufsichtigten Praxisteil führte ich persönlich Tierhandling, Injektionen, Anästhesie, chirurgische Verfahren zur Proben-/Gewebegewinnung sowie die Gewinnung/Entnahme tierischer Proben durch. Ich war außerdem an beaufsichtigten Verfahren beteiligt, die eine Euthanasie einschlossen; dies wird nicht als eigenständige Durchführung dargestellt. Management von Gesundheitseinrichtungen · 100 Std. · 2025. Grundausbildung im Arbeitsschutz · 2023.",
       "animal": {
         "meta": "Dynamimed · spanischer Erlass ECC/566/2015 · Diplom 2024",
         "title": "Kurs Versuchstierkunde · Funktionen A+B+C",
@@ -240,6 +240,12 @@
         "meta": "2023",
         "title": "Grundausbildung im Arbeitsschutz",
         "body": "Zertifikat in Verbindung mit dem Modul Formación y Orientación Laboral der Qualifikation Operaciones de Laboratorio. Laut Zertifikat vermittelt die Ausbildung Kompetenzen für Verantwortlichkeiten, die den Tätigkeiten der Grundstufe der Arbeitsschutzprävention nach dem Königlichen Dekret 39/1997 entsprechen."
+      },
+      "gcp": {
+        "meta": "Global Health Training Centre · 5. Dezember 2026 · E-Learning",
+        "title": "Gute Klinische Praxis (GCP) nach ICH E6(R3)",
+        "body": "Zertifizierter Kurs zur Guten Klinischen Praxis mit Forschungsethik, Rollen in der klinischen Forschung, Studienplanung, Studienbeginn, risikobasierter Durchführung und Studienabschluss. Zertifikat auf Anfrage erhältlich.",
+        "link": "Offizielle Kursinformationen"
       }
     }
   },
@@ -289,7 +295,8 @@
       "description": "Durch Berufsausbildung, zertifizierte Zusatzqualifikationen oder akademische Projekte erworben; nicht als praktische Erfahrung aus den Laborpraktika dargestellt.",
       "microbiology": "Klinische Mikrobiologie",
       "virology": "Virologie · Literaturarbeit zur Bakteriophagentherapie",
-      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · beaufsichtigte Praxis · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen"
+      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · beaufsichtigte Praxis · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen",
+      "gcp": "Gute Klinische Praxis (ICH E6(R3)) · zertifizierte Weiterbildung in Forschungsethik und Risikomanagement"
     }
   },
   "projectCards": {
