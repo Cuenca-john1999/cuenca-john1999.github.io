@@ -24,9 +24,9 @@
     "finalProjectDocuments": "Documentos del trabajo final",
     "academicReferenceSummary": "Resumen de referencia académica",
     "europassQualificationSupplements": "Suplementos Europass de las titulaciones",
-    "skillsByEvidence": "Habilidades de laboratorio agrupadas por tipo de evidencia",
-    "documentedPracticalSkills": "Técnicas respaldadas por experiencia práctica de laboratorio documentada",
-    "academicTechnicalKnowledge": "Áreas respaldadas por formación y conocimiento técnico",
+    "skillsByEvidence": "Competencias de laboratorio",
+    "documentedPracticalSkills": "Técnicas y competencias aplicadas",
+    "academicTechnicalKnowledge": "Conocimientos especializados y formación complementaria",
     "selectedProjectTypes": "Tipos de proyecto seleccionados",
     "referenceAreas": "Áreas de referencia",
     "contactForm": "Formulario de contacto",
@@ -94,7 +94,7 @@
     },
     "skills": {
       "kicker": "Habilidades",
-      "title": "Habilidades de laboratorio agrupadas por experiencia práctica y formación."
+      "title": "Competencias de laboratorio y conocimientos especializados"
     },
     "projects": {
       "kicker": "Selección de trabajos",
@@ -284,27 +284,27 @@
   },
   "skillsEvidence": {
     "practical": {
-      "title": "Experiencia práctica de laboratorio documentada",
-      "description": "Aplicadas durante las prácticas de laboratorio en La Princesa y Celignis. El contexto, alcance y evidencias se documentan en Experiencia y Workbench.",
+      "title": "Técnicas y competencias aplicadas",
+      "description": "Técnicas desarrolladas y aplicadas en laboratorios, prácticas y formación profesional.",
       "molecular": "Extracción de ARN · PCR · Electroforesis · Genotipado de ratones transgénicos",
       "cellCulture": "Cultivo celular HaCaT · Cultivos estimulados por citocinas",
-      "immunology": "Aislamiento CD4/CD14 · ELISA · Western blot · Inmunohistoquímica · Inmunofluorescencia · Preparación de PBMC; preparación de geles, transferencia y bloqueo para Western blot",
+      "immunology": "Preparación de PBMC · Aislamiento CD4/CD14 · ELISA · Inmunohistoquímica · Inmunofluorescencia · Western blot: preparación de geles, transferencia y bloqueo",
       "analytical": "Humedad y cenizas · Materia volátil · Carbono fijo · CHNOS · TGA · Fusión de cenizas · BMP y biogás · FOS/TAC · ICP · DQO · Amonio · NIR/VISION · Filtración al vacío",
       "quality": "GLP y PNT (SOP) · Control estadístico interno · Documentación técnica · Instrumentación y mantenimiento",
       "organization": "Procesamiento de muestras humanas · Muestras animales y tejidos · Centrifugación de muestras biológicas · Trazabilidad y Thermal Excel · Gestión de material e inventario de investigación · Formación de nuevos practicantes"
     },
     "academic": {
-      "title": "Competencias técnicas y conocimientos especializados",
-      "description": "Competencias técnicas prácticas y conocimientos especializados adquiridos durante la formación profesional, cursos certificados y proyectos académicos.",
-      "microbiology": "Prácticas académicas: Preparación de medios y autoclave · Monitorización microbiológica ambiental · Recuento microbiológico y UFC · Tinciones microbiológicas · Aislamiento e identificación presuntiva · Filtración de membrana · Análisis microbiológico de alimentos · Microbiología de suelos · Antibiograma · Placas RODAC, sedimentación, hisopos, tubos inclinados y API 20 E",
+      "title": "Conocimientos especializados y formación complementaria",
+      "description": "Áreas de conocimiento, certificaciones y formación especializada.",
+      "microbiology": "Microbiología aplicada: Preparación de medios y autoclave · Monitorización microbiológica ambiental · Recuento microbiológico y UFC · Tinciones microbiológicas · Aislamiento e identificación presuntiva · Filtración de membrana · Análisis microbiológico de alimentos · Microbiología de suelos · Antibiograma · Placas RODAC, sedimentación, hisopos, tubos inclinados y API 20 E",
       "virology": "Virología · revisión bibliográfica sobre bacteriofagoterapia",
-      "animalModels": "Curso de Experimentación Animal · Funciones A+B+C · formación práctica · cuidado, eutanasia, procedimientos, anestesia y principios quirúrgicos",
-      "clinicalPractical": "Prácticas académicas: punción capilar, frotis, análisis de orina, citología y microscopía",
-      "analyticalPractical": "Prácticas académicas: Espectrofotometría UV-Vis · Determinación de nitratos por UV-Vis · Espectroscopía infrarroja · Cuantificación de proteínas por Bradford · Extracción y análisis de lípidos · Valoraciones HCl/NaOH · Valoraciones redox y complexométricas · Conductimetría y potenciometría · Valoración potenciométrica · Gravimetría · Medición de turbidez · Refractometría · Medición y calibración de pH",
-      "metrologyPractical": "Prácticas académicas: Muestreo de aceptación por atributos · Muestreo aleatorio y tamaño de muestra · Reducción y homogeneización de muestras · Metrología dimensional · Calibración de balanza hidrostática · Conductividad térmica de materiales · Identificación de polímeros · Ensayos mecánicos y metalográficos · Análisis granulométrico por tamizado · Fabricación básica de varillas de vidrio · Elaboración de PNT de laboratorio · Equipos de seguridad y emergencia",
-      "clinicalCoursework": "Formación reglada: Hematología · Hemostasia y coagulación (formación) · Inmunohematología y transfusión (formación) · Análisis bioquímico · Inmunodiagnóstico · Citometría de flujo e inmunofenotipado (formación) · Biología molecular y citogenética · Microbiología clínica · Micología clínica (formación) · Parasitología clínica (formación) · Virología clínica (formación) · Sistemas de calidad y LIMS (formación)",
-      "automation": "Formación complementaria: PLC, redes industriales, SCADA/HMI y robótica colaborativa",
-      "gcp": "Buena Práctica Clínica (ICH E6(R3)) · formación certificada en ética de la investigación y gestión de riesgos"
+      "animalModels": "Experimentación Animal · Funciones A+B+C · cuidado, eutanasia, procedimientos, anestesia y principios quirúrgicos",
+      "clinicalPractical": "Técnicas clínicas: Punción capilar, frotis, análisis de orina, citología y microscopía",
+      "analyticalPractical": "Química analítica: Espectrofotometría UV-Vis · Determinación de nitratos por UV-Vis · Espectroscopía infrarroja · Cuantificación de proteínas por Bradford · Extracción y análisis de lípidos · Valoraciones HCl/NaOH · Valoraciones redox y complexométricas · Conductimetría y potenciometría · Valoración potenciométrica · Gravimetría · Medición de turbidez · Refractometría · Medición y calibración de pH",
+      "metrologyPractical": "Metrología y control de calidad: Muestreo de aceptación por atributos · Muestreo aleatorio y tamaño de muestra · Reducción y homogeneización de muestras · Metrología dimensional · Calibración de balanza hidrostática · Conductividad térmica de materiales · Identificación de polímeros · Ensayos mecánicos y metalográficos · Análisis granulométrico por tamizado · Fabricación básica de varillas de vidrio · Elaboración de PNT de laboratorio · Equipos de seguridad y emergencia",
+      "clinicalCoursework": "Diagnóstico clínico y áreas afines: Hematología · Hemostasia y coagulación · Inmunohematología y transfusión · Análisis bioquímico · Inmunodiagnóstico · Citometría de flujo e inmunofenotipado · Biología molecular y citogenética · Microbiología clínica · Micología clínica · Parasitología clínica · Virología clínica · Sistemas de calidad y LIMS",
+      "automation": "Automatización y robótica · PLC, redes industriales, SCADA/HMI y robótica colaborativa",
+      "gcp": "Buena Práctica Clínica (ICH E6(R3)) · ética de la investigación y gestión de riesgos"
     }
   },
   "projectCards": {

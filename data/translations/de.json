@@ -24,9 +24,9 @@
     "finalProjectDocuments": "Dokumente zum Abschlussprojekt",
     "academicReferenceSummary": "Übersicht zur akademischen Referenz",
     "europassQualificationSupplements": "Europass-Zeugniserläuterungen",
-    "skillsByEvidence": "Laborkompetenzen nach Nachweisart gruppiert",
-    "documentedPracticalSkills": "Techniken mit dokumentierter praktischer Laborerfahrung",
-    "academicTechnicalKnowledge": "Bereiche aus Ausbildung und fachlichen Kenntnissen",
+    "skillsByEvidence": "Laborkompetenzen",
+    "documentedPracticalSkills": "Angewandte Labormethoden und Kompetenzen",
+    "academicTechnicalKnowledge": "Fachwissen und Zusatzqualifikationen",
     "selectedProjectTypes": "Ausgewählte Projektkategorien",
     "referenceAreas": "Referenzbereiche",
     "contactForm": "Kontaktformular",
@@ -94,7 +94,7 @@
     },
     "skills": {
       "kicker": "Kompetenzen",
-      "title": "Laborkompetenzen nach praktischer Erfahrung und formaler Ausbildung."
+      "title": "Laborkompetenzen und spezialisiertes Fachwissen"
     },
     "projects": {
       "kicker": "Ausgewählte Arbeiten",
@@ -284,27 +284,27 @@
   },
   "skillsEvidence": {
     "practical": {
-      "title": "Dokumentierte praktische Laborerfahrung",
-      "description": "Im Rahmen der Laborpraktika bei La Princesa und Celignis angewendet. Kontext, Umfang und Nachweise sind unter Erfahrung und in der Workbench dokumentiert.",
+      "title": "Angewandte Labormethoden und Kompetenzen",
+      "description": "Methoden aus der praktischen Laborarbeit, den Laborpraktika und der Berufsausbildung.",
       "molecular": "RNA-Extraktion · PCR · Elektrophorese · Genotypisierung transgener Mäuse",
       "cellCulture": "HaCaT-Zellkultur · Zytokinstimulierte Zellkultur",
-      "immunology": "CD4/CD14-Isolierung · ELISA · Western Blot · Immunhistochemie · Immunfluoreszenz · PBMC-Aufbereitung; Western-Blot-Gelherstellung, Transfer und Blocking",
+      "immunology": "PBMC-Aufbereitung · CD4/CD14-Isolierung · ELISA · Immunhistochemie · Immunfluoreszenz · Western Blot: Gelherstellung, Transfer und Blocking",
       "analytical": "Feuchte und Asche · Flüchtige Bestandteile · Fixkohlenstoff · CHNOS · TGA · Ascheschmelzverhalten · BMP und Biogas · FOS/TAC · ICP · CSB (COD/DQO) · Ammonium · NIR/VISION · Vakuumfiltration",
       "quality": "GLP und SOP · Interne statistische Qualitätskontrolle · Technische Dokumentation · Gerätebetrieb und Wartung",
       "organization": "Aufarbeitung humaner Proben · Tierische Proben und Gewebe · Zentrifugation biologischer Proben · Rückverfolgbarkeit und Thermal Excel · Material- und Bestandsverwaltung im Forschungslabor · Einarbeitung neuer Laborpraktikanten"
     },
     "academic": {
-      "title": "Ausbildung & Fachkenntnisse",
-      "description": "Kompetenzen aus der Berufsausbildung, zertifizierten Zusatzkursen und akademischen Projekten.",
-      "microbiology": "Ausbildungspraktische Übungen: Nährmedienherstellung und Autoklavieren · Mikrobiologisches Umgebungsmonitoring · Keimzahlbestimmung und KBE · Mikrobiologische Färbungen · Keimisolierung und präsumtive Identifizierung · Membranfiltration · Lebensmittelmikrobiologie · Bodenmikrobiologie · Antibiogramm · RODAC-Abklatschplatten, Sedimentation, Abstriche, Schrägagar und API 20 E",
+      "title": "Fachwissen und Zusatzqualifikationen",
+      "description": "Fachgebiete, Zertifikate und spezialisierte Weiterbildung.",
+      "microbiology": "Angewandte Mikrobiologie: Nährmedienherstellung und Autoklavieren · Mikrobiologisches Umgebungsmonitoring · Keimzahlbestimmung und KBE · Mikrobiologische Färbungen · Keimisolierung und präsumtive Identifizierung · Membranfiltration · Lebensmittelmikrobiologie · Bodenmikrobiologie · Antibiogramm · RODAC-Abklatschplatten, Sedimentation, Abstriche, Schrägagar und API 20 E",
       "virology": "Virologie · Literaturarbeit zur Bakteriophagentherapie",
-      "animalModels": "Kurs Versuchstierkunde · Funktionen A+B+C · praktische Ausbildung · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen",
-      "clinicalPractical": "Ausbildungspraktische Übungen: Kapillarblutentnahme, Blutausstriche, Urinanalytik, Zytologie und Mikroskopie",
-      "analyticalPractical": "Ausbildungspraktische Übungen: UV/Vis-Spektrophotometrie · UV-Vis-Nitratbestimmung · Infrarotspektroskopie · Proteinbestimmung nach Bradford · Lipidextraktion und -analytik · HCl-/NaOH-Titration · Redox- und komplexometrische Titrationen · Konduktometrie und Potentiometrie · Potentiometrische Titration · Gravimetrie · Trübungsmessung · Refraktometrie · pH-Messung und Kalibrierung",
-      "metrologyPractical": "Ausbildungspraktische Übungen: Annahmestichprobenprüfung nach Attributen · Zufallsstichproben und Stichprobengröße · Probenverkleinerung und Homogenisierung · Dimensionelle Messtechnik · Kalibrierung hydrostatischer Waagen · Wärmeleitfähigkeit von Werkstoffen · Kunststoffidentifikation · Mechanische und metallografische Prüfungen · Korngrößenanalyse durch Siebung · Einfache Herstellung von Glasstäben · Erstellung von Labor-SOPs · Sicherheits- und Notfalleinrichtungen",
-      "clinicalCoursework": "Berufsausbildung: Hämatologie · Hämostase und Gerinnung (Ausbildung) · Immunhämatologie und Transfusion (Ausbildung) · Biochemische Analytik · Immunodiagnostik · Durchflusszytometrie und Immunphänotypisierung (Ausbildung) · Molekularbiologie und Zytogenetik · Klinische Mikrobiologie · Klinische Mykologie (Ausbildung) · Klinische Parasitologie (Ausbildung) · Klinische Virologie (Ausbildung) · Qualitätssysteme und LIMS (Ausbildung)",
-      "automation": "Zusatzschulung: SPS, industrielle Netzwerke, SCADA/HMI und kollaborative Robotik",
-      "gcp": "Gute Klinische Praxis (ICH E6(R3)) · zertifizierte Weiterbildung in Forschungsethik und Risikomanagement"
+      "animalModels": "Versuchstierkunde · Funktionen A+B+C · Tierpflege, Euthanasie, Verfahren, Anästhesie und chirurgische Grundlagen",
+      "clinicalPractical": "Klinische Labormethoden: Kapillarblutentnahme, Blutausstriche, Urinanalytik, Zytologie und Mikroskopie",
+      "analyticalPractical": "Analytische Chemie: UV/Vis-Spektrophotometrie · UV-Vis-Nitratbestimmung · Infrarotspektroskopie · Proteinbestimmung nach Bradford · Lipidextraktion und -analytik · HCl-/NaOH-Titration · Redox- und komplexometrische Titrationen · Konduktometrie und Potentiometrie · Potentiometrische Titration · Gravimetrie · Trübungsmessung · Refraktometrie · pH-Messung und Kalibrierung",
+      "metrologyPractical": "Messtechnik und Qualitätskontrolle: Annahmestichprobenprüfung nach Attributen · Zufallsstichproben und Stichprobengröße · Probenverkleinerung und Homogenisierung · Dimensionelle Messtechnik · Kalibrierung hydrostatischer Waagen · Wärmeleitfähigkeit von Werkstoffen · Kunststoffidentifikation · Mechanische und metallografische Prüfungen · Korngrößenanalyse durch Siebung · Einfache Herstellung von Glasstäben · Erstellung von Labor-SOPs · Sicherheits- und Notfalleinrichtungen",
+      "clinicalCoursework": "Klinische Diagnostik und verwandte Fachgebiete: Hämatologie · Hämostase und Gerinnung · Immunhämatologie und Transfusion · Biochemische Analytik · Immunodiagnostik · Durchflusszytometrie und Immunphänotypisierung · Molekularbiologie und Zytogenetik · Klinische Mikrobiologie · Klinische Mykologie · Klinische Parasitologie · Klinische Virologie · Qualitätssysteme und LIMS",
+      "automation": "Automatisierung und Robotik · SPS, industrielle Netzwerke, SCADA/HMI und kollaborative Robotik",
+      "gcp": "Gute Klinische Praxis (ICH E6(R3)) · Forschungsethik und Risikomanagement"
     }
   },
   "projectCards": {

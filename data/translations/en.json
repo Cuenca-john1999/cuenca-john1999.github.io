@@ -24,9 +24,9 @@
     "finalProjectDocuments": "Final project documents",
     "academicReferenceSummary": "Academic reference summary",
     "europassQualificationSupplements": "Europass qualification supplements",
-    "skillsByEvidence": "Laboratory skills grouped by evidence type",
-    "documentedPracticalSkills": "Techniques supported by documented practical laboratory experience",
-    "academicTechnicalKnowledge": "Areas supported by formal training and technical knowledge",
+    "skillsByEvidence": "Laboratory competencies",
+    "documentedPracticalSkills": "Applied laboratory techniques and skills",
+    "academicTechnicalKnowledge": "Specialist knowledge and additional qualifications",
     "selectedProjectTypes": "Selected project types",
     "referenceAreas": "Reference areas",
     "contactForm": "Contact form",
@@ -94,7 +94,7 @@
     },
     "skills": {
       "kicker": "Skills",
-      "title": "Laboratory skills grouped by practical evidence and formal training."
+      "title": "Laboratory competencies and specialist knowledge"
     },
     "projects": {
       "kicker": "Selected Work",
@@ -284,27 +284,27 @@
   },
   "skillsEvidence": {
     "practical": {
-      "title": "Documented practical laboratory experience",
-      "description": "Used during the La Princesa and Celignis laboratory placements. Full context, scope and supporting evidence are documented in Experience and Workbench.",
+      "title": "Applied laboratory techniques and skills",
+      "description": "Techniques developed and applied in laboratory settings, placements and vocational training.",
       "molecular": "RNA extraction · PCR · Electrophoresis · Transgenic mouse genotyping",
       "cellCulture": "HaCaT cell culture · Cytokine-stimulated cell culture",
-      "immunology": "CD4/CD14 isolation · ELISA · Western blot · Immunohistochemistry · Immunofluorescence · PBMC preparation; Western blot gel preparation, transfer and blocking",
+      "immunology": "PBMC preparation · CD4/CD14 isolation · ELISA · Immunohistochemistry · Immunofluorescence · Western blot: gel preparation, transfer and blocking",
       "analytical": "Moisture and ash · Volatile matter · Fixed carbon · CHNOS · TGA · Ash melting · BMP and biogas · FOS/TAC · ICP · COD (CSB/DQO) · Ammonium · NIR/VISION · Vacuum filtration",
       "quality": "GLP and SOPs · Internal statistical quality control · Technical documentation · Instrumentation and maintenance",
       "organization": "Human sample processing · Animal samples and tissues · Centrifugation of biological samples · Traceability and Thermal Excel · Research laboratory materials and inventory · Training incoming laboratory interns"
     },
     "academic": {
-      "title": "Academic training & technical knowledge",
-      "description": "Skills developed through vocational training, certified courses and academic projects.",
-      "microbiology": "Academic practical work: Culture media preparation and autoclaving · Environmental microbiological monitoring · Microbial enumeration and CFU · Microbial staining · Microbial isolation and presumptive identification · Membrane filtration · Food microbiology · Soil microbiology · Antibiogram · RODAC contact plates, sedimentation, swabs, agar slants and API 20 E",
+      "title": "Specialist knowledge and additional qualifications",
+      "description": "Subject knowledge, certifications and specialist training.",
+      "microbiology": "Applied microbiology: Culture media preparation and autoclaving · Environmental microbiological monitoring · Microbial enumeration and CFU · Microbial staining · Microbial isolation and presumptive identification · Membrane filtration · Food microbiology · Soil microbiology · Antibiogram · RODAC contact plates, sedimentation, swabs, agar slants and API 20 E",
       "virology": "Virology · Bacteriophage literature review",
-      "animalModels": "Animal Experimentation course · Functions A+B+C · practical training · care, euthanasia, procedures, anaesthesia and surgical principles",
-      "clinicalPractical": "Academic practical work: capillary blood sampling, blood smears, urinalysis, cytology and microscopy",
-      "analyticalPractical": "Academic practical work: UV–Vis spectrophotometry · UV-Vis nitrate determination · Infrared spectroscopy · Bradford protein assay · Lipid extraction and analysis · HCl/NaOH titrations · Redox and complexometric titrations · Conductimetry and potentiometry · Potentiometric titration · Gravimetric analysis · Turbidity measurement · Refractometry · pH measurement and calibration",
-      "metrologyPractical": "Academic practical work: Acceptance sampling by attributes · Random sampling and sample size · Sample reduction and homogenisation · Dimensional metrology · Hydrostatic balance calibration · Thermal conductivity of materials · Polymer identification · Mechanical and metallographic testing · Particle-size analysis by sieving · Basic glass rod fabrication · Laboratory SOP writing · Safety and emergency equipment",
-      "clinicalCoursework": "Formal coursework: Haematology · Haemostasis and coagulation (training) · Immunohaematology and transfusion (training) · Biochemical analysis · Immunodiagnostics · Flow cytometry and immunophenotyping (coursework) · Molecular biology and cytogenetics · Clinical microbiology · Clinical mycology (training) · Clinical parasitology (training) · Clinical virology (training) · Quality systems and LIMS (training)",
-      "automation": "Additional training: PLCs, industrial networks, SCADA/HMI and collaborative robotics",
-      "gcp": "Good Clinical Practice (ICH E6(R3)) · certified training in research ethics and risk management"
+      "animalModels": "Animal Experimentation · Functions A+B+C · animal care, euthanasia, procedures, anaesthesia and surgical principles",
+      "clinicalPractical": "Clinical laboratory techniques: Capillary blood sampling, blood smears, urinalysis, cytology and microscopy",
+      "analyticalPractical": "Analytical chemistry: UV–Vis spectrophotometry · UV-Vis nitrate determination · Infrared spectroscopy · Bradford protein assay · Lipid extraction and analysis · HCl/NaOH titrations · Redox and complexometric titrations · Conductimetry and potentiometry · Potentiometric titration · Gravimetric analysis · Turbidity measurement · Refractometry · pH measurement and calibration",
+      "metrologyPractical": "Metrology and quality control: Acceptance sampling by attributes · Random sampling and sample size · Sample reduction and homogenisation · Dimensional metrology · Hydrostatic balance calibration · Thermal conductivity of materials · Polymer identification · Mechanical and metallographic testing · Particle-size analysis by sieving · Basic glass rod fabrication · Laboratory SOP writing · Safety and emergency equipment",
+      "clinicalCoursework": "Clinical diagnostics and related fields: Haematology · Haemostasis and coagulation · Immunohaematology and transfusion · Biochemical analysis · Immunodiagnostics · Flow cytometry and immunophenotyping · Molecular biology and cytogenetics · Clinical microbiology · Clinical mycology · Clinical parasitology · Clinical virology · Quality systems and LIMS",
+      "automation": "Automation and robotics · PLCs, industrial networks, SCADA/HMI and collaborative robotics",
+      "gcp": "Good Clinical Practice (ICH E6(R3)) · research ethics and risk management"
     }
   },
   "projectCards": {

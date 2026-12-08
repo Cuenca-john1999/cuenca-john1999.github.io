@@ -36,8 +36,10 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 await evidence.scrollIntoViewIfNeeded();
                 const groups=evidence.locator('.skills-evidence__group');
                 assert.equal(await groups.count(),2);
-                assert.equal(await groups.nth(0).locator('li').count(),6);
-                assert.equal(await groups.nth(1).locator('li').count(),8);
+                assert.equal(await groups.nth(0).locator('li').count(),10);
+                assert.equal(await groups.nth(1).locator('li').count(),5);
+                const skillsText=await evidence.innerText();
+                assert.ok(!/Prácticas académicas:|Academic practical work:|Ausbildungspraktische Übungen:|\(formación\)|\(training\)|\(coursework\)|\(Ausbildung\)/i.test(skillsText),'Skills overview must present competencies without repeated provenance labels');
                 const [practical,academic]=await groups.evaluateAll(nodes=>nodes.map(node=>{const r=node.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,bottom:r.bottom};}));
                 assert.ok(Math.abs(practical.x-academic.x)<2 && Math.abs(practical.width-academic.width)<2 && academic.y>=practical.bottom-1,'Evidence groups must stack at full width');
                 const cards=await groups.nth(1).locator('li').evaluateAll(nodes=>nodes.map(node=>{const r=node.getBoundingClientRect(),s=getComputedStyle(node);return {x:r.x,y:r.y,width:r.width,transform:s.textTransform,fontSize:parseFloat(s.fontSize),overflow:node.scrollWidth-node.clientWidth};}));

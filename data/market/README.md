@@ -5,4 +5,5 @@
 - `recruitment.json`: public application-package document allowlist and local labels.
 - `scientific-library.json`: educational notes, references, scope/limits and conceptual workflows. Drafts are not the author's original experiments or peer-reviewed papers.
 - Public documents must pass the PDF privacy checker. Do not add private CVs, confidential SOPs, grades, placement hours or unsupported professional recognition claims.
+- Present applied techniques together in the public skills overview, regardless of where acquired. Keep evidence categories and provenance in the detailed catalogue; group theoretical knowledge separately and retain legally relevant qualification limits. Avoid repeating training labels on every overview card.
 - Work only in `main_working`; run CI and merge into `main` when checks and review are complete. Do not create additional development branches.
