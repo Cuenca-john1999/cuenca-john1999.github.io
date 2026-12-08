@@ -35,7 +35,7 @@ const Language = (() => {
     const LANGUAGE_ROUTE = document.documentElement.dataset.languageRoute || '';
     const CV_BY_LANGUAGE = {
         en: 'assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf',
-        de: 'assets/documents/Jhon_M_Cuenca_CV_DE.pdf',
+        de: 'assets/documents/reviewed/de/Jhon-M-Cuenca_CV_Labor-Allgemein_DE.pdf',
         es: 'assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf'
     };
     const FINAL_PROJECT_BY_LANGUAGE = {

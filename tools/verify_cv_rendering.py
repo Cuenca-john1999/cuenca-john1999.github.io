@@ -61,7 +61,7 @@ def check_page(page, name, application):
 
 def verify():
     manifest = json.loads((OUT / "application-pdf-manifest.json").read_text(encoding="utf-8"))
-    paths = sorted({p for lang in ("es", "de", "en") for p in (ROOT / "assets/documents" / lang).glob("*.pdf")} | set((ROOT / "assets/documents").glob("Jhon_M_Cuenca_CV_*.pdf")) | set(OUT.glob("custom-cv-*.pdf")))
+    paths = sorted({p for lang in ("es", "de", "en") for p in (ROOT / "assets/documents" / lang).glob("*.pdf")} | set((ROOT / "assets/documents").glob("Jhon_M_Cuenca_CV_*.pdf")) | {p for lang in ("en", "de") for p in (ROOT / "assets/documents/reviewed" / lang).glob("*.pdf")} | set(OUT.glob("custom-cv-*.pdf")))
     assert paths and manifest
     verified = set()
     pages = 0
@@ -69,6 +69,7 @@ def verify():
     for path in paths:
         name = path.name
         application = name in manifest
+        reviewed = path.parent.parent.name == "reviewed"
         with fitz.open(path) as doc:
             assert doc.is_pdf and not doc.is_repaired and not doc.needs_pass and len(doc) > 0, name + ": malformed PDF"
             if name.startswith("custom-cv-"):
@@ -77,8 +78,9 @@ def verify():
             text = []
             for i, page in enumerate(doc):
                 page_name = f"{name} page {i+1}"
-                text.append(check_page(page, page_name, application))
-                page.get_pixmap(dpi=110, alpha=False).save(OUT / f"pdf-{path.parent.name}-{path.stem}-{i+1:02}.png")
+                text.append(check_page(page, page_name, application or reviewed))
+                prefix = "reviewed-" if reviewed else ""
+                page.get_pixmap(dpi=110, alpha=False).save(OUT / f"pdf-{prefix}{path.parent.name}-{path.stem}-{i+1:02}.png")
                 pages += 1
             if application:
                 expected = manifest[name]

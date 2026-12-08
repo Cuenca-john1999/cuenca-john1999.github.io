@@ -102,14 +102,12 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 assert.deepEqual(await page.locator('.site-header .site-nav a').allTextContents(),navText);
                 assert.equal(await page.locator('#explorer-theme').count(),0);
                 assert.equal(await page.locator('[data-application-package]').count(),0);
-                assert.equal(await page.locator('[data-public-cv]').count(),lang==='de'?9:10);
-                assert.equal(await page.locator('[data-cv-preview]').count(),lang==='de'?9:10);
-                assert.equal(await page.locator('[data-cv-download]').count(),lang==='de'?9:10);
-                if(lang!=='de'){
-                    assert.equal(await page.locator('[data-public-cv]').first().getAttribute('data-public-cv'),'master');
-                    const urls=await page.locator('[data-cv-preview]').evaluateAll(links=>links.map(a=>a.getAttribute('href')));
-                    assert.ok(urls.every(url=>url.includes('/reviewed/'+lang+'/')));
-                }
+                assert.equal(await page.locator('[data-public-cv]').count(),10);
+                assert.equal(await page.locator('[data-cv-preview]').count(),10);
+                assert.equal(await page.locator('[data-cv-download]').count(),10);
+                assert.equal(await page.locator('[data-public-cv]').first().getAttribute('data-public-cv'),'master');
+                const urls=await page.locator('[data-cv-preview]').evaluateAll(links=>links.map(a=>a.getAttribute('href')));
+                assert.ok(urls.every(url=>url.includes('/reviewed/'+lang+'/')));
                 if(viewport.width===1440){
                     const download=page.waitForEvent('download',{timeout:30000});
                     await page.locator('[data-cv-download]').first().click();

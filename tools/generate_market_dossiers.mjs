@@ -4,9 +4,11 @@ import {fileURLToPath} from 'node:url';
 import {resolve} from 'node:path';
 const root=fileURLToPath(new URL('../',import.meta.url));
 import { buildDossiers } from "../assets/js/cv-pdf-engine.mjs";
+import {buildReviewedCVs} from './reviewed-cv-renderer.mjs';
 import {composePreset,generate} from '../assets/js/cv-builder-core.mjs';
 const read=p=>readFileSync(resolve(root,p),'utf8');
 const files=buildDossiers(read);
+Object.assign(files,buildReviewedCVs(read).files);
 const data=JSON.parse(read('data/market/common-evidence.json')),cv=JSON.parse(read('data/market/cv.json'));
 // Public static CVs and the interactive preset use exactly the same composition.
 const models=JSON.parse(read('data/market/cv-public-models.json'));

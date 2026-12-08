@@ -467,7 +467,7 @@ def check_localized_static_fallbacks() -> None:
         "de/index.html": (
             "Klinische, biomedizinische<br>und analytische Laborarbeit",
             "Ein Laborprofil geprägt von",
-            "Jhon_M_Cuenca_CV_DE.pdf",
+            "reviewed/de/Jhon-M-Cuenca_CV_Labor-Allgemein_DE.pdf",
             "bacteriophage-therapy-final-project_DE.pdf",
             "Profil im klinisch-biomedizinischen Labor mit praktischer Erfahrung",
             'data-current-market="de"',
@@ -636,7 +636,7 @@ def check_shared_evidence() -> None:
         fail("shared evidence IDs are not unique and complete")
     for lang, path in (("en","index.html"),("es","es/index.html"),("de","de/index.html")):
         source = (ROOT / path).read_text(encoding="utf-8")
-        if 'id="recruitment-hub"' not in source or source.count("data-application-package") != 0 or source.count("data-public-cv=") != (10 if lang in ("es", "en") else 9):
+        if 'id="recruitment-hub"' not in source or source.count("data-application-package") != 0 or source.count("data-public-cv=") != 10:
             fail(f"recruitment hub missing in {lang}")
         found = re.findall(r'data-skill-key="([^"]+)"', source)
         if set(found) != keys or len(found) != len(keys):

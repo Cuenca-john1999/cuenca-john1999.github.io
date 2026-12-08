@@ -120,7 +120,7 @@ def main() -> None:
                 block(path.name, "excluded academic detail in public market dossier")
 
     models = json.loads((ROOT / "data/market/cv-public-models.json").read_text(encoding="utf-8"))
-    for lang, master in (("es", "Jhon-M-Cuenca_CV_Maestro_ES.pdf"), ("en", "Jhon-M-Cuenca_CV_Master_EN.pdf")):
+    for lang, master in (("es", "Jhon-M-Cuenca_CV_Maestro_ES.pdf"), ("en", "Jhon-M-Cuenca_CV_Master_EN.pdf"), ("de", "Jhon-M-Cuenca_CV_Master_DE.pdf")):
         reviewed = DOCUMENTS / "reviewed" / lang
         expected = {model[lang]["filename"]: 2 for model in models.values()}
         expected[master] = 6 if lang == 'es' else 5
@@ -133,6 +133,10 @@ def main() -> None:
                     reader = PdfReader(str(path))
                     if len(reader.pages) != count or any(not (p.extract_text() or "").strip() for p in reader.pages):
                         block(filename, "incorrect reviewed CV page count or missing selectable text")
+                    if lang in ("en", "de"):
+                        cv_text = " ".join(" ".join((p.extract_text() or "") for p in reader.pages).split())
+                        if "E6(R3)" not in cv_text or "Global Health Training Centre" not in cv_text:
+                            block(filename, "missing verified Good Clinical Practice certificate")
                 except Exception as exc:
                     block(filename, f"unreadable reviewed CV ({type(exc).__name__})")
 

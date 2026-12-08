@@ -338,7 +338,7 @@ def render_main(language: str) -> str:
     source = source.replace('href="assets/', 'href="../assets/')
     source = source.replace('src="assets/', 'src="../assets/')
     source = source.replace('href="privacy.html"', f'href="../privacy.html?lang={language}"')
-    public_cv = '../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf' if language == 'es' else f'../assets/documents/Jhon_M_Cuenca_CV_{language.upper()}.pdf'
+    public_cv = '../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf' if language == 'es' else '../assets/documents/reviewed/de/Jhon-M-Cuenca_CV_Labor-Allgemein_DE.pdf'
     source = source.replace('../assets/documents/Jhon_M_Cuenca_CV_EN.pdf', public_cv)
     source = source.replace('../assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf', public_cv)
     source = source.replace('../assets/documents/bacteriophage-therapy-final-project_EN.pdf', f'../assets/documents/bacteriophage-therapy-final-project_{language.upper()}.pdf')

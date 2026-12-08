@@ -1,0 +1,2102 @@
+{
+  "language": "de",
+  "source": "Reviewed Spanish public CV collection, a653a56; updated 2026-12-08 with ICH E6(R3) course certificate dated 2026-12-05.; German translation of the reviewed English content.",
+  "documents": [
+    {
+      "key": "Naturwissenschaftlicher-Unterricht",
+      "name": "Naturwissenschaftlicher Unterricht",
+      "subtitle": "Technische Unterstützung für Laborpraktika und MINT-Unterricht",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Labortechniker mit zwei staatlich anerkannten spanischen Berufsabschlüssen, Erfahrung als Kursleiter für pädagogische Robotik sowie Laborpraktika in Forschung und instrumenteller Analytik. Praktische Kompetenzen in der Vorbereitung und Demonstration von Verfahren, Ressourcenorganisation und Wissenschaftskommunikation."
+          ],
+          [
+            "h",
+            "UNTERRICHTS- UND TECHNISCHE ERFAHRUNG"
+          ],
+          [
+            "b",
+            "FORM-ED / WASHI — Kursleiter für pädagogische Robotik, Madrid (FORM-ED 2020–2021; WASHI 2020). MINT-Unterricht, Lehrmaterialien, Organisation und Ressourcen."
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "RNA-Extraktion, PCR, Elektrophorese und Genotypisierung transgener Mäuse mittels DNA-Aufreinigung; ELISA, Gelherstellung, Transfer und Blocking für Western Blot; Mitwirkung bei Immunhistochemie und Immunfluoreszenz."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "b",
+            "Entwicklung einer zweisprachigen wissenschaftlichen Website für die Forschungsgruppe."
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, TGA, Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung; FOS/TAC, ICP, CSB, Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "Zunehmende Verantwortung bei der Bestimmung flüchtiger Bestandteile und Einarbeitung neuer Laborpraktikanten."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN UND EXPERIMENTELLE UNTERSTÜTZUNG"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Vorbereitung und Demonstration experimenteller Verfahren, Dokumentation, Berechnungen, Präsentation und Diskussion von Ergebnissen."
+          ],
+          [
+            "b",
+            "Kapillarblutentnahme, Blutausstriche und Färbungen; Beobachtung von Blutzellen, bukkale Exfoliativzytologie und Urinanalytik in Gruppenarbeit (Teststreifen, Zentrifugation und Sedimentuntersuchung)."
+          ],
+          [
+            "b",
+            "Hellfeldmikroskopie, Nativ- und Färbepräparate, Beobachtung normaler und pathologischer humaner Histologie sowie morphologische Identifizierung von Zellen und Mikroorganismen."
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Gram-, Einfach-, Negativ- und Endosporenfärbung; Morphologie von Bakterien, Hefen und Schimmelpilzen."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Kinetik in Abhängigkeit von Konzentration und Temperatur, Stöchiometrie, Ausbeute und Massenerhaltung; Destillation, Kristallisation, Filtration, alkalischer Aufschluss und Temperaturkontrolle."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "Instituto Tecnológico MasterD — Automatisierung und Robotik (2018–2020), Zusatzvermerk Universal Robots, nicht formale Weiterbildung. Siemens-SPS, GRAFCET, Sensoren, SCADA/HMI, industrielle Netzwerke und kollaborative Robotik."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "b",
+            "Dynamimed S.L.U. — Versuchstierkunde, Funktionen A+B+C (Kurs 2023, Diplom 2024). Tierwohl, 3R, Handling, Probengewinnung, Anästhesie und Grundlagen experimenteller Chirurgie. Kursdiplom; keine individuelle behördliche Zulassung."
+          ],
+          [
+            "h",
+            "PROJEKTE UND WISSENSCHAFTSKOMMUNIKATION"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Chitosan und Mikroplastik für AETEL 2025 — eigener konzeptioneller Vorschlag zu Charakterisierung, Adsorption und Biokompatibilität; nicht durchgeführt oder zum Wettbewerb eingereicht."
+          ],
+          [
+            "b",
+            "Konzeptionelle Planung eines Molekularlabors: Grundrisse, beschreibender Bericht, Probenannahme und -vorbereitung, Prä-PCR- und Post-PCR-Bereiche, Zytogenetik, Dekontamination und Abfall."
+          ],
+          [
+            "b",
+            "Forschung zur Darmmikrobiota — eigenständige akademische Literaturübersicht und Projekt zur Wissenschaftskommunikation."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Labor-Allgemein",
+      "name": "Allgemeines Laborprofil",
+      "subtitle": "Klinisch-biomedizinische und analytische Laborarbeit",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Zwei staatliche spanische Berufsabschlüsse in Gesundheitswesen und Chemie. Laborpraktika in immunologischer und molekularbiologischer Forschung sowie Biomasseanalytik, ergänzt durch praktische Kompetenzen in Diagnostik, Mikrobiologie, chemischer Analytik, Messtechnik und Laborbetrieb."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "Aufarbeitung von Serum, peripherem Blut und Buffy Coat; PBMC-Aufbereitung, CD4/CD14-Zellisolierung, Zentrifugation und Aufarbeitung muriner Gewebe und lymphatischer Organe mit Probengewinnung unter Aufsicht."
+          ],
+          [
+            "b",
+            "RNA-Extraktion, PCR, Elektrophorese und Genotypisierung transgener Mäuse mittels DNA-Aufreinigung; ELISA, Gelherstellung, Transfer und Blocking für Western Blot; Mitwirkung bei Immunhistochemie und Immunfluoreszenz."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, TGA, Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung; FOS/TAC, ICP, CSB, Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Zunehmende Verantwortung bei der Bestimmung flüchtiger Bestandteile und Einarbeitung neuer Laborpraktikanten."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Kapillarblutentnahme, Blutausstriche und Färbungen; Beobachtung von Blutzellen, bukkale Exfoliativzytologie und Urinanalytik in Gruppenarbeit (Teststreifen, Zentrifugation und Sedimentuntersuchung)."
+          ],
+          [
+            "b",
+            "Hellfeldmikroskopie, Nativ- und Färbepräparate, Beobachtung normaler und pathologischer humaner Histologie sowie morphologische Identifizierung von Zellen und Mikroorganismen."
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Luftmonitoring mittels Sedimentationsplatten, Oberflächenmonitoring mit RODAC-Abklatschplatten und Personalmonitoring mittels Tupfern; Wasserfiltration durch 0,45-µm-Membranen und Berechnung von KBE/100 mL."
+          ],
+          [
+            "b",
+            "Bodenmikrobiologie (KBE/g); präsumtive Identifizierung in Gruppenarbeit mittels Differenzialmedien, Oxidase, Kligler und API 20 E; Antibiogramm mittels Agardiffusion und Messung der Hemmhöfe."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Konduktometrie, potentiometrische Titration, pH- und Elektrodenkalibrierung, Trübungsmessung mit NTU-Standards, Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Hämatologie, Hämostase, Gerinnung, Immunhämatologie, Transfusionsverträglichkeit und Coombs-Tests; Grundlagen der Zellzählung und automatisierter Analysegeräte."
+          ],
+          [
+            "b",
+            "Immunodiagnostik: Immunassays, Serologie, Agglutination, Autoimmunität, Durchflusszytometrie, FACS, Immunphänotypisierung, HLA und Luminex."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "Dynamimed S.L.U. — Versuchstierkunde, Funktionen A+B+C (Kurs 2023, Diplom 2024). Tierwohl, 3R, Handling, Probengewinnung, Anästhesie und Grundlagen experimenteller Chirurgie. Kursdiplom; keine individuelle behördliche Zulassung."
+          ],
+          [
+            "b",
+            "Instituto Tecnológico MasterD — Automatisierung und Robotik (2018–2020), Zusatzvermerk Universal Robots, nicht formale Weiterbildung. Siemens-SPS, GRAFCET, Sensoren, SCADA/HMI, industrielle Netzwerke und kollaborative Robotik."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "h",
+            "PROJEKTE"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Konzeptionelle Planung eines Molekularlabors: Grundrisse, beschreibender Bericht, Probenannahme und -vorbereitung, Prä-PCR- und Post-PCR-Bereiche, Zytogenetik, Dekontamination und Abfall."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Klinische-Diagnostik",
+      "name": "Klinische Diagnostik",
+      "subtitle": "Klinisches Labor und Probenmanagement",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Höherer spanischer Berufsabschluss im klinisch-biomedizinischen Labor sowie Ausbildung in Gesundheitswesen und Chemie. FCT-Laborpraktikum in Immunologie und Molekularbiologie mit Aufarbeitung biologischer Proben und experimentellen Methoden; Fachkenntnisse in Hämatologie, klinischer Biochemie, Immunodiagnostik und Mikrobiologie."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "Aufarbeitung von Serum, peripherem Blut und Buffy Coat; PBMC-Aufbereitung, CD4/CD14-Zellisolierung, Zentrifugation und Aufarbeitung muriner Gewebe und lymphatischer Organe mit Probengewinnung unter Aufsicht."
+          ],
+          [
+            "b",
+            "RNA-Extraktion, PCR, Elektrophorese und Genotypisierung transgener Mäuse mittels DNA-Aufreinigung; ELISA, Gelherstellung, Transfer und Blocking für Western Blot; Mitwirkung bei Immunhistochemie und Immunfluoreszenz."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ],
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN IM KLINISCHEN LABOR"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Kapillarblutentnahme, Blutausstriche und Färbungen; Beobachtung von Blutzellen, bukkale Exfoliativzytologie und Urinanalytik in Gruppenarbeit (Teststreifen, Zentrifugation und Sedimentuntersuchung)."
+          ],
+          [
+            "b",
+            "Hellfeldmikroskopie, Nativ- und Färbepräparate, Beobachtung normaler und pathologischer humaner Histologie sowie morphologische Identifizierung von Zellen und Mikroorganismen."
+          ],
+          [
+            "b",
+            "Agarosegelelektrophorese genomischer DNA und PCR-Produkte, Größenmarker und Bandeninterpretation; qualitativer Nachweis von Bioelementen."
+          ]
+        ],
+        [
+          [
+            "h",
+            "WEITERE TECHNISCHE KOMPETENZEN"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Gram-, Einfach-, Negativ- und Endosporenfärbung; Morphologie von Bakterien, Hefen und Schimmelpilzen."
+          ],
+          [
+            "b",
+            "Bodenmikrobiologie (KBE/g); präsumtive Identifizierung in Gruppenarbeit mittels Differenzialmedien, Oxidase, Kligler und API 20 E; Antibiogramm mittels Agardiffusion und Messung der Hemmhöfe."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Hämatologie, Hämostase, Gerinnung, Immunhämatologie, Transfusionsverträglichkeit und Coombs-Tests; Grundlagen der Zellzählung und automatisierter Analysegeräte."
+          ],
+          [
+            "b",
+            "Klinische Biochemie: Stoffwechsel, Enzyme, ISE-Elektrolyte, Blutgase, Körperflüssigkeiten, Endokrinologie, Tumormarker, Toxikologie und Screening."
+          ],
+          [
+            "b",
+            "Immunodiagnostik: Immunassays, Serologie, Agglutination, Autoimmunität, Durchflusszytometrie, FACS, Immunphänotypisierung, HLA und Luminex."
+          ],
+          [
+            "b",
+            "Molekularbiologie und Zytogenetik: konventionelle PCR und Varianten (RT-PCR, qPCR), Karyotypisierung, Hybridisierung, FISH/CISH, Sequenzierung und rekombinante DNA."
+          ],
+          [
+            "b",
+            "Klinische Mikrobiologie: Kultur, Identifizierung, biochemische Tests, automatisierte Systeme, MALDI-TOF, Antibiotikaempfindlichkeit, Biosicherheit, Mykologie, Parasitologie und Virologie."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Präanalytisches Probenmanagement: Annahme, Identifizierung, Antikoagulanzien, Konservierung, Kryokonservierung, Kodierung, Transport, Rückverfolgbarkeit und Biobanken."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "CEAC FP Oficial — Fachkurs Management von Gesundheitseinrichtungen (2025)."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "b",
+            "Dynamimed S.L.U. — Versuchstierkunde, Funktionen A+B+C (Kurs 2023, Diplom 2024). Tierwohl, 3R, Handling, Probengewinnung, Anästhesie und Grundlagen experimenteller Chirurgie. Kursdiplom; keine individuelle behördliche Zulassung."
+          ],
+          [
+            "h",
+            "WISSENSCHAFTLICHE UND AKADEMISCHE PROJEKTE"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Konzeptionelle Planung eines Molekularlabors: Grundrisse, beschreibender Bericht, Probenannahme und -vorbereitung, Prä-PCR- und Post-PCR-Bereiche, Zytogenetik, Dekontamination und Abfall."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Biomedizinische-Forschung",
+      "name": "Biomedizinische Forschung",
+      "subtitle": "Immunologie, Molekularbiologie und experimentelle Unterstützung",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Labortechniker mit Laborpraktikum in immunologischer und molekularbiologischer Forschung. Praktische Erfahrung in adhärenter Zellkultur, Probenaufarbeitung, PBMC-Aufbereitung, Zellisolierung sowie molekularbiologischen und immunologischen Methoden; Zusatzqualifikation in Versuchstierkunde."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Mitwirkung an Untersuchungen zellulärer, molekularer und pathophysiologischer Mechanismen entzündlicher und autoimmuner Erkrankungen, einschließlich der Arbeit in einem Forschungsumfeld mit murinen Primärzellen."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "Aufarbeitung von Serum, peripherem Blut und Buffy Coat; PBMC-Aufbereitung, CD4/CD14-Zellisolierung, Zentrifugation und Aufarbeitung muriner Gewebe und lymphatischer Organe mit Probengewinnung unter Aufsicht."
+          ],
+          [
+            "b",
+            "RNA-Extraktion, PCR, Elektrophorese und Genotypisierung transgener Mäuse mittels DNA-Aufreinigung; ELISA, Gelherstellung, Transfer und Blocking für Western Blot; Mitwirkung bei Immunhistochemie und Immunfluoreszenz."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "b",
+            "Entwicklung einer zweisprachigen wissenschaftlichen Website für die Forschungsgruppe."
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Hellfeldmikroskopie, Nativ- und Färbepräparate, Beobachtung normaler und pathologischer humaner Histologie sowie morphologische Identifizierung von Zellen und Mikroorganismen."
+          ],
+          [
+            "b",
+            "Agarosegelelektrophorese genomischer DNA und PCR-Produkte, Größenmarker und Bandeninterpretation; qualitativer Nachweis von Bioelementen."
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Immunodiagnostik: Immunassays, Serologie, Agglutination, Autoimmunität, Durchflusszytometrie, FACS, Immunphänotypisierung, HLA und Luminex."
+          ],
+          [
+            "b",
+            "Molekularbiologie und Zytogenetik: konventionelle PCR und Varianten (RT-PCR, qPCR), Karyotypisierung, Hybridisierung, FISH/CISH, Sequenzierung und rekombinante DNA."
+          ],
+          [
+            "b",
+            "Dunkelfeld-, Phasenkontrast-, DIC-, Fluoreszenz-, Konfokal- und Elektronenmikroskopie; digitale Bildgebung, Pathophysiologie sowie zelluläre und humorale Immunität."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "Dynamimed S.L.U. — Versuchstierkunde, Funktionen A+B+C (Kurs 2023, Diplom 2024). Tierwohl, 3R, Handling, Probengewinnung, Anästhesie und Grundlagen experimenteller Chirurgie. Kursdiplom; keine individuelle behördliche Zulassung."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "h",
+            "WISSENSCHAFTLICHE UND AKADEMISCHE PROJEKTE"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Chitosan und Mikroplastik für AETEL 2025 — eigener konzeptioneller Vorschlag zu Charakterisierung, Adsorption und Biokompatibilität; nicht durchgeführt oder zum Wettbewerb eingereicht."
+          ],
+          [
+            "b",
+            "Konzeptionelle Planung eines Molekularlabors: Grundrisse, beschreibender Bericht, Probenannahme und -vorbereitung, Prä-PCR- und Post-PCR-Bereiche, Zytogenetik, Dekontamination und Abfall."
+          ],
+          [
+            "b",
+            "Forschung zur Darmmikrobiota — eigenständige akademische Literaturübersicht und Projekt zur Wissenschaftskommunikation."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Mikrobiologie-und-Qualitaet",
+      "name": "Mikrobiologie und Qualität",
+      "subtitle": "Mikrobiologie, Qualitätskontrolle und aseptische Techniken",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Zwei staatliche spanische Berufsabschlüsse in Gesundheitswesen und Chemie mit praktischen Kompetenzen in Umwelt-, Lebensmittel- und Bodenmikrobiologie. Laborerfahrung mit aseptischen Techniken, Probenvorbereitung, GLP, SOPs, Rückverfolgbarkeit und technischer Dokumentation."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "Aufarbeitung von Serum, peripherem Blut und Buffy Coat; PBMC-Aufbereitung, CD4/CD14-Zellisolierung, Zentrifugation und Aufarbeitung muriner Gewebe und lymphatischer Organe mit Probengewinnung unter Aufsicht."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Zunehmende Verantwortung bei der Bestimmung flüchtiger Bestandteile und Einarbeitung neuer Laborpraktikanten."
+          ],
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN IN DER MIKROBIOLOGIE"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Gram-, Einfach-, Negativ- und Endosporenfärbung; Morphologie von Bakterien, Hefen und Schimmelpilzen."
+          ],
+          [
+            "b",
+            "Luftmonitoring mittels Sedimentationsplatten, Oberflächenmonitoring mit RODAC-Abklatschplatten und Personalmonitoring mittels Tupfern; Wasserfiltration durch 0,45-µm-Membranen und Berechnung von KBE/100 mL."
+          ],
+          [
+            "b",
+            "Bodenmikrobiologie (KBE/g); präsumtive Identifizierung in Gruppenarbeit mittels Differenzialmedien, Oxidase, Kligler und API 20 E; Antibiogramm mittels Agardiffusion und Messung der Hemmhöfe."
+          ],
+          [
+            "b",
+            "Homogenisierung mit einem Stomacher; Enterobakterien, aerobe mesophile Keime, Schimmelpilze und Hefen in Lebensmitteln."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "WEITERE TECHNISCHE KOMPETENZEN"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Hellfeldmikroskopie, Nativ- und Färbepräparate, Beobachtung normaler und pathologischer humaner Histologie sowie morphologische Identifizierung von Zellen und Mikroorganismen."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Konduktometrie, potentiometrische Titration, pH- und Elektrodenkalibrierung, Trübungsmessung mit NTU-Standards, Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Zufalls- und Annahmestichproben, Stichprobengröße, Bodenprobenahme (Feuchte, pH, Textur und Schüttdichte); Probenteilung durch Viertelung und Homogenisierung von Feststoffen."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Klinische Mikrobiologie: Kultur, Identifizierung, biochemische Tests, automatisierte Systeme, MALDI-TOF, Antibiotikaempfindlichkeit, Biosicherheit, Mykologie, Parasitologie und Virologie."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Sicherheit und Laborbetrieb: Gefahrstoffklassifizierung, Reagenziendokumentation, chemische Verträglichkeit, Abfall, Lagerung, Versorgungssysteme und Grundlagen elektromechanischer Wartung."
+          ],
+          [
+            "b",
+            "Management biologischer Proben: Annahme, Identifizierung, Konservierung, Kodierung, Transport und Rückverfolgbarkeit."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "b",
+            "CEAC FP Oficial — Fachkurs Management von Gesundheitseinrichtungen (2025)."
+          ],
+          [
+            "h",
+            "PROJEKTE"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Konzeptionelle Planung eines Molekularlabors: Grundrisse, beschreibender Bericht, Probenannahme und -vorbereitung, Prä-PCR- und Post-PCR-Bereiche, Zytogenetik, Dekontamination und Abfall."
+          ],
+          [
+            "b",
+            "Forschung zur Darmmikrobiota — eigenständige akademische Literaturübersicht und Projekt zur Wissenschaftskommunikation."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Analytische-Chemie",
+      "name": "Analytische Chemie",
+      "subtitle": "Physikalisch-chemische und instrumentelle Analytik",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Spanische Berufsabschlüsse im Laborbetrieb sowie im klinisch-biomedizinischen Labor. Erasmus+-Praktikum in physikalisch-chemischer, instrumenteller und thermochemischer Biomasseanalytik; praktische Kompetenzen in analytischer Chemie, Gravimetrie, Volumetrie, Spektroskopie und Laborbetrieb."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, TGA, Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung; FOS/TAC, ICP, CSB, Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Instrumentierung: TGA Q500, Elementar Vario MACRO Cube, CARBOLITE- und Carbolite Gero CAF G5 BIO-Öfen, BMP-Einheiten, Biogas 5000, Waagen, Wasserbäder und Mikropipetten."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Probenmatrices: Pflanzenkohle, Bioöle, Fette, Melasse, Gärreste, Glycerin, Meeresalgen sowie landwirtschaftliche und industrielle Reststoffe. Unterstützung von Kundenanalysen und der Projekte SteamBioAfrica und BIO4Africa."
+          ],
+          [
+            "b",
+            "Zunehmende Verantwortung bei der Bestimmung flüchtiger Bestandteile und Einarbeitung neuer Laborpraktikanten."
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "RNA-Extraktion, PCR, Elektrophorese und Genotypisierung transgener Mäuse mittels DNA-Aufreinigung; ELISA, Gelherstellung, Transfer und Blocking für Western Blot; Mitwirkung bei Immunhistochemie und Immunfluoreszenz."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN IN DER ANALYTISCHEN CHEMIE"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "IR-Spektroskopie von Ölen; Soxhlet-Extraktion und Lipidgravimetrie, Eindampfen und Nickelfällung mit Dimethylglyoxim."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Konduktometrie, potentiometrische Titration, pH- und Elektrodenkalibrierung, Trübungsmessung mit NTU-Standards, Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Kinetik in Abhängigkeit von Konzentration und Temperatur, Stöchiometrie, Ausbeute und Massenerhaltung; Destillation, Kristallisation, Filtration, alkalischer Aufschluss und Temperaturkontrolle."
+          ],
+          [
+            "b",
+            "Titrierbare Säure von Milch und Essig, Feuchtgluten, Fehling- und Lugol-Proben, Hydrolyse und Refraktometrie von Säften."
+          ],
+          [
+            "b",
+            "Zufalls- und Annahmestichproben, Stichprobengröße, Bodenprobenahme (Feuchte, pH, Textur und Schüttdichte); Probenteilung durch Viertelung und Homogenisierung von Feststoffen."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Grundlagen der Planar- und Säulenchromatographie, GC und HPLC; optische Methoden, Fluorimetrie, Chemilumineszenz, Nephelometrie, Turbidimetrie und Flammenphotometrie."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Sicherheit und Laborbetrieb: Gefahrstoffklassifizierung, Reagenziendokumentation, chemische Verträglichkeit, Abfall, Lagerung, Versorgungssysteme und Grundlagen elektromechanischer Wartung."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "Instituto Tecnológico MasterD — Automatisierung und Robotik (2018–2020), Zusatzvermerk Universal Robots, nicht formale Weiterbildung. Siemens-SPS, GRAFCET, Sensoren, SCADA/HMI, industrielle Netzwerke und kollaborative Robotik."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "h",
+            "AKADEMISCHES PROJEKT"
+          ],
+          [
+            "b",
+            "Chitosan und Mikroplastik für AETEL 2025 — eigener konzeptioneller Vorschlag zu Charakterisierung, Adsorption und Biokompatibilität; nicht durchgeführt oder zum Wettbewerb eingereicht."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Lebensmittellabore",
+      "name": "Lebensmittellabore",
+      "subtitle": "Lebensmittelanalytik, Mikrobiologie und Qualität",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Labortechniker mit zwei staatlichen spanischen Berufsabschlüssen in Gesundheitswesen und Chemie, praktischen Kompetenzen in mikrobiologischer und physikalisch-chemischer Lebensmittelanalytik sowie Erfahrung in Biomasseanalytik, Probenvorbereitung und Dokumentation nach GLP und SOPs."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, TGA, Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung; FOS/TAC, ICP, CSB, Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Probenmatrices: Pflanzenkohle, Bioöle, Fette, Melasse, Gärreste, Glycerin, Meeresalgen sowie landwirtschaftliche und industrielle Reststoffe. Unterstützung von Kundenanalysen und der Projekte SteamBioAfrica und BIO4Africa."
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN IN DER LEBENSMITTELANALYTIK"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Luftmonitoring mittels Sedimentationsplatten, Oberflächenmonitoring mit RODAC-Abklatschplatten und Personalmonitoring mittels Tupfern; Wasserfiltration durch 0,45-µm-Membranen und Berechnung von KBE/100 mL."
+          ],
+          [
+            "b",
+            "Homogenisierung mit einem Stomacher; Enterobakterien, aerobe mesophile Keime, Schimmelpilze und Hefen in Lebensmitteln."
+          ],
+          [
+            "b",
+            "Titrierbare Säure von Milch und Essig, Feuchtgluten, Fehling- und Lugol-Proben, Hydrolyse und Refraktometrie von Säften."
+          ],
+          [
+            "b",
+            "IR-Spektroskopie von Ölen; Soxhlet-Extraktion und Lipidgravimetrie, Eindampfen und Nickelfällung mit Dimethylglyoxim."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "WEITERE TECHNISCHE KOMPETENZEN"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Gram-, Einfach-, Negativ- und Endosporenfärbung; Morphologie von Bakterien, Hefen und Schimmelpilzen."
+          ],
+          [
+            "b",
+            "Bodenmikrobiologie (KBE/g); präsumtive Identifizierung in Gruppenarbeit mittels Differenzialmedien, Oxidase, Kligler und API 20 E; Antibiogramm mittels Agardiffusion und Messung der Hemmhöfe."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Konduktometrie, potentiometrische Titration, pH- und Elektrodenkalibrierung, Trübungsmessung mit NTU-Standards, Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Zufalls- und Annahmestichproben, Stichprobengröße, Bodenprobenahme (Feuchte, pH, Textur und Schüttdichte); Probenteilung durch Viertelung und Homogenisierung von Feststoffen."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Sicherheit und Laborbetrieb: Gefahrstoffklassifizierung, Reagenziendokumentation, chemische Verträglichkeit, Abfall, Lagerung, Versorgungssysteme und Grundlagen elektromechanischer Wartung."
+          ],
+          [
+            "b",
+            "Grundlagen der Planar- und Säulenchromatographie, GC und HPLC; optische Methoden, Fluorimetrie, Chemilumineszenz, Nephelometrie, Turbidimetrie und Flammenphotometrie."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "b",
+            "Instituto Tecnológico MasterD — Automatisierung und Robotik (2018–2020), Zusatzvermerk Universal Robots, nicht formale Weiterbildung. Siemens-SPS, GRAFCET, Sensoren, SCADA/HMI, industrielle Netzwerke und kollaborative Robotik."
+          ],
+          [
+            "h",
+            "WISSENSCHAFTLICHE UND AKADEMISCHE PROJEKTE"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Forschung zur Darmmikrobiota — eigenständige akademische Literaturübersicht und Projekt zur Wissenschaftskommunikation."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Umwelt-und-Biomasse",
+      "name": "Umwelt und Biomasse",
+      "subtitle": "Biomasse-, Biogas-, Wasser- und Umweltanalytik",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Labortechniker mit Erasmus+-Praktikum in einem spezialisierten Biomasselabor: physikalisch-chemische, instrumentelle und thermochemische Analytik sowie Biogasanalytik. Praktische Kompetenzen in Wasser- und Bodenanalytik, Umweltmikrobiologie und analytischer Chemie."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, TGA, Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung; FOS/TAC, ICP, CSB, Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Instrumentierung: TGA Q500, Elementar Vario MACRO Cube, CARBOLITE- und Carbolite Gero CAF G5 BIO-Öfen, BMP-Einheiten, Biogas 5000, Waagen, Wasserbäder und Mikropipetten."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Probenmatrices: Pflanzenkohle, Bioöle, Fette, Melasse, Gärreste, Glycerin, Meeresalgen sowie landwirtschaftliche und industrielle Reststoffe. Unterstützung von Kundenanalysen und der Projekte SteamBioAfrica und BIO4Africa."
+          ],
+          [
+            "b",
+            "Zunehmende Verantwortung bei der Bestimmung flüchtiger Bestandteile und Einarbeitung neuer Laborpraktikanten."
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN IN UMWELT- UND CHEMISCHER ANALYTIK"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Luftmonitoring mittels Sedimentationsplatten, Oberflächenmonitoring mit RODAC-Abklatschplatten und Personalmonitoring mittels Tupfern; Wasserfiltration durch 0,45-µm-Membranen und Berechnung von KBE/100 mL."
+          ],
+          [
+            "b",
+            "Bodenmikrobiologie (KBE/g); präsumtive Identifizierung in Gruppenarbeit mittels Differenzialmedien, Oxidase, Kligler und API 20 E; Antibiogramm mittels Agardiffusion und Messung der Hemmhöfe."
+          ],
+          [
+            "b",
+            "Zufalls- und Annahmestichproben, Stichprobengröße, Bodenprobenahme (Feuchte, pH, Textur und Schüttdichte); Probenteilung durch Viertelung und Homogenisierung von Feststoffen."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Konduktometrie, potentiometrische Titration, pH- und Elektrodenkalibrierung, Trübungsmessung mit NTU-Standards, Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Kinetik in Abhängigkeit von Konzentration und Temperatur, Stöchiometrie, Ausbeute und Massenerhaltung; Destillation, Kristallisation, Filtration, alkalischer Aufschluss und Temperaturkontrolle."
+          ],
+          [
+            "b",
+            "Qualitätsuntersuchung von Leitungswasser, destilliertem Wasser und Umkehrosmosewasser."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Grundlagen der Planar- und Säulenchromatographie, GC und HPLC; optische Methoden, Fluorimetrie, Chemilumineszenz, Nephelometrie, Turbidimetrie und Flammenphotometrie."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Sicherheit und Laborbetrieb: Gefahrstoffklassifizierung, Reagenziendokumentation, chemische Verträglichkeit, Abfall, Lagerung, Versorgungssysteme und Grundlagen elektromechanischer Wartung."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "b",
+            "Instituto Tecnológico MasterD — Automatisierung und Robotik (2018–2020), Zusatzvermerk Universal Robots, nicht formale Weiterbildung. Siemens-SPS, GRAFCET, Sensoren, SCADA/HMI, industrielle Netzwerke und kollaborative Robotik."
+          ],
+          [
+            "h",
+            "AKADEMISCHES PROJEKT"
+          ],
+          [
+            "b",
+            "Chitosan und Mikroplastik für AETEL 2025 — eigener konzeptioneller Vorschlag zu Charakterisierung, Adsorption und Biokompatibilität; nicht durchgeführt oder zum Wettbewerb eingereicht."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Qualitaet-und-Messtechnik",
+      "name": "Qualität und Messtechnik",
+      "subtitle": "Qualitätskontrolle, Instrumentierung und Rückverfolgbarkeit",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Labortechniker mit staatlichen spanischen Berufsabschlüssen in Gesundheitswesen und Chemie. Laborpraktika mit instrumenteller Analytik, GLP, SOPs, internen statistischen Kontrollen, Rückverfolgbarkeit und Gerätekalibrierung; Kompetenzen in Messtechnik, Probenahme und Werkstoffprüfung."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "Celignis Biomass Analysis Laboratory — Limerick, Irland | März–Mai 2023"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum · Biomasseanalytik."
+          ],
+          [
+            "b",
+            "Proben- und Reagenzienvorbereitung; Gerätebedienung, Kalibrierung, Überwachung, Wartung und Unterstützung bei der Fehlerbehebung."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Proben- und Chargenrückverfolgbarkeit, Kennzeichnung, Datenbanken, Arbeitsanleitungen sowie Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Instrumentierung: TGA Q500, Elementar Vario MACRO Cube, CARBOLITE- und Carbolite Gero CAF G5 BIO-Öfen, BMP-Einheiten, Biogas 5000, Waagen, Wasserbäder und Mikropipetten."
+          ],
+          [
+            "b",
+            "Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, TGA, Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung; FOS/TAC, ICP, CSB, Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Zunehmende Verantwortung bei der Bestimmung flüchtiger Bestandteile und Einarbeitung neuer Laborpraktikanten."
+          ],
+          [
+            "s",
+            "Stiftung für biomedizinische Forschung, Hospital Universitario de La Princesa — Madrid | März–Juni 2025"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum · Immunologie, Labor für Ernährung und Entzündung."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken."
+          ],
+          [
+            "b",
+            "Aufarbeitung von Serum, peripherem Blut und Buffy Coat; PBMC-Aufbereitung, CD4/CD14-Zellisolierung, Zentrifugation und Aufarbeitung muriner Gewebe und lymphatischer Organe mit Probengewinnung unter Aufsicht."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN IN MESSTECHNIK UND QUALITÄT"
+          ],
+          [
+            "n",
+            "Angewandte Labormethoden und praktische Kompetenzen."
+          ],
+          [
+            "b",
+            "Zufalls- und Annahmestichproben, Stichprobengröße, Bodenprobenahme (Feuchte, pH, Textur und Schüttdichte); Probenteilung durch Viertelung und Homogenisierung von Feststoffen."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Siebanalyse und Korngrößenverteilungskurven; Härte-, Zug-, Charpy-Kerbschlag- und metallografische Prüfungen in Gruppenarbeit; elektrochemische Korrosion, Mehrschichtverpackungen, Wärmeleitfähigkeit und Polymeridentifizierung."
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare, Geräteprotokolle und Störungsmeldungen, Grundwartung von Mikroskopen, Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Kalibrierkurven, Nitratbestimmung und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards und alkalische Gemische; Redoxtitrationen und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Konduktometrie, potentiometrische Titration, pH- und Elektrodenkalibrierung, Trübungsmessung mit NTU-Standards, Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Luftmonitoring mittels Sedimentationsplatten, Oberflächenmonitoring mit RODAC-Abklatschplatten und Personalmonitoring mittels Tupfern; Wasserfiltration durch 0,45-µm-Membranen und Berechnung von KBE/100 mL."
+          ],
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Qualität und Probenmanagement: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings-Diagramme, Westgard-Regeln, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Sicherheit und Laborbetrieb: Gefahrstoffklassifizierung, Reagenziendokumentation, chemische Verträglichkeit, Abfall, Lagerung, Versorgungssysteme und Grundlagen elektromechanischer Wartung."
+          ],
+          [
+            "b",
+            "Charakterisierung von Metallen, Polymeren, Keramik und Glas; Grundlagen zerstörender und zerstörungsfreier Prüfungen, Ermüdung, Metallografie und Korrosion."
+          ],
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "Instituto Tecnológico MasterD — Automatisierung und Robotik (2018–2020), Zusatzvermerk Universal Robots, nicht formale Weiterbildung. Siemens-SPS, GRAFCET, Sensoren, SCADA/HMI, industrielle Netzwerke und kollaborative Robotik."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "b",
+            "CEAC FP Oficial — Fachkurs Management von Gesundheitseinrichtungen (2025)."
+          ],
+          [
+            "h",
+            "WEITERE ERFAHRUNG"
+          ],
+          [
+            "b",
+            "FORM-ED / WASHI — Kursleiter für pädagogische Robotik, Madrid (FORM-ED 2020–2021; WASHI 2020). MINT-Unterricht, Lehrmaterialien, Organisation und Ressourcen."
+          ],
+          [
+            "b",
+            "Karma Suministros Integrales — Verwaltungsassistenz, Madrid (Sommer 2015–2017). Administrative Unterstützung und Dokumentation."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    },
+    {
+      "key": "Master",
+      "name": "Master-Lebenslauf",
+      "subtitle": "Biomedizinische Forschung · Klinische Diagnostik · Mikrobiologie · Analytische Chemie",
+      "pages": [
+        [
+          [
+            "h",
+            "BERUFLICHES PROFIL"
+          ],
+          [
+            "t",
+            "Labortechniker mit zwei staatlichen spanischen Berufsabschlüssen in Gesundheitswesen und Chemie. Praktische Erfahrung in immunologischer und molekularbiologischer Forschung und Biomasseanalytik, ergänzt durch praktische Kompetenzen in klinischer Diagnostik, Umwelt- und Lebensmittelmikrobiologie, instrumenteller Chemie, Messtechnik und Werkstoffprüfung. Zusatzqualifikationen in Automatisierung, Robotik und Versuchstierkunde. Fachübergreifendes Profil mit Schwerpunkt technische Unterstützung, Qualität, Dokumentation und experimentelle Arbeit."
+          ],
+          [
+            "h",
+            "LABORERFAHRUNG"
+          ],
+          [
+            "s",
+            "STIFTUNG FÜR BIOMEDIZINISCHE FORSCHUNG, HOSPITAL UNIVERSITARIO DE LA PRINCESA"
+          ],
+          [
+            "t",
+            "FCT-Laborpraktikum — Immunologie und Molekularbiologie | Madrid, März–Juni 2025"
+          ],
+          [
+            "b",
+            "Immunologie, Labor für Ernährung und Entzündung: Mitwirkung an Untersuchungen zellulärer, molekularer und pathophysiologischer Mechanismen entzündlicher und autoimmuner Erkrankungen sowie in einem Forschungsumfeld mit murinen Primärzellen."
+          ],
+          [
+            "b",
+            "Adhärente HaCaT-Zellkultur: aseptisches Arbeiten, Medienherstellung, Passagieren und Kryokonservierung; Mitwirkung an zytokinstimulierten Kulturen."
+          ],
+          [
+            "b",
+            "Aufarbeitung von Serum, peripherem Blut und Buffy Coat; PBMC-Aufbereitung, CD4/CD14-Zellisolierung, Zentrifugation und Aufarbeitung muriner Gewebe und lymphatischer Organe mit Probengewinnung unter Aufsicht."
+          ],
+          [
+            "b",
+            "RNA-Extraktion, PCR, Elektrophorese und Genotypisierung transgener Mäuse mittels DNA-Aufreinigung; ELISA, Gelherstellung, Transfer und Blocking für Western Blot; Mitwirkung bei Immunhistochemie und Immunfluoreszenz."
+          ],
+          [
+            "b",
+            "Verwaltung von Labormaterialien, Sterilisation, Bestellungen, Probenlagerung und Inventar; Umgang mit Protokollen und wissenschaftlichen Datenbanken. Entwicklung einer zweisprachigen wissenschaftlichen Website für die Forschungsgruppe."
+          ],
+          [
+            "s",
+            "CELIGNIS BIOMASS ANALYSIS LABORATORY"
+          ],
+          [
+            "t",
+            "Erasmus+-Laborpraktikum — Biomasseanalytik | Limerick, Irland, März–Mai 2023"
+          ],
+          [
+            "b",
+            "Physikalisch-chemische, instrumentelle und thermochemische Analytik: Feuchte, Asche, flüchtige Bestandteile, Fixkohlenstoff, CHNOS, thermogravimetrische Analyse (TGA), Ascheschmelzverhalten, biochemisches Methanpotenzial (BMP) und Biogaszusammensetzung. FOS/TAC, ICP, chemischer Sauerstoffbedarf (CSB), Ammonium/Ammoniak, NIR/VISION und Vakuumfiltration."
+          ],
+          [
+            "b",
+            "Instrumentierung: TGA Q500, Elementar Vario MACRO Cube (CHNS und Sauerstoff durch Differenz), CARBOLITE- und Carbolite Gero CAF G5 BIO-Öfen, BMP-Einheiten, Biogas 5000, Wasserbäder, Waagen und Mikropipetten."
+          ],
+          [
+            "b",
+            "Probenmatrices: Pflanzenkohle, Bioöle, Fette, Melasse, Gärreste, Glycerin, Meeresalgen sowie landwirtschaftliche und industrielle Reststoffe."
+          ],
+          [
+            "b",
+            "GLP und SOPs; interne statistische Kontrollen, Rückverfolgbarkeit von Proben, Chargen und Kennzeichnungen, Datenbanken, Arbeitsanleitungen, Datenblätter und Anweisungen; Prüfung und Wiederherstellung von Formeln in Thermal Excel."
+          ],
+          [
+            "b",
+            "Reagenzienhandhabung und Probenvorbereitung; Gerätebedienung, Kalibrierung, Überwachung und Wartung; Unterstützung bei der Fehlerbehebung. Zunehmende Verantwortung bei flüchtigen Bestandteilen und Einarbeitung neuer Laborpraktikanten. Unterstützung von Kundenanalysen sowie SteamBioAfrica und BIO4Africa."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN"
+          ],
+          [
+            "n",
+            "Praktische Laborarbeit einzeln und in Gruppen im Rahmen beider Berufsausbildungen."
+          ],
+          [
+            "s",
+            "Klinische Analytik, Molekularbiologie und Mikroskopie"
+          ],
+          [
+            "b",
+            "Kapillarblutentnahme, Blutausstriche und Färbungen; Beobachtung von Blutzellen, bukkale Exfoliativzytologie und Urinanalytik in Gruppenarbeit (Teststreifen, Zentrifugation und Sedimentuntersuchung)."
+          ],
+          [
+            "b",
+            "Hellfeldmikroskopie, Nativ- und Färbepräparate, Beobachtung normaler und pathologischer humaner Histologie sowie morphologische Identifizierung von Zellen und Mikroorganismen."
+          ],
+          [
+            "b",
+            "Qualitativer Nachweis von Bioelementen."
+          ],
+          [
+            "b",
+            "Agarosegelelektrophorese genomischer DNA und PCR-Produkte, Größenmarker und Bandeninterpretation."
+          ],
+          [
+            "s",
+            "Umwelt-, Lebensmittel- und Bodenmikrobiologie"
+          ],
+          [
+            "b",
+            "Herstellung von Nährmedien aus Trockenmedien, Autoklavieren, aseptisches Arbeiten, Platten, Schrägagar und Flüssigmedien; Beimpfung, Ausstrichverfahren, Verdünnungsreihen, Inkubation und KBE-Bestimmung."
+          ],
+          [
+            "b",
+            "Gram-, Einfach- (Methylenblau), Negativ- und Endosporenfärbung; Morphologie von Bakterien, Hefen und Schimmelpilzen."
+          ],
+          [
+            "b",
+            "Luftmonitoring mit Sedimentationsplatten, Oberflächenmonitoring mit RODAC-Abklatschplatten und Personalmonitoring mittels Tupfern."
+          ],
+          [
+            "b",
+            "Wasserfiltration durch 0,45-µm-Membranen; Berechnung von KBE/100 mL."
+          ],
+          [
+            "b",
+            "Bodenmikrobiologie, Berechnung von KBE/g; Isolierung und präsumtive Identifizierung in Gruppenarbeit mit Differenzialmedien, Oxidase, Kligler-Medium und API 20 E; Antibiogramm mittels Agardiffusion und Messung der Hemmhöfe."
+          ],
+          [
+            "b",
+            "Homogenisierung mit einem Stomacher; Enterobakterien, aerobe mesophile Keime, Schimmelpilze und Hefen in Lebensmitteln."
+          ],
+          [
+            "s",
+            "Analytische, instrumentelle und Lebensmittelchemie"
+          ],
+          [
+            "b",
+            "Herstellung von Standards und Lösungen, Konzentration, Reinheit, Verdünnung und Kennzeichnung; UV-Vis, Absorbanz und Kalibrierkurven, Nitratbestimmung mittels UV-Vis (Standards, Kalibriergerade und Verdünnungskorrektur) und Proteinquantifizierung nach Bradford."
+          ],
+          [
+            "b",
+            "IR-Spektroskopie von Ölen, Transmission und Peaks."
+          ],
+          [
+            "b",
+            "Soxhlet-Extraktion und Lipidgravimetrie; Gravimetrie durch Eindampfen und Nickelfällung mit Dimethylglyoxim."
+          ],
+          [
+            "b",
+            "Säure-Base-Titration, Einstellung von HCl/NaOH, Primärstandards, Äquivalentgewicht und alkalische Gemische; Redoxtitrationen (Permanganat, Wasserstoffperoxid) und EDTA-Komplexometrie (Wasserhärte)."
+          ],
+          [
+            "b",
+            "Titrierbare Säure von Milch und Essig, Feuchtgluten, Fehling- und Lugol-Proben, Hydrolyse und Refraktometrie von Säften."
+          ]
+        ],
+        [
+          [
+            "h",
+            "TECHNISCHE KOMPETENZEN (FORTSETZUNG)"
+          ],
+          [
+            "s",
+            "Physikalische Chemie und Laborbetrieb"
+          ],
+          [
+            "b",
+            "Konduktometrie und konduktometrische Titration; potentiometrische Titration von Phosphorsäure, pH-Kurven und Äquivalenzpunkte; Trübungsmessung mit NTU-Standards, pH- und Elektrodenkalibrierung; Dichte mittels Pyknometrie und Oberflächenspannung mittels Stalagmometrie."
+          ],
+          [
+            "b",
+            "Kinetik in Abhängigkeit von Konzentration und Temperatur; Stöchiometrie, Ausbeute, Massenerhaltung, Gaserzeugung und -messung sowie thermische Zersetzung von Hydrogencarbonat."
+          ],
+          [
+            "b",
+            "Einfache Destillation, Kristallisation, Filtration, alkalischer Aufschluss von Bariumsulfat im Muffelofen; Kältemischungen und Temperaturkontrolle."
+          ],
+          [
+            "b",
+            "Qualitätsuntersuchung von Leitungswasser, destilliertem Wasser und Umkehrosmosewasser."
+          ],
+          [
+            "s",
+            "Probenahme, Messtechnik und Werkstoffprüfung"
+          ],
+          [
+            "b",
+            "Zufalls- und Annahmestichproben, Stichprobengröße, Bodenprobenahme (Feuchte, pH, Textur und Schüttdichte); Probenteilung durch Viertelung und Homogenisierung von Feststoffen."
+          ],
+          [
+            "b",
+            "Wägen, Tarieren, volumetrische Glasgeräte, Meniskusablesung, Zweipunktkalibrierung von Thermometern, Mikropipetten und Grundwartung; dimensionelle Messtechnik und hydrostatische Waagen."
+          ],
+          [
+            "b",
+            "Siebanalyse und Korngrößenverteilungskurven; Härte-, Zug-, Charpy-Kerbschlag- und metallografische Prüfungen in Gruppenarbeit; elektrochemische Korrosion, Mehrschichtverpackungen (Karton, Polyethylen, Aluminium), Wärmeleitfähigkeit, Polymeridentifizierung und Herstellung einfacher Glasgegenstände."
+          ],
+          [
+            "s",
+            "Organisation, Sicherheit und experimentelle Unterstützung"
+          ],
+          [
+            "b",
+            "Erstellung von SOPs für pH-Meter, Mikropipetten und Trockenschränke; Inventar, Bestellformulare und Übungen zur Bestandsverwaltung; Grundreinigung und Wartung von Mikroskopen, Geräteprotokolle und Störungsmeldungen; Prüfung von Notduschen und Augenspülstationen, Abfallmanagement und technische Dokumentation."
+          ],
+          [
+            "b",
+            "Vorbereitung und Demonstration experimenteller Verfahren, Dokumentation, Berechnungen, Präsentation und Diskussion von Ergebnissen."
+          ],
+          [
+            "h",
+            "STAATLICHE SPANISCHE BERUFSABSCHLÜSSE"
+          ],
+          [
+            "s",
+            "CEAC FP OFICIAL — Madrid | 2023–2025"
+          ],
+          [
+            "t",
+            "Técnico Superior en Laboratorio Clínico y Biomédico (höherer Berufsabschluss im klinisch-biomedizinischen Labor) — offizieller spanischer Abschluss, EQR 5."
+          ],
+          [
+            "s",
+            "IES VIRGEN DE LA PALOMA — Madrid | 2021–2023"
+          ],
+          [
+            "t",
+            "Técnico en Operaciones de Laboratorio (Berufsabschluss im Laborbetrieb) — offizieller spanischer Abschluss, EQR 4."
+          ]
+        ],
+        [
+          [
+            "h",
+            "SPEZIALISIERTES FACHWISSEN"
+          ],
+          [
+            "n",
+            "Fachkenntnisse aus der Berufsausbildung."
+          ],
+          [
+            "b",
+            "Hämatologie: Blut, Hämatopoese, Hämoglobin, Erythrozytenindizes, Anämien, Morphologie und Zählung von Erythrozyten, Leukozyten und Thrombozyten, Zählkammern und automatisierte Analysegeräte; Hämostase, Gerinnung, Immunhämatologie, Transfusionsverträglichkeit, Blutkomponenten und Coombs-Tests."
+          ],
+          [
+            "b",
+            "Klinische Biochemie: Kohlenhydrat-, Lipid- und Proteinstoffwechsel, Harnstoff, Kreatinin, Bilirubin, Harnsäure, klinische Enzymologie, Elektrolyte mittels ISE, Blutgase (pH, pCO2, pO2), Säure-Base-Haushalt, Stuhl und weitere Körperflüssigkeiten (Liquor, Synovial-, seröse Flüssigkeiten und Samenflüssigkeit), Endokrinologie, Tumormarker, Arzneimittelmonitoring, Toxikologie sowie Neugeborenen- und Pränatalscreening. Optische Methoden: Fluorimetrie, Chemilumineszenz, Nephelometrie, Turbidimetrie und Flammenphotometrie."
+          ],
+          [
+            "b",
+            "Immunodiagnostik: Antigen-Antikörper-Reaktionen, direkte/indirekte Agglutination, Hämagglutination, Antikörpertitration, Präzipitation, Immundiffusion, Immunfixation, Immunassays und Serologie; Durchflusszytometrie (FSC/SSC, Fluorochrome, Gating), FACS und Immunphänotypisierung; Autoimmunität, ANA, Anti-DNA, Rheumafaktor, Hypersensitivität, indirekte Immunfluoreszenz, HLA-Histokompatibilität, Anti-HLA-Antikörper, PCR-SSO und Luminex. Funktionelle Untersuchung zellulärer und humoraler Immunität: Dichtegradienten, Proliferation, Phagozytose und Komplement."
+          ],
+          [
+            "b",
+            "Klinische Mikrobiologie: Kultur, Keimzählung, mikrobielle Identifizierung, biochemische Tests, automatisierte Systeme, MALDI-TOF, Antibiotikaempfindlichkeit und Biosicherheit; Mykologie, Parasitologie und Virologie. Allgemeine Pathophysiologie: Krankheitsmechanismen, Immunstörungen, Infektionen, Neoplasien und systemische Erkrankungen."
+          ],
+          [
+            "b",
+            "Molekularbiologie und Zytogenetik: Genom, Karyotyp, Bänderung, numerische und strukturelle Chromosomenanomalien, Zellzyklus und Grundlagen zytogenetischer Kulturen; Hybridisierung, Dot-/Southern-/Northern-Blot, Microarrays, FISH/CISH; Klonierung, rekombinante DNA, Vektoren, Wirtszellen und Klonselektion; Sanger- und Hochdurchsatzsequenzierung; konventionelle, Multiplex- und Nested-PCR, RT-PCR und qPCR (Schwellenzyklus und Amplifikationskinetik). Planar- und Säulenchromatographie, GC und HPLC; Dunkelfeld-, Phasenkontrast-, DIC-, Fluoreszenz-, Konfokal- und Elektronenmikroskopie sowie digitale Bildgebung."
+          ],
+          [
+            "b",
+            "Management biologischer Proben: Annahme, Identifizierung, Präanalytik, Antikoagulanzien, Konservierung, Kryokonservierung, Kodierung, Transport, Rückverfolgbarkeit und Biobanken. Qualität: Fehler, Präzision, Richtigkeit, Regression, Sensitivität, Spezifität, Levey-Jennings, Westgard, Dokumentation, LIMS, Auditierung und Grundlagen von ISO 9001, 15189 und 17025."
+          ],
+          [
+            "b",
+            "Sicherheit und Laborbetrieb: Gefahrstoffklassifizierung, Reagenziendokumentation, Abfall, Inventar, chemische Verträglichkeit, Lagerung, Verpackung, Kennzeichnung und Verteilung; Versorgungssysteme (Wasser, Gase, Vakuum, Heizung, Kühlung), elektromechanische Wartung, Pneumatik, Hydraulik und elektrische Anlagen. Charakterisierung von Metallen, Polymeren, Keramik und Glas; Grundlagen zerstörender und zerstörungsfreier Prüfungen, Ermüdung, Metallografie und Korrosion."
+          ]
+        ],
+        [
+          [
+            "h",
+            "ZUSATZQUALIFIKATIONEN"
+          ],
+          [
+            "b",
+            "Global Health Training Centre (The Global Health Network) — Gute Klinische Praxis (GCP) nach ICH E6(R3), Kurszertifikat vom 5. Dezember 2026."
+          ],
+          [
+            "b",
+            "DYNAMIMED S.L.U. — Versuchstierkunde, Funktionen A+B+C (Kurs 2023, Diplom 2024). Ausbildung für die Funktionen A (Tierpflege), B (Euthanasie) und C (Durchführung von Verfahren) gemäß spanischem Erlass ECC/566/2015. Tierwohl, Ethik, Rechtsgrundlagen, 3R (Replacement, Reduction, Refinement), Erkennen von Schmerz, Leiden und Angst; Biologie, Verhalten, Haltung, Pflege, Handling und Kennzeichnung. Grundlagen der Fixierung, Substanzverabreichung, Probengewinnung und tierschutzgerechten Euthanasie; Sedierung, Lokal-/Allgemeinanästhesie, Analgesie und Überwachung; Grundlagen experimenteller Chirurgie, Asepsis und prä-/postoperative Versorgung. Kursdiplom; keine individuelle behördliche Zulassung."
+          ],
+          [
+            "b",
+            "INSTITUTO TECNOLÓGICO MASTERD — Automatisierung und Robotik (2018–2020), Kurs mit Zusatzvermerk Universal Robots (nicht formale Weiterbildung). Siemens S7-1200/S7-1500-SPS, GRAFCET, Logik, Bausteine, Zeitsteuerung, Zählung, Analogsignale, Sensoren, SCADA/HMI; TCP/IP, LAN, AS-i, Modbus, Profibus und CANopen; PolyScope, kollaborative Robotik, Wartung, Sicherheit und Skripting."
+          ],
+          [
+            "b",
+            "CEAC FP Oficial — Fachkurs Management von Gesundheitseinrichtungen (2025)."
+          ],
+          [
+            "b",
+            "IES Virgen de la Paloma — Arbeitsschutz, Grundstufe (2023)."
+          ],
+          [
+            "h",
+            "WISSENSCHAFTLICHE UND AKADEMISCHE PROJEKTE"
+          ],
+          [
+            "b",
+            "Bakteriophagentherapie: Wiederentdeckung einer innovativen Therapie — gemeinsam verfasste Abschlussarbeit, Literaturübersicht und akademische Verteidigung."
+          ],
+          [
+            "b",
+            "Chitosan und Mikroplastik für AETEL 2025 — eigener konzeptioneller Vorschlag: Hypothese, Auswahl von Charakterisierungsmethoden und Planung von Adsorptions- und Biokompatibilitätsprüfungen. Nicht durchgeführt oder zum Wettbewerb eingereicht."
+          ],
+          [
+            "b",
+            "Konzeptionelle Planung eines Molekularlabors: Grundrisse und beschreibender Bericht, Probenannahme, Lagerung, Probenvorbereitung, Prä-PCR- und Post-PCR-Bereiche, Zytogenetik, Dekontamination und Abfall."
+          ],
+          [
+            "b",
+            "Forschung zur Darmmikrobiota — eigenständige akademische Literaturübersicht und Projekt zur Wissenschaftskommunikation."
+          ],
+          [
+            "h",
+            "WEITERE ERFAHRUNG"
+          ],
+          [
+            "b",
+            "FORM-ED / WASHI — Kursleiter für pädagogische Robotik, Madrid (FORM-ED 2020–2021; WASHI 2020). MINT-Unterricht, Lehrmaterialien, Organisation und Ressourcen."
+          ],
+          [
+            "b",
+            "Karma Suministros Integrales — Verwaltungsassistenz, Madrid (Sommer 2015–2017). Administrative Unterstützung und Dokumentation."
+          ],
+          [
+            "h",
+            "SPRACHEN UND DIGITALE KOMPETENZEN"
+          ],
+          [
+            "t",
+            "Spanisch: Muttersprache | Englisch: B2 | Deutsch: A2, Zertifizierung in Vorbereitung. Microsoft Office, Excel, Google Workspace, wissenschaftliche Datenbanken, digitale Dokumentation und Webentwicklung."
+          ]
+        ]
+      ]
+    }
+  ]
+}
