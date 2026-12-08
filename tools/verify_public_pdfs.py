@@ -123,7 +123,7 @@ def main() -> None:
     for lang, master in (("es", "Jhon-M-Cuenca_CV_Maestro_ES.pdf"), ("en", "Jhon-M-Cuenca_CV_Master_EN.pdf"), ("de", "Jhon-M-Cuenca_CV_Master_DE.pdf")):
         reviewed = DOCUMENTS / "reviewed" / lang
         expected = {model[lang]["filename"]: 2 for model in models.values()}
-        expected[master] = 6 if lang == 'es' else 5
+        expected[master] = 6
         if {p.name for p in reviewed.glob("*.pdf")} != set(expected):
             block(f"reviewed/{lang}", "missing or unexpected reviewed CV")
         for filename, count in expected.items():
