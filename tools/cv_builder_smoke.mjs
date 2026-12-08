@@ -14,19 +14,19 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   const publicCards=page.locator('[data-public-cv]');
   const models=JSON.parse(await readFile(new URL('../data/market/cv-public-models.json',import.meta.url),'utf8'));
   const roles=Object.keys(models);
-  const expectedRoles=lang==='de'?roles:['master',...roles];
+  const expectedRoles=['master',...roles];
   assert.equal(await publicCards.count(),expectedRoles.length);
   assert.deepEqual(await publicCards.evaluateAll(cards=>cards.map(card=>card.getAttribute('data-public-cv'))),expectedRoles);
   for(const card of await publicCards.all()){
    const role=await card.getAttribute('data-public-cv');
-   const filename=role==='master'?(lang==='es'?'Jhon-M-Cuenca_CV_Maestro_ES.pdf':'Jhon-M-Cuenca_CV_Master_EN.pdf'):models[role][lang].filename;
+   const filename=role==='master'?({es:'Jhon-M-Cuenca_CV_Maestro_ES.pdf',en:'Jhon-M-Cuenca_CV_Master_EN.pdf',de:'Jhon-M-Cuenca_CV_Master_DE.pdf'})[lang]:models[role][lang].filename;
    const preview=card.locator('[data-cv-preview]'),download=card.locator('[data-cv-download]');
    assert.equal(await preview.getAttribute('target'),'_blank');
    assert.equal(await preview.getAttribute('download'),null);
    assert.equal(await preview.getAttribute('href'),await download.getAttribute('href'));
    assert.equal(await download.getAttribute('download'),filename);
    const url=await preview.evaluate(a=>a.href);
-   assert.equal(new URL(url).pathname,'/assets/documents/'+(lang==='de'?'':'reviewed/')+lang+'/'+filename);
+   assert.equal(new URL(url).pathname,'/assets/documents/reviewed/'+lang+'/'+filename);
    const response=await page.request.get(url);assert(response.ok(),url);
    const header=(await response.body()).subarray(0,8).toString();
    if(lang==='es')assert.match(header,/^%PDF-1\.[0-7]$|^%PDF-2\.0$/);else assert.equal(header,'%PDF-1.4');
