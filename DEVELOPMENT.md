@@ -30,7 +30,7 @@ Current repository paths:
 - Static website with no backend.
 - HTML, CSS and vanilla JavaScript.
 - Main portfolio translations are loaded from JSON files in `/data/translations/` (EN/DE/ES).
-- Workbench translations are maintained internally in `workbench/js/workbench.js` (EN/DE/ES).
+- Workbench translations are maintained in `workbench/js/workbench-data.js` (EN/DE/ES).
 - Static structure compatible with GitHub Pages.
 - The published site is available through the public URLs listed in the main README.
 
@@ -49,6 +49,7 @@ Open in a browser:
 
 ## Maintenance
 
+- Use `main_working` for active work and publication. Keep `main` as historical reference unless the owner explicitly requests a change.
 - Keep relative paths compatible with GitHub Pages.
 - When visible content is added or updated, update EN/DE/ES where applicable.
 - Check basic accessibility, mobile layout and browser console output before publishing.

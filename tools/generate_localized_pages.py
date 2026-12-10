@@ -407,7 +407,7 @@ def normalize_generated_html(text: str) -> str:
 
 def outputs() -> dict[Path, str]:
     pages = {
-        ROOT / "index.html": normalize_generated_html(refresh_hub(replace_marked((ROOT / "index.html").read_text(encoding="utf-8"), "INTERNATIONAL-MARKET", marked("INTERNATIONAL-MARKET", render_partial("en"))), "en")),
+        ROOT / "index.html": normalize_generated_html(localize_markup(refresh_hub(replace_marked((ROOT / "index.html").read_text(encoding="utf-8"), "INTERNATIONAL-MARKET", marked("INTERNATIONAL-MARKET", render_partial("en"))), "en"), load_main_translation("en"))),
         ROOT / "workbench" / "index.html": normalize_generated_html(refresh_library((ROOT / "workbench" / "index.html").read_text(encoding="utf-8"), "en")),
         ROOT / "de" / "index.html": normalize_generated_html(render_main("de")),
         ROOT / "es" / "index.html": normalize_generated_html(render_main("es")),

@@ -1,7 +1,7 @@
 {
   "en": {
-    "title": "Recruitment Hub",
-    "intro": "Quick access for recruitment. Public documents only; originals and references can be requested when relevant.",
+    "title": "CVs and documents",
+    "intro": "Role-specific CVs and professional documentation. Original documents and full references can be requested for recruitment processes.",
     "cards": [
       "Public CV",
       "Qualifications and Europass",
@@ -34,8 +34,8 @@
     ]
   },
   "es": {
-    "title": "Centro de selección profesional",
-    "intro": "Acceso rápido para procesos de selección. Solo documentos públicos; los originales y referencias se pueden solicitar cuando proceda.",
+    "title": "CV y documentación",
+    "intro": "CV por especialidad y documentación profesional. Los originales y las referencias completas se pueden solicitar para procesos de selección.",
     "cards": [
       "CV público",
       "Titulaciones y Europass",
@@ -68,8 +68,8 @@
     ]
   },
   "de": {
-    "title": "Bewerbungszentrum",
-    "intro": "Kompakter Einstieg für die Personalauswahl. Nur öffentliche Unterlagen; Originale und Referenzen können bei Bedarf angefragt werden.",
+    "title": "Lebensläufe und Unterlagen",
+    "intro": "Fachbezogene Lebensläufe und berufliche Unterlagen. Originaldokumente und vollständige Referenzen sind für Bewerbungsverfahren auf Anfrage verfügbar.",
     "cards": [
       "Öffentlicher Lebenslauf",
       "Abschlüsse und Europass",

@@ -67,13 +67,15 @@ if(main){
  byId('home-documents')?.replaceWith(tile(words[1],words[5],'documents/','home-documents-link'));
  for(const a of main.querySelectorAll('a[href]')){const href=a.getAttribute('href');if(href.startsWith('#')){const id=href.slice(1),to=redirect(id);if(to)a.href=to+'/'+(id.startsWith('home-')?'':href);}else if(href.startsWith('?focus='))a.href='technical/'+href;}
  const hero=main.querySelector('.opening-composition');
- if(hero){const stats=node('div','portfolio-metrics');for(const [n,label] of [[skillCount,words[9]],['2',words[10]],['2',words[11]],['3',words[12]]]){const item=node('div','portfolio-metric');const value=node('strong','',n);if(label===words[9])value.dataset.skillTotal='';item.append(value,node('small','',label));stats.append(item);}hero.querySelector('.opening-actions')?.before(stats);
+ const catalogueLink=byId('home-technical-link');
+ if(catalogueLink){const total=node('small','catalogue-total'),value=node('span','',skillCount);value.dataset.skillTotal='';total.append(value,document.createTextNode(' '+({es:'entradas con contexto de aprendizaje y práctica',en:'entries with learning and practice context',de:'Einträge mit Ausbildungs- und Praxiskontext'})[lang]));catalogueLink.append(total);}
+ if(hero){
  const form=node('form','portfolio-search'),lab=node('label','',words[6]),input=node('input');input.id='portfolio-search';input.type='search';input.placeholder=words[7];input.maxLength=120;lab.htmlFor=input.id;const results=node('div','portfolio-search-results');results.setAttribute('aria-live','polite');form.append(lab,input,results);hero.append(form);
  const root=new URL('../../',import.meta.url),norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ß/g,'ss');let revision=0;
  const searchCopy=({en:['Some search sources could not be loaded. Try again.','Searching…'],es:['No se pudieron cargar algunas fuentes. Inténtalo de nuevo.','Buscando…'],de:['Einige Suchquellen konnten nicht geladen werden. Bitte erneut versuchen.','Suche läuft…']})[lang];
  const sources=new Map();
  function loadSource(path){if(!sources.has(path))sources.set(path,fetch(new URL(path,root)).then(r=>{if(!r.ok)throw Error('Search source unavailable');return r.json();}).catch(error=>{sources.delete(path);throw error;}));return sources.get(path);}
- const pages=[[words[0],words[4],'technical/'],[words[1],words[5],'documents/'],[words[2],'projects science research investigación proyectos projekte','workbench/'],[words[10],'education formación ausbildung','#education'],[l.cv,'CV curriculum lebenslauf','#cv-builder'],[l.contact,'contact contacto kontakt','#contact']];
+ const pages=[[words[0],words[4],'technical/'],[words[1],words[5]+' CV curriculum lebenslauf','documents/'],[words[2],'projects science research investigación proyectos projekte','workbench/'],[words[10],'education formación ausbildung','#education'],[l.contact,'contact contacto kontakt','#contact']];
  async function search(){const id=++revision,q=norm(input.value.trim());results.replaceChildren();if(!q){results.removeAttribute('aria-busy');return;}results.setAttribute('aria-busy','true');results.append(node('small','',searchCopy[1]));const loaded=await Promise.allSettled([loadSource('data/market/common-evidence.json'),loadSource('data/market/scientific-library.json')]);if(id!==revision)return;
  const [data,library]=loaded.map(r=>r.status==='fulfilled'?r.value:null),tokens=q.split(/\s+/).filter(Boolean);results.replaceChildren();results.removeAttribute('aria-busy');
  const hits=[];function add(title,detail,href){if(!title||!href)return;const name=norm(title),body=norm(detail||'');if(!tokens.every(w=>(name+' '+body).includes(w)))return;const rank=(name===q?100:name.startsWith(q)?50:name.includes(q)?25:0)+tokens.filter(w=>name.includes(w)).length*10;hits.push({title,href,rank});}
@@ -86,7 +88,16 @@ if(main){
  input.addEventListener('input',search);input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';search();}});form.addEventListener('submit',e=>{e.preventDefault();const first=results.querySelector('a');if(first)location.href=first.href;else search();});}
 
  const profile=byId('profile');if(profile){const more=direct(profile,'.readiness-strip,.market-actions');disclosure('home-profile-more',l.more,'',more);}
- const experience=byId('experience');if(experience)disclosure('home-experience',l.detail,'',direct(experience,'.focus-grid'));
+ const experience=byId('experience');
+ if(experience){
+  const grid=direct(experience,'.focus-grid')[0];
+  if(grid){
+   grid.classList.add('home-placement-grid');
+   const additional=Array.from(grid.children).slice(2);
+   if(additional.length){const group=node('div','focus-grid');grid.after(group);group.append(...additional);disclosure('home-other-experience',({es:'Docencia y experiencia adicional',en:'Teaching and additional experience',de:'Lehre und weitere Erfahrung'})[lang],'',[group]);}
+  }
+  if(profile)profile.before(experience);
+ }
  const education=byId('education');if(education)disclosure('home-education',l.education,'',direct(education,'.focus-grid,.europass-documentation'));
  const projects=byId('projects');if(projects)disclosure('home-projects',l.projects,'',direct(projects,'.project-grid'));
  // Keep concise navigation; education remains one scroll below experience and retains its deep link.

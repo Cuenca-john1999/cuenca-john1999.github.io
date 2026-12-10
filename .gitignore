@@ -28,3 +28,7 @@ build/
 # Ambiente
 .env
 .env.local
+
+# Local verification artifacts
+test-output/
+__pycache__/

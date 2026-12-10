@@ -274,7 +274,7 @@ def check_required_content() -> None:
         'Official Spanish qualification: Técnico en Operaciones de Laboratorio',
         'Diploma for excellent academic performance in the second year',
         'laboratory support and technical English',
-        'Applied academic evidence',
+        'Applied training evidence',
         'data-education-evidence="credentials"',
         'ICH Good Clinical Practice (GCP) E6(R3)',
         'Animal Experimentation course · Functions A+B+C',
@@ -466,7 +466,7 @@ def check_localized_static_fallbacks() -> None:
     expectations = {
         "de/index.html": (
             "Klinische, biomedizinische<br>und analytische Laborarbeit",
-            "Ein Laborprofil geprägt von",
+            "Klinische und chemische Ausbildung mit Praxis in Forschung und Analytik.",
             "reviewed/de/Jhon-M-Cuenca_CV_Labor-Allgemein_DE.pdf",
             "bacteriophage-therapy-final-project_DE.pdf",
             "Profil im klinisch-biomedizinischen Labor mit praktischer Erfahrung",
@@ -474,7 +474,7 @@ def check_localized_static_fallbacks() -> None:
         ),
         "es/index.html": (
             "Laboratorio clínico, biomédico<br>y analítico",
-            "Un perfil de laboratorio definido por la precisión",
+            "Formación clínica y química, con práctica en investigación y análisis.",
             "reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf",
             "bacteriophage-therapy-final-project_ES.pdf",
             "Perfil de laboratorio clínico y biomédico con experiencia práctica",

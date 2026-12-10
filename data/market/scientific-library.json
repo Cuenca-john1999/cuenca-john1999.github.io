@@ -9,111 +9,212 @@
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet",
       "en": [
         "Polymerase chain reaction (PCR)",
-        "PCR amplifies a DNA region using primers and repeated synthesis cycles. RNA targets require conversion to cDNA before conventional DNA amplification.",
+        "PCR amplifies a DNA region defined by primers. When starting from RNA, reverse transcription produces the cDNA that can be amplified.",
         "During my placement at La Princesa, I worked with PCR and RNA extraction."
       ],
       "es": [
         "Reacción en cadena de la polimerasa (PCR)",
-        "La PCR amplifica una región de ADN mediante cebadores y ciclos de síntesis. Los objetivos de ARN requieren conversión a ADNc antes de una amplificación convencional de ADN.",
+        "La PCR amplifica una región de ADN delimitada por cebadores. Cuando el material de partida es ARN, la retrotranscripción produce el ADNc que puede amplificarse.",
         "Durante mis prácticas en La Princesa trabajé con PCR y extracción de ARN."
       ],
       "de": [
         "Polymerase-Kettenreaktion (PCR)",
-        "PCR vervielfältigt einen DNA-Abschnitt mithilfe von Primern und wiederholten Synthesezyklen. RNA-Ziele benötigen vor konventioneller DNA-Amplifikation eine Umschreibung in cDNA.",
+        "PCR vervielfältigt einen durch Primer bestimmten DNA-Abschnitt. Bei RNA als Ausgangsmaterial erzeugt die reverse Transkription die amplifizierbare cDNA.",
         "Im Praktikum bei La Princesa arbeitete ich mit PCR und RNA-Extraktion."
-      ]
+      ],
+      "checks": {
+        "es": "Controles positivo y sin molde; control sin retrotranscriptasa cuando se estudia ARN.",
+        "en": "Positive and no-template controls; a no-reverse-transcriptase control when studying RNA.",
+        "de": "Positiv- und Kontrolle ohne Vorlage; bei RNA zusätzlich eine Kontrolle ohne reverse Transkriptase."
+      },
+      "limits": {
+        "es": "Una banda del tamaño esperado no confirma por sí sola la identidad de la secuencia.",
+        "en": "A band of the expected size does not by itself establish sequence identity.",
+        "de": "Eine Bande erwarteter Größe belegt allein noch nicht die Identität der Sequenz."
+      },
+      "references": [
+        {
+          "label": "NHGRI · Polymerase Chain Reaction",
+          "url": "https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet"
+        },
+        {
+          "label": "Merck · PCR technologies: experimental design and controls",
+          "url": "https://www.merckmillipore.com/MV/en/technical-documents/technical-article/genomics/pcr/pcr-technologies-protocols-introduction"
+        },
+        {
+          "label": "NEB · PCR troubleshooting",
+          "url": "https://www.neb.com/en/tools-and-resources/troubleshooting-guides/pcr-troubleshooting-guide"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "elisa",
       "kind": "technical",
       "skill": "elisa",
       "evidence": "entry-laprincesa",
-      "source": "Thermo Fisher · ELISA overview",
+      "source": "Thermo Fisher · ELISA formats and principles",
       "url": "https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-elisa.html",
       "en": [
         "Enzyme-linked immunosorbent assay (ELISA)",
-        "Antibody binding and an enzyme-linked readout support detection or quantification of an analyte. Controls and assay format determine how signals can be interpreted.",
+        "ELISA links immune recognition to an enzyme-generated signal. The relationship between signal and analyte depends on the format; competitive assays can give an inverse relationship.",
         "I worked with ELISA during my immunology placement at La Princesa."
       ],
       "es": [
         "Ensayo de inmunoadsorción enzimática (ELISA)",
-        "La unión de anticuerpos y una señal enzimática permiten detectar o cuantificar un analito. Los controles y el formato del ensayo condicionan la interpretación de la señal.",
+        "El ELISA relaciona el reconocimiento inmunológico con una señal enzimática. La relación entre señal y analito depende del formato: en ensayos competitivos puede ser inversa.",
         "Trabajé con ensayos ELISA durante mis prácticas en inmunología en La Princesa."
       ],
       "de": [
         "Enzyme-linked Immunosorbent Assay (ELISA)",
-        "Antikörperbindung und enzymgekoppelte Signale unterstützen Nachweis oder Quantifizierung eines Analyten. Kontrollen und Assayformat bestimmen die Auswertung.",
+        "ELISA verknüpft immunologische Erkennung mit einem enzymatisch erzeugten Signal. Der Zusammenhang mit der Analytmenge hängt vom Format ab und kann bei kompetitiven Tests invers sein.",
         "Im immunologischen Praktikum bei La Princesa arbeitete ich mit ELISA."
-      ]
+      ],
+      "checks": {
+        "es": "Interpretar blancos, patrones, controles y efecto de la matriz dentro del intervalo de medida.",
+        "en": "Interpret blanks, standards, controls and matrix effects within the measuring range.",
+        "de": "Leerwerte, Standards, Kontrollen und Matrixeffekte im Messbereich berücksichtigen."
+      },
+      "limits": {
+        "es": "La absorbancia aislada no es una concentración; una curva o una muestra inadecuadas limitan la cuantificación.",
+        "en": "Absorbance alone is not concentration; unsuitable standards or samples limit quantification.",
+        "de": "Ein Absorptionswert allein ist keine Konzentration; ungeeignete Standards oder Proben begrenzen die Quantifizierung."
+      },
+      "references": [
+        {
+          "label": "Thermo Fisher · ELISA formats and principles",
+          "url": "https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-elisa.html"
+        },
+        {
+          "label": "Thermo Fisher · ELISA controls, standards and matrix effects",
+          "url": "https://www.thermofisher.com/us/en/home/technical-resources/technical-reference-library/antibodies-immunoassays-support-center/elisa-kits-antibody-pairs-support/elisa-kits-antibody-pairs-support-getting-started.html"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "western-blot",
       "kind": "technical",
       "skill": "western-blot",
       "evidence": "entry-laprincesa",
-      "source": "Thermo Fisher · Protein analysis guide",
-      "url": "https://www.thermofisher.com/us/en/home/references/protein-analysis-guide.html",
+      "source": "Thermo Fisher · Quantitative western blot analysis",
+      "url": "https://documents.thermofisher.com/TFS-Assets/BID/Technical-Notes/sensitive-quantitative-chemiluminescent-western-blot-tech-note.pdf",
       "en": [
         "Western blot",
-        "Proteins are separated, transferred to a membrane and detected using antibodies. Blocking reduces unwanted binding; controls support interpretation.",
+        "Western blotting combines protein separation, membrane transfer and antibody detection. Quantitative comparison requires distinguishing useful signal, background and saturation.",
         "My work at La Princesa included gel casting, transfer and blocking."
       ],
       "es": [
         "Western blot",
-        "Las proteínas se separan, se transfieren a una membrana y se detectan con anticuerpos. El bloqueo reduce la unión inespecífica; los controles permiten interpretar el resultado.",
+        "El Western blot combina separación de proteínas, transferencia a una membrana y detección con anticuerpos. La comparación cuantitativa requiere distinguir señal útil, fondo y saturación.",
         "Mi trabajo en La Princesa incluyó la preparación de geles, la transferencia y el bloqueo."
       ],
       "de": [
         "Western Blot",
-        "Proteine werden getrennt, auf eine Membran übertragen und mit Antikörpern nachgewiesen. Blocking reduziert unspezifische Bindung; Kontrollen unterstützen die Interpretation.",
+        "Western Blot verbindet Proteintrennung, Membrantransfer und Antikörpernachweis. Für quantitative Vergleiche müssen Nutzsignal, Hintergrund und Sättigung unterschieden werden.",
         "Zu meinen Tätigkeiten bei La Princesa gehörten Gelherstellung, Transfer und Blocking."
-      ]
+      ],
+      "checks": {
+        "es": "Comprobar la transferencia, la normalización y el intervalo de respuesta de la señal.",
+        "en": "Assess transfer, normalisation and the signal response range.",
+        "de": "Transfer, Normalisierung und Ansprechbereich des Signals prüfen."
+      },
+      "limits": {
+        "es": "La intensidad de una banda saturada no permite comparar cantidades de proteína de forma fiable.",
+        "en": "The intensity of a saturated band does not support a reliable comparison of protein amounts.",
+        "de": "Die Intensität einer gesättigten Bande erlaubt keinen verlässlichen Vergleich von Proteinmengen."
+      },
+      "references": [
+        {
+          "label": "Thermo Fisher · Quantitative western blot analysis",
+          "url": "https://documents.thermofisher.com/TFS-Assets/BID/Technical-Notes/sensitive-quantitative-chemiluminescent-western-blot-tech-note.pdf"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "cell-culture",
       "kind": "technical",
       "skill": "hacat",
       "evidence": "entry-laprincesa",
-      "source": "ATCC · Primary Cell Culture Guide",
-      "url": "https://www.atcc.org/resources/culture-guides/primary-cell-culture-guide",
+      "source": "ATCC · Animal Cell Culture Guide",
+      "url": "https://www.atcc.org/resources/culture-guides/animal-cell-culture-guide",
       "en": [
         "Cell culture and aseptic work",
-        "Cell culture maintains cells under controlled conditions. Medium, cell identity, contamination control and culture history influence downstream observations.",
+        "Cell culture maintains cells under defined conditions. Medium, cell-line identity and passage history influence experimental observations.",
         "At La Princesa I worked with HaCaT cells, media preparation, passaging and freezing."
       ],
       "es": [
         "Cultivo celular y trabajo aséptico",
-        "El cultivo celular mantiene células en condiciones controladas. El medio, la identidad celular, el control de contaminación y el historial del cultivo influyen en las observaciones posteriores.",
+        "El cultivo celular mantiene células bajo condiciones definidas. El medio, la identidad de la línea y el historial de pases influyen en las observaciones experimentales.",
         "En La Princesa trabajé con células HaCaT, preparación de medios, pases y congelación."
       ],
       "de": [
         "Zellkultur und aseptisches Arbeiten",
-        "Zellkultur erhält Zellen unter kontrollierten Bedingungen. Medium, Zellidentität, Kontaminationskontrolle und Kulturhistorie beeinflussen nachfolgende Beobachtungen.",
+        "Zellkultur erhält Zellen unter definierten Bedingungen. Medium, Identität der Zelllinie und Passagenhistorie beeinflussen experimentelle Beobachtungen.",
         "Bei La Princesa arbeitete ich mit HaCaT-Zellen, Medienherstellung, Passagieren und Einfrieren."
-      ]
+      ],
+      "checks": {
+        "es": "Registrar morfología y pases; valorar viabilidad, identidad y contaminación con controles adecuados.",
+        "en": "Record morphology and passages; assess viability, identity and contamination with appropriate checks.",
+        "de": "Morphologie und Passagen dokumentieren; Viabilität, Identität und Kontamination angemessen prüfen."
+      },
+      "limits": {
+        "es": "Un medio transparente no descarta micoplasma. Las condiciones de cultivo dependen de la línea celular.",
+        "en": "Clear medium does not rule out mycoplasma. Culture requirements depend on the cell line.",
+        "de": "Klares Medium schließt Mykoplasmen nicht aus. Kulturbedingungen hängen von der jeweiligen Zelllinie ab."
+      },
+      "references": [
+        {
+          "label": "ATCC · Animal Cell Culture Guide",
+          "url": "https://www.atcc.org/resources/culture-guides/animal-cell-culture-guide"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "tga",
       "kind": "technical",
       "skill": "tga",
       "evidence": "entry-celignis",
-      "source": "IUPAC Gold Book · thermogravimetry",
+      "source": "IUPAC Gold Book · Thermogravimetry",
       "url": "https://goldbook.iupac.org/terms/view/T06324",
       "en": [
         "Thermogravimetric analysis (TGA)",
-        "TGA follows changes in sample mass during a controlled temperature programme. Mass-loss regions can reflect several processes and require context for interpretation.",
+        "TGA records mass changes against temperature or time under defined conditions. Different transformations can overlap in a complex sample.",
         "I used the TGA Q500 for biomass analysis during my placement at Celignis."
       ],
       "es": [
         "Análisis termogravimétrico (TGA)",
-        "La TGA sigue los cambios de masa de una muestra durante un programa de temperatura controlado. Las pérdidas de masa pueden responder a varios procesos y requieren contexto.",
+        "La TGA registra cambios de masa en función de la temperatura o del tiempo bajo condiciones definidas. En una muestra compleja pueden solaparse distintas transformaciones.",
         "Utilicé el TGA Q500 para el análisis de biomasa durante mis prácticas en Celignis."
       ],
       "de": [
         "Thermogravimetrische Analyse (TGA)",
-        "TGA erfasst Massenänderungen einer Probe während eines kontrollierten Temperaturprogramms. Massenverluste können unterschiedliche Ursachen haben und benötigen Kontext.",
+        "TGA erfasst Massenänderungen in Abhängigkeit von Temperatur oder Zeit unter definierten Bedingungen. In komplexen Proben können sich verschiedene Vorgänge überlagern.",
         "Im Praktikum bei Celignis setzte ich den TGA Q500 in der Biomasseanalytik ein."
-      ]
+      ],
+      "checks": {
+        "es": "Comparar curvas teniendo en cuenta la atmósfera y el programa térmico, incluida la velocidad de calentamiento.",
+        "en": "Compare curves with their atmosphere and temperature programme, including heating rate, in mind.",
+        "de": "Beim Kurvenvergleich Atmosphäre und Temperaturprogramm einschließlich Heizrate berücksichtigen."
+      },
+      "limits": {
+        "es": "Una pérdida de masa no identifica por sí sola el compuesto liberado ni su mecanismo.",
+        "en": "Mass loss alone does not identify the released compound or its mechanism.",
+        "de": "Ein Massenverlust allein identifiziert weder die freigesetzte Verbindung noch den Mechanismus."
+      },
+      "references": [
+        {
+          "label": "IUPAC Gold Book · Thermogravimetry",
+          "url": "https://goldbook.iupac.org/terms/view/T06324"
+        },
+        {
+          "label": "TA Instruments · Decomposition kinetics using TGA",
+          "url": "https://www.tainstruments.com/pdf/literature/TA075.pdf"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "elemental-analysis",
@@ -124,177 +225,329 @@
       "url": "https://www.nhm.ac.uk/our-science/services/facilities/imaging-analysis/chemical-analysis/chns-elemental-analysis.html",
       "en": [
         "Elemental analysis (CHNS/O)",
-        "Combustion-based CHNS methods quantify carbon, hydrogen, nitrogen and sulfur through analysis of reaction gases. Oxygen determination depends on the analytical configuration.",
+        "CHNS analysis determines carbon, hydrogen, nitrogen and sulfur through gases generated from the sample. Oxygen measurement requires the corresponding analytical mode and configuration.",
         "I worked with CHNOS elemental analysis during my placement at Celignis."
       ],
       "es": [
         "Análisis elemental (CHNS/O)",
-        "Los métodos CHNS basados en combustión cuantifican carbono, hidrógeno, nitrógeno y azufre mediante el análisis de gases de reacción. La determinación de oxígeno depende de la configuración analítica.",
+        "El análisis CHNS determina carbono, hidrógeno, nitrógeno y azufre mediante gases generados a partir de la muestra. La medida de oxígeno requiere el modo y la configuración correspondientes.",
         "Trabajé con análisis elemental CHNOS durante las prácticas en Celignis."
       ],
       "de": [
         "Elementaranalyse (CHNS/O)",
-        "Verbrennungsbasierte CHNS-Verfahren quantifizieren Kohlenstoff, Wasserstoff, Stickstoff und Schwefel anhand der Reaktionsgase. Die Sauerstoffbestimmung hängt von der Gerätekonfiguration ab.",
+        "Die CHNS-Analyse bestimmt Kohlenstoff, Wasserstoff, Stickstoff und Schwefel anhand von Gasen aus der Probe. Die Sauerstoffmessung erfordert den entsprechenden Messmodus und die passende Konfiguration.",
         "Im Praktikum bei Celignis arbeitete ich mit der CHNOS-Elementaranalyse."
-      ]
+      ],
+      "checks": {
+        "es": "Interpretar los resultados según el modo instalado, la masa analizada y la homogeneidad de la muestra.",
+        "en": "Interpret results against the installed mode, analysed mass and sample homogeneity.",
+        "de": "Ergebnisse im Zusammenhang mit Messmodus, Probenmasse und Homogenität interpretieren."
+      },
+      "limits": {
+        "es": "La composición elemental no identifica por sí sola las moléculas presentes.",
+        "en": "Elemental composition alone does not identify the molecules present.",
+        "de": "Die Elementzusammensetzung allein identifiziert nicht die enthaltenen Moleküle."
+      },
+      "references": [
+        {
+          "label": "Natural History Museum · CHNS elemental analysis",
+          "url": "https://www.nhm.ac.uk/our-science/services/facilities/imaging-analysis/chemical-analysis/chns-elemental-analysis.html"
+        },
+        {
+          "label": "Elementar · vario MACRO cube: analytical modes",
+          "url": "https://www.elementar.com/en/products/organic-elemental-analyzers/vario-macro-cube"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "phage",
       "kind": "reading",
       "skill": null,
       "evidence": "entry-phage",
-      "source": "Bacteriophage Therapy: Developments and Directions",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148498/",
+      "source": "Jault et al. (2019) · PhagoBurn randomised trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30292481/",
       "en": [
         "Bacteriophage therapy",
-        "Phages infect bacteria; therapeutic approaches investigate selected lytic phages. Host specificity, bacterial resistance and clinical evidence remain central challenges.",
+        "Lytic phages infect susceptible bacteria. Clinical trials evaluate particular preparations and indications; laboratory activity alone does not establish clinical benefit.",
         "This topic relates to my co-authored academic literature review."
       ],
       "es": [
         "Bacteriofagoterapia",
-        "Los fagos infectan bacterias; las aproximaciones terapéuticas investigan fagos líticos seleccionados. Especificidad, resistencia bacteriana y evidencia clínica son retos centrales.",
+        "Los fagos líticos infectan bacterias susceptibles. Los ensayos clínicos evalúan preparados e indicaciones concretos; la actividad en laboratorio no demuestra por sí sola beneficio clínico.",
         "Tema relacionado con mi trabajo académico de revisión bibliográfica, realizado en coautoría."
       ],
       "de": [
         "Bakteriophagentherapie",
-        "Phagen infizieren Bakterien; therapeutische Ansätze untersuchen ausgewählte lytische Phagen. Wirtsspezifität, bakterielle Resistenz und klinische Evidenz bleiben zentrale Herausforderungen.",
+        "Lytische Phagen infizieren empfindliche Bakterien. Klinische Studien untersuchen bestimmte Präparate und Indikationen; Laboraktivität allein belegt keinen klinischen Nutzen.",
         "Das Thema knüpft an meine gemeinsam verfasste akademische Literaturarbeit an."
-      ]
+      ],
+      "checks": {
+        "es": "Distinguir sensibilidad bacteriana, estabilidad del preparado y criterios clínicos del estudio.",
+        "en": "Distinguish bacterial susceptibility, preparation stability and clinical study endpoints.",
+        "de": "Bakterielle Empfindlichkeit, Präparatestabilität und klinische Studienendpunkte unterscheiden."
+      },
+      "limits": {
+        "es": "En PhagoBurn, el preparado estudiado redujo la carga bacteriana más lentamente que el comparador; este resultado no describe todos los tratamientos con fagos.",
+        "en": "In PhagoBurn, the studied preparation reduced bacterial burden more slowly than the comparator; this result does not describe every phage treatment.",
+        "de": "In PhagoBurn verringerte das untersuchte Präparat die Bakterienlast langsamer als die Vergleichsbehandlung; das beschreibt nicht alle Phagentherapien."
+      },
+      "references": [
+        {
+          "label": "Jault et al. (2019) · PhagoBurn randomised trial",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30292481/"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "immunology",
       "kind": "reading",
       "skill": null,
       "evidence": "entry-laprincesa",
-      "source": "Thermo Fisher · ELISA overview",
-      "url": "https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-elisa.html",
+      "source": "Miltenyi Biotec · CD4 MicroBeads, human: marker expression",
+      "url": "https://www.miltenyibiotec.com/upload/assets/IM0001294.PDF",
       "en": [
         "Immunology: cells and soluble signals",
-        "Immune-cell populations and soluble mediators provide complementary information. Cell isolation and immunoassays answer different questions; neither alone establishes a clinical diagnosis.",
+        "CD4/CD14-based isolation enriches cell populations, whereas ELISA measures analytes. CD4 and CD14 are not exclusive markers of a single cell type.",
         "This note connects the theory with my practical experience of CD4/CD14 isolation and ELISA."
       ],
       "es": [
         "Inmunología: células y señales solubles",
-        "Las poblaciones inmunitarias y los mediadores solubles aportan información complementaria. El aislamiento celular y los inmunoensayos responden a preguntas diferentes; por sí solos no establecen un diagnóstico clínico.",
+        "El aislamiento por CD4/CD14 enriquece poblaciones celulares, mientras que el ELISA mide analitos. CD4 y CD14 no son marcadores exclusivos de un único tipo celular.",
         "Esta nota conecta el fundamento teórico con mis prácticas de aislamiento CD4/CD14 y ELISA."
       ],
       "de": [
         "Immunologie: Zellen und lösliche Signale",
-        "Immunzellpopulationen und lösliche Mediatoren liefern ergänzende Informationen. Zellisolierung und Immunassays beantworten unterschiedliche Fragen; allein begründen sie keine klinische Diagnose.",
+        "CD4/CD14-basierte Isolierung reichert Zellpopulationen an, während ELISA Analyten misst. CD4 und CD14 sind keine exklusiven Marker eines einzigen Zelltyps.",
         "Die Notiz verbindet die Theorie mit meiner praktischen Erfahrung in der CD4/CD14-Isolierung und mit ELISA."
-      ]
+      ],
+      "checks": {
+        "es": "Valorar pureza y viabilidad de la fracción celular; interpretar el inmunoensayo con sus propios controles.",
+        "en": "Assess fraction purity and viability; interpret the immunoassay with its own controls.",
+        "de": "Reinheit und Viabilität der Zellfraktion beurteilen; den Immunassay anhand seiner eigenen Kontrollen auswerten."
+      },
+      "limits": {
+        "es": "La positividad para un marcador no demuestra por sí sola pureza, función celular ni diagnóstico.",
+        "en": "Marker positivity alone does not establish purity, cell function or a diagnosis.",
+        "de": "Markerpositivität allein belegt weder Reinheit noch Zellfunktion oder eine Diagnose."
+      },
+      "references": [
+        {
+          "label": "Miltenyi Biotec · CD4 MicroBeads, human: marker expression",
+          "url": "https://www.miltenyibiotec.com/upload/assets/IM0001294.PDF"
+        },
+        {
+          "label": "Miltenyi Biotec · CD14 MicroBeads UltraPure, human",
+          "url": "https://www.miltenyibiotec.com/IN-en/products/cd14-microbeads-ultrapure-human.html"
+        },
+        {
+          "label": "Thermo Fisher · ELISA formats and principles",
+          "url": "https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-elisa.html"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "viral-entry",
       "kind": "reading",
       "skill": null,
       "evidence": null,
-      "source": "NCBI Bookshelf · Cell Biology of Infection",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26833/",
+      "source": "Hoffmann et al. (2020) · SARS-CoV-2 cell entry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32142651/",
       "en": [
         "Molecular virology: viral entry",
-        "Viruses use host-cell components to enter cells; routes differ and may involve receptor binding, endocytosis or membrane fusion. Entry is distinct from productive replication.",
+        "Viral entry depends on interactions between virion and cell. Hoffmann and colleagues studied the involvement of ACE2 and cellular proteases in SARS-CoV-2 entry.",
         "Reading note on the mechanisms of viral entry."
       ],
       "es": [
         "Virología molecular: entrada viral",
-        "Los virus utilizan componentes celulares para entrar en las células; las rutas varían y pueden incluir unión a receptores, endocitosis o fusión de membranas. La entrada no equivale a replicación productiva.",
+        "La entrada viral depende de la interacción entre virión y célula. Hoffmann y colaboradores estudiaron la participación de ACE2 y proteasas celulares en la entrada de SARS-CoV-2.",
         "Nota de lectura centrada en los mecanismos de entrada viral."
       ],
       "de": [
         "Molekulare Virologie: Viruseintritt",
-        "Viren nutzen Wirtszellkomponenten für den Eintritt; die Wege variieren und können Rezeptorbindung, Endozytose oder Membranfusion umfassen. Eintritt ist nicht mit produktiver Replikation gleichzusetzen.",
+        "Viruseintritt beruht auf Wechselwirkungen zwischen Virion und Zelle. Hoffmann und Mitarbeitende untersuchten die Beteiligung von ACE2 und zellulären Proteasen am Eintritt von SARS-CoV-2.",
         "Lesenotiz zu den Mechanismen des Viruseintritts."
-      ]
+      ],
+      "checks": {
+        "es": "Al interpretar un estudio, distinguir unión, entrada, replicación y producción de nuevas partículas.",
+        "en": "When interpreting a study, distinguish attachment, entry, replication and production of new particles.",
+        "de": "Beim Lesen einer Studie Bindung, Eintritt, Replikation und Bildung neuer Partikel unterscheiden."
+      },
+      "limits": {
+        "es": "Una señal en un modelo de entrada no demuestra por sí sola infección productiva ni eficacia terapéutica.",
+        "en": "A signal in an entry model alone does not establish productive infection or therapeutic efficacy.",
+        "de": "Ein Signal im Eintrittsmodell allein belegt weder produktive Infektion noch therapeutische Wirksamkeit."
+      },
+      "references": [
+        {
+          "label": "Hoffmann et al. (2020) · SARS-CoV-2 cell entry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32142651/"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "chitosan",
       "kind": "reading",
       "skill": null,
       "evidence": "entry-chitosan",
-      "source": "Recent Advances of Chitosan Formulations in Biomedical Applications",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504745/",
+      "source": "Thathsarani et al. (2025) · Chitosan coagulants and microplastic fibres",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40945423/",
       "en": [
         "Chitosan and biomaterials",
-        "Chitosan-based materials are being studied for biomedical applications. Properties depend on formulation and conditions; environmental adsorption does not establish biomedical efficacy.",
+        "Chitosan can be modified to interact with particles. A coagulation-flocculation study examined amphoteric derivatives for removing polyester fibres from water.",
         "This topic relates to my conceptual proposal on chitosan, which would require experimental validation."
       ],
       "es": [
         "Quitosano y biomateriales",
-        "Los materiales basados en quitosano se estudian para aplicaciones biomédicas. Sus propiedades dependen de la formulación y condiciones experimentales; la adsorción ambiental no demuestra eficacia biomédica.",
+        "El quitosano puede modificarse para interactuar con partículas. Un estudio de coagulación-floculación examinó derivados anfóteros para retirar fibras de poliéster del agua.",
         "Tema relacionado con mi propuesta conceptual sobre quitosano, pendiente de validación experimental."
       ],
       "de": [
         "Chitosan und Biomaterialien",
-        "Chitosanbasierte Materialien werden für biomedizinische Anwendungen untersucht. Eigenschaften hängen von Formulierung und Bedingungen ab; Umweltadsorption belegt keine biomedizinische Wirksamkeit.",
+        "Chitosan lässt sich für Wechselwirkungen mit Partikeln modifizieren. Eine Koagulations-Flockungsstudie untersuchte amphotere Derivate zur Abtrennung von Polyesterfasern aus Wasser.",
         "Bezug zu meinem Konzeptvorschlag zu Chitosan, der einer experimentellen Validierung bedarf."
-      ]
+      ],
+      "checks": {
+        "es": "Interpretar formulación, pH, matriz y método de medida; la turbidez no caracteriza por sí sola todas las partículas.",
+        "en": "Consider formulation, pH, matrix and measurement method; turbidity alone does not characterise every particle.",
+        "de": "Formulierung, pH, Matrix und Messmethode berücksichtigen; Trübung allein charakterisiert nicht alle Partikel."
+      },
+      "limits": {
+        "es": "Los resultados en agua no demuestran captura de microplásticos en tejidos, seguridad ni eficacia clínica.",
+        "en": "Results in water do not establish microplastic capture in tissues, safety or clinical efficacy.",
+        "de": "Ergebnisse in Wasser belegen weder Mikroplastikbindung im Gewebe noch Sicherheit oder klinische Wirksamkeit."
+      },
+      "references": [
+        {
+          "label": "Thathsarani et al. (2025) · Chitosan coagulants and microplastic fibres",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40945423/"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "environmental-monitoring",
       "kind": "technical",
       "skill": "microbial-environmental-sampling",
-      "source": "CDC · Environmental sampling",
+      "source": "CDC · Environmental sampling: principles and methods",
       "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html",
       "es": [
         "Muestreo microbiológico ambiental",
-        "Las placas de sedimentación recogen partículas que se depositan por gravedad; las placas de contacto y los hisopos permiten muestrear superficies. Los resultados dependen del método y de las condiciones de recuperación.",
+        "La sedimentación recoge material depositado por gravedad; las placas de contacto y los hisopos muestrean superficies. Cada método recupera una fracción diferente de la contaminación cultivable.",
         "Realicé estas técnicas en prácticas académicas de control ambiental y de manipuladores."
       ],
       "en": [
         "Environmental microbiological sampling",
-        "Settle plates collect particles deposited by gravity; contact plates and swabs support surface sampling. Results depend on the sampling method and recovery conditions.",
+        "Settle plates collect material deposited by gravity; contact plates and swabs sample surfaces. Each method recovers a different fraction of culturable contamination.",
         "I performed these methods during academic environmental and personnel monitoring exercises."
       ],
       "de": [
         "Mikrobiologische Umgebungsprobenahme",
-        "Sedimentationsplatten erfassen durch Schwerkraft abgesetzte Partikel; Abklatschplatten und Tupfer dienen der Oberflächenprobenahme. Ergebnisse hängen von Methode und Wiederfindung ab.",
+        "Sedimentationsplatten erfassen durch Schwerkraft abgelagertes Material; Abklatschplatten und Tupfer beproben Oberflächen. Jede Methode erfasst einen anderen Anteil kultivierbarer Kontamination.",
         "Diese Methoden habe ich in Ausbildungsübungen zur Umgebungs- und Personalkontrolle eingesetzt."
-      ]
+      ],
+      "checks": {
+        "es": "Documentar lugar, superficie o exposición, medio y condiciones de recuperación para interpretar las comparaciones.",
+        "en": "Record location, sampled area or exposure, medium and recovery conditions when interpreting comparisons.",
+        "de": "Ort, Fläche oder Exposition, Medium und Wiederfindungsbedingungen für Vergleiche dokumentieren."
+      },
+      "limits": {
+        "es": "Una placa de sedimentación no mide un volumen de aire. Un recuento aislado no demuestra riesgo de infección.",
+        "en": "A settle plate does not measure an air volume. An isolated count does not establish infection risk.",
+        "de": "Eine Sedimentationsplatte misst kein Luftvolumen. Eine einzelne Keimzahl belegt kein Infektionsrisiko."
+      },
+      "references": [
+        {
+          "label": "CDC · Environmental sampling: principles and methods",
+          "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/environmental-sampling.html"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "colony-counts",
       "kind": "technical",
       "skill": "microbial-enumeration",
-      "source": "FDA · Aerobic plate count",
+      "source": "FDA · BAM Chapter 3: Aerobic Plate Count",
       "url": "https://www.fda.gov/food/laboratory-methods-food/bam-chapter-3-aerobic-plate-count",
       "es": [
-        "Recuento de microorganismos viables",
-        "Las UFC estiman microorganismos cultivables bajo las condiciones del método. La dilución, el volumen analizado y la selección de placas influyen en el cálculo.",
+        "Recuento de microorganismos cultivables",
+        "Las UFC estiman unidades capaces de formar colonias en las condiciones del ensayo. La dilución y el volumen o la masa representados en cada placa intervienen en el cálculo.",
         "Prácticas académicas con muestras de agua, suelo y alimentos."
       ],
       "en": [
-        "Viable microbial counts",
-        "CFU estimate organisms able to grow under the conditions of the method. Dilution, analysed volume and plate selection affect the calculation.",
+        "Culturable microbial counts",
+        "CFU estimate units able to form colonies under the assay conditions. Dilution and the volume or mass represented on each plate enter the calculation.",
         "Academic exercises with water, soil and food samples."
       ],
       "de": [
         "Bestimmung kultivierbarer Mikroorganismen",
-        "KBE schätzen die unter den Methodenbedingungen kultivierbaren Mikroorganismen. Verdünnung, Probenvolumen und Plattenauswahl beeinflussen die Berechnung.",
+        "KBE schätzen Einheiten, die unter den Testbedingungen Kolonien bilden können. Verdünnung und das je Platte erfasste Volumen oder die Masse gehen in die Berechnung ein.",
         "Ausbildungsübungen mit Wasser-, Boden- und Lebensmittelproben."
-      ]
+      ],
+      "checks": {
+        "es": "Revisar controles del medio y diluyente, diluciones y criterios de lectura del método utilizado.",
+        "en": "Review medium and diluent controls, dilutions and the reading criteria of the selected method.",
+        "de": "Medium- und Verdünnungsmittelkontrollen, Verdünnungen und Ablesekriterien der jeweiligen Methode prüfen."
+      },
+      "limits": {
+        "es": "Los intervalos de recuento dependen del método; una ausencia de colonias no demuestra esterilidad.",
+        "en": "Counting ranges depend on the method; absence of colonies does not establish sterility.",
+        "de": "Zählbereiche sind methodenabhängig; fehlende Kolonien belegen keine Sterilität."
+      },
+      "references": [
+        {
+          "label": "FDA · BAM Chapter 3: Aerobic Plate Count",
+          "url": "https://www.fda.gov/food/laboratory-methods-food/bam-chapter-3-aerobic-plate-count"
+        },
+        {
+          "label": "FDA · BAM Chapter 3: current method and interpretation",
+          "url": "https://www.fda.gov/media/191248/download?attachment="
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "measurement-quality",
       "kind": "technical",
       "skill": "thermometer-calibration",
-      "source": "NIST · Metrological traceability",
+      "source": "NIST · Metrological traceability: policy and terminology",
       "url": "https://www.nist.gov/metrology/metrological-traceability",
       "es": [
         "Metrología y trazabilidad",
-        "La trazabilidad metrológica vincula un resultado a una referencia mediante una cadena documentada de calibraciones. Las comprobaciones de aula permiten aprender el método, sus desviaciones y limitaciones.",
+        "La calibración relaciona indicaciones y valores de referencia. La trazabilidad pertenece al resultado y requiere una cadena documentada de calibraciones, cada una con su contribución a la incertidumbre.",
         "Realicé ejercicios de calibración de termómetros y medición de pH, con cálculos y registros."
       ],
       "en": [
         "Metrology and traceability",
-        "Metrological traceability connects a measurement result to a reference through a documented calibration chain. Classroom checks teach the method, deviations and limitations.",
+        "Calibration relates indications to reference values. Traceability belongs to a result and requires a documented calibration chain, with each step contributing to uncertainty.",
         "I completed thermometer calibration and pH measurement exercises with calculations and records."
       ],
       "de": [
         "Messtechnik und Rückführbarkeit",
-        "Metrologische Rückführbarkeit verbindet ein Messergebnis über eine dokumentierte Kalibrierkette mit einer Referenz. Ausbildungsprüfungen vermitteln Methode, Abweichungen und Grenzen.",
+        "Kalibrierung stellt einen Zusammenhang zwischen Anzeigen und Referenzwerten her. Rückführbarkeit gehört zum Messergebnis und erfordert eine dokumentierte Kalibrierkette mit Beiträgen zur Messunsicherheit.",
         "Ich führte Übungen zur Thermometerkalibrierung und pH-Messung mit Berechnungen und Aufzeichnungen durch."
-      ]
+      ],
+      "checks": {
+        "es": "Comprobar referencia, condiciones, incertidumbre y adecuación al uso previsto.",
+        "en": "Check the reference, conditions, uncertainty and fitness for the intended use.",
+        "de": "Referenz, Bedingungen, Unsicherheit und Eignung für den vorgesehenen Zweck prüfen."
+      },
+      "limits": {
+        "es": "El certificado de un equipo no demuestra por sí solo la trazabilidad ni la aptitud de cada medición.",
+        "en": "An instrument certificate alone does not establish traceability or fitness of every measurement.",
+        "de": "Ein Gerätezertifikat allein belegt weder Rückführbarkeit noch Eignung jeder Messung."
+      },
+      "references": [
+        {
+          "label": "NIST · Metrological traceability: policy and terminology",
+          "url": "https://www.nist.gov/metrology/metrological-traceability"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "agarose-electrophoresis",
@@ -304,19 +557,40 @@
       "url": "https://www.genome.gov/genetics-glossary/Electrophoresis",
       "es": [
         "Electroforesis en agarosa",
-        "Los fragmentos de ADN se separan por migración en el gel. Un marcador permite estimar tamaños; la ausencia de bandas o el arrastre requieren revisar la preparación y la calidad de la muestra.",
+        "La electroforesis en agarosa separa fragmentos de ADN por su movilidad. El tamaño se estima comparándolos con un marcador de tamaños conocido en el mismo gel.",
         "Práctica grupal con ADN genómico y productos de PCR, además de mi estancia en La Princesa."
       ],
       "en": [
         "Agarose gel electrophoresis",
-        "DNA fragments separate by migration through a gel. A size marker supports estimation of fragment lengths; absent bands or smearing call for review of sample quality and preparation.",
+        "Agarose electrophoresis separates DNA fragments by mobility. Size is estimated by comparison with a known size marker on the same gel.",
         "Group exercise using genomic DNA and PCR products, in addition to my placement at La Princesa."
       ],
       "de": [
         "Agarosegelelektrophorese",
-        "DNA-Fragmente werden bei der Wanderung durch das Gel getrennt. Ein Größenmarker erlaubt die Abschätzung der Fragmentlänge; fehlende Banden oder Schmieren erfordern die Prüfung von Probe und Vorbereitung.",
+        "Agaroseelektrophorese trennt DNA-Fragmente nach ihrer Beweglichkeit. Ihre Größe wird durch Vergleich mit einem bekannten Größenmarker im selben Gel abgeschätzt.",
         "Gruppenübung mit genomischer DNA und PCR-Produkten sowie Praktikum bei La Princesa."
-      ]
+      ],
+      "checks": {
+        "es": "Revisar marcador, integridad de la muestra, carga y condiciones de separación.",
+        "en": "Review the marker, sample integrity, loading and separation conditions.",
+        "de": "Marker, Probenintegrität, Beladung und Trennbedingungen prüfen."
+      },
+      "limits": {
+        "es": "Una banda de tamaño esperado no confirma su secuencia; el arrastre puede tener varias causas.",
+        "en": "A band of the expected size does not confirm its sequence; smearing can have several causes.",
+        "de": "Eine Bande erwarteter Größe bestätigt nicht ihre Sequenz; Schmieren kann verschiedene Ursachen haben."
+      },
+      "references": [
+        {
+          "label": "NHGRI · Electrophoresis",
+          "url": "https://www.genome.gov/genetics-glossary/Electrophoresis"
+        },
+        {
+          "label": "Thermo Fisher · Nucleic acid electrophoresis troubleshooting",
+          "url": "https://www.thermofisher.com/us/en/home/life-science/cloning/cloning-learning-center/invitrogen-school-of-molecular-biology/na-electrophoresis-education/na-electrophoresis-troubleshooting.html"
+        }
+      ],
+      "reviewed": "2026-12-11"
     }
   ],
   "flows": [
@@ -583,7 +857,7 @@
   "labels": {
     "en": {
       "library": "Scientific and technical library",
-      "intro": "AI-assisted educational reference notes, pending author review. They complement the projects and practical experience presented in this portfolio.",
+      "intro": "Educational notes checked against technical documentation and original studies through AI-assisted editorial and source review. This is not experimental validation or peer review. Personal contexts refer to the portfolio evidence.",
       "technical": "Technical notes",
       "reading": "Scientific reading notes",
       "workflow": "Illustrative laboratory workflows",
@@ -592,7 +866,7 @@
       "ref": "Further reading",
       "context": "Evidence / context",
       "note": "Technical note",
-      "date": "Updated 30 November 2026",
+      "date": "Editorial and source review: 11 December 2026",
       "nav": "Library",
       "projects": "Academic projects and practical work",
       "cases": "Experimental troubleshooting",
@@ -602,11 +876,14 @@
       "projectDetail": "Objective, methods and scope",
       "gallery": "Academic evidence gallery",
       "galleryIntro": "Original visualisations reconstructed from academic reports and plans. Experimental data are distinguished from conceptual illustrations.",
-      "galleryLink": "View evidence gallery and experimental cases"
+      "galleryLink": "View evidence gallery and experimental cases",
+      "checks": "Points to check",
+      "limits": "Interpretation limits",
+      "reviewed": "Source review"
     },
     "es": {
       "library": "Biblioteca científica y técnica",
-      "intro": "Notas de aprendizaje y consulta científica elaboradas con asistencia de IA, pendientes de revisión por el autor. Complementan los proyectos y la experiencia práctica del portafolio.",
+      "intro": "Notas educativas contrastadas con documentación técnica y estudios originales mediante revisión editorial y bibliográfica asistida por IA. La revisión no constituye validación experimental ni revisión por pares. Los contextos personales remiten a la evidencia del portafolio.",
       "technical": "Notas técnicas",
       "reading": "Notas de lectura científica",
       "workflow": "Flujos de laboratorio ilustrativos",
@@ -615,7 +892,7 @@
       "ref": "Lectura de referencia",
       "context": "Evidencia / contexto",
       "note": "Nota técnica",
-      "date": "Actualizado el 30 de noviembre de 2026",
+      "date": "Revisión editorial y bibliográfica: 11 de diciembre de 2026",
       "nav": "Biblioteca",
       "projects": "Proyectos y prácticas académicas",
       "cases": "Resolución de problemas experimentales",
@@ -625,11 +902,14 @@
       "projectDetail": "Objetivo, métodos y alcance",
       "gallery": "Galería de evidencias académicas",
       "galleryIntro": "Visualizaciones propias reconstruidas a partir de informes y planos académicos. Se distingue el dato experimental del esquema conceptual.",
-      "galleryLink": "Ver galería y casos experimentales"
+      "galleryLink": "Ver galería y casos experimentales",
+      "checks": "Aspectos que comprobar",
+      "limits": "Límites de interpretación",
+      "reviewed": "Revisión de fuentes"
     },
     "de": {
       "library": "Wissenschaftliche und technische Bibliothek",
-      "intro": "KI-unterstützte Lern- und Nachschlagenotizen, die noch vom Autor geprüft werden. Sie ergänzen die Projekte und die Praxiserfahrung im Portfolio.",
+      "intro": "Lernnotizen, die durch KI-unterstützte redaktionelle und bibliografische Prüfung mit technischer Dokumentation und Originalstudien abgeglichen wurden. Dies ist keine experimentelle Validierung oder Begutachtung durch Fachkollegen. Persönliche Kontexte verweisen auf die Nachweise im Portfolio.",
       "technical": "Technische Notizen",
       "reading": "Wissenschaftliche Lesenotizen",
       "workflow": "Illustrative Laborabläufe",
@@ -638,7 +918,7 @@
       "ref": "Weiterführende Literatur",
       "context": "Nachweis / Kontext",
       "note": "Technische Notiz",
-      "date": "Aktualisiert am 30. November 2026",
+      "date": "Redaktionelle und bibliografische Prüfung: 11. Dezember 2026",
       "nav": "Bibliothek",
       "projects": "Ausbildungsprojekte und praktische Arbeiten",
       "cases": "Experimentelle Fehleranalyse",
@@ -648,7 +928,10 @@
       "projectDetail": "Ziel, Methoden und Umfang",
       "gallery": "Galerie der Ausbildungsnachweise",
       "galleryIntro": "Eigene Visualisierungen aus Ausbildungsberichten und Grundrissen. Experimentelle Daten und konzeptionelle Darstellungen werden unterschieden.",
-      "galleryLink": "Galerie und experimentelle Fallbeispiele ansehen"
+      "galleryLink": "Galerie und experimentelle Fallbeispiele ansehen",
+      "checks": "Prüfpunkte",
+      "limits": "Grenzen der Interpretation",
+      "reviewed": "Quellenprüfung"
     }
   },
   "projects": [
@@ -1097,5 +1380,13 @@
         "Konzeptionelle Rekonstruktion nach Sichtung des Ausbildungsgrundrisses. Maßstab, Geometrie und tatsächliche Verkehrswege werden nicht wiedergegeben."
       ]
     }
+  },
+  "review": {
+    "date": "2026-12-11",
+    "method": "ai-assisted-editorial-and-source-check",
+    "scope": "educational-notes",
+    "author_review": "not_recorded",
+    "peer_review": false,
+    "experimental_validation": false
   }
 }

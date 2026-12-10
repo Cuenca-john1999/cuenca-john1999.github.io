@@ -8,10 +8,12 @@ def e(s):return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").r
 def section(h,id):return re.search(r'<section\b[^>]*\bid="'+id+r'"[^>]*>[\s\S]*?</section>',h).group(0)
 def render(h,l,k):
     m=json.loads((ROOT/"data/market/explorer-ui.json").read_text(encoding="utf-8"))[l];i=IDS[l];root="../" if l=="en" else "../../";market="" if l=="en" else l+"/";title=m[0 if k=="technical" else 1];intro=m[4 if k=="technical" else 5];hub=section(h,"recruitment-hub")
-    first=hub.index('                <div class="market-panel">');cv=hub.rindex('                <div class="market-panel">',0,hub.index('data-public-cv='))
+    first=hub.index('                <div class="market-panel">')
+    cv=list(re.finditer(r'<div class="market-panel(?: [^"]*)?">',hub[:hub.index('data-public-cv=')]))[-1].start()
     body="\n".join([hub[first:cv],*[section(h,x) for x in i[:3]]]) if k=="technical" else "\n".join([hub[cv:hub.rindex("</section>")],section(h,i[3]),section(h,"references")])
     # Restore the market-section scope required by the shared cards and grids.
     prefix,rest=body.split('\n<section class="sequence-section ',1)
+    prefix=prefix.rstrip()
     body='<div class="market-section explorer-hub">\n'+prefix+'\n</div>\n<section class="sequence-section '+rest
     included=set(re.findall(r'\bid="([^"]+)"',body))
     def rewrite(match):
@@ -29,7 +31,7 @@ def render(h,l,k):
     skills={"en":"Skills","es":"Competencias","de":"Kompetenzen"}[l]
     links=[("../#profile",labels["#profile"],""),("../#experience",labels["#experience"],""),("../technical/",skills,"technical"),("../documents/",m[1],"documents"),("../workbench/","Workbench",""),("../#contact",labels["#contact"],"")]
     nav_new=nav.split(">",1)[0]+">"+''.join(f'<a href="{url}"'+(' aria-current="page"' if destination==k else '')+'>'+e(label)+'</a>' for url,label,destination in links)+"</nav>"
-    header=header.replace(nav,nav_new).replace('href="workbench/"','href="../workbench/"',1)
+    header=header.replace(nav,nav_new).replace('href="./" data-home-link','href="../" data-home-link',1)
     langs=re.search(r'<details class="language-switcher market-selector"[^>]*>[\s\S]*?</details>',header).group(0)
     header=header.replace(langs,re.sub(r'href="([^"]+)"',lambda a:'href="../'+a.group(1).removeprefix("./")+k+'/"',langs))
     alts="\n".join(f'<link rel="alternate" hreflang="{x}" href="{BASE+("" if x=="en" else x+"/")+k+"/"}">' for x in ("en","es","de"))
@@ -43,6 +45,11 @@ def render(h,l,k):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} | Jhon M. Cuenca</title><meta name="description" content="{e(intro)}">
 <link rel="canonical" href="{BASE+market+k+"/"}">
+<meta property="og:type" content="website"><meta property="og:title" content="{e(title)} | Jhon M. Cuenca">
+<meta property="og:description" content="{e(intro)}"><meta property="og:url" content="{BASE+market+k+"/"}">
+<meta property="og:image" content="{BASE}assets/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)} | Jhon M. Cuenca">
+<meta name="twitter:description" content="{e(intro)}"><meta name="twitter:image" content="{BASE}assets/images/og-image.png">
 {alts}
 {styles}
 </head><body class="explorer-page"><a class="skip-link" href="#main-content">{e(z["skip"])}</a><div class="explorer-shell">

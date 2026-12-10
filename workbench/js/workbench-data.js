@@ -46,8 +46,8 @@
             },
             areas: { projects: 'Projects', research: 'Research notes', learning: 'Technical & learning', milestones: 'Milestones' },
             featured: {
-                kicker: 'Featured', title: 'Work that best represents how I think and build.',
-                intro: 'Each entry separates the real contribution, current maturity, evidence and unresolved work.',
+                kicker: 'Featured', title: 'Laboratory work and scientific thinking in context.',
+                intro: 'Two laboratory placements and an academic literature review, with the contribution, context and supporting evidence made clear.',
                 carouselHelp: 'Three featured entries rotate automatically. Use the controls to move, pause or resume the carousel.',
                 dotsLabel: 'Featured entries', previous: 'Previous featured entry', next: 'Next featured entry',
                 pauseRotation: 'Pause featured carousel', resumeRotation: 'Resume featured carousel',
@@ -87,10 +87,20 @@
                     tagHypothesis: 'Hypothesis', tagValidation: 'Requires validation'
                 },
                 laprincesa: {
-                    title: 'Clinical & Biomedical Laboratory Practice · La Princesa'
+                    title: "Biomedical research · La Princesa",
+                    summary: "FCT placement in immunology and molecular biology, with cell culture and processing of human and murine samples.",
+                    contribution: "HaCaT culture, PBMC preparation and CD4/CD14 isolation; RNA extraction, PCR, electrophoresis and support for immunological techniques.",
+                    evidence: "The placement report and professional reference support the setting and responsibilities. The entry details the scope of each technique.",
+                    tagResearch: "Immunology",
+                    tagCulture: "Cell culture"
                 },
                 celignis: {
-                    title: 'Analytical & Biomass Laboratory Practice · Celignis'
+                    title: "Biomass analysis · Celignis",
+                    summary: "Erasmus+ placement in an analytical laboratory in Limerick, with biomass testing and work to SOPs and GLP-based routines.",
+                    contribution: "Sample preparation, instrumental analysis and operating documentation; progressive responsibility for volatile-matter analysis and task handover.",
+                    evidence: "The Erasmus+ attendance certificate and professional reference document the placement and operational responsibilities.",
+                    tagAnalysis: "Biomass",
+                    tagRecords: "Traceability"
                 }
             },
             entries: { kicker: 'Workbench index', title: 'Projects, research notes and maturity levels in one editorial map.' },
@@ -203,8 +213,8 @@
             },
             areas: { projects: 'Proyectos', research: 'Notas de investigación', learning: 'Técnica y aprendizaje', milestones: 'Hitos' },
             featured: {
-                kicker: 'Destacado', title: 'Trabajos que representan mejor cómo pienso y construyo.',
-                intro: 'Cada entrada separa la contribución real, la madurez actual, la evidencia y el trabajo pendiente.',
+                kicker: 'Destacado', title: 'Trabajo de laboratorio y pensamiento científico en contexto.',
+                intro: 'Dos experiencias de prácticas en laboratorio y una revisión académica, con la contribución, el contexto y la evidencia identificados.',
                 carouselHelp: 'Tres entradas destacadas rotan automáticamente. Usa los controles para moverte, pausar o reanudar el carrusel.',
                 dotsLabel: 'Entradas destacadas', previous: 'Entrada destacada anterior', next: 'Siguiente entrada destacada',
                 pauseRotation: 'Pausar carrusel destacado', resumeRotation: 'Reanudar carrusel destacado',
@@ -244,10 +254,20 @@
                     tagHypothesis: 'Hipótesis', tagValidation: 'Requiere validación'
                 },
                 laprincesa: {
-                    title: 'Prácticas en Laboratorio Clínico y Biomédico · La Princesa'
+                    title: "Investigación biomédica · La Princesa",
+                    summary: "Prácticas FCT en inmunología y biología molecular, con cultivos celulares y procesamiento de muestras humanas y murinas.",
+                    contribution: "Cultivo HaCaT, preparación de PBMC y aislamiento CD4/CD14; extracción de ARN, PCR, electroforesis y apoyo a técnicas inmunológicas.",
+                    evidence: "El informe FCT y la referencia profesional respaldan el contexto y las responsabilidades. La ficha detalla el alcance de cada técnica.",
+                    tagResearch: "Inmunología",
+                    tagCulture: "Cultivo celular"
                 },
                 celignis: {
-                    title: 'Prácticas en Laboratorio Analítico y de Biomasa · Celignis'
+                    title: "Análisis de biomasa · Celignis",
+                    summary: "Prácticas Erasmus+ en un laboratorio analítico de Limerick, con análisis de biomasa y trabajo conforme a SOP y rutinas basadas en GLP.",
+                    contribution: "Preparación de muestras, análisis instrumental y documentación operativa; responsabilidad progresiva en materia volátil y traspaso de tareas.",
+                    evidence: "El certificado de estancia Erasmus+ y la referencia profesional documentan las prácticas y las responsabilidades operativas.",
+                    tagAnalysis: "Biomasa",
+                    tagRecords: "Trazabilidad"
                 }
             },
             entries: { kicker: 'Índice del Workbench', title: 'Proyectos, notas de investigación y nivel de madurez en un único mapa editorial.' },
@@ -360,8 +380,8 @@
             },
             areas: { projects: 'Projekte', research: 'Forschungsnotizen', learning: 'Technik & Lernen', milestones: 'Meilensteine' },
             featured: {
-                kicker: 'Auswahl', title: 'Arbeiten, die meine Denk- und Arbeitsweise am besten zeigen.',
-                intro: 'Jeder Eintrag trennt den tatsächlichen Beitrag, Reifegrad, Evidenz und offene Arbeit.',
+                kicker: 'Auswahl', title: 'Laborarbeit und wissenschaftliches Denken im Kontext.',
+                intro: 'Zwei Laborpraktika und eine akademische Literaturarbeit mit klar beschriebenem Beitrag, Kontext und Nachweisen.',
                 carouselHelp: 'Drei ausgewählte Einträge wechseln automatisch. Mit den Steuerelementen kannst du das Karussell bewegen, pausieren oder fortsetzen.',
                 dotsLabel: 'Ausgewählte Einträge', previous: 'Vorheriger ausgewählter Eintrag', next: 'Nächster ausgewählter Eintrag',
                 pauseRotation: 'Ausgewähltes Karussell pausieren', resumeRotation: 'Ausgewähltes Karussell fortsetzen',
@@ -401,10 +421,20 @@
                     tagHypothesis: 'Hypothese', tagValidation: 'Validierung erforderlich'
                 },
                 laprincesa: {
-                    title: 'Praktikum im klinisch-biomedizinischen Labor · La Princesa'
+                    title: "Biomedizinische Forschung · La Princesa",
+                    summary: "FCT-Praktikum in Immunologie und Molekularbiologie mit Zellkultur und Verarbeitung humaner und muriner Proben.",
+                    contribution: "HaCaT-Kultur, PBMC-Aufbereitung und CD4/CD14-Isolierung; RNA-Extraktion, PCR, Elektrophorese und Unterstützung immunologischer Methoden.",
+                    evidence: "Praktikumsbericht und berufliche Referenz belegen Kontext und Aufgaben. Der Eintrag erläutert den Umfang der einzelnen Methoden.",
+                    tagResearch: "Immunologie",
+                    tagCulture: "Zellkultur"
                 },
                 celignis: {
-                    title: 'Praktikum im analytischen Biomasse-Labor · Celignis'
+                    title: "Biomasseanalytik · Celignis",
+                    summary: "Erasmus+-Praktikum in einem analytischen Labor in Limerick mit Biomasseanalysen und Arbeit nach SOPs und GLP-orientierten Abläufen.",
+                    contribution: "Probenvorbereitung, instrumentelle Analytik und Arbeitsdokumentation; wachsende Verantwortung bei der Bestimmung flüchtiger Bestandteile und bei der Übergabe.",
+                    evidence: "Erasmus+-Aufenthaltsbescheinigung und berufliche Referenz dokumentieren das Praktikum und die betrieblichen Aufgaben.",
+                    tagAnalysis: "Biomasse",
+                    tagRecords: "Rückverfolgbarkeit"
                 }
             },
             entries: { kicker: 'Workbench-Index', title: 'Projekte, Forschungsnotizen und Reifegrad in einer klaren redaktionellen Struktur.' },

@@ -71,18 +71,23 @@ def hub(lang):
     models = json.loads((ROOT / "data/market/cv-public-models.json").read_text(encoding="utf-8"))
     preview = {"es":"Ver PDF","en":"View PDF","de":"PDF ansehen"}[lang]
     download = {"es":"Descargar PDF","en":"Download PDF","de":"PDF herunterladen"}[lang]
-    # Reviewed public CVs are separate from generated presets.
-    if lang == "de":
-        cv_cards.append(f'                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>Master-Lebenslauf</h3><p>Vollständiges berufliches Profil · 6 Seiten</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="{root}reviewed/de/Jhon-M-Cuenca_CV_Master_DE.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>PDF ansehen</a><a class="document-link" href="{root}reviewed/de/Jhon-M-Cuenca_CV_Master_DE.pdf" download="Jhon-M-Cuenca_CV_Master_DE.pdf" data-cv-download>PDF herunterladen</a></div></article>')
-    if lang == "en":
-        cv_cards.append(f'                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>Master CV</h3><p>Complete professional profile · 6 pages</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="{root}reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="{root}reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" download="Jhon-M-Cuenca_CV_Master_EN.pdf" data-cv-download>Download PDF</a></div></article>')
-    if lang == "es":
-        cv_cards.append(f'                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>CV maestro</h3><p>Perfil profesional completo · 6 páginas</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="{root}reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="{root}reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" download="Jhon-M-Cuenca_CV_Maestro_ES.pdf" data-cv-download>Descargar PDF</a></div></article>')
-    for role, model in models.items():
-        item = model[lang]
+    # Keep every curated PDF accessible; distinguish the initial choice from the full archive.
+    cv_meta = {
+        "es": {"language":"Español", "pages":"2 páginas", "other":"Otras especialidades", "master":"CV maestro", "masterFile":"Jhon-M-Cuenca_CV_Maestro_ES.pdf", "masterIntro":"Trayectoria completa · 6 páginas", "general":"Una visión general de la formación clínica, la investigación y el trabajo analítico.", "clinical":"Formación clínica, gestión de muestras y técnicas de laboratorio.", "research":"Prácticas en inmunología, biología molecular y cultivo celular.", "analytical":"Biomasa, análisis instrumental y documentación de laboratorio."},
+        "en": {"language":"English", "pages":"2 pages", "other":"Other specialties", "master":"Master CV", "masterFile":"Jhon-M-Cuenca_CV_Master_EN.pdf", "masterIntro":"Complete professional background · 6 pages", "general":"An overview of clinical training, research and analytical laboratory work.", "clinical":"Clinical training, sample management and laboratory techniques.", "research":"Placement experience in immunology, molecular biology and cell culture.", "analytical":"Biomass, instrumental analysis and laboratory documentation."},
+        "de": {"language":"Deutsch", "pages":"2 Seiten", "other":"Weitere Fachrichtungen", "master":"Master-Lebenslauf", "masterFile":"Jhon-M-Cuenca_CV_Master_DE.pdf", "masterIntro":"Vollständiger beruflicher Werdegang · 6 Seiten", "general":"Überblick über klinische Ausbildung, Forschung und analytische Laborarbeit.", "clinical":"Klinische Ausbildung, Probenmanagement und Labortechniken.", "research":"Praktika in Immunologie, Molekularbiologie und Zellkultur.", "analytical":"Biomasse, instrumentelle Analytik und Labordokumentation."},
+    }[lang]
+    def cv_card(role, item, description="", master=False):
         url = root + "reviewed/" + lang + "/" + item["filename"]
-        cv_cards.append(f'                    <article class="market-card" data-public-cv="{a(role)}"><h3>{e(item["label"])}</h3><div class="market-actions"><a class="document-link" href="{a(url)}" target="_blank" rel="noopener noreferrer" data-cv-preview>{e(preview)}</a><a class="document-link" href="{a(url)}" download="{a(item["filename"])}" data-cv-download>{e(download)}</a></div></article>')
-    cv_cards = "\n".join(cv_cards)
+        meta = cv_meta["masterIntro"] if master else cv_meta["language"] + " · " + cv_meta["pages"]
+        cls = " cv-card--general" if role == "general" else " cv-card--master" if master else ""
+        detail = f'<p>{e(description)}</p>' if description else ""
+        return f'<article class="market-card cv-card{cls}" data-public-cv="{a(role)}"><h3>{e(item["label"])}</h3>{detail}<p class="cv-card-meta">{e(meta)}</p><div class="market-actions"><a class="document-link" href="{a(url)}" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="{a(preview+": "+item["label"])}">{e(preview)}</a><a class="document-link" href="{a(url)}" download="{a(item["filename"])}" data-cv-download aria-label="{a(download+": "+item["label"])}">{e(download)}</a></div></article>'
+    primary = ("general", "research", "clinical", "analytical")
+    primary_cards = "\n".join(cv_card(role, models[role][lang], cv_meta[role]) for role in primary)
+    other_cards = "\n".join(cv_card(role, model[lang]) for role,model in models.items() if role not in primary)
+    master_card = cv_card("master", {"label":cv_meta["master"], "filename":cv_meta["masterFile"]}, master=True)
+    cv_cards = f'<div class="market-grid cv-primary-grid">{primary_cards}</div><details class="cv-specialties"><summary>{e(cv_meta["other"])} ({len(models)-len(primary)})</summary><div class="market-grid">{other_cards}</div></details>{master_card}'
     builder = json.loads((ROOT / "data/market/cv-builder-ui.json").read_text(encoding="utf-8"))[lang]
     builder_url = ("" if lang == "en" else "../") + "cv-builder/?lang=" + lang
     return f'''            <section class="sequence-section market-section" id="recruitment-hub" data-sequence-section aria-labelledby="recruitment-title">
@@ -97,9 +102,9 @@ def hub(lang):
                 <div class="market-panel"><h3>{e(r["routes"])}</h3><div class="market-grid">
 {route_cards}
                 </div><a class="document-link" href="workbench/#evidence-gallery">{e(LIB["labels"][lang]["galleryLink"])}</a></div>
-                <div class="market-panel"><h3>{e(cv["cvMenu"])}</h3><p>{e(cv["cvMenuIntro"])}</p><div class="market-grid">
+                <div class="market-panel cv-document-panel"><h3>{e(cv["cvMenu"])}</h3><p>{e(cv["cvMenuIntro"])}</p>
 {cv_cards}
-                </div></div>
+                </div>
             </section>
 '''
 
@@ -113,7 +118,15 @@ def note_html(n, lang):
     t = LIB["labels"][lang]
     title,body,scope = n[lang]
     extra = f'<a class="document-link" href="#{n["evidence"]}">{e(t["context"])}</a>' if n.get("evidence") else ""
-    return f'                    <article class="market-card" data-reveal id="note-{n["id"]}"><h4>{e(title)}</h4><p>{e(body)}</p><p class="market-note"><strong>{e(t["scope"])}:</strong> {e(scope)}</p><div class="market-actions"><a class="document-link" href="{a(n["url"])}" target="_blank" rel="noopener noreferrer">{e(t["ref"])}: {e(n["source"])}</a>{extra}</div></article>'
+    references = n.get("references") or [{"label":n["source"], "url":n["url"]}]
+    sources = "".join(f'<a class="document-link" href="{a(ref["url"])}" target="_blank" rel="noopener noreferrer">{e(t["ref"])}: {e(ref["label"])}</a>' for ref in references)
+    details = ""
+    for key in ("checks", "limits"):
+        text = n.get(key, {}).get(lang)
+        if text:
+            details += f'<p class="market-note"><strong>{e(t[key])}:</strong> {e(text)}</p>'
+    reviewed = f'<p class="market-note note-review">{e(t.get("reviewed", "Editorial review"))}: <time datetime="{a(n["reviewed"])}">{e(n["reviewed"])}</time></p>' if n.get("reviewed") else ""
+    return f'<article class="market-card scientific-note" data-reveal id="note-{n["id"]}"><h4>{e(title)}</h4><p>{e(body)}</p>{details}<p class="market-note"><strong>{e(t["scope"])}:</strong> {e(scope)}</p>{reviewed}<div class="market-actions">{sources}{extra}</div></article>'
 
 def evidence_gallery(lang):
     t = LIB["labels"][lang]

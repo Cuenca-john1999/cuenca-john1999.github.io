@@ -60,17 +60,17 @@
   },
   "hero": {
     "title": "Klinische, biomedizinische<br>und analytische Laborarbeit",
-    "philosophy": "Zwei spanische Berufsabschlüsse · Praktika in biomedizinischer Forschung und Biomasseanalytik.",
+    "philosophy": "Praktika in biomedizinischer Forschung bei La Princesa und Biomasseanalytik bei Celignis. Offizielle spanische Berufsabschlüsse in Gesundheit und Chemie.",
     "availability": "Raum Bonn/Köln · weitere Standortmöglichkeit Berlin · deutschlandweit und international umzugsbereit.",
     "cvCta": "Lebenslauf herunterladen — Deutschland",
     "contactCta": "Kontakt",
-    "projectsCta": "Projekte ansehen",
+    "projectsCta": "Laborerfahrung ansehen",
     "scroll": "Scrollen"
   },
   "sections": {
     "profile": {
       "kicker": "Profil",
-      "title": "Ein Laborprofil geprägt von Präzision, Forschung und kontinuierlichem Lernen.",
+      "title": "Klinische und chemische Ausbildung mit Praxis in Forschung und Analytik.",
       "body": "Ich verfüge über zwei offizielle spanische Berufsabschlüsse im klinisch-biomedizinischen Labor und im Laborbetrieb. Meine praktische Erfahrung stammt aus Laborpraktika in Immunologie und Molekularbiologie in Madrid sowie in der Biomasseanalytik in Irland. Ich verbinde eine Ausbildung in klinischer Diagnostik mit experimenteller Laborarbeit, analytischer Instrumentierung und GLP-/SOP-Dokumentation.",
       "pointPractice": "Klinische Laboranalytik · Ausbildung in Hämatologie, klinischer Mikrobiologie, Immunodiagnostik und Biochemie",
       "pointBiomedical": "Biomedizinische Forschung · Laborpraktikum in Immunologie, Molekularbiologie und Zellkultur",
@@ -78,8 +78,8 @@
     },
     "experience": {
       "kicker": "Erfahrung",
-      "title": "Von translationaler Immunologie bis zu analytischer und industrieller Laborarbeit.",
-      "body": "Meine praktische Erfahrung umfasst Immunologie- und Molekularbiologieforschung in Madrid sowie Biomasseanalytik in Irland, mit klinischen Proben, analytischen Protokollen und schrittweise wachsender Verantwortung im Labor.",
+      "title": "Laborpraktika in biomedizinischer Forschung und Biomasseanalytik",
+      "body": "Laborpraktika bei La Princesa in Madrid und Celignis in Limerick: Immunologie, Molekularbiologie, instrumentelle Analytik und Labordokumentation.",
       "pointResearch": "Forschungsstiftung des Hospital Universitario La Princesa · 2025",
       "pointBiomass": "Celignis Biomass Analysis Laboratory · Erasmus+ 2023",
       "pointTeaching": "Dozent für STEM und Bildungsrobotik · 2020-2021"
@@ -98,11 +98,11 @@
     },
     "projects": {
       "kicker": "Ausgewählte Arbeiten",
-      "title": "Eine kompakte Arbeitsauswahl mit direkten Links zu vollständigen Workbench-Einträgen.",
-      "body": "Dieser Bereich bleibt für Recruiter bewusst kurz. Voller Projektkontext, Evidenz, Grenzen und nächste Schritte sind in der Workbench dokumentiert.",
-      "pointScope": "Drei repräsentative Arbeiten",
-      "pointHonesty": "Reifegrad und Status werden wissenschaftlich vorsichtig kommuniziert",
-      "pointWorkbench": "Detaillierte Entwicklung wird in der Workbench dokumentiert",
+      "title": "Ausgewählte Projekte",
+      "body": "Literaturarbeit, wissenschaftliche Konzepte und digitale Werkzeuge. Jeder Eintrag beschreibt meinen Beitrag, die verfügbaren Nachweise und den aktuellen Arbeitsstand.",
+      "pointScope": "Ausbildungsprojekte und eigene Entwicklung",
+      "pointHonesty": "Beitrag und Umfang jedes Projekts",
+      "pointWorkbench": "Vollständige Einträge in der Workbench",
       "exploreAll": "Alle Projekte und Forschungsnotizen ansehen"
     },
     "references": {
@@ -364,7 +364,7 @@
   "referenceCards": {
     "research": {
       "title": "Referenz aus dem Forschungslabor",
-      "body": "Dr. Danay Cibrián Vera, Principal Investigator am Immunologiedienst des Hospital Universitario de La Princesa, empfiehlt Jhon nach einem dreimonatigen Laborpraktikum mit RNA-Extraktion, PCR, Elektrophorese, Genotypisierung, Verarbeitung biologischer Proben, Zellkultur, Färbetechniken, Protokolldesign und Verwaltung von Labormaterial. Die offizielle FCT-Bewertung stufte seine Leistung in allen acht Kriterien als hoch ein, darunter technische Fertigkeit, Initiative, Teamarbeit und Verantwortungsbewusstsein."
+      "body": "Dr. Danay Cibrián Vera, leitende Wissenschaftlerin im Bereich Immunologie am Hospital Universitario de La Princesa, empfiehlt Jhon nach seinem Laborpraktikum. Zu seinen Tätigkeiten gehörten RNA-Extraktion, PCR, Elektrophorese, Genotypisierung, Verarbeitung biologischer Proben, Zellkultur, Färbetechniken, Arbeit mit Protokollen und Organisation von Labormaterial."
     },
     "academic": {
       "title": "Akademische Referenz",

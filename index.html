@@ -86,7 +86,7 @@
     <link rel="stylesheet" href="assets/css/base.css?v=2de886395882">
 
     <!-- 3. Layout general -->
-    <link rel="stylesheet" href="assets/css/layout.css?v=9214fd89d0e4">
+    <link rel="stylesheet" href="assets/css/layout.css?v=4d7cc57f4168">
 
     <!-- 4. Componentes específicos -->
     <link rel="stylesheet" href="assets/css/components.css?v=6c6ace68524c">
@@ -97,14 +97,14 @@
     <link rel="stylesheet" href="assets/css/spain-market.css?v=7de4b8dfe6e5">
     <link rel="stylesheet" href="assets/css/portfolio-enhancements.css?v=5097e880bb76">
     <link rel="stylesheet" href="assets/css/cv-builder.css?v=d38e8304e1f4">
-    <link rel="stylesheet" href="assets/css/home-layout.css?v=7127c926e76a">
+    <link rel="stylesheet" href="assets/css/home-layout.css?v=adff208bb59e">
 </head>
 <body>
     <a class="skip-link" href="#main-content" data-i18n="accessibility.skipToContent">Skip to main content</a>
 
     <div id="app">
         <header class="site-header" aria-label="Primary navigation" data-i18n-aria-label="accessibility.primaryNavigation">
-            <a class="site-nav-link site-nav-link--workbench" href="workbench/" data-i18n="nav.workbench">Workbench</a>
+            <a class="site-nav-link site-nav-link--workbench" href="./" data-home-link>Jhon M. Cuenca</a>
             <nav class="site-nav" aria-label="Portfolio sections" data-i18n-aria-label="accessibility.portfolioSections">
                 <a href="#profile" data-i18n="nav.profile">Profile</a>
                 <a href="#experience" data-i18n="nav.experience">Experience</a>
@@ -129,14 +129,14 @@
             <section class="opening-scene" id="top" aria-label="Introduction" data-i18n-aria-label="accessibility.introduction">
                 <div class="opening-content">
                     <div class="opening-composition">
-                        <h1 class="opening-profession" data-reveal data-i18n-html="hero.title">Clinical, biomedical<br>&amp; analytical laboratory profile</h1>
                         <p class="opening-name" data-reveal>Jhon M. Cuenca</p>
-                        <p class="opening-philosophy" data-reveal data-i18n="hero.philosophy">Two official Spanish vocational qualifications · Biomedical research and biomass analysis placements.</p>
+                        <h1 class="opening-profession" data-reveal data-i18n-html="hero.title">Clinical, biomedical<br>&amp; analytical laboratory profile</h1>
+                        <p class="opening-philosophy" data-reveal data-i18n="hero.philosophy">Biomedical research placement at La Princesa and biomass analysis at Celignis. Official Spanish vocational qualifications in healthcare and chemistry.</p>
                         <p class="opening-availability" data-reveal data-i18n="hero.availability">Available for international opportunities · Open to international relocation.</p>
                         <div class="opening-actions" data-reveal>
                             <a class="opening-action" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" target="_blank" rel="noopener" data-cv-link data-i18n="hero.cvCta">Download international CV</a>
                             <a class="opening-action opening-action--primary" href="#contact" data-i18n="hero.contactCta">Contact</a>
-                            <a class="opening-action" href="#projects" data-i18n="hero.projectsCta">Explore projects</a>
+                            <a class="opening-action" href="#experience" data-i18n="hero.projectsCta">View laboratory experience</a>
                             <a class="opening-action" href="#cv-builder">Assess candidate fit</a>
                         </div>
                     </div>
@@ -153,7 +153,7 @@
                 <div class="section-kicker" data-i18n="sections.profile.kicker">Profile</div>
                 <div class="sequence-layout">
                     <div>
-                        <h2 id="profile-title" data-i18n="sections.profile.title">A laboratory profile shaped by precision, research and continuous learning.</h2>
+                        <h2 id="profile-title" data-i18n="sections.profile.title">Clinical and chemistry training, with research and analytical laboratory practice.</h2>
                         <p>
                             <span data-i18n="sections.profile.body">I hold two official Spanish vocational qualifications in clinical and biomedical laboratory science and laboratory operations. My practical laboratory experience comes from placements in immunology and molecular biology in Madrid and biomass analysis in Ireland. I combine formal clinical laboratory training with research support, analytical instrumentation and GLP/SOP documentation.</span>
                         </p>
@@ -207,8 +207,8 @@
 
 <!-- RECRUITMENT-HUB:BEGIN -->
             <section class="sequence-section market-section" id="recruitment-hub" data-sequence-section aria-labelledby="recruitment-title">
-                <div class="section-kicker">Recruitment Hub</div>
-                <h2 id="recruitment-title">Recruitment Hub</h2><p class="market-intro">Quick access for recruitment. Public documents only; originals and references can be requested when relevant.</p>
+                <div class="section-kicker">CVs and documents</div>
+                <h2 id="recruitment-title">CVs and documents</h2><p class="market-intro">Role-specific CVs and professional documentation. Original documents and full references can be requested for recruitment processes.</p>
                 <div class="cv-builder" id="cv-builder" data-cv-builder data-cv-lang="en" aria-label="Candidate fit assessment">
                     <h3>Candidate fit assessment</h3><p>Paste a vacancy, check which requirements match my background and receive a CV tailored to the role.</p><p data-cv-status role="status">Loading catalogue…</p><a class="document-link" href="cv-builder/?lang=en">Open standalone tool</a>
                 </div>
@@ -229,27 +229,25 @@
                     <article class="market-card"><h3>Environment and biomass</h3><p>Curated views of the same catalogue; they do not constitute professional authorisation.</p><a class="document-link" href="?focus=environment#technical-catalogue">View related skills</a></article>
                     <article class="market-card"><h3>Quality and metrology</h3><p>Curated views of the same catalogue; they do not constitute professional authorisation.</p><a class="document-link" href="?focus=quality#technical-catalogue">View related skills</a></article>
                 </div><a class="document-link" href="workbench/#evidence-gallery">View evidence gallery and experimental cases</a></div>
-                <div class="market-panel"><h3>CVs by professional focus</h3><p>Public, single-column, text-selectable CVs without private contact details. Choose the focus relevant to the role.</p><div class="market-grid">
-                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>Master CV</h3><p>Complete professional profile · 6 pages</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" download="Jhon-M-Cuenca_CV_Master_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="general"><h3>General laboratory profile</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" download="Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="clinical"><h3>Clinical diagnostics</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf" download="Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="research"><h3>Biomedical research</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf" download="Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="pharma"><h3>Microbiology and quality</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf" download="Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="analytical"><h3>Analytical chemistry</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf" download="Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="food"><h3>Food laboratories</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf" download="Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="environment"><h3>Environment and biomass</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf" download="Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="quality"><h3>Quality and metrology</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf" download="Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                    <article class="market-card" data-public-cv="school"><h3>Science education support</h3><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf" download="Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf" data-cv-download>Download PDF</a></div></article>
-                </div></div>
+                <div class="market-panel cv-document-panel"><h3>CVs by professional focus</h3><p>Choose the focus for the vacancy. All specialties remain available; each specialist CV has two pages.</p>
+<div class="market-grid cv-primary-grid"><article class="market-card cv-card cv-card--general" data-public-cv="general"><h3>General laboratory profile</h3><p>An overview of clinical training, research and analytical laboratory work.</p><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: General laboratory profile">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" download="Jhon-M-Cuenca_CV_General-Laboratory_EN.pdf" data-cv-download aria-label="Download PDF: General laboratory profile">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="research"><h3>Biomedical research</h3><p>Placement experience in immunology, molecular biology and cell culture.</p><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Biomedical research">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf" download="Jhon-M-Cuenca_CV_Biomedical-Research_EN.pdf" data-cv-download aria-label="Download PDF: Biomedical research">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="clinical"><h3>Clinical diagnostics</h3><p>Clinical training, sample management and laboratory techniques.</p><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Clinical diagnostics">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf" download="Jhon-M-Cuenca_CV_Clinical-Diagnostics_EN.pdf" data-cv-download aria-label="Download PDF: Clinical diagnostics">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="analytical"><h3>Analytical chemistry</h3><p>Biomass, instrumental analysis and laboratory documentation.</p><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Analytical chemistry">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf" download="Jhon-M-Cuenca_CV_Analytical-Chemistry_EN.pdf" data-cv-download aria-label="Download PDF: Analytical chemistry">Download PDF</a></div></article></div><details class="cv-specialties"><summary>Other specialties (5)</summary><div class="market-grid"><article class="market-card cv-card" data-public-cv="pharma"><h3>Microbiology and quality</h3><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Microbiology and quality">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf" download="Jhon-M-Cuenca_CV_Microbiology-and-Quality_EN.pdf" data-cv-download aria-label="Download PDF: Microbiology and quality">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="food"><h3>Food laboratories</h3><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Food laboratories">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf" download="Jhon-M-Cuenca_CV_Food-Laboratories_EN.pdf" data-cv-download aria-label="Download PDF: Food laboratories">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="environment"><h3>Environment and biomass</h3><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Environment and biomass">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf" download="Jhon-M-Cuenca_CV_Environment-and-Biomass_EN.pdf" data-cv-download aria-label="Download PDF: Environment and biomass">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="quality"><h3>Quality and metrology</h3><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Quality and metrology">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf" download="Jhon-M-Cuenca_CV_Quality-and-Metrology_EN.pdf" data-cv-download aria-label="Download PDF: Quality and metrology">Download PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="school"><h3>Science education support</h3><p class="cv-card-meta">English · 2 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Science education support">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf" download="Jhon-M-Cuenca_CV_Science-Education-Support_EN.pdf" data-cv-download aria-label="Download PDF: Science education support">Download PDF</a></div></article></div></details><article class="market-card cv-card cv-card--master" data-public-cv="master"><h3>Master CV</h3><p class="cv-card-meta">Complete professional background · 6 pages</p><div class="market-actions"><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="View PDF: Master CV">View PDF</a><a class="document-link" href="assets/documents/reviewed/en/Jhon-M-Cuenca_CV_Master_EN.pdf" download="Jhon-M-Cuenca_CV_Master_EN.pdf" data-cv-download aria-label="Download PDF: Master CV">Download PDF</a></div></article>
+                </div>
             </section>
 <!-- RECRUITMENT-HUB:END -->
             <section class="sequence-section experience-section" id="experience" data-sequence-section aria-labelledby="experience-title">
                 <div class="section-kicker" data-i18n="sections.experience.kicker">Experience</div>
                 <div class="sequence-layout">
                     <div>
-                        <h2 id="experience-title" data-i18n="sections.experience.title">From translational immunology to analytical and industrial laboratory work.</h2>
+                        <h2 id="experience-title" data-i18n="sections.experience.title">Biomedical research and biomass analysis placements</h2>
                         <p>
-                            <span data-i18n="sections.experience.body">My practical experience includes immunology and molecular biology research in Madrid and biomass analysis in Ireland, combining clinical samples, analytical protocols and progressively greater laboratory responsibility.</span>
+                            <span data-i18n="sections.experience.body">Laboratory placements at La Princesa in Madrid and Celignis in Limerick: immunology, molecular biology, instrumental analysis and laboratory documentation.</span>
                         </p>
                     </div>
                     <ul class="sequence-points" aria-label="Experience highlights" data-i18n-aria-label="accessibility.experienceHighlights">
@@ -344,7 +342,7 @@
                         <div class="focus-item__actions">
                             <p><a class="document-link" href="workbench/#entry-laprincesa" data-i18n="educationCards.clinical.practiceCta">Placement: Hospital Universitario de La Princesa →</a></p>
                             <details class="practice-details">
-                                <summary data-i18n="commonLabels.academicDetails">Academic details</summary>
+                                <summary data-i18n="commonLabels.academicDetails">Qualification details</summary>
                                 <p data-i18n="educationCards.clinical.body">Official Spanish qualification: Técnico Superior en Laboratorio Clínico y Biomédico, CEAC FP Oficial, 2023–2025. Training in biological samples, general laboratory methods, molecular biology and cytogenetics, physiopathology, biochemistry, immunodiagnostics, clinical microbiology and haematology.</p>
                                 <div class="document-slot" aria-label="Final project overview" data-i18n-aria-label="accessibility.finalProjectOverview">
                                     <span data-i18n="commonLabels.finalProject">Final project</span>
@@ -370,7 +368,7 @@
                         <div class="focus-item__actions">
                             <p><a class="document-link" href="workbench/#entry-celignis" data-i18n="educationCards.operations.practiceCta">Erasmus+ / placement: Celignis Biomass Analysis Laboratory · Limerick, Ireland →</a></p>
                             <details class="practice-details">
-                                <summary data-i18n="commonLabels.academicDetails">Academic details</summary>
+                                <summary data-i18n="commonLabels.academicDetails">Qualification details</summary>
                                 <p data-i18n="educationCards.operations.body">Official Spanish qualification: Técnico en Operaciones de Laboratorio, IES Virgen de la Paloma, 2021–2023. Training in laboratory safety, applied chemistry, physicochemical testing, sampling, chemical analysis, microbiology and biochemistry, materials testing, laboratory support and technical English.</p>
 
                                 <div class="document-slot">
@@ -379,7 +377,7 @@
                                 </div>
 
                                 <div class="document-slot">
-                                    <span data-i18n="commonLabels.appliedAcademicEvidence">Applied academic evidence</span>
+                                    <span data-i18n="commonLabels.appliedAcademicEvidence">Applied training evidence</span>
                                     <p data-i18n="educationCards.operations.evidenceIntro">Archived coursework supplied for this portfolio documents practical academic work through laboratory reports, SOP/PNT-style documents, calculations and project materials. These materials illustrate the practical skills developed during my vocational training.</p>
                                     <ul class="academic-evidence-list">
                                         <li data-i18n="educationCards.operations.evidenceDocumentation">Laboratory documentation &amp; equipment: pH-meter and drying-oven PNTs, micropipette documentation, thermometer calibration, inventory and maintenance records, mass/volume measurement and sampling reports.</li>
@@ -549,7 +547,7 @@
                 <p class="market-intro">An international profile for research, analytical work and clinical laboratory training.</p>
                 <div class="market-grid">
                     <article class="market-card"><p class="market-eyebrow">01 · Laboratory placement · La Princesa</p><h3>Biomedical research and biotechnology</h3><p>Research technician and technical assistant opportunities in universities, institutes and biotechnology. Practical experience in immunology and molecular biology.</p><ul><li>RNA extraction, DNA purification, PCR, electrophoresis and transgenic-mouse genotyping</li><li>HaCaT culture, cytokine-stimulated cultures, PBMC and CD4/CD14 isolation</li><li>ELISA, Western blot preparation, immunohistochemistry and immunofluorescence</li><li>Human and murine samples; primary-mouse-cell study context; protocols and inventory</li></ul><div class="market-actions"><a class="document-link" href="workbench/#entry-laprincesa">View evidence</a><a class="document-link" href="assets/documents/en/research-profile.pdf" download>Profile (PDF)</a></div></article>
-                    <article class="market-card"><p class="market-eyebrow">02 · Erasmus+ placement · Celignis</p><h3>Analytical chemistry and industrial laboratories</h3><p>English-speaking analytical laboratory experience in Ireland, with progressive responsibility in volatile matter analysis and technical documentation.</p><ul><li>Moisture, ash, volatile matter, fixed carbon, CHNOS, TGA and ash fusibility</li><li>BMP, biogas, FOS/TAC, ICP, COD, ammonia, NIR/VISION and vacuum filtration</li><li>UV-Vis, IR, titrations, gravimetry, environmental and food microbiology</li><li>Metrology, GLP/SOPs, internal statistical QC, traceability and intern handover</li></ul><div class="market-actions"><a class="document-link" href="workbench/#entry-celignis">View evidence</a><a class="document-link" href="assets/documents/en/analytical-profile.pdf" download>Profile (PDF)</a></div></article>
+                    <article class="market-card"><p class="market-eyebrow">02 · Erasmus+ placement · Celignis</p><h3>Analytical chemistry and industrial laboratories</h3><p>English-speaking analytical laboratory experience in Ireland, with progressive responsibility in volatile matter analysis and technical documentation.</p><ul><li>Moisture, ash, volatile matter, fixed carbon, CHNOS, TGA and ash fusibility</li><li>BMP, biogas, FOS/TAC, ICP, COD, ammonia, NIR/VISION and vacuum filtration</li><li>GLP/SOPs, internal statistical QC, traceability and intern handover</li></ul><p class="market-note"><strong>Academic practical training:</strong> UV-Vis, IR, titrations, gravimetry, metrology, environmental and food microbiology at IES Virgen de la Paloma.</p><div class="market-actions"><a class="document-link" href="workbench/#entry-celignis">View evidence</a><a class="document-link" href="assets/documents/en/analytical-profile.pdf" download>Profile (PDF)</a></div></article>
                     <article class="market-card"><p class="market-eyebrow">03 · Spanish vocational training · Healthcare</p><h3>Clinical and diagnostic laboratories</h3><p>Formal training in clinical laboratory science. Regulated clinical roles require the applicable national credentials and authorisation.</p><ul><li>Capillary sampling, blood smears, urinalysis, cytology and microscopy</li><li>Knowledge of haematology, biochemistry, immunodiagnostics and sample management</li><li>Culture media preparation, microbial isolation, staining, CFU counts and antibiograms</li><li>Knowledge of flow cytometry, coagulation, transfusion, molecular diagnostics and clinical microbiology</li></ul><div class="market-actions"><a class="document-link" href="#education">View evidence</a><a class="document-link" href="assets/documents/en/clinical-profile.pdf" download>Profile (PDF)</a></div></article>
                 </div>
                 <div class="market-panel"><h3>International qualifications and mobility</h3><p>Two official Spanish vocational qualifications; original titles are retained. Europass and EQF describe educational levels, not automatic professional recognition. Clinical registration, language and work authorisation depend on the destination and role. English B2, German A2 (certification in preparation), native Spanish. Open to international relocation.</p><a class="document-link" href="#education">Qualifications and Europass</a></div>
@@ -1241,15 +1239,15 @@
                 <div class="section-kicker" data-i18n="sections.projects.kicker">Selected Work</div>
                 <div class="sequence-layout">
                     <div>
-                        <h2 id="projects-title" data-i18n="sections.projects.title">A compact sample of work with direct links to full Workbench entries.</h2>
+                        <h2 id="projects-title" data-i18n="sections.projects.title">Selected projects</h2>
                         <p>
-                            <span data-i18n="sections.projects.body">This section is intentionally brief for recruiters. Full project context, evidence, limitations and next steps are documented in Workbench.</span>
+                            <span data-i18n="sections.projects.body">Literature review, scientific proposals and digital tools. Each entry describes my contribution, available evidence and the current stage of the work.</span>
                         </p>
                     </div>
                     <ul class="sequence-points" aria-label="Selected project types" data-i18n-aria-label="accessibility.selectedProjectTypes">
-                        <li data-i18n="sections.projects.pointScope">Three representative works</li>
-                        <li data-i18n="sections.projects.pointHonesty">Maturity and status communicated with scientific caution</li>
-                        <li data-i18n="sections.projects.pointWorkbench">Detailed development tracked in Workbench</li>
+                        <li data-i18n="sections.projects.pointScope">Academic work and independent development</li>
+                        <li data-i18n="sections.projects.pointHonesty">Contribution and scope of each project</li>
+                        <li data-i18n="sections.projects.pointWorkbench">Full entries in Workbench</li>
                     </ul>
                 </div>
                 <div class="project-grid">
@@ -1359,7 +1357,7 @@
                             <span class="focus-index">2025</span>
                             <details class="practice-details">
                                 <summary data-i18n="referenceCards.research.title">Research Laboratory Reference</summary>
-                                <p data-i18n="referenceCards.research.body">Dr. Danay Cibrián Vera, Principal Investigator at the Immunology Service of Hospital Universitario de La Princesa, recommends Jhon after a three-month laboratory placement involving RNA extraction, PCR, electrophoresis, genotyping, biological sample processing, cell culture, staining techniques, protocol design and laboratory material management. The official FCT tutor assessment rated his performance High in all eight evaluated criteria, including technical ability, initiative, teamwork and responsibility.</p>
+                                <p data-i18n="referenceCards.research.body">Dr. Danay Cibrián Vera, Principal Investigator in the Immunology Service at Hospital Universitario de La Princesa, recommends Jhon following his laboratory placement, which included RNA extraction, PCR, electrophoresis, genotyping, biological sample processing, cell culture, staining techniques, protocol work and laboratory material organisation.</p>
                             </details>
                         </article>
 
@@ -1492,9 +1490,9 @@
 
     <!-- 2. Inicializador principal (debe cargarse al final) -->
     <script src="assets/js/app.js?v=e702024730b0"></script>
-    <script src="assets/js/market-catalogue.js?v=55feb9b24b73" defer></script>
+    <script src="assets/js/market-catalogue.js?v=0c61904b46d5" defer></script>
     <script src="assets/js/application-package.js?v=549bba70d29c" defer></script>
     <script type="module" src="assets/js/cv-builder.mjs?v=96fbc483d546"></script>
-    <script type="module" src="assets/js/home-layout.mjs?v=e39eeddb24c9"></script>
+    <script type="module" src="assets/js/home-layout.mjs?v=2f06dabd38e2"></script>
 </body>
 </html>

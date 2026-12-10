@@ -105,7 +105,11 @@ for (const [engine,launcher] of Object.entries({chromium,webkit})) {
                 assert.equal(await page.locator('[data-public-cv]').count(),10);
                 assert.equal(await page.locator('[data-cv-preview]').count(),10);
                 assert.equal(await page.locator('[data-cv-download]').count(),10);
-                assert.equal(await page.locator('[data-public-cv]').first().getAttribute('data-public-cv'),'master');
+                assert.equal(await page.locator('[data-public-cv]').first().getAttribute('data-public-cv'),'general');
+                assert.equal(await page.locator('.cv-primary-grid [data-public-cv]').count(),4);
+                assert.equal(await page.locator('.cv-specialties [data-public-cv]').count(),5);
+                await page.locator('.cv-specialties summary').click();
+                assert.equal(await page.locator('[data-public-cv]:visible').count(),10,'All specialties and the master must remain accessible');
                 const urls=await page.locator('[data-cv-preview]').evaluateAll(links=>links.map(a=>a.getAttribute('href')));
                 assert.ok(urls.every(url=>url.includes('/reviewed/'+lang+'/')));
                 if(viewport.width===1440){

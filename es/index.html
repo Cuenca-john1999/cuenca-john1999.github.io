@@ -86,7 +86,7 @@
     <link rel="stylesheet" href="../assets/css/base.css?v=2de886395882">
 
     <!-- 3. Layout general -->
-    <link rel="stylesheet" href="../assets/css/layout.css?v=9214fd89d0e4">
+    <link rel="stylesheet" href="../assets/css/layout.css?v=4d7cc57f4168">
 
     <!-- 4. Componentes específicos -->
     <link rel="stylesheet" href="../assets/css/components.css?v=6c6ace68524c">
@@ -97,14 +97,14 @@
     <link rel="stylesheet" href="../assets/css/spain-market.css?v=7de4b8dfe6e5">
     <link rel="stylesheet" href="../assets/css/portfolio-enhancements.css?v=5097e880bb76">
     <link rel="stylesheet" href="../assets/css/cv-builder.css?v=d38e8304e1f4">
-    <link rel="stylesheet" href="../assets/css/home-layout.css?v=7127c926e76a">
+    <link rel="stylesheet" href="../assets/css/home-layout.css?v=adff208bb59e">
 </head>
 <body>
     <a class="skip-link" href="#main-content" data-i18n="accessibility.skipToContent">Saltar al contenido principal</a>
 
     <div id="app">
         <header class="site-header" aria-label="Navegación principal" data-i18n-aria-label="accessibility.primaryNavigation">
-            <a class="site-nav-link site-nav-link--workbench" href="workbench/" data-i18n="nav.workbench">Workbench</a>
+            <a class="site-nav-link site-nav-link--workbench" href="./" data-home-link>Jhon M. Cuenca</a>
             <nav class="site-nav" aria-label="Secciones del portfolio" data-i18n-aria-label="accessibility.portfolioSections">
                 <a href="#profile" data-i18n="nav.profile">Perfil</a>
                 <a href="#experience" data-i18n="nav.experience">Experiencia</a>
@@ -129,15 +129,15 @@
             <section class="opening-scene" id="top" aria-label="Introducción" data-i18n-aria-label="accessibility.introduction">
                 <div class="opening-content">
                     <div class="opening-composition">
-                        <h1 class="opening-profession" data-reveal data-i18n-html="hero.title">Laboratorio clínico, biomédico<br>y analítico</h1>
                         <p class="opening-name" data-reveal>Jhon M. Cuenca</p>
                         <p class="opening-availability" data-reveal>Técnico Superior en Laboratorio Clínico y Biomédico · Técnico en Operaciones de Laboratorio</p>
-                        <p class="opening-philosophy" data-reveal data-i18n="hero.philosophy">Dos titulaciones oficiales: Sanidad y Química · Prácticas en investigación biomédica y análisis de biomasa.</p>
+                        <h1 class="opening-profession" data-reveal data-i18n-html="hero.title">Laboratorio clínico, biomédico<br>y analítico</h1>
+                        <p class="opening-philosophy" data-reveal data-i18n="hero.philosophy">Prácticas en investigación biomédica en La Princesa y análisis de biomasa en Celignis. Formación oficial sanitaria y química.</p>
                         <p class="opening-availability" data-reveal data-i18n="hero.availability">Madrid como base de disponibilidad · Movilidad en toda España e internacional.</p>
                         <div class="opening-actions" data-reveal>
                             <a class="opening-action" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" target="_blank" rel="noopener" data-cv-link data-i18n="hero.cvCta">Descargar CV — España</a>
                             <a class="opening-action opening-action--primary" href="#contact" data-i18n="hero.contactCta">Contacto</a>
-                            <a class="opening-action" href="#projects" data-i18n="hero.projectsCta">Explorar proyectos</a>
+                            <a class="opening-action" href="#experience" data-i18n="hero.projectsCta">Ver experiencia de laboratorio</a>
                             <a class="opening-action" href="#cv-builder">Evaluar encaje con una oferta</a>
                         </div>
                     </div>
@@ -154,7 +154,7 @@
                 <div class="section-kicker" data-i18n="sections.profile.kicker">Perfil</div>
                 <div class="sequence-layout">
                     <div>
-                        <h2 id="profile-title" data-i18n="sections.profile.title">Un perfil de laboratorio definido por la precisión, la investigación y el aprendizaje continuo.</h2>
+                        <h2 id="profile-title" data-i18n="sections.profile.title">Formación clínica y química, con práctica en investigación y análisis.</h2>
                         <p>
                             <span data-i18n="sections.profile.body">Soy Técnico Superior en Laboratorio Clínico y Biomédico y Técnico en Operaciones de Laboratorio, con formación sanitaria y química y experiencia práctica en investigación biomédica y análisis de laboratorio en España e Irlanda. Mi trayectoria incluye prácticas en inmunología y biología molecular en La Princesa y análisis de biomasa, instrumentación y documentación técnica conforme a GLP en Celignis. Mi perfil combina formación en diagnóstico clínico con experiencia experimental y analítica.</span>
                         </p>
@@ -206,8 +206,8 @@
 
 <!-- RECRUITMENT-HUB:BEGIN -->
             <section class="sequence-section market-section" id="recruitment-hub" data-sequence-section aria-labelledby="recruitment-title">
-                <div class="section-kicker">Centro de selección profesional</div>
-                <h2 id="recruitment-title">Centro de selección profesional</h2><p class="market-intro">Acceso rápido para procesos de selección. Solo documentos públicos; los originales y referencias se pueden solicitar cuando proceda.</p>
+                <div class="section-kicker">CV y documentación</div>
+                <h2 id="recruitment-title">CV y documentación</h2><p class="market-intro">CV por especialidad y documentación profesional. Los originales y las referencias completas se pueden solicitar para procesos de selección.</p>
                 <div class="cv-builder" id="cv-builder" data-cv-builder data-cv-lang="es" aria-label="Evaluador de encaje profesional">
                     <h3>Evaluador de encaje profesional</h3><p>Pega una oferta de trabajo, consulta qué requisitos se corresponden con mi trayectoria y obtén un CV adaptado a la vacante.</p><p data-cv-status role="status">Cargando catálogo…</p><a class="document-link" href="../cv-builder/?lang=es">Abrir herramienta en página propia</a>
                 </div>
@@ -228,27 +228,25 @@
                     <article class="market-card"><h3>Medioambiente y biomasa</h3><p>Selecciones orientativas del mismo catálogo; no constituyen habilitaciones profesionales.</p><a class="document-link" href="?focus=environment#catalogo-tecnico">Ver competencias relacionadas</a></article>
                     <article class="market-card"><h3>Calidad y metrología</h3><p>Selecciones orientativas del mismo catálogo; no constituyen habilitaciones profesionales.</p><a class="document-link" href="?focus=quality#catalogo-tecnico">Ver competencias relacionadas</a></article>
                 </div><a class="document-link" href="workbench/#evidence-gallery">Ver galería y casos experimentales</a></div>
-                <div class="market-panel"><h3>CV para cada perfil</h3><p>Versiones públicas con texto seleccionable, en una columna y sin datos de contacto privados. Selecciona el perfil más relevante para la vacante.</p><div class="market-grid">
-                    <article class="market-card" data-public-cv="master" style="grid-column:1/-1;text-align:center"><h3>CV maestro</h3><p>Perfil profesional completo · 6 páginas</p><div class="market-actions" style="justify-content:center"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" download="Jhon-M-Cuenca_CV_Maestro_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="general"><h3>Perfil general</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" download="Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="clinical"><h3>Diagnóstico clínico</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf" download="Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="research"><h3>Investigación biomédica</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf" download="Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="pharma"><h3>Microbiología y calidad</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf" download="Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="analytical"><h3>Química analítica</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf" download="Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="food"><h3>Industria alimentaria</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf" download="Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="environment"><h3>Medioambiente y biomasa</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf" download="Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="quality"><h3>Calidad y metrología</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf" download="Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                    <article class="market-card" data-public-cv="school"><h3>Apoyo a la enseñanza científica</h3><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview>Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf" download="Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf" data-cv-download>Descargar PDF</a></div></article>
-                </div></div>
+                <div class="market-panel cv-document-panel"><h3>CV para cada perfil</h3><p>Elige el enfoque de la candidatura. Todas las especialidades siguen disponibles; cada CV específico tiene dos páginas.</p>
+<div class="market-grid cv-primary-grid"><article class="market-card cv-card cv-card--general" data-public-cv="general"><h3>Perfil general</h3><p>Una visión general de la formación clínica, la investigación y el trabajo analítico.</p><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Perfil general">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" download="Jhon-M-Cuenca_CV_Perfil-General_ES.pdf" data-cv-download aria-label="Descargar PDF: Perfil general">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="research"><h3>Investigación biomédica</h3><p>Prácticas en inmunología, biología molecular y cultivo celular.</p><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Investigación biomédica">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf" download="Jhon-M-Cuenca_CV_Investigacion-Biomedica_ES.pdf" data-cv-download aria-label="Descargar PDF: Investigación biomédica">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="clinical"><h3>Diagnóstico clínico</h3><p>Formación clínica, gestión de muestras y técnicas de laboratorio.</p><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Diagnóstico clínico">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf" download="Jhon-M-Cuenca_CV_Diagnostico-Clinico_ES.pdf" data-cv-download aria-label="Descargar PDF: Diagnóstico clínico">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="analytical"><h3>Química analítica</h3><p>Biomasa, análisis instrumental y documentación de laboratorio.</p><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Química analítica">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf" download="Jhon-M-Cuenca_CV_Quimica-Analitica_ES.pdf" data-cv-download aria-label="Descargar PDF: Química analítica">Descargar PDF</a></div></article></div><details class="cv-specialties"><summary>Otras especialidades (5)</summary><div class="market-grid"><article class="market-card cv-card" data-public-cv="pharma"><h3>Microbiología y calidad</h3><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Microbiología y calidad">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf" download="Jhon-M-Cuenca_CV_Microbiologia-y-Calidad_ES.pdf" data-cv-download aria-label="Descargar PDF: Microbiología y calidad">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="food"><h3>Industria alimentaria</h3><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Industria alimentaria">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf" download="Jhon-M-Cuenca_CV_Industria-Alimentaria_ES.pdf" data-cv-download aria-label="Descargar PDF: Industria alimentaria">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="environment"><h3>Medioambiente y biomasa</h3><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Medioambiente y biomasa">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf" download="Jhon-M-Cuenca_CV_Medioambiente-y-Biomasa_ES.pdf" data-cv-download aria-label="Descargar PDF: Medioambiente y biomasa">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="quality"><h3>Calidad y metrología</h3><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Calidad y metrología">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf" download="Jhon-M-Cuenca_CV_Calidad-y-Metrologia_ES.pdf" data-cv-download aria-label="Descargar PDF: Calidad y metrología">Descargar PDF</a></div></article>
+<article class="market-card cv-card" data-public-cv="school"><h3>Apoyo a la enseñanza científica</h3><p class="cv-card-meta">Español · 2 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: Apoyo a la enseñanza científica">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf" download="Jhon-M-Cuenca_CV_Apoyo-Ensenanza-Cientifica_ES.pdf" data-cv-download aria-label="Descargar PDF: Apoyo a la enseñanza científica">Descargar PDF</a></div></article></div></details><article class="market-card cv-card cv-card--master" data-public-cv="master"><h3>CV maestro</h3><p class="cv-card-meta">Trayectoria completa · 6 páginas</p><div class="market-actions"><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" target="_blank" rel="noopener noreferrer" data-cv-preview aria-label="Ver PDF: CV maestro">Ver PDF</a><a class="document-link" href="../assets/documents/reviewed/es/Jhon-M-Cuenca_CV_Maestro_ES.pdf" download="Jhon-M-Cuenca_CV_Maestro_ES.pdf" data-cv-download aria-label="Descargar PDF: CV maestro">Descargar PDF</a></div></article>
+                </div>
             </section>
 <!-- RECRUITMENT-HUB:END -->
             <section class="sequence-section experience-section" id="experience" data-sequence-section aria-labelledby="experience-title">
                 <div class="section-kicker" data-i18n="sections.experience.kicker">Experiencia</div>
                 <div class="sequence-layout">
                     <div>
-                        <h2 id="experience-title" data-i18n="sections.experience.title">De la inmunología traslacional al trabajo analítico e industrial de laboratorio.</h2>
+                        <h2 id="experience-title" data-i18n="sections.experience.title">Prácticas en investigación biomédica y análisis de biomasa</h2>
                         <p>
-                            <span data-i18n="sections.experience.body">Mi experiencia práctica incluye investigación en inmunología y biología molecular en Madrid y análisis de biomasa en Irlanda, combinando muestras clínicas, protocolos analíticos y una responsabilidad progresivamente mayor en el laboratorio.</span>
+                            <span data-i18n="sections.experience.body">Prácticas de laboratorio en La Princesa, Madrid, y Celignis, Limerick: inmunología, biología molecular, análisis instrumental y documentación del trabajo.</span>
                         </p>
                     </div>
                     <ul class="sequence-points" aria-label="Aspectos destacados de la experiencia" data-i18n-aria-label="accessibility.experienceHighlights">
@@ -564,7 +562,7 @@
                         <p class="market-eyebrow">03 · Prácticas Erasmus+ · Celignis</p>
                         <h3>Laboratorio químico, analítico e industrial</h3>
                         <p>Experiencia práctica durante Erasmus+ en un laboratorio internacional de habla inglesa, con responsabilidad progresiva en materia volátil, instrumentación y documentación de procedimientos.</p>
-                        <ul><li>Humedad, cenizas, materia volátil, carbono fijo, CHNOS, TGA y fusibilidad de cenizas</li><li>BMP, biogás, FOS/TAC, ICP, DQO, amonio, NIR/VISION y filtración al vacío</li><li>UV-Vis, IR, valoraciones, gravimetría y microbiología ambiental y alimentaria</li><li>Metrología, GLP/PNT, control estadístico interno, trazabilidad y formación de relevo</li></ul>
+                        <ul><li>Humedad, cenizas, materia volátil, carbono fijo, CHNOS, TGA y fusibilidad de cenizas</li><li>BMP, biogás, FOS/TAC, ICP, DQO, amonio, NIR/VISION y filtración al vacío</li><li>GLP/PNT, control estadístico interno, trazabilidad y formación de relevo</li></ul><p class="market-note"><strong>Formación práctica académica:</strong> UV-Vis, IR, valoraciones, gravimetría, metrología y microbiología ambiental y alimentaria en el IES Virgen de la Paloma.</p>
                         <div class="market-actions"><a class="document-link" href="workbench/#entry-celignis">Consultar evidencia analítica</a><a class="document-link" href="../assets/documents/es/perfil-analitico.pdf" download>Descargar dosier (PDF)</a></div>
                     </article>
                 </div>
@@ -1286,15 +1284,15 @@
                 <div class="section-kicker" data-i18n="sections.projects.kicker">Selección de trabajos</div>
                 <div class="sequence-layout">
                     <div>
-                        <h2 id="projects-title" data-i18n="sections.projects.title">Una muestra compacta de trabajo con enlaces directos a fichas completas en Workbench.</h2>
+                        <h2 id="projects-title" data-i18n="sections.projects.title">Proyectos seleccionados</h2>
                         <p>
-                            <span data-i18n="sections.projects.body">Esta sección es intencionalmente breve para reclutadores. El contexto completo de proyectos, evidencia, limitaciones y próximos pasos está documentado en Workbench.</span>
+                            <span data-i18n="sections.projects.body">Revisión bibliográfica, propuestas científicas y herramientas digitales. Cada ficha describe mi aportación, las evidencias disponibles y el estado del trabajo.</span>
                         </p>
                     </div>
                     <ul class="sequence-points" aria-label="Tipos de proyecto seleccionados" data-i18n-aria-label="accessibility.selectedProjectTypes">
-                        <li data-i18n="sections.projects.pointScope">Tres trabajos representativos</li>
-                        <li data-i18n="sections.projects.pointHonesty">Madurez y estado comunicados con cautela científica</li>
-                        <li data-i18n="sections.projects.pointWorkbench">Desarrollo detallado documentado en Workbench</li>
+                        <li data-i18n="sections.projects.pointScope">Trabajo académico y desarrollo personal</li>
+                        <li data-i18n="sections.projects.pointHonesty">Contribución y alcance de cada proyecto</li>
+                        <li data-i18n="sections.projects.pointWorkbench">Fichas completas en Workbench</li>
                     </ul>
                 </div>
                 <div class="project-grid">
@@ -1404,7 +1402,7 @@
                             <span class="focus-index">2025</span>
                             <details class="practice-details">
                                 <summary data-i18n="referenceCards.research.title">Referencia de laboratorio de investigación</summary>
-                                <p data-i18n="referenceCards.research.body">La Dra. Danay Cibrián Vera, investigadora principal en el Servicio de Inmunología del Hospital Universitario de La Princesa, recomienda a Jhon tras unas prácticas de tres meses en laboratorio que incluyeron extracción de ARN, PCR, electroforesis, genotipado, procesamiento de muestras biológicas, cultivo celular, técnicas de tinción, diseño de protocolos y gestión de material de laboratorio. La evaluación oficial del tutor FCT calificó su desempeño como Alto en los ocho criterios, entre ellos habilidad técnica, iniciativa, trabajo en equipo y responsabilidad.</p>
+                                <p data-i18n="referenceCards.research.body">La Dra. Danay Cibrián Vera, investigadora principal en el Servicio de Inmunología del Hospital Universitario de La Princesa, recomienda a Jhon tras sus prácticas en laboratorio, que incluyeron extracción de ARN, PCR, electroforesis, genotipado, procesamiento de muestras biológicas, cultivo celular, técnicas de tinción, trabajo con protocolos y organización de material de laboratorio.</p>
                             </details>
                         </article>
 
@@ -1537,9 +1535,9 @@
 
     <!-- 2. Inicializador principal (debe cargarse al final) -->
     <script src="../assets/js/app.js?v=e702024730b0"></script>
-    <script src="../assets/js/market-catalogue.js?v=55feb9b24b73" defer></script>
+    <script src="../assets/js/market-catalogue.js?v=0c61904b46d5" defer></script>
     <script src="../assets/js/application-package.js?v=549bba70d29c" defer></script>
     <script type="module" src="../assets/js/cv-builder.mjs?v=96fbc483d546"></script>
-    <script type="module" src="../assets/js/home-layout.mjs?v=e39eeddb24c9"></script>
+    <script type="module" src="../assets/js/home-layout.mjs?v=2f06dabd38e2"></script>
 </body>
 </html>

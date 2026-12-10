@@ -60,17 +60,17 @@
   },
   "hero": {
     "title": "Laboratorio clínico, biomédico<br>y analítico",
-    "philosophy": "Dos titulaciones oficiales: Sanidad y Química · Prácticas en investigación biomédica y análisis de biomasa.",
+    "philosophy": "Prácticas en investigación biomédica en La Princesa y análisis de biomasa en Celignis. Formación oficial sanitaria y química.",
     "availability": "Madrid como base de disponibilidad · Movilidad en toda España e internacional.",
     "cvCta": "Descargar CV — España",
     "contactCta": "Contacto",
-    "projectsCta": "Explorar proyectos",
+    "projectsCta": "Ver experiencia de laboratorio",
     "scroll": "Desliza para descubrir"
   },
   "sections": {
     "profile": {
       "kicker": "Perfil",
-      "title": "Un perfil de laboratorio definido por la precisión, la investigación y el aprendizaje continuo.",
+      "title": "Formación clínica y química, con práctica en investigación y análisis.",
       "body": "Soy Técnico Superior en Laboratorio Clínico y Biomédico y Técnico en Operaciones de Laboratorio, con formación sanitaria y química y experiencia práctica en investigación biomédica y análisis de laboratorio en España e Irlanda. Mi trayectoria incluye prácticas en inmunología y biología molecular en La Princesa y análisis de biomasa, instrumentación y documentación técnica conforme a GLP en Celignis. Mi perfil combina formación en diagnóstico clínico con experiencia experimental y analítica.",
       "pointPractice": "Laboratorio clínico y diagnóstico · Formación en hematología, microbiología clínica, inmunodiagnóstico, bioquímica y gestión de muestras",
       "pointBiomedical": "Investigación biomédica · Prácticas en inmunología, biología molecular, cultivo celular y procesamiento de muestras",
@@ -78,8 +78,8 @@
     },
     "experience": {
       "kicker": "Experiencia",
-      "title": "De la inmunología traslacional al trabajo analítico e industrial de laboratorio.",
-      "body": "Mi experiencia práctica incluye investigación en inmunología y biología molecular en Madrid y análisis de biomasa en Irlanda, combinando muestras clínicas, protocolos analíticos y una responsabilidad progresivamente mayor en el laboratorio.",
+      "title": "Prácticas en investigación biomédica y análisis de biomasa",
+      "body": "Prácticas de laboratorio en La Princesa, Madrid, y Celignis, Limerick: inmunología, biología molecular, análisis instrumental y documentación del trabajo.",
       "pointResearch": "Fundación de investigación del Hospital Universitario La Princesa · 2025",
       "pointBiomass": "Celignis Biomass Analysis Laboratory · Erasmus+ 2023",
       "pointTeaching": "Instructor STEM y robótica educativa · 2020-2021"
@@ -98,11 +98,11 @@
     },
     "projects": {
       "kicker": "Selección de trabajos",
-      "title": "Una muestra compacta de trabajo con enlaces directos a fichas completas en Workbench.",
-      "body": "Esta sección es intencionalmente breve para reclutadores. El contexto completo de proyectos, evidencia, limitaciones y próximos pasos está documentado en Workbench.",
-      "pointScope": "Tres trabajos representativos",
-      "pointHonesty": "Madurez y estado comunicados con cautela científica",
-      "pointWorkbench": "Desarrollo detallado documentado en Workbench",
+      "title": "Proyectos seleccionados",
+      "body": "Revisión bibliográfica, propuestas científicas y herramientas digitales. Cada ficha describe mi aportación, las evidencias disponibles y el estado del trabajo.",
+      "pointScope": "Trabajo académico y desarrollo personal",
+      "pointHonesty": "Contribución y alcance de cada proyecto",
+      "pointWorkbench": "Fichas completas en Workbench",
       "exploreAll": "Explorar todos los proyectos y notas de investigación"
     },
     "references": {
@@ -364,7 +364,7 @@
   "referenceCards": {
     "research": {
       "title": "Referencia de laboratorio de investigación",
-      "body": "La Dra. Danay Cibrián Vera, investigadora principal en el Servicio de Inmunología del Hospital Universitario de La Princesa, recomienda a Jhon tras unas prácticas de tres meses en laboratorio que incluyeron extracción de ARN, PCR, electroforesis, genotipado, procesamiento de muestras biológicas, cultivo celular, técnicas de tinción, diseño de protocolos y gestión de material de laboratorio. La evaluación oficial del tutor FCT calificó su desempeño como Alto en los ocho criterios, entre ellos habilidad técnica, iniciativa, trabajo en equipo y responsabilidad."
+      "body": "La Dra. Danay Cibrián Vera, investigadora principal en el Servicio de Inmunología del Hospital Universitario de La Princesa, recomienda a Jhon tras sus prácticas en laboratorio, que incluyeron extracción de ARN, PCR, electroforesis, genotipado, procesamiento de muestras biológicas, cultivo celular, técnicas de tinción, trabajo con protocolos y organización de material de laboratorio."
     },
     "academic": {
       "title": "Referencia académica",

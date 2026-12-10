@@ -53,7 +53,7 @@
       "analytical": "Prácticas analíticas en biomasa, con formación académica complementaria en química instrumental, metrología y operaciones de laboratorio."
     },
     "cvMenu": "CV para cada perfil",
-    "cvMenuIntro": "Versiones públicas con texto seleccionable, en una columna y sin datos de contacto privados. Selecciona el perfil más relevante para la vacante.",
+    "cvMenuIntro": "Elige el enfoque de la candidatura. Todas las especialidades siguen disponibles; cada CV específico tiene dos páginas.",
     "download": "Descargar CV (PDF)",
     "layout": {
       "education": "FORMACIÓN",
@@ -270,7 +270,7 @@
       "analytical": "Biomass analysis placement, complemented by vocational analytical chemistry, instrumental analysis and metrology training."
     },
     "cvMenu": "CVs by professional focus",
-    "cvMenuIntro": "Public, single-column, text-selectable CVs without private contact details. Choose the focus relevant to the role.",
+    "cvMenuIntro": "Choose the focus for the vacancy. All specialties remain available; each specialist CV has two pages.",
     "download": "Download CV (PDF)",
     "layout": {
       "education": "EDUCATION",
@@ -494,7 +494,7 @@
       "analytical": "Praktikum in Biomasseanalytik, ergänzt durch die chemische Berufsausbildung, instrumentelle Analytik und Messtechnik."
     },
     "cvMenu": "Lebensläufe nach Fachprofil",
-    "cvMenuIntro": "Öffentliche, einspaltige Lebensläufe mit auswählbarem Text ohne private Kontaktdaten. Passend zur Stelle auswählen.",
+    "cvMenuIntro": "Wählen Sie den Schwerpunkt für die Stelle. Alle Fachrichtungen bleiben verfügbar; jeder fachbezogene Lebenslauf umfasst zwei Seiten.",
     "download": "Lebenslauf herunterladen (PDF)",
     "layout": {
       "education": "AUSBILDUNG",
