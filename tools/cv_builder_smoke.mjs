@@ -14,7 +14,8 @@ for(const [engine,launcher] of Object.entries({chromium,webkit})){
   const publicCards=page.locator('[data-public-cv]');
   const models=JSON.parse(await readFile(new URL('../data/market/cv-public-models.json',import.meta.url),'utf8'));
   const roles=Object.keys(models);
-  const expectedRoles=['master',...roles];
+  const primaryRoles=['general','research','clinical','analytical'];
+  const expectedRoles=[...primaryRoles,...roles.filter(role=>!primaryRoles.includes(role)),'master'];
   assert.equal(await publicCards.count(),expectedRoles.length);
   assert.deepEqual(await publicCards.evaluateAll(cards=>cards.map(card=>card.getAttribute('data-public-cv'))),expectedRoles);
   for(const card of await publicCards.all()){
