@@ -326,15 +326,16 @@ main,
 
 .opening-philosophy {
     align-self: center;
-    width: max-content;
-    max-width: calc(100vw - (2 * var(--layout-gutter)));
+    width: 100%;
+    max-width: 65ch;
     margin: 0 auto;
     font: var(--font-body);
     color: var(--color-text-muted);
     letter-spacing: 0.02em;
     line-height: 1.8;
     text-align: center;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: break-word;
 }
 
 .opening-availability {

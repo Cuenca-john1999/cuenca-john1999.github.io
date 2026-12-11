@@ -11,10 +11,75 @@ const expectedNotes = library.notes.length;
 const expectedFlows = library.flows.length;
 const expectedProjects = library.projects.length;
 const expectedCases = library.cases.length;
+
+async function checkHeroText(browser,engine) {
+    // Keep this regression separate from the full-page/CV suite: only load the introduction.
+    const page = await browser.newPage({locale:'en-US'});
+    const headerBoundaryWidths = new Set([641,760,1170]);
+    try {
+        for (const viewport of [{width:2048,height:1000},{width:1024,height:900},{width:390,height:844},...Array.from(headerBoundaryWidths,width=>({width,height:900}))]) {
+            await page.setViewportSize(viewport);
+            const locales = headerBoundaryWidths.has(viewport.width) ? [['de','de/']] : [['en',''],['es','es/'],['de','de/']];
+            for (const [lang,path] of locales) {
+                await page.goto(base+path,{waitUntil:'domcontentloaded'});
+                await page.locator('.home-compact').waitFor({state:'attached'});
+                await page.locator('.opening-philosophy').waitFor({state:'visible'});
+                await page.evaluate(async () => {await document.fonts.ready;});
+                await page.waitForFunction(() => {
+                    const selectors = ['.opening-name','.opening-profession','.opening-philosophy','.opening-availability','.opening-actions'];
+                    const nodes = [...document.querySelectorAll(selectors.join(','))];
+                    return selectors.every(selector => document.querySelector(selector)) && nodes.every(node => {
+                        const style = getComputedStyle(node);
+                        return node.classList.contains('is-visible') && style.visibility === 'visible' &&
+                            Number(style.opacity) >= 0.99 &&
+                            node.getAnimations().every(animation => !animation.pending && animation.playState !== 'running');
+                    });
+                });
+                await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+                const metrics = await page.locator('.opening-philosophy').evaluate(node => {
+                    const box = element => {
+                        const rect = element.getBoundingClientRect();
+                        return {left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom,width:rect.width};
+                    };
+                    const paragraph = box(node), content = box(node.closest('.opening-content')), scene = box(node.closest('.opening-scene'));
+                    const range = document.createRange();
+                    range.selectNodeContents(node);
+                    // Range rectangles expose overflowing glyphs even when an ancestor clips them.
+                    const lines = [...range.getClientRects()].filter(rect => rect.width > 0 && rect.height > 0)
+                        .map(rect => ({left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom,width:rect.width}));
+                    return {
+                        text:node.textContent.trim(), paragraph, content, scene, lines,
+                        header:box(document.querySelector('.site-header')),
+                        firstHeroElement:box(document.querySelector('.opening-composition').firstElementChild),
+                        allowedLeft:Math.max(0,paragraph.left,content.left,scene.left),
+                        allowedRight:Math.min(document.documentElement.clientWidth,paragraph.right,content.right,scene.right)
+                    };
+                });
+                // Save a bounded viewport image before asserting, so a failed run retains the visible defect.
+                if (!headerBoundaryWidths.has(viewport.width)) {
+                    await page.screenshot({path:`test-output/${engine}-${viewport.width}-${lang}-hero-text.png`,fullPage:false});
+                }
+                const label = `${engine} ${viewport.width}px ${lang}`;
+                assert.ok(metrics.text.length > 0 && metrics.lines.length > 0, `${label}: introduction text must be rendered`);
+                assert.ok(metrics.allowedRight > metrics.allowedLeft, `${label}: introduction must have usable horizontal space`);
+                assert.ok(metrics.lines.every(line => line.left >= metrics.allowedLeft - 1 && line.right <= metrics.allowedRight + 1),
+                    `${label}: introduction glyphs must fit the paragraph, hero container and viewport: ${JSON.stringify(metrics)}`);
+                assert.ok(metrics.lines.every(line => line.top >= metrics.paragraph.top - 1 && line.bottom <= metrics.paragraph.bottom + 1),
+                    `${label}: introduction lines must fit the paragraph height: ${JSON.stringify(metrics)}`);
+                assert.ok(metrics.header.bottom <= metrics.firstHeroElement.top + 1,
+                    `${label}: fixed navigation must not cover the first introduction element: ${JSON.stringify(metrics)}`);
+            }
+        }
+        console.log(`${engine}: introduction text bounds passed in EN, ES and DE at 2048, 1024 and 390px.`);
+        console.log(`${engine}: fixed-header boundary checks passed in DE at 641, 760 and 1170px.`);
+    } finally {await page.close();}
+}
+
 await mkdir('test-output', {recursive:true});
 for (const [engine,launcher] of Object.entries({chromium,webkit})) {
     const browser = await launcher.launch({headless:true});
     try {
+        await checkHeroText(browser,engine);
         for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
             const page = await browser.newPage({viewport,acceptDownloads:true,locale:'en-US'});
             const pageErrors=[];
